@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-11-29T18:11:44.075Z",
+  "updated_at": "2026-11-29T19:08:22.217Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -2269,8 +2269,12 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.wowhead.com/ptr/item=250007/sleight-of-hand-of-the-grim-jest?ilvl=243",
-    "https://www.wowhead.com/ptr-2/item=249956/luminant-verdicts-greatmantle",
+    "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/SkilletQueue.lua",
+    "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/SkilletData.lua",
+    "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/UI/SalvageList.lua",
+    "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/Skillet.toc",
+    "https://www.curseforge.com/wow/addons/skillet",
+    "https://addon-radar.com/addon/disenchant-helper",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
   "blockers": [
@@ -4850,70 +4854,82 @@
         "research/v3/evidence/midnight/2026-11-16T0727-five-live-epic-looter-identity-holds.jsonl"
       ],
       "reason": "Prior immutable rows explicitly preserve 36/20/15 linked and 35/19/15 unlinked snapshots. New indexed PTR 34/18/15 is smaller and follows the same pattern; direct page lacks actual table. Do not subtract or add snapshots, infer independent casts, assign rank from order, or use displayed variant as at-cast data."
+    },
+    {
+      "url": "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/SkilletQueue.lua",
+      "related_sources": [
+        "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/SkilletData.lua",
+        "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/UI/SalvageList.lua",
+        "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/Skillet.toc",
+        "https://www.curseforge.com/wow/addons/skillet"
+      ],
+      "disposition": "retail_queue_implementation_not_original_processing_cohort",
+      "source_commit": "c298810fd4ae46ce415297a65427c72b2949f776",
+      "source_reported": {
+        "interface_versions": [
+          16001,
+          120105,
+          120107
+        ],
+        "queue_blob": "2b0bdbf20e342267bfc8b0811541dc8950ced808",
+        "data_blob": "a0230be27f2bd7c2cd6a94f522d984c2d6f7f370",
+        "salvage_ui_blob": "3158bd1062263d6d677b1240630d5943cb4b270e",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "at_cast_profile": null
+      },
+      "reason": "Read pinned original repository source. Queue lines 737–763 select a target and request CraftSalvage; requested command.count is not completed N. Lines 960–1035 trace result events and decrement active command on matching successful casts; the inspected code is an execution queue, not a published zero-inclusive outcome ledger. SkilletData lines 1424–1429 retrieve allowed input IDs via client API; UI displays available reagents. No targeted Midnight input/output ID occurrences in these inspected files, no original cohort or quantities. Optional embedded result-material library path returned 404, so its contents are unverified. No claim that no external Skillet logs exist."
+    },
+    {
+      "url": "https://addon-radar.com/addon/disenchant-helper",
+      "disposition": "addon_download_statistics_not_game_operations",
+      "reason": "Daily counts and ranks track CurseForge downloads, not completed disenchants, and provide no item identity, skill or outcome receipt. No numerical processing evidence."
     }
   ],
-  "next_concrete_step": "Seek new publication deltas or original receipts with at-cast build, rank, profile, units and operation counts for the existing prioritized Midnight targets. Skip unchanged Looter snapshots (including 250007 and 249956), exhausted guides and cutoff catalogue. Await accepted issue #97 replacement or authorized parser review.",
-  "verified_base_commit_sha": "360f1c7d44db7357aaea60f7fd99857205404bb7",
+  "next_concrete_step": "Seek newly published original receipts with per-cast input/output identity, build, skill, spec, ranked quantities and zeros for 272246 and other rarity/slot groups, 237362/237363, 237359/237361, 237364/237365 and Midnight milling. Skip unchanged Looter snapshots, queue-only addon implementations, guide shopping budgets and completed cutoff catalogue; await dedicated issue #97 accepted replacement or parser review.",
+  "verified_base_commit_sha": "15f815a8ec57c6107c1ab72db16cf6a94efde921",
   "commit_sha": null,
   "verified_commit_sha": null,
   "commit_note": "Status commit SHA is verified externally by exact commit and branch read-back; a commit cannot embed its own SHA.",
   "new_leads_screened": [
     {
-      "url": "https://www.wowhead.com/ptr/item=250007/sleight-of-hand-of-the-grim-jest?ilvl=243",
-      "input_id": 250007,
-      "disposition": "duplicate_indexed_ptr_snapshot_of_existing_live_aggregate",
-      "source_reported": {
-        "reported_operations": 13,
-        "unlinked_Dawn_Crystal_occurrences": [
-          8,
-          4
-        ],
-        "displayed_item_level": 243,
-        "at_cast_item_level": null,
-        "output_ids": null,
-        "totalQuantity": null,
-        "actual_build": null,
-        "skill": null
-      },
-      "existing_record_ids": [
-        "midnight-20261116-1204",
-        "midnight-20261116-1205"
+      "url": "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/SkilletQueue.lua",
+      "related_sources": [
+        "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/SkilletData.lua",
+        "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/UI/SalvageList.lua",
+        "https://github.com/b-morgan/Skillet/blob/c298810fd4ae46ce415297a65427c72b2949f776/Skillet.toc",
+        "https://www.curseforge.com/wow/addons/skillet"
       ],
-      "existing_evidence": "research/v3/evidence/midnight/2026-11-16T0839-five-epic-armor-looter-reference-holds.jsonl",
-      "reason": "Index reports exactly the same 13/8/4 as existing live reference rows read at the refreshed research revision. Direct PTR page confirms selected tooltip only and omits table. No independent sample or at-cast item level, rank, quantities or zero events; do not re-add."
+      "disposition": "retail_queue_implementation_not_original_processing_cohort",
+      "source_commit": "c298810fd4ae46ce415297a65427c72b2949f776",
+      "source_reported": {
+        "interface_versions": [
+          16001,
+          120105,
+          120107
+        ],
+        "queue_blob": "2b0bdbf20e342267bfc8b0811541dc8950ced808",
+        "data_blob": "a0230be27f2bd7c2cd6a94f522d984c2d6f7f370",
+        "salvage_ui_blob": "3158bd1062263d6d677b1240630d5943cb4b270e",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "at_cast_profile": null
+      },
+      "reason": "Read pinned original repository source. Queue lines 737–763 select a target and request CraftSalvage; requested command.count is not completed N. Lines 960–1035 trace result events and decrement active command on matching successful casts; the inspected code is an execution queue, not a published zero-inclusive outcome ledger. SkilletData lines 1424–1429 retrieve allowed input IDs via client API; UI displays available reagents. No targeted Midnight input/output ID occurrences in these inspected files, no original cohort or quantities. Optional embedded result-material library path returned 404, so its contents are unverified. No claim that no external Skillet logs exist."
     },
     {
-      "url": "https://www.wowhead.com/ptr-2/item=249956/luminant-verdicts-greatmantle",
-      "input_id": 249956,
-      "disposition": "overlapping_mutable_looter_snapshot_not_new_cohort",
-      "source_reported": {
-        "reported_operations": 34,
-        "unlinked_Dawn_Crystal_occurrences": [
-          18,
-          15
-        ],
-        "at_cast_item_level": null,
-        "output_ids": null,
-        "totalQuantity": null,
-        "actual_build": null,
-        "skill": null
-      },
-      "existing_record_ids": [
-        "midnight-20261101-131303",
-        "midnight-20261101-131304",
-        "midnight-20261116-1100",
-        "midnight-20261116-1101"
-      ],
-      "existing_evidence": [
-        "research/v3/evidence/midnight/2026-11-01T1313-epic-armor-dawn-crystal-hit-cohorts.jsonl",
-        "research/v3/evidence/midnight/2026-11-16T0727-five-live-epic-looter-identity-holds.jsonl"
-      ],
-      "reason": "Prior immutable rows explicitly preserve 36/20/15 linked and 35/19/15 unlinked snapshots. New indexed PTR 34/18/15 is smaller and follows the same pattern; direct page lacks actual table. Do not subtract or add snapshots, infer independent casts, assign rank from order, or use displayed variant as at-cast data."
+      "url": "https://addon-radar.com/addon/disenchant-helper",
+      "disposition": "addon_download_statistics_not_game_operations",
+      "reason": "Daily counts and ranks track CurseForge downloads, not completed disenchants, and provide no item identity, skill or outcome receipt. No numerical processing evidence."
     },
     {
       "category": "publication_delta_screen",
       "disposition": "no_new_independent_receipts",
-      "reason": "Fresh targeted searches across forums, Reddit, web and GitHub yielded already-screened guides, old videos, pooled aggregates and non-Retail addon listings. Issue #97 unchanged (open, one comment, updated 2026-11-28T16:59:43Z); dedicated intake hold remains. No catalogue re-review or new measured quantities."
+      "reason": "Fresh targeted searches for uncommon/rare/epic disenchanting, Miststalker variant evidence, ranked ore and pigments across English and localized guides, Reddit, Blizzard forums, addon releases and GitHub returned previously screened Cardinalai/JD3K studies, duplicate localized summaries and leveling budgets. No original new receipts. Issue 97 unchanged: open, one comment, 2026-11-28T16:59:43Z. No cutoff catalogue re-review."
     }
   ],
   "catalogue_checkpoint": {
@@ -4929,5 +4945,5 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "6646f4cea9163a80cafdd51f58c08d412ec8386c"
+  "previous_verified_status_commit_sha": "09a92aa2da1262996e55f1ab7ea2a81353504e4e"
 }
