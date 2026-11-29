@@ -1,7 +1,7 @@
 {
   "role": "war-within",
-  "updated_at": "2026-11-29T20:16:57.752Z",
-  "status": "New-source discovery across physical processing logs and crafted gear: no new independent TWW numerical cohort or verified correction. Existing scoped decisions reused; status only.",
+  "updated_at": "2026-11-29T21:23:18.187Z",
+  "status": "Recovered original item-side rank IDs and fixed positive stacks for two existing PTR reverse-table cohorts; 6 reference-only output rows, no independent numerical cohorts or estimator-ready yields.",
   "task_ids": [
     "T0048",
     "T0009",
@@ -18,7 +18,7 @@
     "T0007/T0008/T0009/T0040/T0032: post-Oct25 ore rank, unlock, refunds and completed casts separated by ore and output.",
     "T0010/T0011/T0012: herb rank, per-operation quantities, resourcefulness and original raw mill exports."
   ],
-  "source_branch_head_reviewed": "db92cf642c86e0ba023297d93a6e5a722a2e6db8",
+  "source_branch_head_reviewed": "dd9c802d7c3595d2bed601789486df5cd962e66c",
   "source_policy": "Required README, evidence-format, mechanics, worker role and queue read at pinned branch head; current catalogue receipt CLOSED_VERIFIED_CURRENT_PIPELINE (731 sources) and enabled registry checked. No independent recatalogue, implementation changes, or in-game tests.",
   "study_backlog_triage": [
     {
@@ -3403,30 +3403,74 @@
       "exact_inputs": null,
       "outputs": null,
       "reason": "March 26–27 replies discuss Dawn Crystals from Darkmoon decks, not TWW Refulgent Crystals. Conflicting informal 1.5/2 versus 1 claims have no observed operation ledger or profile. Do not attach these to the TWW 505-deck cohort or infer an epic rank distribution."
+    },
+    {
+      "status": "reviewable",
+      "scope": "existing-cumulative-reference-stack-correction",
+      "source": "https://www.wowhead.com/item=222495/artisan-blacksmiths-toolbox",
+      "original_cohort": "war-within-20261115-2123-001",
+      "existing_ids": [
+        "war-within-20261115-2123-001",
+        "war-within-20261117-0926-001"
+      ],
+      "exact_inputs": [
+        222495
+      ],
+      "outputs": [
+        219949,
+        219950
+      ],
+      "reason": "Original item-side cumulative Wowhead Looter Listview raw HTML, id='disenchanting', note and _totalCount 14, all listed positive stacks fixed [1,1]. R2 hits and denominator match prior PTR reverse table exactly; same underlying cohort, not additional operations. Blacksmithing profession accessory; do not classify as armor or weapon. At-cast rarity/bonus/ilvl, original event dates/build/patch, skill/spec, stats, all-material empty casts, refund basis and live eligibility unknown. Material-specific zero bucket computed from outof-count; not a directly recorded all-material empty outcome. Reference only, not estimator-ready; no pooling with reverse aliases. Do not interpret absence of unlisted rank/output as observed zero."
+    },
+    {
+      "status": "reviewable",
+      "scope": "existing-cumulative-reference-stack-correction",
+      "source": "https://www.wowhead.com/item=240119/reshii-skirmishers-staff",
+      "original_cohort": "war-within-20261115-2123-002",
+      "existing_ids": [
+        "war-within-20261115-2123-002",
+        "war-within-20261117-0926-002",
+        "war-within-20261117-r2gs-001"
+      ],
+      "exact_inputs": [
+        240119
+      ],
+      "outputs": [
+        219949,
+        219950,
+        219951,
+        219952
+      ],
+      "reason": "Original item-side cumulative Wowhead Looter Listview raw HTML, id='disenchanting', note and _totalCount 107, all listed positive stacks fixed [1,1]. R2 hits and denominator match prior PTR reverse table exactly; same underlying cohort, not additional operations. Two-hand staff; WoWDB reports Cannot be disenchanted, live eligibility/version conflict unresolved. At-cast rarity/bonus/ilvl, original event dates/build/patch, skill/spec, stats, all-material empty casts, refund basis and live eligibility unknown. Material-specific zero bucket computed from outof-count; not a directly recorded all-material empty outcome. Reference only, not estimator-ready; no pooling with reverse aliases. Do not interpret absence of unlisted rank/output as observed zero."
     }
   ],
   "triage_counts": {
     "admitted": 5,
-    "reviewable": 50,
+    "reviewable": 52,
     "held": 205,
     "duplicate": 8
   },
-  "newly_verified_fields": [],
-  "newly_verified_cohorts": [],
+  "newly_verified_fields": 0,
+  "newly_verified_cohorts": 0,
   "new_estimator_eligible_numeric_yield_records": 0,
-  "new_reference_only_numeric_records": 0,
+  "new_reference_only_numeric_records": 6,
   "new_no_disenchant_records": 0,
   "new_condition_records": 0,
   "numeric_fields_advanced": 0,
-  "evidence_file": null,
-  "evidence_files": [],
-  "evidence_source_links": [],
+  "evidence_file": [
+    "research/v3/evidence/war-within/2026-11-29T2123-toolbox-reshii-original-rank-stacks.jsonl"
+  ],
+  "evidence_files": 1,
+  "evidence_source_links": [
+    "https://www.wowhead.com/item=222495/artisan-blacksmiths-toolbox",
+    "https://www.wowhead.com/item=240119/reshii-skirmishers-staff"
+  ],
   "latest_preexisting_evidence_file": "research/v3/evidence/war-within/2026-11-29T0620-seven-item-rank-stack-reference.jsonl",
-  "verified_commit_sha": "34ae7d25f044c92e11136cf18da0eca9126e4448",
-  "verification": "Previous owned status commit and exact blob read-back verified; required instructions and queue read at pinned branch head, catalogue receipt and registry checked; latest owned status blob checked before CAS update. Current commit verification is separate to avoid self-referential SHA.",
+  "verified_commit_sha": "0572e358534babc2181c652297e383a2b1a5a428",
+  "verification": "Previous owned status commit and exact blob read-back verified; required instructions and queue read at pinned head, current catalogue receipt and registry checked. Current commit verified separately by immutable read-back; avoid self-referential SHA. Six source-reference rows checked for histogram arithmetic and reverse alias identity; no production validation or admission implied.",
   "blockers": [
-    "No new original TWW raw export or linked completed-operation ledger located; existing cutoff decisions reused.",
-    "Rank- and item-resolved original DE stacks, skill/spec, build and refund-separated prospect/mill denominators remain unresolved.",
+    "No new independent original TWW operation ledger found; existing PTR and live Wowhead counts overlap exactly. Reference-only: unknown uploader profile/build/variant; Staff 240119 WoWDB eligibility conflict and profession accessory 222495 must remain distinct from armor/weapon.",
+    "Rank- and profile-resolved original DE receipts, complete all-material zero outcomes, skill/spec, build and refund-separated prospect/mill denominators remain unresolved.",
     "Observed direct DE, container opening, Gleaming Shatter, gem crushing and housing pigment salvage are distinct methods; no cross-method substitution."
   ],
   "exhausted_sources": [
@@ -3606,26 +3650,28 @@
     "2026-11-29T17:25:33.535Z: raw-log, spreadsheet/video and named ore/herb/gear searches returned existing reviewed results; 219948 container occurrence is not direct DE, and 1k78h4v conditional example does not establish an observed cohort. No new independent fields.",
     "2026-11-29T18:21:25.253Z: targeted source searches yielded existing reviewed references and wrong-method/expansion leads; no new data. Do not reopen unchanged scoped decisions.",
     "2026-11-29T19:23:04.029Z: Named less-studied herbs, profession-gear DE and post-cutoff publication search yielded only known sources and non-processing/other-method results; no retranscription. Revisit only if new original cohort or raw rank/profile data becomes accessible.",
-    "2026-11-29T20:16:57.752Z: Named crafted gear, actual mill/prospect output, and post-cutoff public export discovery returned already-scoped sources. ProfitProphet earlier release mentions local learning, no original receipts; do not revisit collector versions absent a dated public TWW dataset."
+    "2026-11-29T20:16:57.752Z: Named crafted gear, actual mill/prospect output, and post-cutoff public export discovery returned already-scoped sources. ProfitProphet earlier release mentions local learning, no original receipts; do not revisit collector versions absent a dated public TWW dataset.",
+    "2026-11-29T21:23:18.187Z: 222495 and 240119 live original Listview ranks and fixed stacks recovered; same PTR reverse denominators/hits. Do not re-transcribe these snapshots. Stagecrasher 232784 and Upcycled Helm 233338 already enriched; Adreymar 213399, 227662, 2332185, EnchantLens and Disenchanting Advisor already screened. Rat Pack and ProfessionsForever are Forever not Retail. Named ore/herb searches yielded known sources and no new independent receipts."
   ],
-  "next_concrete_step": "Look for genuinely newly published dated original TWW processing exports or changed access to exact source rank/profile/operation data, rather than repeating unchanged source searches. Preserve refund basis, source lineage and operation-level coverage; use build-time admission only.",
-  "previous_status_updated_at": "2026-11-29T19:23:04.029Z",
+  "next_concrete_step": "Seek dated new independent TWW exports or unresolved exact original item-side rank/stack profiles not already enriched. Do not treat cumulative Looter material-specific zeros as independently logged empty casts; reconcile aliases using build review and retain unknown eligibility/profile. Prioritize post-Oct25 ore and actual herb-rank operation ledgers when newly available.",
+  "previous_status_updated_at": "2026-11-29T20:16:57.752Z",
   "production_merge": false,
   "release": false,
   "validation_bypass": false,
   "pr_created": false,
   "notification_requested": false,
   "last_source_scan": {
-    "checked_at_utc": "2026-11-29T20:16:57.752Z",
-    "summary": "Searches for source-stated 2025 crafted cuff/pack DE yields, actual Algari herb mills, post-hotfix Ironclaw/Aqirite prospecting and recently published processing exports yielded previously scoped 1fdmzwy, 1m0dvk9, 2085570, 2145981, 1excu75 and LotzBoi or downstream recipes. Search also surfaced ProfitProphet July 2026 releases documenting locally learned destroy estimates and TWW salvage support. These are older versions of the already-held collector lead, not new independent cohorts: no public TWW observation rows, exact input/output IDs, operation denominators, zeros, stack distributions, skill/spec/build or refunds. No new source records or re-catalogue; unknown fields retained.",
+    "checked_at_utc": "2026-11-29T21:23:18.187Z",
+    "summary": "Two original live item-side raw Listviews recovered, each matches prior PTR reverse counts. Toolbox 222495: 14 reported operations, R1 shard 5, R2 shard 9. Staff 240119: 107 reported operations, R1 shard 41, R2 shard 52, R3 shard 11, R1 crystal 2. All listed positive stacks exactly one; six reference rows with totalQuantity, positive min/max, reconstructed per-material zero-inclusive histogram. No independent added casts, no estimator-ready rows. Staff WoWDB flag conflicts; not a current eligibility determination. Ore/herb and recent collector searches returned prior or other-flavor sources.",
     "source_links": [
-      "https://www.curseforge.com/wow/addons/profitprophet/files/8421677",
-      "https://www.reddit.com/r/woweconomy/comments/1fdmzwy",
-      "https://us.forums.blizzard.com/en/wow/t/farming-greensblues-for-disenchanting/2085570",
-      "https://www.reddit.com/r/woweconomy/comments/1m0dvk9"
+      "https://www.wowhead.com/item=222495/artisan-blacksmiths-toolbox",
+      "https://www.wowhead.com/item=240119/reshii-skirmishers-staff",
+      "https://www.wowhead.com/ptr/item=219950/gleaming-shard",
+      "https://www.wowdb.com/items/240119-reshii-skirmishers-staff",
+      "https://www.curseforge.com/wow/addons/rat-pack"
     ],
     "new_numeric_cohorts": 0,
-    "corrected_reference_cohorts": 0
+    "corrected_reference_cohorts": 2
   },
   "source_integrity_findings": [
     {
@@ -15493,6 +15539,143 @@
       "patch": null,
       "build": null,
       "refund_basis": null
+    },
+    {
+      "inputItemID": 222495,
+      "inputName": "Artisan Blacksmith's Toolbox",
+      "source": "https://www.wowhead.com/item=222495/artisan-blacksmiths-toolbox",
+      "casts": 14,
+      "prior_ptr_casts": 14,
+      "prior_ptr_r2_hits": 9,
+      "outputs": [
+        {
+          "inputItemID": 222495,
+          "outputItemID": 219949,
+          "outputRank": 1,
+          "casts": 14,
+          "castsWithDrop": 5,
+          "totalQuantity": 5,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 9,
+            "1": 5
+          },
+          "zeros_reconstructed": 9,
+          "evidence_id": "war-within-202611292123-toolstaff-001"
+        },
+        {
+          "inputItemID": 222495,
+          "outputItemID": 219950,
+          "outputRank": 2,
+          "casts": 14,
+          "castsWithDrop": 9,
+          "totalQuantity": 9,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 5,
+            "1": 9
+          },
+          "zeros_reconstructed": 5,
+          "evidence_id": "war-within-202611292123-toolstaff-002"
+        }
+      ],
+      "skill": null,
+      "specialization": null,
+      "patch": null,
+      "build": null,
+      "refund_basis": null,
+      "known_reverse_aliases": [
+        "war-within-20261115-2123-001",
+        "war-within-20261117-0926-001"
+      ],
+      "detail": "Original item-side cumulative Wowhead Looter Listview raw HTML, id='disenchanting', note and _totalCount 14, all listed positive stacks fixed [1,1]. R2 hits and denominator match prior PTR reverse table exactly; same underlying cohort, not additional operations. Blacksmithing profession accessory; do not classify as armor or weapon. At-cast rarity/bonus/ilvl, original event dates/build/patch, skill/spec, stats, all-material empty casts, refund basis and live eligibility unknown. Material-specific zero bucket computed from outof-count; not a directly recorded all-material empty outcome. Reference only, not estimator-ready; no pooling with reverse aliases. Do not interpret absence of unlisted rank/output as observed zero."
+    },
+    {
+      "inputItemID": 240119,
+      "inputName": "Reshii Skirmisher's Staff",
+      "source": "https://www.wowhead.com/item=240119/reshii-skirmishers-staff",
+      "casts": 107,
+      "prior_ptr_casts": 107,
+      "prior_ptr_r2_hits": 52,
+      "outputs": [
+        {
+          "inputItemID": 240119,
+          "outputItemID": 219949,
+          "outputRank": 1,
+          "casts": 107,
+          "castsWithDrop": 41,
+          "totalQuantity": 41,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 66,
+            "1": 41
+          },
+          "zeros_reconstructed": 66,
+          "evidence_id": "war-within-202611292123-toolstaff-003"
+        },
+        {
+          "inputItemID": 240119,
+          "outputItemID": 219950,
+          "outputRank": 2,
+          "casts": 107,
+          "castsWithDrop": 52,
+          "totalQuantity": 52,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 55,
+            "1": 52
+          },
+          "zeros_reconstructed": 55,
+          "evidence_id": "war-within-202611292123-toolstaff-004"
+        },
+        {
+          "inputItemID": 240119,
+          "outputItemID": 219951,
+          "outputRank": 3,
+          "casts": 107,
+          "castsWithDrop": 11,
+          "totalQuantity": 11,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 96,
+            "1": 11
+          },
+          "zeros_reconstructed": 96,
+          "evidence_id": "war-within-202611292123-toolstaff-005"
+        },
+        {
+          "inputItemID": 240119,
+          "outputItemID": 219952,
+          "outputRank": 1,
+          "casts": 107,
+          "castsWithDrop": 2,
+          "totalQuantity": 2,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 105,
+            "1": 2
+          },
+          "zeros_reconstructed": 105,
+          "evidence_id": "war-within-202611292123-toolstaff-006"
+        }
+      ],
+      "skill": null,
+      "specialization": null,
+      "patch": null,
+      "build": null,
+      "refund_basis": null,
+      "known_reverse_aliases": [
+        "war-within-20261115-2123-002",
+        "war-within-20261117-0926-002",
+        "war-within-20261117-r2gs-001"
+      ],
+      "detail": "Original item-side cumulative Wowhead Looter Listview raw HTML, id='disenchanting', note and _totalCount 107, all listed positive stacks fixed [1,1]. R2 hits and denominator match prior PTR reverse table exactly; same underlying cohort, not additional operations. Two-hand staff; WoWDB reports Cannot be disenchanted, live eligibility/version conflict unresolved. At-cast rarity/bonus/ilvl, original event dates/build/patch, skill/spec, stats, all-material empty casts, refund basis and live eligibility unknown. Material-specific zero bucket computed from outof-count; not a directly recorded all-material empty outcome. Reference only, not estimator-ready; no pooling with reverse aliases. Do not interpret absence of unlisted rank/output as observed zero."
     }
   ],
   "last_source_commit_pending": false
