@@ -2,26 +2,22 @@
   "role": "dragonflight",
   "agent": "dragonflight",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-11-29T01:30:14.130Z",
-  "status": "Verified a dated upstream CraftSim craft-count/refund capture defect and fix relevant to provenance of future Dragonflight prospect/mill logs. No new measured cohort; do not reinterpret existing studies.",
+  "updated_at": "2026-11-29T02:36:44.299Z",
+  "status": "New-source screening: no new qualifying numerical observations; localized copies and non-Retail tracker results excluded. Preserve existing evidence, no new JSONL.",
   "task_ids": [
     "T0020",
-    "T0046",
     "T0019",
+    "T0046",
     "T0018",
     "T0015",
     "T0041"
   ],
   "exact_gaps_targeted": [
-    "Original ranked ore and herb completed-operation ledgers; actual casts, per-material hits/zero outcomes and refund attribution",
-    "Capture-version provenance for prospective CraftSim salvage exports; separate completed spells from grouped result events"
+    "Rank-1 Draconium 189143 and ranked ore direct-stage actual completed casts, hits, refunds and output rank IDs",
+    "Bubble Poppy 191467, Saxifrage 191464/191465/191466 mill ledgers with zero-inclusive events",
+    "Magma Thresher 199344 fish-specific batch and independent source provenance; gear DE original Looter event semantics"
   ],
-  "newly_verified_fields": [
-    "CraftSim PR #892 merged 2025-10-10 20:25:58 UTC, commit 89728a1546bed7ecc20c8544e7583f1667bdeb05, documents both overcount and undercount due to event timing/frame grouping.",
-    "Patched CraftLog counts matching player UNIT_SPELLCAST_SUCCEEDED events separately from TRADE_SKILL_ITEM_CRAFTED_RESULT; CraftSessionData and CraftRecipeData increment by aNumCrafts, not one grouped result.",
-    "CraftResult patch deduplicates refund entries by operationID, counts all grouped refund sets, and multiplies salvage input requiredQuantity by aNumCrafts; distinct from measured refund rates.",
-    "CraftSim 20.3.0 release 2025-10-10 documents fix; separate #894 complex-salvage gem/Bismuth workaround is not Dragonflight prospect/mill evidence."
-  ],
+  "newly_verified_fields": [],
   "newly_verified_cohorts": [],
   "new_numerical_measurements": 0,
   "numerical_fields_improved": [],
@@ -29,15 +25,20 @@
   "current_run_evidence_file": null,
   "evidence_file": null,
   "source_links": [
-    "https://github.com/derfloh205/CraftSim/commit/89728a1546bed7ecc20c8544e7583f1667bdeb05",
-    "https://github.com/derfloh205/CraftSim/pull/892",
-    "https://www.curseforge.com/wow/addons/craftsim/files/7092169",
-    "https://github.com/derfloh205/CraftSim/commit/4691d790ca9f0161069782af44b9386b848f61cb",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/implementation/five-agent-completion/research/v3/evidence/dragonflight/2026-11-09T1633-craftsim-export-sample-gap.jsonl"
+    "https://www.wowhead.com/fr/spell=374627/prospection-des-%C3%AEles-aux-dragons",
+    "https://www.wowhead.com/item=198418/blazing-pigment",
+    "https://ol.3dmgame.com/gl/207519.html",
+    "https://us.forums.blizzard.com/en/wow/t/massive-profession-advantage-from-racial-bonuses/1484679",
+    "https://www.wowhead.com/ru/item=199344",
+    "https://www.wowhead.com/ru/item=200113",
+    "https://www.curseforge.com/wow/addons/unmaker",
+    "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/implementation/five-agent-completion/research/v3/evidence/dragonflight/2026-10-31T2027-magma-thresher-prospecting-cohorts.jsonl",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/implementation/five-agent-completion/research/v3/evidence/dragonflight/2026-11-02T0042-milling-fish-stone-and-zero-cohorts.jsonl"
   ],
-  "verified_parent_sha": null,
-  "verified_commit_sha": "102cefbf702172deccf4c6b41406de4d9191ca7a",
-  "commit_sha_scope": "Most recent prior status-only commit verified this run; current commit hash is external to this file to avoid self-reference.",
+  "verified_parent_sha": "57d09fcaabb72a436323f77ef23d27a42d671ad1",
+  "verified_commit_sha": "d785a8151d76fb088b0853e8a28b1f7eb3ce0115",
+  "commit_sha_scope": "Prior status-only commit read back this run; new commit externally verified to avoid self-reference.",
   "blockers": [
     "No new independent R1 Draconium 189143, ranked Bubble Poppy 191467 or Saxifrage 191464 completed-operation ledger.",
     "No new stage-separated Prismatic/Crumbled Stone yields, actual operations, refunds, hits or zero-inclusive histograms.",
@@ -3478,11 +3479,27 @@
         "CurseForge CraftSim 20.3.0 release, 2025-10-10: linked upstream fix identifies craft count and refund capture risks; no player processing dataset.",
         "GitHub CraftSim PR 892 and immutable commit: inspected code diff and author statement; distinct from previous current export shape audit. GitHub default-branch searches for exact fix SHA/release ID did not surface prior fix; owned status did not contain it. No claim of exhaustive branch-wide absence."
       ]
+    },
+    {
+      "at": "2026-11-29T02:36:44.299Z",
+      "scope": "Localized and recent-only original numeric source searches; verify existing cohort identity and public capture source availability",
+      "reason": "No genuinely new attributable numeric processing records; no duplicate ingestion, no empty evidence file.",
+      "whereLooked": [
+        "French/German named Draconium prospecting queries and public saved-variable spreadsheet search: French Wowhead reproduces Bugy's six historical batches, not independent observations.",
+        "Chinese-language ore and milling searches: 3DM 2022-10-28 Khaz'gorite/Prismatic claim already preserved; 11.0 pigment ratios belong to another expansion.",
+        "EU forum Draconium/Prismatic/Bubble Poppy and US forum Saxifrage searches: no newly attributable cast ledger; US racial-advantage study already known.",
+        "English Bubble Poppy and Saxifrage spreadsheet searches: Aary's 100 R2/R3 source already recorded (16 gold, 64 grey, 60 gold); verified records 20261102-006..008 on current research branch, not independent of known author.",
+        "Recent-only searches after 2026-11-20 for named prospecting, milling, Resonant Crystal: no new player cohort; leveling shopping lists are planning figures, not observed yields.",
+        "Russian Magma Thresher page: distinct Russian comment by Krionix reports trying prospecting, with only economic comparison, no input/output counts, date or profile; other English comments by MystSpecimen and Badwulf are duplicates of existing records 20261031-20001..20007. No prices retained.",
+        "Prismatic Leaper source: Primer 15-fish observation already recorded; no newly corroborated batch-specific histograms.",
+        "Russian Resonant Crystal page and Russian-language search for disenchant counts: repeats English comments and gives no new identifiable item-specific counts or profile.",
+        "Public addon source search for Wowhead Looter event denominator: no accessible original implementation located; Unmaker explicitly Forever only, its local histories are not a published Retail DF sample; LootTrackerTBC is Classic TBC."
+      ]
     }
   ],
-  "next_concrete_step": "Seek independently published direct-stage ore/mill ledger with exact input/output rank and completed spell/operation IDs, source addon version, refund ledger and zero coverage; check whether capture implementation actually used was affected by upstream event grouping. Do not assume older Dragonflight releases or every post-fix session had correct counts. Master review provenance caution separately; no new experiments.",
+  "next_concrete_step": "Prioritize newly published original Retail processing exports or accessible dated raw logs; seek event denominators/zero coverage and exact input/output ranks rather than rerunning known localized guide and anecdote searches. Follow designated community reviewer for new exports without duplicating review. No in-game tests.",
   "validation": {
-    "scope": "Read current instructions/queue and closed verified catalogue receipt/registry. Read pinned external commit, PR and release; compare against prior owned CraftSim export search. No new game measurements. Status JSON round-trip checked; post-write exact path and read-back verification performed externally if successful."
+    "scope": "Read current repo instructions and queue, inspected original source views and two current-branch JSONL files, verified prior status-only commit paths; status JSON round-trip checked. No measured data or addon build changes."
   },
   "production_changed": false,
   "merge_performed": false,
@@ -3490,19 +3507,11 @@
   "new_source_reported_numeric_rows": 0,
   "identity_corrections": [],
   "backlog_triage": "Owner receipt CLOSED_VERIFIED_CURRENT_PIPELINE (731 sources); unchanged scoped decisions remain in force.",
-  "current_run_context_checks": {
-    "branch_head": "64ba3f4fea7b5e8e8e45ff07c31efb8768d9fb7c",
-    "required_instructions_read": [
-      "research/v3/README.md",
-      "research/v3/evidence-format.md",
-      "research/v3/mechanics.md",
-      "research/v3/roles/worker.md",
-      "research/v3/queue.json"
-    ],
-    "catalogue_receipt": "research/coordination/backlog-catalogue-20261120.json",
-    "registry": "research/v3/evidence/master/source-catalogues.json",
-    "new_source_dedupe": "No prior owned status ItemSalvageLoot or exact treasure ID 112133/112240; cutoff manifest has no ThingEngineering/JackBorah source match. Default-branch search finds prior general Midnight DB2 research, and Magma Thresher eligibility already researched. This handoff is additional dated static corroboration, not first discovery of fish eligibility. Branch-wide full-text dedupe not guaranteed."
-  },
+  "current_run_context_checks": [
+    "Current worker instructions, mechanics and open queue read; cutoff catalogue receipt CLOSED_VERIFIED_CURRENT_PIPELINE (731 sources per current README), no recataloguing.",
+    "Known source overlap checked with current branch files and default-branch search; no exhaustive new-source dedupe claim.",
+    "Previous upstream CraftSim capture provenance preserved; no new player export."
+  ],
   "pipeline_catalogue_receipt": {
     "path": "research/coordination/backlog-catalogue-20261120.json",
     "status": "CLOSED_VERIFIED_CURRENT_PIPELINE",
@@ -3517,25 +3526,31 @@
     "scope": "Read-only owner receipt; no independent deployment claim."
   },
   "last_search_review": {
-    "at": "2026-11-29T01:30:14.130Z",
-    "scope": "Original ore/mill sources and capture version provenance",
+    "at": "2026-11-29T02:36:44.299Z",
+    "scope": "Localized and recent-only original numeric source searches; verify existing cohort identity and public capture source availability",
     "new_source_reported_numeric_rows": 0,
     "source_links": [
-      "https://github.com/derfloh205/CraftSim/commit/89728a1546bed7ecc20c8544e7583f1667bdeb05",
-      "https://github.com/derfloh205/CraftSim/pull/892",
-      "https://www.curseforge.com/wow/addons/craftsim/files/7092169",
-      "https://github.com/derfloh205/CraftSim/commit/4691d790ca9f0161069782af44b9386b848f61cb",
-      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/implementation/five-agent-completion/research/v3/evidence/dragonflight/2026-11-09T1633-craftsim-export-sample-gap.jsonl"
+      "https://www.wowhead.com/fr/spell=374627/prospection-des-%C3%AEles-aux-dragons",
+      "https://www.wowhead.com/item=198418/blazing-pigment",
+      "https://ol.3dmgame.com/gl/207519.html",
+      "https://us.forums.blizzard.com/en/wow/t/massive-profession-advantage-from-racial-bonuses/1484679",
+      "https://www.wowhead.com/ru/item=199344",
+      "https://www.wowhead.com/ru/item=200113",
+      "https://www.curseforge.com/wow/addons/unmaker",
+      "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/implementation/five-agent-completion/research/v3/evidence/dragonflight/2026-10-31T2027-magma-thresher-prospecting-cohorts.jsonl",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/implementation/five-agent-completion/research/v3/evidence/dragonflight/2026-11-02T0042-milling-fish-stone-and-zero-cohorts.jsonl"
     ],
     "whereLooked": [
-      "Draconium R1 original spreadsheet and Chinese search: no new raw player cohort; farming results not relevant.",
-      "Bubble Poppy/Saxifrage multilingual pigment results: French Wowhead Serene Pigment page only mapping, no operation counts.",
-      "Prismatic Ore French Wowhead: Zuhla 5k nominal R3 Draconium and roughly 40 Prismatic already documented in research/evidence/v2/2026-10-31T0034Z-F004-df-ranked-ore-prismatic-diamond-cohorts.json; Hotfor and TheChisel also known.",
-      "Reddit 126wl17: Crumbled Stone guarantee anecdote already indexed in 2026-11-03T1326-priority-numeric-search.jsonl; no new denominator.",
-      "Official forum 1901868 concentration and Prismatic prospecting already indexed; no new yield counts.",
-      "Wowhead multilingual Economy Weekly Wrap-Up 249: same Jallfo beta cohort, no new source.",
-      "CurseForge CraftSim 20.3.0 release, 2025-10-10: linked upstream fix identifies craft count and refund capture risks; no player processing dataset.",
-      "GitHub CraftSim PR 892 and immutable commit: inspected code diff and author statement; distinct from previous current export shape audit. GitHub default-branch searches for exact fix SHA/release ID did not surface prior fix; owned status did not contain it. No claim of exhaustive branch-wide absence."
+      "French/German named Draconium prospecting queries and public saved-variable spreadsheet search: French Wowhead reproduces Bugy's six historical batches, not independent observations.",
+      "Chinese-language ore and milling searches: 3DM 2022-10-28 Khaz'gorite/Prismatic claim already preserved; 11.0 pigment ratios belong to another expansion.",
+      "EU forum Draconium/Prismatic/Bubble Poppy and US forum Saxifrage searches: no newly attributable cast ledger; US racial-advantage study already known.",
+      "English Bubble Poppy and Saxifrage spreadsheet searches: Aary's 100 R2/R3 source already recorded (16 gold, 64 grey, 60 gold); verified records 20261102-006..008 on current research branch, not independent of known author.",
+      "Recent-only searches after 2026-11-20 for named prospecting, milling, Resonant Crystal: no new player cohort; leveling shopping lists are planning figures, not observed yields.",
+      "Russian Magma Thresher page: distinct Russian comment by Krionix reports trying prospecting, with only economic comparison, no input/output counts, date or profile; other English comments by MystSpecimen and Badwulf are duplicates of existing records 20261031-20001..20007. No prices retained.",
+      "Prismatic Leaper source: Primer 15-fish observation already recorded; no newly corroborated batch-specific histograms.",
+      "Russian Resonant Crystal page and Russian-language search for disenchant counts: repeats English comments and gives no new identifiable item-specific counts or profile.",
+      "Public addon source search for Wowhead Looter event denominator: no accessible original implementation located; Unmaker explicitly Forever only, its local histories are not a published Retail DF sample; LootTrackerTBC is Classic TBC."
     ]
   },
   "held_source_lead": {
