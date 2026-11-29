@@ -2,31 +2,25 @@
   "role": "dragonflight",
   "agent": "dragonflight",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-11-29T00:29:31.793Z",
-  "status": "New dated client salvage-route metadata: 25 exact input-to-treasure mappings for Dragon Isles Prospecting and Milling, including Prismatic Ore and a distinct R3 Saxifrage route. No new measured cohort or yield. Master review requested via owned status.",
+  "updated_at": "2026-11-29T01:30:14.130Z",
+  "status": "Verified a dated upstream CraftSim craft-count/refund capture defect and fix relevant to provenance of future Dragonflight prospect/mill logs. No new measured cohort; do not reinterpret existing studies.",
   "task_ids": [
     "T0020",
     "T0046",
     "T0019",
     "T0018",
     "T0015",
-    "T0017",
-    "T0041",
-    "T0031",
-    "T0035"
+    "T0041"
   ],
   "exact_gaps_targeted": [
-    "Rank-specific ore, secondary stone and milling completed casts, refunds, exact outputs, hits and zero-inclusive histograms; no new independent published sample found",
-    "T0031/T0035: verify dated client-data eligibility route for Prismatic Ore 194545, previously unresolved",
-    "T0015/T0017: establish whether Saxifrage ranks use identical client treasure routes, without assuming rate differences",
-    "Dragonflight gear disenchant exact variant/profile/quantity/hits"
+    "Original ranked ore and herb completed-operation ledgers; actual casts, per-material hits/zero outcomes and refund attribution",
+    "Capture-version provenance for prospective CraftSim salvage exports; separate completed spells from grouped result events"
   ],
   "newly_verified_fields": [
-    "12 prospect input mappings (ItemSalvageID 2) and 13 mill input mappings (ItemSalvageID 13), 25 unique input IDs, 11 distinct resulting treasure IDs, pinned Retail 12.1.5.70783",
-    "Prismatic Ore 194545 -> ItemSalvageLoot row 340, ItemSalvageID 2, ResultingTreasureID 112133; positive static client membership evidence",
-    "Magma Thresher 199344 -> row 341, same treasure ID 112127 as Serevite; Crumbled Stone 192880 -> row 349, treasure 115688",
-    "Saxifrage R3 191466 -> treasure 112240, while R1/R2 191464/191465 -> 112572; do not infer distribution differences or pool ranks solely from these IDs",
-    "SkillLineAbility rows 47013 and 47520 match pinned 2023 extract for spell, base skill, minimum rank, skill-up range and expansion skill line; public spell pages link effect 2 and 13 respectively, value 5"
+    "CraftSim PR #892 merged 2025-10-10 20:25:58 UTC, commit 89728a1546bed7ecc20c8544e7583f1667bdeb05, documents both overcount and undercount due to event timing/frame grouping.",
+    "Patched CraftLog counts matching player UNIT_SPELLCAST_SUCCEEDED events separately from TRADE_SKILL_ITEM_CRAFTED_RESULT; CraftSessionData and CraftRecipeData increment by aNumCrafts, not one grouped result.",
+    "CraftResult patch deduplicates refund entries by operationID, counts all grouped refund sets, and multiplies salvage input requiredQuantity by aNumCrafts; distinct from measured refund rates.",
+    "CraftSim 20.3.0 release 2025-10-10 documents fix; separate #894 complex-salvage gem/Bismuth workaround is not Dragonflight prospect/mill evidence."
   ],
   "newly_verified_cohorts": [],
   "new_numerical_measurements": 0,
@@ -35,24 +29,15 @@
   "current_run_evidence_file": null,
   "evidence_file": null,
   "source_links": [
-    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvage.csv",
-    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvageloot.csv",
-    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skillline.csv",
-    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skilllineability.csv",
-    "https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/ItemSalvageLoot.dbd",
-    "https://github.com/JackBorah/wow-profit-calculator/blob/5c3953a231358f32202d158a7e59470c406c09e0/calculator/wow_csv_data/SkillLineAbility.csv",
-    "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
-    "https://www.wowhead.com/spell=382981/dragon-isles-milling",
-    "https://warcraft.wiki.gg/wiki/Magma_Thresher",
-    "https://www.wowhead.com/item=192880/crumbled-stone",
-    "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
-    "https://www.method.gg/guides/what-dragonflight-herbs-do-you-need-to-mill-to-get-each-pigment",
-    "https://www.curseforge.com/wow/addons/mass-salvage-assist",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5278317652d1d169ccae0be07916a5a56c48660/research/mechanics/2026-11-19-game-data-formulas.json"
+    "https://github.com/derfloh205/CraftSim/commit/89728a1546bed7ecc20c8544e7583f1667bdeb05",
+    "https://github.com/derfloh205/CraftSim/pull/892",
+    "https://www.curseforge.com/wow/addons/craftsim/files/7092169",
+    "https://github.com/derfloh205/CraftSim/commit/4691d790ca9f0161069782af44b9386b848f61cb",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/implementation/five-agent-completion/research/v3/evidence/dragonflight/2026-11-09T1633-craftsim-export-sample-gap.jsonl"
   ],
-  "verified_parent_sha": "64ba3f4fea7b5e8e8e45ff07c31efb8768d9fb7c",
-  "verified_commit_sha": "1512f2774f41bbf3e4ebd7023a8909018aba006b",
-  "commit_sha_scope": "Verified first status commit; narrow summary-count correction verified separately.",
+  "verified_parent_sha": null,
+  "verified_commit_sha": "102cefbf702172deccf4c6b41406de4d9191ca7a",
+  "commit_sha_scope": "Most recent prior status-only commit verified this run; current commit hash is external to this file to avoid self-reference.",
   "blockers": [
     "No new independent R1 Draconium 189143, ranked Bubble Poppy 191467 or Saxifrage 191464 completed-operation ledger.",
     "No new stage-separated Prismatic/Crumbled Stone yields, actual operations, refunds, hits or zero-inclusive histograms.",
@@ -66,7 +51,8 @@
     "Chronomental Gloves 195200: PTR-only indexed table; live numerical confirmation, collection epoch, profile and branch-wide dedupe missing.",
     "Chinese-language 2024-04-08 epic-gear DE video: video/transcript inaccessible; exact gear, actual counts and profile unknown.",
     "Crest of Obsidian Secrets 202483: PTR aggregate only; no live outcome counts, source collection epoch, exact gear variant/profile or exhaustive research-branch lineage.",
-    "Client static recipe-to-Prismatic membership now corroborated by ItemSalvage/ItemSalvageLoot, skill lines and public spell-effect labels. Actual live execution, character-specific eligibility/error, and server treasure distributions remain unverified. Magma Thresher-specific batch not proven by static row alone. Raw material weights are not skill coefficients."
+    "Client static recipe-to-Prismatic membership now corroborated by ItemSalvage/ItemSalvageLoot, skill lines and public spell-effect labels. Actual live execution, character-specific eligibility/error, and server treasure distributions remain unverified. Magma Thresher-specific batch not proven by static row alone. Raw material weights are not skill coefficients.",
+    "No source-original CraftSim Dragonflight salvage export acquired; earliest affected capture version and applicability to specific studies unknown. Grouped result arrays may combine operations; no 0-N distribution can be inferred."
   ],
   "exhausted_sources": [
     {
@@ -3477,12 +3463,26 @@
         "https://www.curseforge.com/wow/addons/mass-salvage-assist",
         "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5278317652d1d169ccae0be07916a5a56c48660/research/mechanics/2026-11-19-game-data-formulas.json"
       ]
+    },
+    {
+      "at": "2026-11-29T01:30:14.130Z",
+      "scope": "Original ore and milling sources plus CraftSim event-capture provenance",
+      "reason": "No new independent player measurements; dated upstream capture defect is a distinct source-quality caution only.",
+      "whereLooked": [
+        "Draconium R1 original spreadsheet and Chinese search: no new raw player cohort; farming results not relevant.",
+        "Bubble Poppy/Saxifrage multilingual pigment results: French Wowhead Serene Pigment page only mapping, no operation counts.",
+        "Prismatic Ore French Wowhead: Zuhla 5k nominal R3 Draconium and roughly 40 Prismatic already documented in research/evidence/v2/2026-10-31T0034Z-F004-df-ranked-ore-prismatic-diamond-cohorts.json; Hotfor and TheChisel also known.",
+        "Reddit 126wl17: Crumbled Stone guarantee anecdote already indexed in 2026-11-03T1326-priority-numeric-search.jsonl; no new denominator.",
+        "Official forum 1901868 concentration and Prismatic prospecting already indexed; no new yield counts.",
+        "Wowhead multilingual Economy Weekly Wrap-Up 249: same Jallfo beta cohort, no new source.",
+        "CurseForge CraftSim 20.3.0 release, 2025-10-10: linked upstream fix identifies craft count and refund capture risks; no player processing dataset.",
+        "GitHub CraftSim PR 892 and immutable commit: inspected code diff and author statement; distinct from previous current export shape audit. GitHub default-branch searches for exact fix SHA/release ID did not surface prior fix; owned status did not contain it. No claim of exhaustive branch-wide absence."
+      ]
     }
   ],
-  "next_concrete_step": "Seek an original direct-stage operation export with real casts/refunds/hits/zeros; if independently published, verify server treasure-table provenance for exact IDs (especially 112133 Prismatic and 112240 vs 112572 Saxifrage) before inferring any distributions. Ask Master to review static eligibility and rank-specific routing separately from numerical admission. No new in-game processing or reopening cutoff catalogue.",
+  "next_concrete_step": "Seek independently published direct-stage ore/mill ledger with exact input/output rank and completed spell/operation IDs, source addon version, refund ledger and zero coverage; check whether capture implementation actually used was affected by upstream event grouping. Do not assume older Dragonflight releases or every post-fix session had correct counts. Master review provenance caution separately; no new experiments.",
   "validation": {
-    "scope": "Read current instructions, queue, receipt and registry. Parsed pinned CSVs; verified 12/13 rows, 25 unique input IDs and exact Prismatic row. No server loot distributions or new measured studies. JSON serialized and round-trip checked before status-only update; post-write exact path and read-back check separate.",
-    "readback_note": "First status-only commit 1512f2774f41bbf3e4ebd7023a8909018aba006b read back: only owned path changed, 25 unique input rows and 11 distinct treasure IDs. Corrected summary count typo in a narrow follow-up; raw rows unchanged."
+    "scope": "Read current instructions/queue and closed verified catalogue receipt/registry. Read pinned external commit, PR and release; compare against prior owned CraftSim export search. No new game measurements. Status JSON round-trip checked; post-write exact path and read-back verification performed externally if successful."
   },
   "production_changed": false,
   "merge_performed": false,
@@ -3517,24 +3517,25 @@
     "scope": "Read-only owner receipt; no independent deployment claim."
   },
   "last_search_review": {
-    "at": "2026-11-29T00:29:31.793Z",
-    "scope": "New static salvage routes; no numerical cohort",
+    "at": "2026-11-29T01:30:14.130Z",
+    "scope": "Original ore/mill sources and capture version provenance",
     "new_source_reported_numeric_rows": 0,
     "source_links": [
-      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvage.csv",
-      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvageloot.csv",
-      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skillline.csv",
-      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skilllineability.csv",
-      "https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/ItemSalvageLoot.dbd",
-      "https://github.com/JackBorah/wow-profit-calculator/blob/5c3953a231358f32202d158a7e59470c406c09e0/calculator/wow_csv_data/SkillLineAbility.csv",
-      "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
-      "https://www.wowhead.com/spell=382981/dragon-isles-milling",
-      "https://warcraft.wiki.gg/wiki/Magma_Thresher",
-      "https://www.wowhead.com/item=192880/crumbled-stone",
-      "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
-      "https://www.method.gg/guides/what-dragonflight-herbs-do-you-need-to-mill-to-get-each-pigment",
-      "https://www.curseforge.com/wow/addons/mass-salvage-assist",
-      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5278317652d1d169ccae0be07916a5a56c48660/research/mechanics/2026-11-19-game-data-formulas.json"
+      "https://github.com/derfloh205/CraftSim/commit/89728a1546bed7ecc20c8544e7583f1667bdeb05",
+      "https://github.com/derfloh205/CraftSim/pull/892",
+      "https://www.curseforge.com/wow/addons/craftsim/files/7092169",
+      "https://github.com/derfloh205/CraftSim/commit/4691d790ca9f0161069782af44b9386b848f61cb",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/implementation/five-agent-completion/research/v3/evidence/dragonflight/2026-11-09T1633-craftsim-export-sample-gap.jsonl"
+    ],
+    "whereLooked": [
+      "Draconium R1 original spreadsheet and Chinese search: no new raw player cohort; farming results not relevant.",
+      "Bubble Poppy/Saxifrage multilingual pigment results: French Wowhead Serene Pigment page only mapping, no operation counts.",
+      "Prismatic Ore French Wowhead: Zuhla 5k nominal R3 Draconium and roughly 40 Prismatic already documented in research/evidence/v2/2026-10-31T0034Z-F004-df-ranked-ore-prismatic-diamond-cohorts.json; Hotfor and TheChisel also known.",
+      "Reddit 126wl17: Crumbled Stone guarantee anecdote already indexed in 2026-11-03T1326-priority-numeric-search.jsonl; no new denominator.",
+      "Official forum 1901868 concentration and Prismatic prospecting already indexed; no new yield counts.",
+      "Wowhead multilingual Economy Weekly Wrap-Up 249: same Jallfo beta cohort, no new source.",
+      "CurseForge CraftSim 20.3.0 release, 2025-10-10: linked upstream fix identifies craft count and refund capture risks; no player processing dataset.",
+      "GitHub CraftSim PR 892 and immutable commit: inspected code diff and author statement; distinct from previous current export shape audit. GitHub default-branch searches for exact fix SHA/release ID did not surface prior fix; owned status did not contain it. No claim of exhaustive branch-wide absence."
     ]
   },
   "held_source_lead": {
@@ -5580,5 +5581,61 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5278317652d1d169ccae0be07916a5a56c48660/research/mechanics/2026-11-19-game-data-formulas.json"
     ],
     "request_to_master": "Review exact 25 input/treasure-route facts against existing scoped decisions, particularly Prismatic 194545 and Saxifrage 191466. Preserve separate routes and verified skillline/recipe metadata only; no measured numerical admission or production action change solely from client rows."
+  },
+  "craftsim_capture_version_handoff": {
+    "classification": "Primary upstream software provenance, not a game rate change, measured processing sample, or validation of Loot Liquidator recorder.",
+    "source_commit": "89728a1546bed7ecc20c8544e7583f1667bdeb05",
+    "published": "2025-10-10",
+    "merged_at": "2025-10-10T20:25:58Z",
+    "release": "20.3.0",
+    "author": "shadowmutant",
+    "affected_files": [
+      "Classes/CraftRecipeData.lua",
+      "Classes/CraftResult.lua",
+      "Classes/CraftSessionData.lua",
+      "Modules/CraftLog/CraftLog.lua"
+    ],
+    "relevant_spellIDs": [
+      374627,
+      382981
+    ],
+    "inputItemIDs": [
+      189143,
+      188658,
+      190311,
+      190395,
+      190396,
+      190394,
+      190312,
+      190313,
+      190314,
+      194545,
+      191467,
+      191468,
+      191469,
+      191464,
+      191465,
+      191466
+    ],
+    "outputItemIDs": null,
+    "casts": null,
+    "castsWithDrop": null,
+    "totalQuantity": null,
+    "histogram": null,
+    "zeroOutcomes": null,
+    "refundQuantity": null,
+    "patch": null,
+    "skill": null,
+    "specialization": null,
+    "baseline_admission": false,
+    "limits": "Author reproduction used potions/flasks (started ten crafts; exact observed count not provided), not Dragonflight ore/herb. Earliest affected release unknown. Do not infer that 2022/23 studies used affected code. Do not apply generic correction factors, count grouped result objects as casts, or reconstruct zero distributions from aggregate exports. #894 Bismuth workaround pertains to different recipe and expansion.",
+    "sources": [
+      "https://github.com/derfloh205/CraftSim/commit/89728a1546bed7ecc20c8544e7583f1667bdeb05",
+      "https://github.com/derfloh205/CraftSim/pull/892",
+      "https://www.curseforge.com/wow/addons/craftsim/files/7092169",
+      "https://github.com/derfloh205/CraftSim/commit/4691d790ca9f0161069782af44b9386b848f61cb",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/implementation/five-agent-completion/research/v3/evidence/dragonflight/2026-11-09T1633-craftsim-export-sample-gap.jsonl"
+    ],
+    "request_to_master": "Review capture-version evidence as an admission provenance guard for prospective original CraftSim salvage exports; require independent denominator corroboration where affected or unknown, retain reliable reported means separately. No schema/runtime modification, blanket rejection or retroactive alteration."
   }
 }
