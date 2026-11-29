@@ -2,27 +2,31 @@
   "role": "dragonflight",
   "agent": "dragonflight",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-11-28T23:33:51.072Z",
-  "status": "Verified cross-build raw material-category metadata for seven Dragonflight reagent families and single Prismatic Ore item 194545; no new qualifying measured processing cohort. Recipe-specific applicability and actual skill contribution remain unverified. Master review requested via owned status.",
+  "updated_at": "2026-11-29T00:29:31.793Z",
+  "status": "New dated client salvage-route metadata: 25 exact input-to-treasure mappings for Dragon Isles Prospecting and Milling, including Prismatic Ore and a distinct R3 Saxifrage route. No new measured cohort or yield. Master review requested via owned status.",
   "task_ids": [
     "T0020",
     "T0046",
     "T0019",
     "T0018",
     "T0015",
+    "T0017",
     "T0041",
     "T0031",
     "T0035"
   ],
   "exact_gaps_targeted": [
-    "Rank-specific direct ore operations and zero-inclusive output histograms (Draconium R1 189143, R2 188658, Serevite, Khaz'gorite, Prismatic 194545)",
-    "Bubble Poppy 191467 and Saxifrage 191464 milling completed casts, refunds and ranked pigment hits",
-    "Dragonflight gear disenchant exact variant/profile, quantity and hit data",
-    "T0035 material skill context and Prismatic 194545 current recipe eligibility; distinguish raw client weights from recipe-specific skill coefficients"
+    "Rank-specific ore, secondary stone and milling completed casts, refunds, exact outputs, hits and zero-inclusive histograms; no new independent published sample found",
+    "T0031/T0035: verify dated client-data eligibility route for Prismatic Ore 194545, previously unresolved",
+    "T0015/T0017: establish whether Saxifrage ranks use identical client treasure routes, without assuming rate differences",
+    "Dragonflight gear disenchant exact variant/profile/quantity/hits"
   ],
   "newly_verified_fields": [
-    "Seven matched ModifiedCraftingCategory.MatQualityWeight raw values across pinned 2023 extract and Retail 12.1.5.70783",
-    "Prismatic Ore category 399, CraftingReagentQuality row 760, OrderIndex 0, item 194545: only one row for this category in both snapshots; not proof of a separately ranked item"
+    "12 prospect input mappings (ItemSalvageID 2) and 13 mill input mappings (ItemSalvageID 13), 25 unique input IDs, 10 distinct resulting treasure IDs, pinned Retail 12.1.5.70783",
+    "Prismatic Ore 194545 -> ItemSalvageLoot row 340, ItemSalvageID 2, ResultingTreasureID 112133; positive static client membership evidence",
+    "Magma Thresher 199344 -> row 341, same treasure ID 112127 as Serevite; Crumbled Stone 192880 -> row 349, treasure 115688",
+    "Saxifrage R3 191466 -> treasure 112240, while R1/R2 191464/191465 -> 112572; do not infer distribution differences or pool ranks solely from these IDs",
+    "SkillLineAbility rows 47013 and 47520 match pinned 2023 extract for spell, base skill, minimum rank, skill-up range and expansion skill line; public spell pages link effect 2 and 13 respectively, value 5"
   ],
   "newly_verified_cohorts": [],
   "new_numerical_measurements": 0,
@@ -31,27 +35,23 @@
   "current_run_evidence_file": null,
   "evidence_file": null,
   "source_links": [
-    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/modifiedcraftingcategory.csv",
-    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/craftingreagentquality.csv",
-    "https://github.com/JackBorah/wow-profit-calculator/blob/5c3953a231358f32202d158a7e59470c406c09e0/calculator/wow_csv_data/ModifiedCraftingCategory.csv",
-    "https://github.com/JackBorah/wow-profit-calculator/blob/5c3953a231358f32202d158a7e59470c406c09e0/calculator/wow_csv_data/CraftingReagentQuality.csv",
-    "https://github.com/wowdev/WoWDBDefs/blob/master/definitions/ModifiedCraftingCategory.dbd",
-    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/modifiedcraftingreagentitem.csv",
-    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/modifiedcraftingspellslot.csv",
-    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/modifiedcraftingitem.csv",
-    "https://warcraft.wiki.gg/wiki/Prismatic_Ore",
-    "https://www.wowhead.com/item=194545/prismatic-ore",
-    "https://us.forums.blizzard.com/en/wow/t/concentration-and-prospecting/1901868",
-    "https://us.forums.blizzard.com/en/wow/t/unable-to-prospect-prismatic-ore/1480672",
-    "https://us.forums.blizzard.com/en/wow/t/prismatic-ore/1483774",
-    "https://www.wowhead.com/ptr/spell=374627/dragon-isles-prospecting",
-    "https://www.reddit.com/r/woweconomy/comments/y3e8ek",
-    "https://wowgoldscout.com/share",
-    "https://www.reddit.com/r/wow/comments/1pa98qw",
-    "https://news.blizzard.com/en-us/article/23876529/dragonflight-making-it-with-professions"
+    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvage.csv",
+    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvageloot.csv",
+    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skillline.csv",
+    "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skilllineability.csv",
+    "https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/ItemSalvageLoot.dbd",
+    "https://github.com/JackBorah/wow-profit-calculator/blob/5c3953a231358f32202d158a7e59470c406c09e0/calculator/wow_csv_data/SkillLineAbility.csv",
+    "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
+    "https://www.wowhead.com/spell=382981/dragon-isles-milling",
+    "https://warcraft.wiki.gg/wiki/Magma_Thresher",
+    "https://www.wowhead.com/item=192880/crumbled-stone",
+    "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+    "https://www.method.gg/guides/what-dragonflight-herbs-do-you-need-to-mill-to-get-each-pigment",
+    "https://www.curseforge.com/wow/addons/mass-salvage-assist",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5278317652d1d169ccae0be07916a5a56c48660/research/mechanics/2026-11-19-game-data-formulas.json"
   ],
-  "verified_parent_sha": "602872c4a92a94630f6b1b290a96031bea07bd4b",
-  "verified_commit_sha": "602872c4a92a94630f6b1b290a96031bea07bd4b",
+  "verified_parent_sha": "64ba3f4fea7b5e8e8e45ff07c31efb8768d9fb7c",
+  "verified_commit_sha": "64ba3f4fea7b5e8e8e45ff07c31efb8768d9fb7c",
   "commit_sha_scope": "Verified pre-write branch head; resulting status-only commit verified separately, no self-referential SHA.",
   "blockers": [
     "No new independent R1 Draconium 189143, ranked Bubble Poppy 191467 or Saxifrage 191464 completed-operation ledger.",
@@ -66,7 +66,7 @@
     "Chronomental Gloves 195200: PTR-only indexed table; live numerical confirmation, collection epoch, profile and branch-wide dedupe missing.",
     "Chinese-language 2024-04-08 epic-gear DE video: video/transcript inaccessible; exact gear, actual counts and profile unknown.",
     "Crest of Obsidian Secrets 202483: PTR aggregate only; no live outcome counts, source collection epoch, exact gear variant/profile or exhaustive research-branch lineage.",
-    "No explicit current client recipe-to-Prismatic reagent slot association or current in-client read-only eligibility confirmation; MatQualityWeight is not itself skill points, a threshold, or a yield coefficient. No recipe-specific formula established."
+    "Client static recipe-to-Prismatic membership now corroborated by ItemSalvage/ItemSalvageLoot, skill lines and public spell-effect labels. Actual live execution, character-specific eligibility/error, and server treasure distributions remain unverified. Magma Thresher-specific batch not proven by static row alone. Raw material weights are not skill coefficients."
   ],
   "exhausted_sources": [
     {
@@ -3456,20 +3456,41 @@
         "https://www.reddit.com/r/wow/comments/1pa98qw",
         "https://news.blizzard.com/en-us/article/23876529/dragonflight-making-it-with-professions"
       ]
+    },
+    {
+      "at": "2026-11-29T00:29:31.793Z",
+      "scope": "Named publication delta plus new client ItemSalvage/ItemSalvageLoot route inspection",
+      "reason": "23 web queries across named ore, herbs, gear and salvage/profile sources plus direct milling spell page and pinned GitHub metadata. Known Bugy, superbondez, Aary, Jallfo and LavingRunatic/Mgnta sources recur; no newly attributable original measured sample. New exact static input-to-treasure linkage found via WoWDBDefs and pinned Retail CSV; no observed counts or server distributions. Prior general Master DB2 note concerns Midnight, not these routes. No repeat ingestion of old studies. Public coverage not exhaustive.",
+      "whereLooked": [
+        "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvage.csv",
+        "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvageloot.csv",
+        "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skillline.csv",
+        "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skilllineability.csv",
+        "https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/ItemSalvageLoot.dbd",
+        "https://github.com/JackBorah/wow-profit-calculator/blob/5c3953a231358f32202d158a7e59470c406c09e0/calculator/wow_csv_data/SkillLineAbility.csv",
+        "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
+        "https://www.wowhead.com/spell=382981/dragon-isles-milling",
+        "https://warcraft.wiki.gg/wiki/Magma_Thresher",
+        "https://www.wowhead.com/item=192880/crumbled-stone",
+        "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+        "https://www.method.gg/guides/what-dragonflight-herbs-do-you-need-to-mill-to-get-each-pigment",
+        "https://www.curseforge.com/wow/addons/mass-salvage-assist",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5278317652d1d169ccae0be07916a5a56c48660/research/mechanics/2026-11-19-game-data-formulas.json"
+      ]
     }
   ],
-  "next_concrete_step": "Seek genuinely new direct-stage public processing exports, ideally completed operations/refunds/hits/histograms. For T0035 investigate recipe-specific material weighting/difficulty and verified skill formula only if a new original source exists; for Prismatic require dated recipe-specific eligibility metadata or original timestamp/profile. Do not repeat unchanged category/quality joins, known Bugy/Jallfo/Aary/superbondez studies, or concentration bug. No gameplay.",
+  "next_concrete_step": "Seek an original direct-stage operation export with real casts/refunds/hits/zeros; if independently published, verify server treasure-table provenance for exact IDs (especially 112133 Prismatic and 112240 vs 112572 Saxifrage) before inferring any distributions. Ask Master to review static eligibility and rank-specific routing separately from numerical admission. No new in-game processing or reopening cutoff catalogue.",
   "validation": {
-    "scope": "Required branch instructions and queue, owner catalogue receipt and enabled registry read. Pinned table rows and blob identities checked; no measured data admitted. No JSONL created because no independently grounded new processing study or supported evidence-record type for this metadata. JSON parse and exact path/readback validation to follow."
+    "scope": "Read current instructions, queue, receipt and registry. Parsed pinned CSVs; verified 12/13 rows, 25 unique input IDs and exact Prismatic row. No server loot distributions or new measured studies. JSON serialized and round-trip checked before status-only update; post-write exact path and read-back check separate."
   },
   "production_changed": false,
   "merge_performed": false,
   "release_performed": false,
   "new_source_reported_numeric_rows": 0,
   "identity_corrections": [],
-  "backlog_triage": "Owner receipt CLOSED_VERIFIED_CURRENT_PIPELINE (731 sources); do not reopen assigned catalogue.",
+  "backlog_triage": "Owner receipt CLOSED_VERIFIED_CURRENT_PIPELINE (731 sources); unchanged scoped decisions remain in force.",
   "current_run_context_checks": {
-    "branch_head": "602872c4a92a94630f6b1b290a96031bea07bd4b",
+    "branch_head": "64ba3f4fea7b5e8e8e45ff07c31efb8768d9fb7c",
     "required_instructions_read": [
       "research/v3/README.md",
       "research/v3/evidence-format.md",
@@ -3477,10 +3498,9 @@
       "research/v3/roles/worker.md",
       "research/v3/queue.json"
     ],
-    "search_queries": 13,
-    "repository_search_queries": 3,
-    "cutoff_manifest_status": "Owner receipt CLOSED_VERIFIED_CURRENT_PIPELINE, 731 sources; enabled catalogue registry read; no assigned catalogue reopened.",
-    "community_97": "Designated intake owns review; not polled."
+    "catalogue_receipt": "research/coordination/backlog-catalogue-20261120.json",
+    "registry": "research/v3/evidence/master/source-catalogues.json",
+    "new_source_dedupe": "No prior owned status ItemSalvageLoot or exact treasure ID 112133/112240; cutoff manifest has no ThingEngineering/JackBorah source match. Default-branch search finds prior general Midnight DB2 research, and Magma Thresher eligibility already researched. This handoff is additional dated static corroboration, not first discovery of fish eligibility. Branch-wide full-text dedupe not guaranteed."
   },
   "pipeline_catalogue_receipt": {
     "path": "research/coordination/backlog-catalogue-20261120.json",
@@ -3496,9 +3516,25 @@
     "scope": "Read-only owner receipt; no independent deployment claim."
   },
   "last_search_review": {
-    "at": "2026-11-28T23:33:51.072Z",
-    "scope": "Post-cutoff direct-stage prospecting/milling/disenchanting search and cross-build reagent profile metadata for Prismatic Ore eligibility lead",
-    "status": "13 named web queries across multiple sites plus pinned historical and Retail DB2 table inspections and three default-branch code searches. Known Bugy/Jallfo and Prismatic historical anecdotes recur; GoldScout public contributor export measures creature kills and loot, not processing casts; housing herb lists and leveling recipes are not random processing cohorts. No independent new completed casts, material totals, hits, or histogram. Seven material-category weights and one exact Prismatic reagent identity row match across two dated client-data extracts, but no recipe-specific linkage or calibrated skill contribution established. No new processing study or baseline admission."
+    "at": "2026-11-29T00:29:31.793Z",
+    "scope": "New static salvage routes; no numerical cohort",
+    "new_source_reported_numeric_rows": 0,
+    "source_links": [
+      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvage.csv",
+      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvageloot.csv",
+      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skillline.csv",
+      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skilllineability.csv",
+      "https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/ItemSalvageLoot.dbd",
+      "https://github.com/JackBorah/wow-profit-calculator/blob/5c3953a231358f32202d158a7e59470c406c09e0/calculator/wow_csv_data/SkillLineAbility.csv",
+      "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
+      "https://www.wowhead.com/spell=382981/dragon-isles-milling",
+      "https://warcraft.wiki.gg/wiki/Magma_Thresher",
+      "https://www.wowhead.com/item=192880/crumbled-stone",
+      "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+      "https://www.method.gg/guides/what-dragonflight-herbs-do-you-need-to-mill-to-get-each-pigment",
+      "https://www.curseforge.com/wow/addons/mass-salvage-assist",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5278317652d1d169ccae0be07916a5a56c48660/research/mechanics/2026-11-19-game-data-formulas.json"
+    ]
   },
   "held_source_lead": {
     "source_url": "https://www.reddit.com/r/woweconomy/comments/1ecaqi9",
@@ -5292,5 +5328,256 @@
     "histogram": null,
     "baseline_admission": false,
     "request_to_master": "Preserve raw category weights and singleton identity as profile context only; review actual recipe-specific linkage and skill formula before applying to D1/D2 or enabling/disabling Prismatic processing. Do not convert raw weights to +skill or drop estimates; do not reopen catalogue or duplicate existing cohorts. Status-level handoff because v3 evidence format lacks a dedicated raw client material-category fact type."
+  },
+  "salvage_treasure_route_handoff": {
+    "classification": "Verified dated client metadata and public spell-effect corroboration, not measured processing outcomes or live execution",
+    "source_repo": "ThingEngineering/wow-dumps",
+    "source_commit": "06185cb997bdcabeee4b554f8b2b88429d4708e2",
+    "client_build": "12.1.5.70783",
+    "source_blobs": {
+      "itemsalvage": "87d1459f25cb7959e0e46675b11814ac579dcfd8",
+      "itemsalvageloot": "a5a26e0d2ed3ee090b9e2a492189e0270ab69d44",
+      "skillline": "0c9db7572ec8651d1008e66b9901249209ac0a6f",
+      "skilllineability": "29fa86aebb3f9fdf31ebaf815e9040c697d60d76"
+    },
+    "row_count": 25,
+    "unique_input_count": 25,
+    "unique_treasure_count": 11,
+    "prospecting": {
+      "spellID": 374627,
+      "spell_effect_display": "Salvage Item Crafting Data (2)",
+      "spell_effect_value": 5,
+      "itemSalvage": {
+        "ID": 2,
+        "SkillLineID": 2829,
+        "MinSkill": 1,
+        "Flags": 0
+      },
+      "skillLine": "Dragon Isles Jewelcrafting",
+      "skillLineAbility": {
+        "ID": 47013,
+        "SkillLine": 755,
+        "MinSkillLineRank": 1,
+        "TrivialSkillLineRankHigh": 15,
+        "TrivialSkillLineRankLow": 10,
+        "SkillupSkillLineID": 2829
+      },
+      "rows": [
+        {
+          "ID": 101,
+          "SalvagedItemID": 190395,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112127
+        },
+        {
+          "ID": 102,
+          "SalvagedItemID": 190396,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112127
+        },
+        {
+          "ID": 103,
+          "SalvagedItemID": 190394,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112127
+        },
+        {
+          "ID": 104,
+          "SalvagedItemID": 189143,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112130
+        },
+        {
+          "ID": 105,
+          "SalvagedItemID": 188658,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112130
+        },
+        {
+          "ID": 106,
+          "SalvagedItemID": 190311,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112130
+        },
+        {
+          "ID": 107,
+          "SalvagedItemID": 190312,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112132
+        },
+        {
+          "ID": 108,
+          "SalvagedItemID": 190313,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112132
+        },
+        {
+          "ID": 109,
+          "SalvagedItemID": 190314,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112132
+        },
+        {
+          "ID": 340,
+          "SalvagedItemID": 194545,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112133
+        },
+        {
+          "ID": 341,
+          "SalvagedItemID": 199344,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 112127
+        },
+        {
+          "ID": 349,
+          "SalvagedItemID": 192880,
+          "ItemSalvageID": 2,
+          "ResultingTreasureID": 115688
+        }
+      ]
+    },
+    "milling": {
+      "spellID": 382981,
+      "spell_effect_display": "Salvage Item Crafting Data (13)",
+      "spell_effect_value": 5,
+      "itemSalvage": {
+        "ID": 13,
+        "SkillLineID": 2828,
+        "MinSkill": 1,
+        "Flags": 0
+      },
+      "skillLine": "Dragon Isles Inscription",
+      "skillLineAbility": {
+        "ID": 47520,
+        "SkillLine": 773,
+        "MinSkillLineRank": 1,
+        "TrivialSkillLineRankHigh": 15,
+        "TrivialSkillLineRankLow": 10,
+        "SkillupSkillLineID": 2828
+      },
+      "rows": [
+        {
+          "ID": 118,
+          "SalvagedItemID": 191472,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112571
+        },
+        {
+          "ID": 119,
+          "SalvagedItemID": 191471,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112571
+        },
+        {
+          "ID": 120,
+          "SalvagedItemID": 191470,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112571
+        },
+        {
+          "ID": 121,
+          "SalvagedItemID": 191469,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112577
+        },
+        {
+          "ID": 122,
+          "SalvagedItemID": 191468,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112577
+        },
+        {
+          "ID": 123,
+          "SalvagedItemID": 191467,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112577
+        },
+        {
+          "ID": 124,
+          "SalvagedItemID": 191466,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112240
+        },
+        {
+          "ID": 125,
+          "SalvagedItemID": 191465,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112572
+        },
+        {
+          "ID": 126,
+          "SalvagedItemID": 191464,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112572
+        },
+        {
+          "ID": 127,
+          "SalvagedItemID": 191462,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112567
+        },
+        {
+          "ID": 128,
+          "SalvagedItemID": 191461,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112567
+        },
+        {
+          "ID": 129,
+          "SalvagedItemID": 191460,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 112567
+        },
+        {
+          "ID": 321,
+          "SalvagedItemID": 200061,
+          "ItemSalvageID": 13,
+          "ResultingTreasureID": 113925
+        }
+      ]
+    },
+    "historical_skilllineability": {
+      "source_commit": "5c3953a231358f32202d158a7e59470c406c09e0",
+      "blob": "f34c2f89377ecf94452f5a98ec45ba61ad78d9fa",
+      "exact_build": null,
+      "matched_rows": [
+        47013,
+        47520
+      ],
+      "notes": "Historical ItemSalvage/ItemSalvageLoot not present at attempted mirror paths; no historical cross-build treasure equality claimed."
+    },
+    "important_limits": [
+      "Treasure IDs are server-side route references, NOT output item IDs, quantities, probabilities, or proof of identical quality distributions.",
+      "Do not interpret spell min-skill as unlock state or guarantee successful execution; separate from specialization conditions.",
+      "Static Prismatic input membership weakens the blanket disabled-action anecdote but does not disprove a live bug.",
+      "Saxifrage R3 has distinct treasure ID; no server distribution, conditional quantity, or profile effect is inferred. Same treasure ID across ranks likewise does not prove equal yields.",
+      "Magma Thresher fish-specific batch remains held; effect value five is generic spell metadata, not independent observed fish batch."
+    ],
+    "casts": null,
+    "castsWithDrop": null,
+    "totalQuantity": null,
+    "histogram": null,
+    "zeroOutcomes": null,
+    "skill": null,
+    "specialization": null,
+    "baseline_admission": false,
+    "sources": [
+      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvage.csv",
+      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/itemsalvageloot.csv",
+      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skillline.csv",
+      "https://github.com/ThingEngineering/wow-dumps/blob/06185cb997bdcabeee4b554f8b2b88429d4708e2/enUS/skilllineability.csv",
+      "https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/ItemSalvageLoot.dbd",
+      "https://github.com/JackBorah/wow-profit-calculator/blob/5c3953a231358f32202d158a7e59470c406c09e0/calculator/wow_csv_data/SkillLineAbility.csv",
+      "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
+      "https://www.wowhead.com/spell=382981/dragon-isles-milling",
+      "https://warcraft.wiki.gg/wiki/Magma_Thresher",
+      "https://www.wowhead.com/item=192880/crumbled-stone",
+      "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+      "https://www.method.gg/guides/what-dragonflight-herbs-do-you-need-to-mill-to-get-each-pigment",
+      "https://www.curseforge.com/wow/addons/mass-salvage-assist",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5278317652d1d169ccae0be07916a5a56c48660/research/mechanics/2026-11-19-game-data-formulas.json"
+    ],
+    "request_to_master": "Review exact 25 input/treasure-route facts against existing scoped decisions, particularly Prismatic 194545 and Saxifrage 191466. Preserve separate routes and verified skillline/recipe metadata only; no measured numerical admission or production action change solely from client rows."
   }
 }
