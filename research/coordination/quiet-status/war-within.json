@@ -1,25 +1,25 @@
 {
   "role": "war-within",
-  "updated_at": "2026-11-29T14:23:26.433Z",
-  "status": "Fresh-publication and public-export searches completed; no independent TWW numerical cohort found. No evidence file created.",
+  "updated_at": "2026-11-29T15:26:31.325Z",
+  "status": "New post-cutoff disenchant export collector screened; no independent TWW numerical cohort recovered. Status only.",
   "task_ids": [
-    "T0048",
-    "T0040",
-    "T0007",
-    "T0008",
     "T0009",
     "T0010",
     "T0011",
     "T0012",
-    "T0032"
+    "T0007",
+    "T0040",
+    "T0008",
+    "T0032",
+    "T0048"
   ],
   "exact_gaps_targeted": [
-    "T0048: independent profession-gear and ordinary armor/weapon disenchant rank-specific completed operations and skill/build profiles.",
-    "T0040/T0007/T0008/T0009/T0032: post-hotfix rank-specific Bismuth, Ironclaw, Aqirite yields and unlock context; exclude downstream recipes, failed craft attempts and economic estimates.",
-    "T0010/T0011/T0012: independent Khaz Algar herb-rank milling operation counts, output ranks, hit counts and refunds."
+    "T0048: original DE operation-level exports with rarity, item kind, exact output rank, quantities, completed casts and 0..N histograms.",
+    "T0007/T0008/T0009/T0040/T0032: rank-specific ore yields, unlock state and refund-separated completed operations.",
+    "T0010/T0011/T0012: herb-rank milling counts and skill/profile metadata."
   ],
-  "source_branch_head_reviewed": "11ee26c128eb71b8a60aa35339d7d586214f4ec3",
-  "source_policy": "Refreshed research branch and read required README, evidence-format, mechanics, worker role and queue. Read current coordination manifest and enabled catalogue registry; reused cutoff decisions without re-cataloguing.",
+  "source_branch_head_reviewed": "6e831883fe8d7bb2a1b0fd232cc95042ecbb0fd8",
+  "source_policy": "Refreshed research branch; read required README, evidence-format, mechanics, worker role and queue, and current coordination manifest and catalogue registry. Reused cutoff decisions; did not recatalogue.",
   "study_backlog_triage": [
     {
       "status": "admitted",
@@ -3363,12 +3363,22 @@
       "exact_inputs": null,
       "outputs": null,
       "reason": "Dec 31 2025 original forum reply identifies Luredrop and Mycobloom as herbs previously milled into ordinary crafting reagents, not housing dye pigments. Replies identify distinct Classic Inscription salvage recipes for housing dyes. No actual herb rank, item ID, physical yield, completed operations or profile stated; do not pool housing-dye salvage or cross-expansion herbs into Algari milling. Not a new numerical cohort. Source thread absent from cutoff manifest and existing owned triage when checked."
+    },
+    {
+      "status": "held",
+      "scope": "new-export-collector-no-observations",
+      "source": "https://www.curseforge.com/wow/addons/ezdisenchant",
+      "original_cohort": null,
+      "existing_ids": null,
+      "exact_inputs": null,
+      "outputs": null,
+      "reason": "New post-cutoff collector lead, xBambyQT: Nov 15 2026 v1.1.7 changelog documents 500-entry per-character history and CSV/TXT exports; oldest entries may be replaced and history may be cleared. Nov 26 v1.2.6 targets Retail 12.1.5 and Forever 1.60.1. Project description documents attempted casts and loot handling, not observed TWW results. No public TWW export or example output rows found in project comments or targeted named export searches. Export schema, successful-completion/zero tracking, item identity/rank, skill/spec, build and truncation basis remain unverified. The 500-entry limit is storage capacity, not an operation denominator. Do not treat collector functionality or non-Retail sessions as empirical yield data; revisit only on access to an original dated TWW export with lineage and coverage."
     }
   ],
   "triage_counts": {
     "admitted": 5,
     "reviewable": 50,
-    "held": 201,
+    "held": 202,
     "duplicate": 8
   },
   "newly_verified_fields": [],
@@ -3382,13 +3392,12 @@
   "evidence_files": [],
   "evidence_source_links": [],
   "latest_preexisting_evidence_file": "research/v3/evidence/war-within/2026-11-29T0620-seven-item-rank-stack-reference.jsonl",
-  "verified_commit_sha": "11ee26c128eb71b8a60aa35339d7d586214f4ec3",
-  "verification": "verified_commit_sha identifies the refreshed pre-write head; owned status update guarded by exact current blob SHA. Resulting status-only commit to be checked by immutable read-back.",
+  "verified_commit_sha": "6e831883fe8d7bb2a1b0fd232cc95042ecbb0fd8",
+  "verification": "Verified pre-write head; status replacement guarded by fetched blob SHA. Exact resulting commit/read-back checked separately; self-referential SHA not claimed.",
   "blockers": [
-    "No novel independently verified completed TWW processing cohorts located in this scan.",
-    "Generic Disenchant Looter spell aggregates cannot be separated into TWW input/rank/profile cohorts from indexed source; no independence or at-cast eligibility established.",
-    "Oct 2024 1g57m8s skill comparison is indexed but direct original unavailable; verify exact author, material mean basis and overlap with 1fmrp4z before any numerical admission.",
-    "Rank-specific ore/herb operation counts, per-output hits, zeros and refund/reprocessing ledger remain unverified for the targeted gaps."
+    "No original independently verified TWW processing cohort surfaced in this scan.",
+    "EzDisenchant public export schema and actual TWW operations not available; history cap/clearing may truncate denominator.",
+    "Existing rank/skill/variant and refund-separated operation denominator gaps remain. Generic Looter cross-expansion aggregation cannot resolve them."
   ],
   "exhausted_sources": [
     "2026-11-20: Reddit 1ftqzxp historical shatter original/commenter estimates inspected; new but unfit for direct DE numeric admission without distinct recipe method/raw ledger; do not scrape it repeatedly without author export.",
@@ -3561,24 +3570,24 @@
     "2026-11-29T11:21:00.551Z: Named herb/ore/DE searches returned known 538682, 565405, 1935627, 1fspqym, 1fqov94, 1fisfkn, 1g350pq, 1968257, 1958379, 1jnvht8, LotzBoi, PeaEsk. Generic spell=13262 aggregate screened once; do not revisit without exact cohort membership, rank links and expansion-specific profile. Post-cutoff date search produced no new original processing receipts.",
     "2026-11-29T12:18:26.117Z: Warsculptor's Cloak 211979 PTR search index reports 19 operations and three rank-unresolved occurrence counts; live fetch denied and opened PTR text omits table. Do not re-query unchanged item unless raw rank/stack table or independent live profile appears. Named ore/herb searches returned previously screened sources, no new cohort.",
     "2026-11-29T13:20:50.230Z: Named/multilingual searches for ore-rank, herb-rank and DE operation ledgers returned known original studies and unrelated gathering, market and housing dye data. 2220757 screened once; no re-query absent new original physical records. Do not repeat prior source transcription.",
-    "2026-11-29T14:23:26.433Z: Recent-publication/public-log searches for TWW materials returned existing source cohorts, market data and non-TWW software. Laundered Cape, Lamplighter and Boreal indexed cumulative cohorts unchanged; do not repeat unless new source data or profile metadata appear."
+    "2026-11-29T14:23:26.433Z: Recent-publication/public-log searches for TWW materials returned existing source cohorts, market data and non-TWW software. Laundered Cape, Lamplighter and Boreal indexed cumulative cohorts unchanged; do not repeat unless new source data or profile metadata appear.",
+    "2026-11-29T15:26:31.325Z: EzDisenchant project, 1.1.7 and 1.2.6 release descriptions, comments and named export searches provide no original TWW sample. Do not repeat absent new published export. Existing LotzBoi, PeaEsk and conditional Amber records not re-transcribed."
   ],
-  "next_concrete_step": "Prioritize newly published independent session logs or newly accessible original raw exports with exact operation IDs, rank, skill/build and refund basis; avoid re-querying unchanged historical sources. Revisit 211979 only on new rank/stack lineage access. Existing cutoff decisions and evidence preserved.",
-  "previous_status_updated_at": "2026-11-29T13:20:50.230Z",
+  "next_concrete_step": "Seek newly published original logs with explicit completed operation identity, rank, skill/build, and refund basis. Revisit collector leads only if actual exported observations or new profile/lineage information become accessible. Preserve existing cohorts and cutoff decisions.",
+  "previous_status_updated_at": "2026-11-29T14:23:26.433Z",
   "production_merge": false,
   "release": false,
   "validation_bypass": false,
   "pr_created": false,
   "notification_requested": false,
   "last_source_scan": {
-    "checked_at_utc": "2026-11-29T14:23:26.433Z",
-    "summary": "Searched post-Oct-31 publication window and public GitHub logs for named TWW ores, herbs and DE materials; also original named source searches. Results were existing PeaEsk/LotzBoi, CraftSim PR1252, 1th2zkl, 554920, 1945731 and pre-existing guides; no re-transcription. WoW Price Hub and TheWoWDB results are market observations, not processing cohorts. Freshly surfaced Laundered Cape 237126 live indexed snapshot agrees with existing 128-op cohort; no additional observations or rank links. Lamplighter 229150 and Boreal 232446 indexed denominators unchanged. No new processing sample; no prices copied.",
+    "checked_at_utc": "2026-11-29T15:26:31.325Z",
+    "summary": "New EzDisenchant export-capable collector screened against cutoff manifest and owned history. Targeted named recent-publication searches for ore/herb/DE outcomes and public exports surfaced previously reviewed PeaEsk, LotzBoi and historical conditional Amber discussion, cross-expansion aggregates, unrelated crafting/Thaumaturgy and already known ProspectMate/Anvilbook collector leads. No independent TWW processing data. No prices copied.",
     "source_links": [
-      "https://www.wowhead.com/item=237126/laundered-cape",
-      "https://www.wowhead.com/item=229150/lamplighters-splitter",
-      "https://www.wowhead.com/ptr-2/item=232446/boreal-rifle",
-      "https://wowpricehub.com/us/commodity/item/Mycobloom-210796",
-      "https://thewowdb.com/item/bismuth-210932/"
+      "https://www.curseforge.com/wow/addons/ezdisenchant",
+      "https://www.curseforge.com/wow/addons/ezdisenchant/files/9635154",
+      "https://www.curseforge.com/wow/addons/ezdisenchant/files/9820724",
+      "https://www.curseforge.com/wow/addons/ezdisenchant/comments"
     ],
     "new_numeric_cohorts": 0,
     "corrected_reference_cohorts": 0
@@ -15351,6 +15360,35 @@
         "war-within-20261101-120033"
       ],
       "detail": "Fresh indexed live table shows the same 128 reported disenchants and the same four occurrence counts 63,46,15,4 as the existing Nov 1 raw-HTML cohort. Current item versions include both rare and epic qualities, not evidence of at-cast rarity or profile. Indexed text does not expose rank links or new stack information. No additional denominator, no rank reassignment, no new numerical record; do not pool."
+    },
+    {
+      "source": "https://www.curseforge.com/wow/addons/ezdisenchant",
+      "source_links": [
+        "https://www.curseforge.com/wow/addons/ezdisenchant",
+        "https://www.curseforge.com/wow/addons/ezdisenchant/files/9635154",
+        "https://www.curseforge.com/wow/addons/ezdisenchant/files/9820724",
+        "https://www.curseforge.com/wow/addons/ezdisenchant/comments"
+      ],
+      "published": "2026-11-15",
+      "checked_at_utc": "2026-11-29T15:26:31.325Z",
+      "method": "Disenchant",
+      "status": "held-post-cutoff-collector-no-public-TWW-cohort",
+      "inputItemID": null,
+      "outputItemID": null,
+      "outputRank": null,
+      "casts": null,
+      "castsWithDrop": null,
+      "totalQuantity": null,
+      "zero_outcomes": null,
+      "minSeen": null,
+      "maxSeen": null,
+      "histogram": null,
+      "skill": null,
+      "specialization": null,
+      "patch": null,
+      "build": null,
+      "refund_basis": null,
+      "detail": "New post-cutoff collector lead, xBambyQT: Nov 15 2026 v1.1.7 changelog documents 500-entry per-character history and CSV/TXT exports; oldest entries may be replaced and history may be cleared. Nov 26 v1.2.6 targets Retail 12.1.5 and Forever 1.60.1. Project description documents attempted casts and loot handling, not observed TWW results. No public TWW export or example output rows found in project comments or targeted named export searches. Export schema, successful-completion/zero tracking, item identity/rank, skill/spec, build and truncation basis remain unverified. The 500-entry limit is storage capacity, not an operation denominator. Do not treat collector functionality or non-Retail sessions as empirical yield data; revisit only on access to an original dated TWW export with lineage and coverage."
     }
   ],
   "last_source_commit_pending": false
