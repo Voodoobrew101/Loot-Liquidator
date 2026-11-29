@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "coordinator-source-review/1",
+  "reviewedAtUTC": "2026-11-29T21:03:45.372Z",
+  "reviewedMainSHA": "7f992f5ecbd9ee6f1d46b91f778c83ea8b8f6c78",
+  "reviewedResearchSHA": "20cf787003a3a9c50221b86e62a5bfa5b4da1569",
+  "disposition": "New corroborated animal selector identities and exact consumer blocker; metadata only, not a numeric model or live character eligibility assertion.",
+  "methodCandidate": "Craft",
+  "profession": "Cooking",
+  "expansionID": 11,
+  "recipeID": 1296449,
+  "recipeSource": "https://www.wowhead.com/spell=1296449/practically-pork",
+  "outputItemID": 242639,
+  "outputName": "Practically Pork",
+  "outputSource": "https://www.wowhead.com/item=242639/practically-pork",
+  "recipeMetadata": {
+    "nominalInputPerOperation": 1,
+    "skillDependentQuantity": true,
+    "nativeSalvageEffect": 256,
+    "firstIntroducedPatch": "12.1.0",
+    "observedCasts": null,
+    "observedMean": null,
+    "observedRange": null,
+    "observedChance": null,
+    "resourcefulness": null,
+    "multicraft": null
+  },
+  "selectors": [
+    {
+      "name": "Gamey Flank",
+      "id": 275280,
+      "source": "https://www.wowhead.com/item=275280/gamey-flank",
+      "sourcePageMode": "Live item page",
+      "numericalFields": null
+    },
+    {
+      "name": "Folded Wing",
+      "id": 275281,
+      "source": "https://www.wowhead.com/item=275281/folded-wing",
+      "sourcePageMode": "Live item page",
+      "numericalFields": null
+    },
+    {
+      "name": "Smooth Loin",
+      "id": 275282,
+      "source": "https://www.wowhead.com/item=275282/smooth-loin",
+      "sourcePageMode": "Live item page",
+      "numericalFields": null
+    },
+    {
+      "name": "Amphibious Scrap",
+      "id": 275283,
+      "source": "https://www.wowhead.com/ptr/item=275283/amphibious-scrap",
+      "sourcePageMode": "PTR item page (corroborating source only)",
+      "numericalFields": null
+    },
+    {
+      "name": "Slobbery Tongue",
+      "id": 275284,
+      "source": "https://www.wowhead.com/ptr/item=275284/slobbery-tongue",
+      "sourcePageMode": "PTR item page (corroborating source only)",
+      "numericalFields": null
+    }
+  ],
+  "corroboration": [
+    {
+      "url": "https://www.wow-farming.info/farming-practically-pork/",
+      "published": "2026-10-23",
+      "finding": "Names the same five inputs and distinguishes one input consumed from variable skill-dependent output. No measured yield."
+    },
+    {
+      "url": "https://www.wowhead.com/item=275280/gamey-flank",
+      "finding": "Dekky and Warlockjen name all five selectors. Mirrors of these comments are not independent samples."
+    },
+    {
+      "url": "https://www.reddit.com/r/wow/comments/1vspvav/whats_the_point_of_the_cooking_material_changes/",
+      "published": "2026-08-19",
+      "finding": "Previously reviewed launch-day unscoped 1:1 and Multicraft claims; neither supports quantitative current profile or eligibility."
+    }
+  ],
+  "previousPlantCohorts": "research/v3/evidence/master/2026-11-29T2004-midnight-plant-protein-salvage-original-stack-cohorts.json",
+  "consumerAudit": {
+    "mainSHA": "7f992f5ecbd9ee6f1d46b91f778c83ea8b8f6c78",
+    "findings": [
+      {
+        "path": "LootLiquidator/Professions.lua",
+        "lines": "101-139, 1670-1681, 1835-1844, 1871",
+        "finding": "SALVAGE_RECIPES explicitly contains only 1229930 and 1280394. ReadSalvageInputs refuses unregistered recipes; learned salvage scanning requires definition; generic learned recipe option excludes salvage. Neither 1296449 nor 1296450 can enter via the native salvage selector route as written."
+      },
+      {
+        "path": "LootLiquidator/ImportedResults.lua",
+        "lines": "342-347",
+        "finding": "Salvage import reuses same definition gate. Merely creating Craft evidence does not extend it."
+      },
+      {
+        "path": "LootLiquidator/ConversionEngine.lua",
+        "lines": "785-899",
+        "finding": "Craft model and generic evidence resolver exist; curated conversions and salvage/learned recipes feed it separately. Generic method support does not prove Cooking native eligibility or final price."
+      },
+      {
+        "path": "LootLiquidator/ProfessionCalculations.lua",
+        "lines": "561-580",
+        "finding": "Potential separate stat factors for Craft output and input savings; a net stack-normalized mean must not get these applied again."
+      },
+      {
+        "path": "docs/VERIFIED-SALVAGE-IMPORTS.md",
+        "lines": "3-34",
+        "finding": "Existing salvage import scope deliberately restricted to two recipes and exact native build/profile/rank; extend only in separate authorized implementation."
+      }
+    ],
+    "requiredImplementation": "Scoped engineering review for both Cooking recipes: exact recipe identity, batch=1, full native salvage input set and learned/available checks; route variable outputs through evidence with explicit net-input vs gross-operation units, matching applicable profile and no duplicated stat factors; source controls, missing price, wrong selector, unavailable skill/profile and changed build regression. Never relax generic native guard just to price a known material. Do not treat a public recipe listing as client verification.",
+    "testsExecuted": false,
+    "compiledConsumerVerified": false
+  },
+  "numericAdmissions": 0,
+  "observedOperationsAdded": 0,
+  "productionChanges": false
+}
