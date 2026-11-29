@@ -1,7 +1,7 @@
 {
   "role": "war-within",
-  "updated_at": "2026-11-29T21:23:18.187Z",
-  "status": "Recovered original item-side rank IDs and fixed positive stacks for two existing PTR reverse-table cohorts; 6 reference-only output rows, no independent numerical cohorts or estimator-ready yields.",
+  "updated_at": "2026-11-29T22:22:02.606Z",
+  "status": "New original source screens for milling/prospecting methodology; no independent numerical cohort or new verified yield field.",
   "task_ids": [
     "T0048",
     "T0009",
@@ -18,8 +18,8 @@
     "T0007/T0008/T0009/T0040/T0032: post-Oct25 ore rank, unlock, refunds and completed casts separated by ore and output.",
     "T0010/T0011/T0012: herb rank, per-operation quantities, resourcefulness and original raw mill exports."
   ],
-  "source_branch_head_reviewed": "dd9c802d7c3595d2bed601789486df5cd962e66c",
-  "source_policy": "Required README, evidence-format, mechanics, worker role and queue read at pinned branch head; current catalogue receipt CLOSED_VERIFIED_CURRENT_PIPELINE (731 sources) and enabled registry checked. No independent recatalogue, implementation changes, or in-game tests.",
+  "source_branch_head_reviewed": "404ac0e7995eb5c9fa8ef41ccd3ace8168de57dc",
+  "source_policy": "Required README, evidence-format, mechanics, worker role and queue refreshed from the research branch; current catalogue receipt CLOSED_VERIFIED_CURRENT_PIPELINE (731 sources) and enabled registry checked. Reuse scoped cutoff decisions; no independent recatalogue, implementation changes or in-game tests.",
   "study_backlog_triage": [
     {
       "status": "admitted",
@@ -3442,32 +3442,39 @@
         219952
       ],
       "reason": "Original item-side cumulative Wowhead Looter Listview raw HTML, id='disenchanting', note and _totalCount 107, all listed positive stacks fixed [1,1]. R2 hits and denominator match prior PTR reverse table exactly; same underlying cohort, not additional operations. Two-hand staff; WoWDB reports Cannot be disenchanted, live eligibility/version conflict unresolved. At-cast rarity/bonus/ilvl, original event dates/build/patch, skill/spec, stats, all-material empty casts, refund basis and live eligibility unknown. Material-specific zero bucket computed from outof-count; not a directly recorded all-material empty outcome. Reference only, not estimator-ready; no pooling with reverse aliases. Do not interpret absence of unlisted rank/output as observed zero."
+    },
+    {
+      "status": "held",
+      "scope": "new-source-screen-nonnumerical",
+      "source": "https://www.reddit.com/r/woweconomy/comments/1fuf8be",
+      "reason": "Newly screened original discussion about CraftSim's processing limitations. A reply describes manual spreadsheet use; the specific 1000 Weavercloth / 280 Storm Dust example concerns downstream tailoring, not ore or herb processing. The approximate +/-10% variability is explicitly a general multistep crafting observation, not a herb/rank output distribution. No actual TWW mill/prospect completed counts, exact input/output identities, skill/spec, physical yields, hits or refunds. No new admissible cohort."
+    },
+    {
+      "status": "held",
+      "scope": "new-source-screen-nonnumerical",
+      "source": "https://github.com/derfloh205/CraftSim/issues/521",
+      "reason": "Original cyrasil CraftSim issue mentions separate Mycobloom rank 1 and 2 price overrides only. It contains no measured physical quantities, completion ledger, profile, recipe/output identity or refund basis. Distinct from original empirical milling data; do not derive an output from UI or market prices."
     }
   ],
   "triage_counts": {
     "admitted": 5,
     "reviewable": 52,
-    "held": 205,
+    "held": 207,
     "duplicate": 8
   },
   "newly_verified_fields": 0,
   "newly_verified_cohorts": 0,
   "new_estimator_eligible_numeric_yield_records": 0,
-  "new_reference_only_numeric_records": 6,
+  "new_reference_only_numeric_records": 0,
   "new_no_disenchant_records": 0,
   "new_condition_records": 0,
   "numeric_fields_advanced": 0,
-  "evidence_file": [
-    "research/v3/evidence/war-within/2026-11-29T2123-toolbox-reshii-original-rank-stacks.jsonl"
-  ],
-  "evidence_files": 1,
-  "evidence_source_links": [
-    "https://www.wowhead.com/item=222495/artisan-blacksmiths-toolbox",
-    "https://www.wowhead.com/item=240119/reshii-skirmishers-staff"
-  ],
-  "latest_preexisting_evidence_file": "research/v3/evidence/war-within/2026-11-29T0620-seven-item-rank-stack-reference.jsonl",
-  "verified_commit_sha": "0572e358534babc2181c652297e383a2b1a5a428",
-  "verification": "Previous owned status commit and exact blob read-back verified; required instructions and queue read at pinned head, current catalogue receipt and registry checked. Current commit verified separately by immutable read-back; avoid self-referential SHA. Six source-reference rows checked for histogram arithmetic and reverse alias identity; no production validation or admission implied.",
+  "evidence_file": [],
+  "evidence_files": 0,
+  "evidence_source_links": [],
+  "latest_preexisting_evidence_file": "research/v3/evidence/war-within/2026-11-29T2123-toolbox-reshii-original-rank-stacks.jsonl",
+  "verified_commit_sha": "3926dd8f252d541a9249be692383bec2fc3d31d5",
+  "verification": "Previous owned status exact immutable commit blob matches current owned status before this update. Current status-only write uses the prior blob SHA; immutable read-back checked separately after write. No evidence admission or production validation implied.",
   "blockers": [
     "No new independent original TWW operation ledger found; existing PTR and live Wowhead counts overlap exactly. Reference-only: unknown uploader profile/build/variant; Staff 240119 WoWDB eligibility conflict and profession accessory 222495 must remain distinct from armor/weapon.",
     "Rank- and profile-resolved original DE receipts, complete all-material zero outcomes, skill/spec, build and refund-separated prospect/mill denominators remain unresolved.",
@@ -3651,27 +3658,25 @@
     "2026-11-29T18:21:25.253Z: targeted source searches yielded existing reviewed references and wrong-method/expansion leads; no new data. Do not reopen unchanged scoped decisions.",
     "2026-11-29T19:23:04.029Z: Named less-studied herbs, profession-gear DE and post-cutoff publication search yielded only known sources and non-processing/other-method results; no retranscription. Revisit only if new original cohort or raw rank/profile data becomes accessible.",
     "2026-11-29T20:16:57.752Z: Named crafted gear, actual mill/prospect output, and post-cutoff public export discovery returned already-scoped sources. ProfitProphet earlier release mentions local learning, no original receipts; do not revisit collector versions absent a dated public TWW dataset.",
-    "2026-11-29T21:23:18.187Z: 222495 and 240119 live original Listview ranks and fixed stacks recovered; same PTR reverse denominators/hits. Do not re-transcribe these snapshots. Stagecrasher 232784 and Upcycled Helm 233338 already enriched; Adreymar 213399, 227662, 2332185, EnchantLens and Disenchanting Advisor already screened. Rat Pack and ProfessionsForever are Forever not Retail. Named ore/herb searches yielded known sources and no new independent receipts."
+    "2026-11-29T21:23:18.187Z: 222495 and 240119 live original Listview ranks and fixed stacks recovered; same PTR reverse denominators/hits. Do not re-transcribe these snapshots. Stagecrasher 232784 and Upcycled Helm 233338 already enriched; Adreymar 213399, 227662, 2332185, EnchantLens and Disenchanting Advisor already screened. Rat Pack and ProfessionsForever are Forever not Retail. Named ore/herb searches yielded known sources and no new independent receipts.",
+    "2026-11-29T22:22:02.606Z: 1fuf8be and CraftSim issue 521 are methodology/UI only, not original yield logs. Other named searches rediscovered previously scoped sources; do not re-transcribe. Revisit collector discussions only if a dated original public TWW operation export becomes available."
   ],
-  "next_concrete_step": "Seek dated new independent TWW exports or unresolved exact original item-side rank/stack profiles not already enriched. Do not treat cumulative Looter material-specific zeros as independently logged empty casts; reconcile aliases using build review and retain unknown eligibility/profile. Prioritize post-Oct25 ore and actual herb-rank operation ledgers when newly available.",
-  "previous_status_updated_at": "2026-11-29T20:16:57.752Z",
+  "next_concrete_step": "Target newly published dated TWW operation exports or un-enriched exact item-side source rank/stack identities; prioritize post-Oct25 ore and herb-rank operation ledgers with refunds separately. Preserve earlier reference-only rows, never treat cumulative snapshots as independent casts.",
+  "previous_status_updated_at": "2026-11-29T21:23:18.187Z",
   "production_merge": false,
   "release": false,
   "validation_bypass": false,
   "pr_created": false,
   "notification_requested": false,
   "last_source_scan": {
-    "checked_at_utc": "2026-11-29T21:23:18.187Z",
-    "summary": "Two original live item-side raw Listviews recovered, each matches prior PTR reverse counts. Toolbox 222495: 14 reported operations, R1 shard 5, R2 shard 9. Staff 240119: 107 reported operations, R1 shard 41, R2 shard 52, R3 shard 11, R1 crystal 2. All listed positive stacks exactly one; six reference rows with totalQuantity, positive min/max, reconstructed per-material zero-inclusive histogram. No independent added casts, no estimator-ready rows. Staff WoWDB flag conflicts; not a current eligibility determination. Ore/herb and recent collector searches returned prior or other-flavor sources.",
+    "checked_at_utc": "2026-11-29T22:22:02.606Z",
+    "summary": "New original CraftSim discussion and issue screen: neither contains a measured TWW processing cohort. Named post-hotfix ore/herb/DE searches otherwise surfaced previously screened source IDs (1k78h4v, 1jnvht8, 1fmrp4z, 2060716, 2130416, 2113817, 565405, 1934709, 1929785, 1nmnuc2, 1fvhzy0, 1g6jcfr); no repeat transcription.",
     "source_links": [
-      "https://www.wowhead.com/item=222495/artisan-blacksmiths-toolbox",
-      "https://www.wowhead.com/item=240119/reshii-skirmishers-staff",
-      "https://www.wowhead.com/ptr/item=219950/gleaming-shard",
-      "https://www.wowdb.com/items/240119-reshii-skirmishers-staff",
-      "https://www.curseforge.com/wow/addons/rat-pack"
+      "https://www.reddit.com/r/woweconomy/comments/1fuf8be",
+      "https://github.com/derfloh205/CraftSim/issues/521"
     ],
     "new_numeric_cohorts": 0,
-    "corrected_reference_cohorts": 2
+    "corrected_reference_cohorts": 0
   },
   "source_integrity_findings": [
     {
@@ -15676,6 +15681,52 @@
         "war-within-20261117-r2gs-001"
       ],
       "detail": "Original item-side cumulative Wowhead Looter Listview raw HTML, id='disenchanting', note and _totalCount 107, all listed positive stacks fixed [1,1]. R2 hits and denominator match prior PTR reverse table exactly; same underlying cohort, not additional operations. Two-hand staff; WoWDB reports Cannot be disenchanted, live eligibility/version conflict unresolved. At-cast rarity/bonus/ilvl, original event dates/build/patch, skill/spec, stats, all-material empty casts, refund basis and live eligibility unknown. Material-specific zero bucket computed from outof-count; not a directly recorded all-material empty outcome. Reference only, not estimator-ready; no pooling with reverse aliases. Do not interpret absence of unlisted rank/output as observed zero."
+    },
+    {
+      "source": "https://www.reddit.com/r/woweconomy/comments/1fuf8be",
+      "published": "2024-10-02",
+      "method": "Mill/Prospect",
+      "status": "held-methodology-no-original-processing-cohort",
+      "detail": "Newly screened original discussion about CraftSim's processing limitations. A reply describes manual spreadsheet use; the specific 1000 Weavercloth / 280 Storm Dust example concerns downstream tailoring, not ore or herb processing. The approximate +/-10% variability is explicitly a general multistep crafting observation, not a herb/rank output distribution. No actual TWW mill/prospect completed counts, exact input/output identities, skill/spec, physical yields, hits or refunds. No new admissible cohort.",
+      "checked_at_utc": "2026-11-29T22:22:02.606Z",
+      "inputItemID": null,
+      "outputItemID": null,
+      "outputRank": null,
+      "casts": null,
+      "castsWithDrop": null,
+      "totalQuantity": null,
+      "zero_outcomes": null,
+      "minSeen": null,
+      "maxSeen": null,
+      "histogram": null,
+      "skill": null,
+      "specialization": null,
+      "patch": null,
+      "build": null,
+      "refund_basis": null
+    },
+    {
+      "source": "https://github.com/derfloh205/CraftSim/issues/521",
+      "published": "2024-09-18",
+      "method": "Mill",
+      "status": "held-price-override-interface-no-cohort",
+      "detail": "Original cyrasil CraftSim issue mentions separate Mycobloom rank 1 and 2 price overrides only. It contains no measured physical quantities, completion ledger, profile, recipe/output identity or refund basis. Distinct from original empirical milling data; do not derive an output from UI or market prices.",
+      "checked_at_utc": "2026-11-29T22:22:02.606Z",
+      "inputItemID": null,
+      "outputItemID": null,
+      "outputRank": null,
+      "casts": null,
+      "castsWithDrop": null,
+      "totalQuantity": null,
+      "zero_outcomes": null,
+      "minSeen": null,
+      "maxSeen": null,
+      "histogram": null,
+      "skill": null,
+      "specialization": null,
+      "patch": null,
+      "build": null,
+      "refund_basis": null
     }
   ],
   "last_source_commit_pending": false
