@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-11-29T17:11:54.049Z",
+  "updated_at": "2026-11-29T18:11:44.075Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -2269,11 +2269,8 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/TKExalia/LootTracker/blob/5cd7dcacf529ac4a01f1913bc423b9cd916ba5e5/README.md",
-    "https://github.com/rissole/craft-opportunities/blob/0877098e0bd4dfc901fc1cf4972f56bb1336b188/README.md",
-    "https://github.com/baseballal7/volundr/blob/ca30bdcf30774215328e39a4628538de44c21779/README.md",
-    "https://github.com/Tntdruid/MobLootTracker/blob/e7ca7c1c8e0027cb566fb2019317ca87297c7760/README.md",
-    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/torridari/",
+    "https://www.wowhead.com/ptr/item=250007/sleight-of-hand-of-the-grim-jest?ilvl=243",
+    "https://www.wowhead.com/ptr-2/item=249956/luminant-verdicts-greatmantle",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
   "blockers": [
@@ -4801,63 +4798,122 @@
       },
       "disposition": "indexed_equipment_display_only_existing_variant_corroboration",
       "reason": "Two newly surfaced official Armory snippets explicitly show the named wristbands equipped at 305, direct fetches 403. Prior equipped variants and historical DE events are stronger evidence; no exact linked item identity or at-cast operation, no numeric or eligibility advance."
+    },
+    {
+      "url": "https://www.wowhead.com/ptr/item=250007/sleight-of-hand-of-the-grim-jest?ilvl=243",
+      "input_id": 250007,
+      "disposition": "duplicate_indexed_ptr_snapshot_of_existing_live_aggregate",
+      "source_reported": {
+        "reported_operations": 13,
+        "unlinked_Dawn_Crystal_occurrences": [
+          8,
+          4
+        ],
+        "displayed_item_level": 243,
+        "at_cast_item_level": null,
+        "output_ids": null,
+        "totalQuantity": null,
+        "actual_build": null,
+        "skill": null
+      },
+      "existing_record_ids": [
+        "midnight-20261116-1204",
+        "midnight-20261116-1205"
+      ],
+      "existing_evidence": "research/v3/evidence/midnight/2026-11-16T0839-five-epic-armor-looter-reference-holds.jsonl",
+      "reason": "Index reports exactly the same 13/8/4 as existing live reference rows read at the refreshed research revision. Direct PTR page confirms selected tooltip only and omits table. No independent sample or at-cast item level, rank, quantities or zero events; do not re-add."
+    },
+    {
+      "url": "https://www.wowhead.com/ptr-2/item=249956/luminant-verdicts-greatmantle",
+      "input_id": 249956,
+      "disposition": "overlapping_mutable_looter_snapshot_not_new_cohort",
+      "source_reported": {
+        "reported_operations": 34,
+        "unlinked_Dawn_Crystal_occurrences": [
+          18,
+          15
+        ],
+        "at_cast_item_level": null,
+        "output_ids": null,
+        "totalQuantity": null,
+        "actual_build": null,
+        "skill": null
+      },
+      "existing_record_ids": [
+        "midnight-20261101-131303",
+        "midnight-20261101-131304",
+        "midnight-20261116-1100",
+        "midnight-20261116-1101"
+      ],
+      "existing_evidence": [
+        "research/v3/evidence/midnight/2026-11-01T1313-epic-armor-dawn-crystal-hit-cohorts.jsonl",
+        "research/v3/evidence/midnight/2026-11-16T0727-five-live-epic-looter-identity-holds.jsonl"
+      ],
+      "reason": "Prior immutable rows explicitly preserve 36/20/15 linked and 35/19/15 unlinked snapshots. New indexed PTR 34/18/15 is smaller and follows the same pattern; direct page lacks actual table. Do not subtract or add snapshots, infer independent casts, assign rank from order, or use displayed variant as at-cast data."
     }
   ],
-  "next_concrete_step": "Prioritize publication deltas containing actual Retail processing receipts, particularly 272246 at-cast bonus/build and skill, rank-specific Tin/Copper/Silver and 242608 unlock/positive plus zero outcomes, and 236761/236767 milling. Do not repeat unchanged Armory snapshots, old guide/collector searches, or cutoff-source cataloguing. Await dedicated issue #97 compatible export or authorized parser review.",
-  "verified_base_commit_sha": "66a021d92eb1668200c51580c574bf490ebc2a06",
+  "next_concrete_step": "Seek new publication deltas or original receipts with at-cast build, rank, profile, units and operation counts for the existing prioritized Midnight targets. Skip unchanged Looter snapshots (including 250007 and 249956), exhausted guides and cutoff catalogue. Await accepted issue #97 replacement or authorized parser review.",
+  "verified_base_commit_sha": "360f1c7d44db7357aaea60f7fd99857205404bb7",
   "commit_sha": null,
   "verified_commit_sha": null,
   "commit_note": "Status commit SHA is verified externally by exact commit and branch read-back; a commit cannot embed its own SHA.",
   "new_leads_screened": [
     {
-      "url": "https://github.com/TKExalia/LootTracker/blob/5cd7dcacf529ac4a01f1913bc423b9cd916ba5e5/README.md",
-      "source_commit": "5cd7dcacf529ac4a01f1913bc423b9cd916ba5e5",
-      "source_blob_sha": "8b3aad61b011b3e5c3a25d6327da2c85b6bf7270",
-      "disposition": "newly_surfaced_forever_loot_and_disenchant_tracker_not_retail",
-      "reason": "Original README expressly targets WoW Forever, includes dedicated disenchant tracking and a recorded loot-session fixture. Fixture not inspected because client scope excludes Retail Midnight. No transferable item eligibility, yield or operation denominator. Do not treat generic loot attribution or test coverage as Midnight evidence."
-    },
-    {
-      "url": "https://github.com/rissole/craft-opportunities/blob/0877098e0bd4dfc901fc1cf4972f56bb1336b188/README.md",
-      "source_commit": "0877098e0bd4dfc901fc1cf4972f56bb1336b188",
-      "source_blob_sha": "bd38f6888ec878075a34bc85468f18a79b135fc7",
-      "disposition": "newly_surfaced_forever_recipe_profit_reference",
-      "reason": "Original publisher requires WoW Forever and describes known recipe records, products, mean recipe yield and TSM/Auctionator prices. No Retail Midnight processing cohort; no import of displayed estimates or prices."
-    },
-    {
-      "url": "https://github.com/baseballal7/volundr/blob/ca30bdcf30774215328e39a4628538de44c21779/README.md",
-      "source_commit": "ca30bdcf30774215328e39a4628538de44c21779",
-      "source_blob_sha": "8f85e77f5cdb5346d974d64b5bf914ea902f5203",
-      "disposition": "newly_surfaced_forever_recipe_ledger",
-      "reason": "Original publisher identifies Forever Battle.net profile/static namespaces and ForeverDB recipe acquisition data. Recipe ownership and acquisition records are not completed processing observations or per-output yields."
-    },
-    {
-      "url": "https://github.com/Tntdruid/MobLootTracker/blob/e7ca7c1c8e0027cb566fb2019317ca87297c7760/README.md",
-      "source_commit": "e7ca7c1c8e0027cb566fb2019317ca87297c7760",
-      "source_blob_sha": "96d100c0b8b43db978aadd9b09da7c8ec642bceb",
-      "disposition": "non_retail_private_server_mob_loot",
-      "reason": "Original publisher targets 3.3.5a AzerothCore and mob loot/skinning counts; not Retail processing."
-    },
-    {
-      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/torridari/",
-      "related_source": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/farstriders/felpopcorns/",
-      "input_id_candidate": 272246,
+      "url": "https://www.wowhead.com/ptr/item=250007/sleight-of-hand-of-the-grim-jest?ilvl=243",
+      "input_id": 250007,
+      "disposition": "duplicate_indexed_ptr_snapshot_of_existing_live_aggregate",
       "source_reported": {
-        "equipped_named_wristbands_level": 305,
+        "reported_operations": 13,
+        "unlinked_Dawn_Crystal_occurrences": [
+          8,
+          4
+        ],
+        "displayed_item_level": 243,
         "at_cast_item_level": null,
-        "item_bonus_ids": null,
-        "completed_casts": null,
-        "outputItemID": null,
-        "skill": null,
-        "specialization": null,
-        "build": null
+        "output_ids": null,
+        "totalQuantity": null,
+        "actual_build": null,
+        "skill": null
       },
-      "disposition": "indexed_equipment_display_only_existing_variant_corroboration",
-      "reason": "Two newly surfaced official Armory snippets explicitly show the named wristbands equipped at 305, direct fetches 403. Prior equipped variants and historical DE events are stronger evidence; no exact linked item identity or at-cast operation, no numeric or eligibility advance."
+      "existing_record_ids": [
+        "midnight-20261116-1204",
+        "midnight-20261116-1205"
+      ],
+      "existing_evidence": "research/v3/evidence/midnight/2026-11-16T0839-five-epic-armor-looter-reference-holds.jsonl",
+      "reason": "Index reports exactly the same 13/8/4 as existing live reference rows read at the refreshed research revision. Direct PTR page confirms selected tooltip only and omits table. No independent sample or at-cast item level, rank, quantities or zero events; do not re-add."
     },
     {
-      "category": "fresh_targeted_search",
-      "disposition": "no_new_original_receipts",
-      "reason": "Dated public search for ordinary disenchant materials, Eversong Diamond, Powder Pigment, and recent GitHub tracker sources yielded previously screened guides/collectors or excluded non-Retail leads above. Issue #97 still open, 1 comment, unchanged 2026-11-28T16:59:43Z. No duplicate studies or new numeric records. No cutoff recataloguing."
+      "url": "https://www.wowhead.com/ptr-2/item=249956/luminant-verdicts-greatmantle",
+      "input_id": 249956,
+      "disposition": "overlapping_mutable_looter_snapshot_not_new_cohort",
+      "source_reported": {
+        "reported_operations": 34,
+        "unlinked_Dawn_Crystal_occurrences": [
+          18,
+          15
+        ],
+        "at_cast_item_level": null,
+        "output_ids": null,
+        "totalQuantity": null,
+        "actual_build": null,
+        "skill": null
+      },
+      "existing_record_ids": [
+        "midnight-20261101-131303",
+        "midnight-20261101-131304",
+        "midnight-20261116-1100",
+        "midnight-20261116-1101"
+      ],
+      "existing_evidence": [
+        "research/v3/evidence/midnight/2026-11-01T1313-epic-armor-dawn-crystal-hit-cohorts.jsonl",
+        "research/v3/evidence/midnight/2026-11-16T0727-five-live-epic-looter-identity-holds.jsonl"
+      ],
+      "reason": "Prior immutable rows explicitly preserve 36/20/15 linked and 35/19/15 unlinked snapshots. New indexed PTR 34/18/15 is smaller and follows the same pattern; direct page lacks actual table. Do not subtract or add snapshots, infer independent casts, assign rank from order, or use displayed variant as at-cast data."
+    },
+    {
+      "category": "publication_delta_screen",
+      "disposition": "no_new_independent_receipts",
+      "reason": "Fresh targeted searches across forums, Reddit, web and GitHub yielded already-screened guides, old videos, pooled aggregates and non-Retail addon listings. Issue #97 unchanged (open, one comment, updated 2026-11-28T16:59:43Z); dedicated intake hold remains. No catalogue re-review or new measured quantities."
     }
   ],
   "catalogue_checkpoint": {
@@ -4873,5 +4929,5 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "39a06484ac5d3db9680bb1f842443b41b263d8dc"
+  "previous_verified_status_commit_sha": "6646f4cea9163a80cafdd51f58c08d412ec8386c"
 }
