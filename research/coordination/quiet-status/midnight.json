@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-11-30T18:08:13.273Z",
+  "updated_at": "2026-11-30T19:08:00.805Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -2311,6 +2311,30 @@
       },
       "disposition": "held eligibility/context only; existing cohort deduplicated",
       "reason": "Direct WoWDB live/PTR/Beta pages show a conflicting noDE flag and divergent displayed levels; added-in build is not a current or at-cast build. Wowhead live/PTR-2 indexed count vector is identical to pre-existing midnight-20261101-004..006 and midnight-20261102-000001..000003; default-branch log and flags confirm original cohort and prior rank hold. Live direct page bot-blocked; PTR-2 direct page omits table. Not independent observations or new hits. No automatic noDisenchant rule, current eligibility, item-level mapping or numerical admission. Only newly located database context retained; no cutoff recataloguing."
+    },
+    {
+      "category": "excluded_post_cutoff_datamined_skill_ladder_not_observed_de",
+      "task_id": "T0026",
+      "source": "https://wowgoldfarms.com/guides/retail/enchanting-leveling-midnight/",
+      "screened_on": "2026-11-30T19:08:00.805Z",
+      "disposition": "excluded as empirical processing cohort",
+      "reason": "Original guide explicitly says leveling ladder was not walked in game. Its 24 disenchants are an assumed best-case skill progression, not observations; no input identity, actual at-cast skill/spec or output ledger. No rate or eligibility inference."
+    },
+    {
+      "category": "excluded_post_cutoff_datamined_skill_ladder_not_observed_prospecting",
+      "task_id": "T0039",
+      "source": "https://wowgoldfarms.com/guides/retail/jewelcrafting-leveling-midnight/",
+      "screened_on": "2026-11-30T19:08:00.805Z",
+      "disposition": "excluded as empirical processing cohort",
+      "reason": "Same publisher's first-version client 12.1.7.71087 recipe/skill-band extraction, explicitly untested ladder. Its 67 planned crafts across recipes are not completed prospect operations, and no rank-linked ore/output counts, Diamond unlock receipts, zeros or refunds are supplied."
+    },
+    {
+      "category": "excluded_post_cutoff_datamined_skill_ladder_not_observed_milling",
+      "task_id": "T0045",
+      "source": "https://wowgoldfarms.com/guides/retail/inscription-leveling-midnight/",
+      "screened_on": "2026-11-30T19:08:00.805Z",
+      "disposition": "excluded as empirical processing cohort",
+      "reason": "First-version client 12.1.7.71087 skill table names Midnight Milling skill band 10–20; the author explicitly did not run the ladder. Its 78 planned crafts across recipes do not measure mill operations, output ranks, hits, refund basis or quantities. No numerical yield admission."
     }
   ],
   "newly_verified_fields_or_cohorts": [],
@@ -2319,12 +2343,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
-    "https://www.wowdb.com/items/251258-recovered-sanctum-pole",
-    "https://ptr.wowdb.com/items/251258-recovered-sanctum-pole",
-    "https://beta.wowdb.com/items/251258-recovered-sanctum-pole",
-    "https://www.wowhead.com/item=251258/recovered-sanctum-pole",
-    "https://www.wowhead.com/ptr-2/item=251258/recovered-sanctum-pole"
+    "https://wowgoldfarms.com/guides/retail/enchanting-leveling-midnight/",
+    "https://wowgoldfarms.com/guides/retail/jewelcrafting-leveling-midnight/",
+    "https://wowgoldfarms.com/guides/retail/inscription-leveling-midnight/",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
   "blockers": [
     "272246 Miststalker's Wristbands: historical build70783 ilvl305/292 successful events and separate 12.1.5 ilvl305/295 equipped variants do not establish present-client at-cast eligibility/rate; require joined item instance/bonus, output-rank, zero-inclusive ledger with skill/spec/build and independent 140-row Looter cohort check. Nov 22 build70961 source has no retained 272246 event; two other epic armor IDs at 305 do not resolve target.",
@@ -5389,67 +5411,87 @@
         "zero_outcomes": null
       },
       "reason": "Direct WoWDB live/PTR/Beta pages show a conflicting noDE flag and divergent displayed levels; added-in build is not a current or at-cast build. Wowhead live/PTR-2 indexed count vector is identical to pre-existing midnight-20261101-004..006 and midnight-20261102-000001..000003; default-branch log and flags confirm original cohort and prior rank hold. Live direct page bot-blocked; PTR-2 direct page omits table. Not independent observations or new hits. No automatic noDisenchant rule, current eligibility, item-level mapping or numerical admission. Only newly located database context retained; no cutoff recataloguing."
+    },
+    {
+      "url": "https://wowgoldfarms.com/guides/retail/enchanting-leveling-midnight/",
+      "task_id": "T0026",
+      "published": "2026-11-25",
+      "author": "Christopher Lucas",
+      "disposition": "excluded_post_cutoff_datamined_skill_ladder_not_observed_de",
+      "source_reported": {
+        "datamine_build": "12.1.7.71087",
+        "planned_disenchants": 24,
+        "skill_band": [
+          1,
+          25
+        ],
+        "actual_completed_casts": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "totalQuantity": null,
+        "castsWithDrop": null
+      },
+      "reason": "Original guide explicitly says leveling ladder was not walked in game. Its 24 disenchants are an assumed best-case skill progression, not observations; no input identity, actual at-cast skill/spec or output ledger. No rate or eligibility inference."
+    },
+    {
+      "url": "https://wowgoldfarms.com/guides/retail/jewelcrafting-leveling-midnight/",
+      "task_id": "T0039",
+      "published": "2026-11-25",
+      "author": "Christopher Lucas",
+      "disposition": "excluded_post_cutoff_datamined_skill_ladder_not_observed_prospecting",
+      "reason": "Same publisher's first-version client 12.1.7.71087 recipe/skill-band extraction, explicitly untested ladder. Its 67 planned crafts across recipes are not completed prospect operations, and no rank-linked ore/output counts, Diamond unlock receipts, zeros or refunds are supplied."
+    },
+    {
+      "url": "https://wowgoldfarms.com/guides/retail/inscription-leveling-midnight/",
+      "task_id": "T0045",
+      "published": "2026-11-25",
+      "author": "Christopher Lucas",
+      "disposition": "excluded_post_cutoff_datamined_skill_ladder_not_observed_milling",
+      "reason": "First-version client 12.1.7.71087 skill table names Midnight Milling skill band 10–20; the author explicitly did not run the ladder. Its 78 planned crafts across recipes do not measure mill operations, output ranks, hits, refund basis or quantities. No numerical yield admission."
     }
   ],
-  "next_concrete_step": "New participant-published existing Retail processing receipts only: joined 272246 item-link/bonus/build and output ledger; 251258 direct at-cast variant eligibility if newly documented (do not revisit unchanged Looter snapshot); rank-specific 237362/237363 Tin and 242608 Diamond unlock, Copper/Silver, ten-herb milling. Current searches surfaced only previously known Cardinalai totals, guide rates, duplicate Looter rows and no new participant ledger. Dedicated issue #97 remains open, one comment, updated 2026-11-28T16:59:43Z; await accepted replacement or reviewed parser support. No cutoff recataloguing or experiments.",
-  "verified_base_commit_sha": "7296169fded02ee52f79be90d89accfc5bcf3f34",
+  "next_concrete_step": "Seek newly published independent input-linked Retail processing receipts (272246 variant/bonus/build; 237362/237363 Tin, 242608 Diamond unlock, Copper/Silver and ten-herb milling); do not repeat static preview or unwalked skill-ladder searches. Issue #97 remains held, unchanged as of Nov 28 16:59:43 UTC; await accepted replacement or reviewed parser support. No cutoff recataloguing or experiments.",
+  "verified_base_commit_sha": "557acd21c6ce492498279db8834bbd8e2c495f9f",
   "commit_sha": null,
   "verified_commit_sha": null,
   "commit_note": "Status commit SHA is verified externally by exact commit and branch read-back; a commit cannot embed its own SHA.",
   "new_leads_screened": [
     {
-      "url": "https://www.wowdb.com/items/251258-recovered-sanctum-pole",
-      "related_sources": [
-        "https://ptr.wowdb.com/items/251258-recovered-sanctum-pole",
-        "https://beta.wowdb.com/items/251258-recovered-sanctum-pole",
-        "https://www.wowhead.com/item=251258/recovered-sanctum-pole",
-        "https://www.wowhead.com/ptr-2/item=251258/recovered-sanctum-pole"
-      ],
-      "disposition": "held_new_direct_catalogue_eligibility_conflict_existing_cohort",
+      "url": "https://wowgoldfarms.com/guides/retail/enchanting-leveling-midnight/",
       "task_id": "T0026",
+      "published": "2026-11-25",
+      "author": "Christopher Lucas",
+      "disposition": "excluded_post_cutoff_datamined_skill_ladder_not_observed_de",
       "source_reported": {
-        "inputItemID": 251258,
-        "inputName": "Recovered Sanctum Pole",
-        "wowdb_live_display_ilvl": 197,
-        "wowdb_ptr_display_ilvl": 197,
-        "wowdb_beta_display_ilvl": 400,
-        "wowdb_added_in_build": 63534,
-        "wowdb_all_three_flags": "Cannot be disenchanted",
-        "wowhead_generic_display_ilvl": 44,
-        "wowhead_selected_rare_preview_ilvl": 227,
-        "existing_looter_reported_operations": 59,
-        "existing_looter_occurrence_rows": [
-          {
-            "outputName": "Eversinging Dust",
-            "outputItemID": null,
-            "outputRank": null,
-            "hits": 54,
-            "minSeen": 1,
-            "maxSeen": 3
-          },
-          {
-            "outputName": "Radiant Shard",
-            "outputItemID": null,
-            "outputRank": null,
-            "hits": 4
-          },
-          {
-            "outputName": "Dawn Crystal",
-            "outputItemID": null,
-            "outputRank": null,
-            "hits": 1
-          }
+        "datamine_build": "12.1.7.71087",
+        "planned_disenchants": 24,
+        "skill_band": [
+          1,
+          25
         ],
-        "new_completed_casts": null,
-        "at_cast_ilvl": null,
-        "at_cast_build": null,
-        "skill": null,
-        "specialization": null,
+        "actual_completed_casts": null,
+        "inputItemID": null,
+        "outputItemID": null,
         "totalQuantity": null,
-        "histogram": null,
-        "zero_outcomes": null
+        "castsWithDrop": null
       },
-      "reason": "Direct WoWDB live/PTR/Beta pages show a conflicting noDE flag and divergent displayed levels; added-in build is not a current or at-cast build. Wowhead live/PTR-2 indexed count vector is identical to pre-existing midnight-20261101-004..006 and midnight-20261102-000001..000003; default-branch log and flags confirm original cohort and prior rank hold. Live direct page bot-blocked; PTR-2 direct page omits table. Not independent observations or new hits. No automatic noDisenchant rule, current eligibility, item-level mapping or numerical admission. Only newly located database context retained; no cutoff recataloguing."
+      "reason": "Original guide explicitly says leveling ladder was not walked in game. Its 24 disenchants are an assumed best-case skill progression, not observations; no input identity, actual at-cast skill/spec or output ledger. No rate or eligibility inference."
+    },
+    {
+      "url": "https://wowgoldfarms.com/guides/retail/jewelcrafting-leveling-midnight/",
+      "task_id": "T0039",
+      "published": "2026-11-25",
+      "author": "Christopher Lucas",
+      "disposition": "excluded_post_cutoff_datamined_skill_ladder_not_observed_prospecting",
+      "reason": "Same publisher's first-version client 12.1.7.71087 recipe/skill-band extraction, explicitly untested ladder. Its 67 planned crafts across recipes are not completed prospect operations, and no rank-linked ore/output counts, Diamond unlock receipts, zeros or refunds are supplied."
+    },
+    {
+      "url": "https://wowgoldfarms.com/guides/retail/inscription-leveling-midnight/",
+      "task_id": "T0045",
+      "published": "2026-11-25",
+      "author": "Christopher Lucas",
+      "disposition": "excluded_post_cutoff_datamined_skill_ladder_not_observed_milling",
+      "reason": "First-version client 12.1.7.71087 skill table names Midnight Milling skill band 10–20; the author explicitly did not run the ladder. Its 78 planned crafts across recipes do not measure mill operations, output ranks, hits, refund basis or quantities. No numerical yield admission."
     }
   ],
   "catalogue_checkpoint": {
@@ -5465,5 +5507,5 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "e8e96fcd0471337d48c5c418cbb75996b6113f59"
+  "previous_verified_status_commit_sha": "0499bf997ebb694bd7f6467748e311174aca8c9c"
 }
