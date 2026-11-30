@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-11-30T22:14:38.149Z",
-  "status": "active_no_new_independent_cohort",
+  "updated_at": "2026-11-30T23:15:23.326Z",
+  "status": "active_identity_context_only_no_new_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -2366,15 +2366,49 @@
       "screened_on": "2026-11-30T22:14:38.149Z",
       "disposition": "excluded as Retail empirical processing evidence",
       "reason": "New publisher-indexed release identifies Forever client 1.60.1 only. Changelog changes required-level versus item-level lookup and personal-sample blending with reference values; neither is a published Retail Midnight receipt ledger. Direct page reopen returned DisabledError, so no claim about unretrieved contents. No transfer of Classic dust/essence proportions, private learned values, or eligibility rules to Retail. Earlier repository review not repeated."
+    },
+    {
+      "category": "verified_new_equipment_identity_context_not_processing_cohort",
+      "task_id": "T0049",
+      "source": "https://wow-mate.com/character/us/azjolnerub/enigmatik",
+      "screened_on": "2026-11-30T23:15:23.326Z",
+      "disposition": "equipment identity context only; held for processing",
+      "reason": "Direct WoW Mate profile equipment row lines 152–154 reports Miststalker's Wristbands at 305; its actual hyperlink redirects to live Wowhead item 272246, whose direct page prints generic 206 (line 17). Unlike earlier name-only snippets this joins the displayed equipment level to a specific base-item link. It is a third-party equipment snapshot with no instance bonus IDs, at-cast build, eligibility or output ledger. Corroborates historical 305 receipts; not a new cast or a measured yield."
+    },
+    {
+      "category": "verified_new_equipment_identity_context_not_processing_cohort",
+      "task_id": "T0049",
+      "source": "https://wow-mate.com/character/eu/blackmoore/droodster",
+      "screened_on": "2026-11-30T23:15:23.326Z",
+      "disposition": "equipment identity context only; held for processing",
+      "reason": "Direct equipment row lines 148–150 shows the wrist item at 282; following its link resolves to item 272246 (destination bot challenge on this attempt; exact target independently visible in redirect). The profile's separate overall item level is 305, not the wrists' item level. No cast, bonus IDs, build or receipt data; no inference of eligibility at 282 or DE group/rate."
     }
   ],
-  "newly_verified_fields_or_cohorts": [],
+  "newly_verified_fields_or_cohorts": [
+    {
+      "task_id": "T0049",
+      "inputItemID": 272246,
+      "field": "equipped item level linked to exact base item ID (not at-cast level)",
+      "values": [
+        305,
+        282
+      ],
+      "generic_preview_level": 206,
+      "source_links": [
+        "https://wow-mate.com/character/us/azjolnerub/enigmatik",
+        "https://wow-mate.com/character/eu/blackmoore/droodster"
+      ],
+      "admission": "informational context only; no processing model change"
+    }
+  ],
   "newly_verified_cohorts": [],
   "numeric_fields_advanced": [],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/vendorfloor/files/9935626",
+    "https://wow-mate.com/character/us/azjolnerub/enigmatik",
+    "https://wow-mate.com/character/eu/blackmoore/droodster",
+    "https://www.wowhead.com/item=272246/miststalkers-wristbands",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
   "blockers": [
@@ -5511,22 +5545,107 @@
       "disposition": "excluded_new_release_delta_non_retail_model_not_observed_cohort",
       "task_id": "T0026",
       "reason": "New publisher-indexed release identifies Forever client 1.60.1 only. Changelog changes required-level versus item-level lookup and personal-sample blending with reference values; neither is a published Retail Midnight receipt ledger. Direct page reopen returned DisabledError, so no claim about unretrieved contents. No transfer of Classic dust/essence proportions, private learned values, or eligibility rules to Retail. Earlier repository review not repeated."
+    },
+    {
+      "url": "https://wow-mate.com/character/us/azjolnerub/enigmatik",
+      "related_sources": [
+        "https://www.wowhead.com/item=272246/miststalkers-wristbands"
+      ],
+      "task_id": "T0049",
+      "disposition": "verified_new_equipment_identity_context_not_processing_cohort",
+      "source_reported": {
+        "linked_itemID": 272246,
+        "equipped_item_level": 305,
+        "generic_item_page_level": 206,
+        "bonusIDs": null,
+        "at_cast_ilvl": null,
+        "build": null,
+        "skill": null,
+        "specialization": null,
+        "casts": null,
+        "castsWithDrop": null,
+        "outputItemID": null,
+        "totalQuantity": null,
+        "histogram": null
+      },
+      "reason": "Direct WoW Mate profile equipment row lines 152–154 reports Miststalker's Wristbands at 305; its actual hyperlink redirects to live Wowhead item 272246, whose direct page prints generic 206 (line 17). Unlike earlier name-only snippets this joins the displayed equipment level to a specific base-item link. It is a third-party equipment snapshot with no instance bonus IDs, at-cast build, eligibility or output ledger. Corroborates historical 305 receipts; not a new cast or a measured yield."
+    },
+    {
+      "url": "https://wow-mate.com/character/eu/blackmoore/droodster",
+      "related_sources": [
+        "https://www.wowhead.com/item=272246"
+      ],
+      "task_id": "T0049",
+      "disposition": "verified_new_equipment_identity_context_not_processing_cohort",
+      "source_reported": {
+        "linked_itemID": 272246,
+        "equipped_item_level": 282,
+        "bonusIDs": null,
+        "at_cast_ilvl": null,
+        "build": null,
+        "skill": null,
+        "specialization": null,
+        "casts": null,
+        "castsWithDrop": null,
+        "outputItemID": null,
+        "totalQuantity": null,
+        "histogram": null
+      },
+      "reason": "Direct equipment row lines 148–150 shows the wrist item at 282; following its link resolves to item 272246 (destination bot challenge on this attempt; exact target independently visible in redirect). The profile's separate overall item level is 305, not the wrists' item level. No cast, bonus IDs, build or receipt data; no inference of eligibility at 282 or DE group/rate."
     }
   ],
-  "next_concrete_step": "Post-cutoff public source discovery across Reddit, Blizzard US/EU forums, GitHub issue searches and publisher releases produced no new qualifying Retail participant receipts. Do not re-transcribe existing Looter, catch-up knowledge, guide or Forever sources. Seek genuinely new published original player processing exports or changed intake evidence, prioritizing 272246 exact at-cast variant/build and ordinary outputs, then Tin 237362/237363, Diamond 242608, Copper/Silver ranks and ten-herb milling with explicit completed operations or defensible measured input-normalized means. Issue #97 remains open and unchanged at 2026-11-28T16:59:43Z; await authorized accepted replacement or reviewed parser support. Preserve existing catalogue decisions and unknowns.",
-  "verified_base_commit_sha": "83b584b8652b57db413a7bdeada4389698d3c58e",
+  "next_concrete_step": "New direct linked equipment context confirms base item 272246 displays at 305 and 282, whereas its generic item page displays 206. Do not collect more unchanged equipment profiles: require a new original at-cast instance/bonus/build/skill record with ranked material receipts, or a genuinely independent current processing export. Fresh searches across Reddit, Blizzard forums, GitHub and profession queries returned no qualifying new receipts for Tin 237362/237363, Diamond 242608, Copper/Silver ranks or ten-herb milling; preserve unknowns. Issue #97 remains open and unchanged at 2026-11-28T16:59:43Z; await accepted replacement or authorized parser support. No cutoff recataloguing.",
+  "verified_base_commit_sha": "8e6a5695adee360eb81fedd241cb59ca4af0d913",
   "commit_sha": null,
   "verified_commit_sha": null,
   "commit_note": "Status commit SHA is verified externally by exact commit and branch read-back; a commit cannot embed its own SHA.",
   "new_leads_screened": [
     {
-      "url": "https://www.curseforge.com/wow/addons/vendorfloor/files/9935626",
-      "publisher": "Bencepo",
-      "published": "2026-11-30",
-      "version": "1.3.1-forever",
-      "disposition": "excluded_new_release_delta_non_retail_model_not_observed_cohort",
-      "task_id": "T0026",
-      "reason": "New publisher-indexed release identifies Forever client 1.60.1 only. Changelog changes required-level versus item-level lookup and personal-sample blending with reference values; neither is a published Retail Midnight receipt ledger. Direct page reopen returned DisabledError, so no claim about unretrieved contents. No transfer of Classic dust/essence proportions, private learned values, or eligibility rules to Retail. Earlier repository review not repeated."
+      "url": "https://wow-mate.com/character/us/azjolnerub/enigmatik",
+      "related_sources": [
+        "https://www.wowhead.com/item=272246/miststalkers-wristbands"
+      ],
+      "task_id": "T0049",
+      "disposition": "verified_new_equipment_identity_context_not_processing_cohort",
+      "source_reported": {
+        "linked_itemID": 272246,
+        "equipped_item_level": 305,
+        "generic_item_page_level": 206,
+        "bonusIDs": null,
+        "at_cast_ilvl": null,
+        "build": null,
+        "skill": null,
+        "specialization": null,
+        "casts": null,
+        "castsWithDrop": null,
+        "outputItemID": null,
+        "totalQuantity": null,
+        "histogram": null
+      },
+      "reason": "Direct WoW Mate profile equipment row lines 152–154 reports Miststalker's Wristbands at 305; its actual hyperlink redirects to live Wowhead item 272246, whose direct page prints generic 206 (line 17). Unlike earlier name-only snippets this joins the displayed equipment level to a specific base-item link. It is a third-party equipment snapshot with no instance bonus IDs, at-cast build, eligibility or output ledger. Corroborates historical 305 receipts; not a new cast or a measured yield."
+    },
+    {
+      "url": "https://wow-mate.com/character/eu/blackmoore/droodster",
+      "related_sources": [
+        "https://www.wowhead.com/item=272246"
+      ],
+      "task_id": "T0049",
+      "disposition": "verified_new_equipment_identity_context_not_processing_cohort",
+      "source_reported": {
+        "linked_itemID": 272246,
+        "equipped_item_level": 282,
+        "bonusIDs": null,
+        "at_cast_ilvl": null,
+        "build": null,
+        "skill": null,
+        "specialization": null,
+        "casts": null,
+        "castsWithDrop": null,
+        "outputItemID": null,
+        "totalQuantity": null,
+        "histogram": null
+      },
+      "reason": "Direct equipment row lines 148–150 shows the wrist item at 282; following its link resolves to item 272246 (destination bot challenge on this attempt; exact target independently visible in redirect). The profile's separate overall item level is 305, not the wrists' item level. No cast, bonus IDs, build or receipt data; no inference of eligibility at 282 or DE group/rate."
     }
   ],
   "catalogue_checkpoint": {
@@ -5542,5 +5661,5 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "5b03f467a8a26300016c6e1829cc1d21371c97ba"
+  "previous_verified_status_commit_sha": "ae837ef91a9405e9645e37ae01d0e7d8362ec038"
 }
