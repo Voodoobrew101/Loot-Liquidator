@@ -2,8 +2,8 @@
   "role": "dragonflight",
   "agent": "dragonflight",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-11-30T22:32:54.769Z",
-  "status": "New third-party prospecting source screened and excluded; no new qualifying Dragonflight measurements.",
+  "updated_at": "2026-11-30T23:33:06.016Z",
+  "status": "New-source delta screening complete; no new qualifying Dragonflight measurements.",
   "task_ids": [
     "T0020",
     "T0018",
@@ -14,12 +14,10 @@
     "T0031"
   ],
   "exact_gaps_targeted": [
-    "Draconium 189143/188658, Serevite and Khaz'gorite rank-specific outcomes and stage-separated Prismatic Ore 194545, including actual casts, refunds and zero-inclusive distributions.",
-    "Bubble Poppy 191467 and Saxifrage 191464 rank-specific milling counts and skill; original gear DE cohort identity and observed units."
+    "Independent R1 Draconium 189143 and R2 Draconium 188658, Serevite/Khaz'gorite ranked prospecting, Prismatic Ore 194545 stage separation, completed operations, refunds and zero-inclusive outputs.",
+    "Bubble Poppy 191467 and Saxifrage 191464 rank-specific milling counts, gear DE observed outcomes and original cohort lineage."
   ],
-  "newly_verified_fields": [
-    "CMNW third-party documentation explicitly attributes its claimed 55-entry conversion table to TradeSkillMaster; its cited immutable implementation commit does not contain the claimed Dragonflight ore/gem mappings. Exclude as unsupported derivative, not independent measurement."
-  ],
+  "newly_verified_fields": [],
   "newly_verified_cohorts": [],
   "new_numerical_measurements": 0,
   "numerical_fields_improved": [],
@@ -27,22 +25,27 @@
   "current_run_evidence_file": null,
   "evidence_file": null,
   "source_links": [
-    "https://github.com/alexzedim/cmnw/blob/26fc5f0d5cb62fbef5b7837b0a61da492c8d46a4/docs/PROSPECTING_PHASE_1_2_COMPLETE.md",
-    "https://github.com/alexzedim/cmnw/commit/5230d70fc0c60f3b7f9bc7d0e154d1a9fed0191f",
-    "https://github.com/alexzedim/cmnw/blob/5230d70fc0c60f3b7f9bc7d0e154d1a9fed0191f/apps/market/src/libs/prospecting.lib.ts#L532-L595",
-    "https://www.reddit.com/r/woweconomy/comments/108782r",
-    "https://www.reddit.com/r/woweconomy/comments/10u5ao8",
-    "https://us.forums.blizzard.com/en/wow/t/massive-profession-advantage-from-racial-bonuses/1484679",
-    "https://www.method.gg/guides/what-dragonflight-herbs-do-you-need-to-mill-to-get-each-pigment",
+    "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
+    "https://www.reddit.com/r/woweconomy/comments/zzyjzu",
+    "https://www.reddit.com/r/woweconomy/comments/zez5sj",
+    "https://www.reddit.com/r/woweconomy/comments/10i63zb",
+    "https://www.reddit.com/r/woweconomy/comments/yyqb82",
+    "https://thelazygoldmaker.com/i-prospected-40-000-serevite-ore-so-you-dont-have-to",
+    "https://warcraft.wiki.gg/wiki/Prismatic_Ore",
+    "https://www.wowhead.com/de/item=191465/steinbrich",
+    "https://www.wowhead.com/item=198418/blazing-pigment",
+    "https://www.wowhead.com/item=198413/serene-pigment",
     "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
-    "https://www.wowhead.com/ptr/item%3D191465/saxifrage",
-    "https://www.wowhead.com/item%3D192869/illimited-diamond",
-    "https://www.wowhead.com/item%3D200942/vibrant-emulsion",
+    "https://www.youtube.com/watch?v=VBeLq0NbvZ4",
+    "https://wowaddons.net/addon/xanmortarpestle/",
+    "https://us.forums.blizzard.com/en/wow/t/enchanting-has-anyone-disenchanted-a-purple-item-and-received-a-blue-reagent-before/1474056",
+    "https://goldcap.gg/retail/us/items/190395",
+    "https://www.wowhead.com/ptr-2/item=200943/whispering-band",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316"
   ],
-  "verified_parent_sha": "6a7ab331c16d55f3d5c619f54b074d16a003c724",
-  "verified_commit_sha": "6a7ab331c16d55f3d5c619f54b074d16a003c724",
-  "commit_sha_scope": "Verified branch head read before content-SHA guarded status update; self SHA cannot be embedded. Resulting commit and changed paths verified separately.",
+  "verified_parent_sha": "ba60515de5d9b867f76cf4550b4e7c8b28a60398",
+  "verified_commit_sha": "ba60515de5d9b867f76cf4550b4e7c8b28a60398",
+  "commit_sha_scope": "Verified branch head before guarded owned status update; resulting commit and changed paths verified separately (self SHA cannot be embedded).",
   "blockers": [
     "No new independent R1 Draconium 189143, ranked Bubble Poppy 191467 or Saxifrage 191464 completed-operation ledger.",
     "No new stage-separated Prismatic/Crumbled Stone yields, actual operations, refunds, hits or zero-inclusive histograms.",
@@ -4477,23 +4480,48 @@
         "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316"
       ],
       "reason": "No new original numerical series. Existing 108782r/10u5ao8, racial skill, Aary, neoslayyer, Senkrads, Chestapples and Kenthenerd sources already known; generic guides and gathering results not new measurements. New CMNW documentation claims a 55-entry TSM data sync, but its cited commit 5230d70f contains only four purported Dragonflight conversions with Copper Ore, Tin Ore, Hochenblume and Rousing Fire, and none of the named DF ores or Illimited Diamond IDs. No source-original operations, units or verified provenance; documentation and code inconsistent. Do not treat as a new TSM prior or independent cohort. Exact repository-name lookup absent from owned status, owner receipt and default branch search; not a full alias dedupe. #97 designated reviewer has no newer comment or distinct submitted issue; still held. No new JSONL or rates. Public search coverage incomplete."
+    },
+    {
+      "at": "2026-11-30T23:33:06.016Z",
+      "queries": 21,
+      "scope": "8 named rank/source searches, 6 alternate historical-original searches and 7 post-cutoff name searches; exact source-key lookup in owner receipt and #97 comment read.",
+      "whereLooked": [
+        "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
+        "https://www.reddit.com/r/woweconomy/comments/zzyjzu",
+        "https://www.reddit.com/r/woweconomy/comments/zez5sj",
+        "https://www.reddit.com/r/woweconomy/comments/10i63zb",
+        "https://www.reddit.com/r/woweconomy/comments/yyqb82",
+        "https://thelazygoldmaker.com/i-prospected-40-000-serevite-ore-so-you-dont-have-to",
+        "https://warcraft.wiki.gg/wiki/Prismatic_Ore",
+        "https://www.wowhead.com/de/item=191465/steinbrich",
+        "https://www.wowhead.com/item=198418/blazing-pigment",
+        "https://www.wowhead.com/item=198413/serene-pigment",
+        "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+        "https://www.youtube.com/watch?v=VBeLq0NbvZ4",
+        "https://wowaddons.net/addon/xanmortarpestle/",
+        "https://us.forums.blizzard.com/en/wow/t/enchanting-has-anyone-disenchanted-a-purple-item-and-received-a-blue-reagent-before/1474056",
+        "https://goldcap.gg/retail/us/items/190395",
+        "https://www.wowhead.com/ptr-2/item=200943/whispering-band",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316"
+      ],
+      "reason": "No independent new source-original processing numbers. Blizzard forum 1474056 (Ilmoran, Jan 4 2023, six raid items, two zero-crystal outcomes) appears absent from owned status but is explicitly assigned and reviewed in the 731-source owner receipt as blizzforum:1474056; no recatalogue or duplicate. Bugy, zzyjzu, ar_rules, TLG, Aary, Franklyspeaking and acemindu material already covered. GoldCap R1 Serevite 190395 corroboration is secondary and already established, not a new identity correction. Pigment Arcantrix counts are NPC loot, not mills. New date-filtered searches returned older or static market/gathering/guide pages; crawl date does not establish new original evidence. #97 still has only the existing hold/request-for-pages comment. Search coverage incomplete; no new evidence JSONL."
     }
   ],
-  "next_concrete_step": "Prefer genuinely new independent source files, dated original operation exports or designated #97 paged resubmission. Do not revisit known CMNW/TSM derivatives, PTR tables, known historical cohorts or the completed cutoff catalogue.",
+  "next_concrete_step": "Prefer genuinely newly published original source files or independent operation logs with stage-separated refunds/zero-inclusive outcomes, and designated #97 intake resubmission. Avoid repeating the named historical cohorts, market/gathering pages, PTR mirrors or assigned catalogue.",
   "validation": {
-    "new_jsonl": "None; no genuine new numerical evidence. No empty evidence file.",
-    "status_json": "Replacement JSON parsed; all prior status history retained; content-SHA guarded update of owned status path only; immutable readback and changed-path check required."
+    "new_jsonl": "None; no genuinely new evidence.",
+    "status_json": "JSON parsed and owned path guarded by current blob SHA; immutable readback and commit path verification required."
   },
   "production_changed": false,
   "merge_performed": false,
   "release_performed": false,
   "new_source_reported_numeric_rows": 0,
   "identity_corrections": [],
-  "backlog_triage": "No assigned cutoff recatalogue. Owner receipt remains CLOSED_VERIFIED_CURRENT_PIPELINE; no independent build/deployment assertion. CMNW excluded as unverified TSM derivative; #97 held by designated intake.",
+  "backlog_triage": "Exact owner receipt confirms blizzforum:1474056 belongs to original-713, owner disenchant_b_and_leads, REVIEWED_VERIFIED_CURRENT_PIPELINE. No duplicate evidence or catalogue work; no independent build/deployment claim.",
   "current_run_context_checks": [
-    "Read current repository instructions, queue and owned status at refreshed branch head.",
-    "31 named searches including 6 GitHub source searches; inspected CMNW documentation and cited implementation source; no new cast measurements.",
-    "Checked #97 comment delta and recent issue results, no distinct new export."
+    "Refreshed branch and read all required instructions/queue; selected current open DF gaps.",
+    "21 searches; checked exact cutoff source key rather than re-reviewing assigned cohort.",
+    "Read issue #97 comments; no paged resubmission in returned comments."
   ],
   "pipeline_catalogue_receipt": {
     "path": "research/coordination/backlog-catalogue-20261120.json",
@@ -4509,24 +4537,29 @@
     "scope": "Existing closure receipt and exact source-key lookup only; no assigned-source recatalogue. Absence of exact key not proof that a source is new."
   },
   "last_search_review": {
-    "at": "2026-11-30T22:32:54.769Z",
-    "queries": 31,
-    "scope": "25 web queries (post-cutoff named processing, Spanish/Russian/Korean alternate terms, targeted historical original reports, identifier cross-checks) plus six named GitHub code searches; inspected a new third-party TSM-derived source and immutable claimed implementation commit.",
+    "at": "2026-11-30T23:33:06.016Z",
+    "queries": 21,
+    "scope": "8 named rank/source searches, 6 alternate historical-original searches and 7 post-cutoff name searches; exact source-key lookup in owner receipt and #97 comment read.",
     "whereLooked": [
-      "https://github.com/alexzedim/cmnw/blob/26fc5f0d5cb62fbef5b7837b0a61da492c8d46a4/docs/PROSPECTING_PHASE_1_2_COMPLETE.md",
-      "https://github.com/alexzedim/cmnw/commit/5230d70fc0c60f3b7f9bc7d0e154d1a9fed0191f",
-      "https://github.com/alexzedim/cmnw/blob/5230d70fc0c60f3b7f9bc7d0e154d1a9fed0191f/apps/market/src/libs/prospecting.lib.ts#L532-L595",
-      "https://www.reddit.com/r/woweconomy/comments/108782r",
-      "https://www.reddit.com/r/woweconomy/comments/10u5ao8",
-      "https://us.forums.blizzard.com/en/wow/t/massive-profession-advantage-from-racial-bonuses/1484679",
-      "https://www.method.gg/guides/what-dragonflight-herbs-do-you-need-to-mill-to-get-each-pigment",
+      "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
+      "https://www.reddit.com/r/woweconomy/comments/zzyjzu",
+      "https://www.reddit.com/r/woweconomy/comments/zez5sj",
+      "https://www.reddit.com/r/woweconomy/comments/10i63zb",
+      "https://www.reddit.com/r/woweconomy/comments/yyqb82",
+      "https://thelazygoldmaker.com/i-prospected-40-000-serevite-ore-so-you-dont-have-to",
+      "https://warcraft.wiki.gg/wiki/Prismatic_Ore",
+      "https://www.wowhead.com/de/item=191465/steinbrich",
+      "https://www.wowhead.com/item=198418/blazing-pigment",
+      "https://www.wowhead.com/item=198413/serene-pigment",
       "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
-      "https://www.wowhead.com/ptr/item%3D191465/saxifrage",
-      "https://www.wowhead.com/item%3D192869/illimited-diamond",
-      "https://www.wowhead.com/item%3D200942/vibrant-emulsion",
+      "https://www.youtube.com/watch?v=VBeLq0NbvZ4",
+      "https://wowaddons.net/addon/xanmortarpestle/",
+      "https://us.forums.blizzard.com/en/wow/t/enchanting-has-anyone-disenchanted-a-purple-item-and-received-a-blue-reagent-before/1474056",
+      "https://goldcap.gg/retail/us/items/190395",
+      "https://www.wowhead.com/ptr-2/item=200943/whispering-band",
       "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316"
     ],
-    "reason": "No new original numerical series. Existing 108782r/10u5ao8, racial skill, Aary, neoslayyer, Senkrads, Chestapples and Kenthenerd sources already known; generic guides and gathering results not new measurements. New CMNW documentation claims a 55-entry TSM data sync, but its cited commit 5230d70f contains only four purported Dragonflight conversions with Copper Ore, Tin Ore, Hochenblume and Rousing Fire, and none of the named DF ores or Illimited Diamond IDs. No source-original operations, units or verified provenance; documentation and code inconsistent. Do not treat as a new TSM prior or independent cohort. Exact repository-name lookup absent from owned status, owner receipt and default branch search; not a full alias dedupe. #97 designated reviewer has no newer comment or distinct submitted issue; still held. No new JSONL or rates. Public search coverage incomplete."
+    "reason": "No independent new source-original processing numbers. Blizzard forum 1474056 (Ilmoran, Jan 4 2023, six raid items, two zero-crystal outcomes) appears absent from owned status but is explicitly assigned and reviewed in the 731-source owner receipt as blizzforum:1474056; no recatalogue or duplicate. Bugy, zzyjzu, ar_rules, TLG, Aary, Franklyspeaking and acemindu material already covered. GoldCap R1 Serevite 190395 corroboration is secondary and already established, not a new identity correction. Pigment Arcantrix counts are NPC loot, not mills. New date-filtered searches returned older or static market/gathering/guide pages; crawl date does not establish new original evidence. #97 still has only the existing hold/request-for-pages comment. Search coverage incomplete; no new evidence JSONL."
   },
   "held_source_lead": {
     "source_url": "https://www.reddit.com/r/woweconomy/comments/1ecaqi9",
