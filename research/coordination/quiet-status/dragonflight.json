@@ -2,21 +2,25 @@
   "role": "dragonflight",
   "agent": "dragonflight",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-11-30T17:34:39.326Z",
-  "status": "Searched open numerical gaps; preserved two held gear source-table leads without numerical admission.",
+  "updated_at": "2026-11-30T18:33:35.331Z",
+  "status": "Searched open numerical gaps; verified dated CraftSim salvage export and experimental skill-profile fixes; no new numerical baseline.",
   "task_ids": [
     "T0020",
     "T0018",
     "T0015",
     "T0041",
     "T0019",
-    "T0046"
+    "T0046",
+    "T0035"
   ],
   "exact_gaps_targeted": [
-    "R1/R2 Draconium, ranked Serevite/Khaz'gorite/Prismatic and Bubble Poppy/Saxifrage: actual casts, rank-specific yields, hits, refunds, zeros and profiles.",
-    "DE source provenance and units: 202465 and 197645 -> 194123/194124/200113."
+    "Rank-1 Draconium 189143, rank-2 Draconium 188658, Serevite 190395, Khaz'gorite and Prismatic Ore: independent completed operations, rank-specific material units/hits, refunds, zero-inclusive ledgers.",
+    "Bubble Poppy 191467 and Saxifrage 191464: completed mills, output rank and quantity, hits, zero counts.",
+    "Historical Dragonflight source profile normalization: date-specific CraftSim salvage requiredQuantity and racial skill export behavior."
   ],
-  "newly_verified_fields": [],
+  "newly_verified_fields": [
+    "CraftSim 2.1 source-level export/profile provenance only: salvage quantity frame reference corrected and double racial-skill contribution removed in experimental mode; no measured processing fields."
+  ],
   "newly_verified_cohorts": [],
   "new_numerical_measurements": 0,
   "numerical_fields_improved": [],
@@ -24,23 +28,22 @@
   "current_run_evidence_file": null,
   "evidence_file": null,
   "source_links": [
-    "https://www.wowhead.com/ptr/item=202465/pelisse-of-the-cinderwolf",
-    "https://www.wowhead.com/ptr-2/item=202465/pelisse-of-the-cinderwolf",
-    "https://www.wowhead.com/item=202465/pelisse-of-the-cinderwolf",
-    "https://www.wowhead.com/ptr/item=197645/shikaar-scout-grips",
-    "https://www.wowhead.com/ptr-2/item=197645/shikaar-scout-grips",
-    "https://www.wowhead.com/item=197645/shikaar-scout-grips",
-    "https://www.wowhead.com/guide/professions/enchanting/overview-dragonflight",
-    "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
+    "https://www.curseforge.com/wow/addons/craftsim/files/4346737",
+    "https://github.com/derfloh205/CraftSim/commit/d275790438404a6447f3cd0ad63ec4943ea4a72c",
+    "https://github.com/derfloh205/CraftSim/commit/6299a478d5aae33374f8b40feae9cde9da72b35e",
+    "https://www.wowhead.com/item=194545/prismatic-ore",
+    "https://www.wowhead.com/item=192870/illimited-diamond",
+    "https://www.wowhead.com/de/item=191465/steinbrich",
+    "https://www.wowhead.com/item=198418/blazing-pigment",
+    "https://www.wowhead.com/item=198413/serene-pigment",
     "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
-    "https://www.reddit.com/r/woweconomy/comments/zez5sj",
-    "https://www.reddit.com/r/woweconomy/comments/17n69p8",
-    "https://www.reddit.com/r/woweconomy/comments/yxzona",
-    "https://www.wowhead.com/news/dragonflight-jewelcrafting-analysis-wowhead-economy-weekly-wrap-up-249-329385",
-    "https://www.wowhead.com/item=191465/saxifrage"
+    "https://www.reddit.com/r/woweconomy/comments/1fveem2",
+    "https://addons.wago.io/addons/prospectmate",
+    "https://github.com/derfloh205/CraftSim/issues/149",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
-  "verified_parent_sha": "6f9d954c459e9dd6c9d564847dee3d59f535d4f0",
-  "verified_commit_sha": "6f9d954c459e9dd6c9d564847dee3d59f535d4f0",
+  "verified_parent_sha": "dd5c3ad46a6e5758d17066cad7c2b8bf912cdf34",
+  "verified_commit_sha": "dd5c3ad46a6e5758d17066cad7c2b8bf912cdf34",
   "commit_sha_scope": "Refreshed branch head before optimistic blob-SHA status update; resulting status-only commit verified separately (self SHA cannot be embedded).",
   "blockers": [
     "No new independent R1 Draconium 189143, ranked Bubble Poppy 191467 or Saxifrage 191464 completed-operation ledger.",
@@ -60,7 +63,8 @@
     "200340 Scalesworn Cultist's Wristwraps: PTR-only displayed occurrence counts; accessible live page omits table, unknown sampling epoch/profile, exact deduplication incomplete; no current Retail numerical admission.",
     "197640 Shikaar Scout Hauberk: full cutoff source dedupe and sampling epoch/variant/profile/event semantics not established; hold live-indexed count table as source lead.",
     "Geyserwalker Cord 197888 and Sandals 200275: live-localized and PTR tables agree but observation epochs, variant profile, event semantics and complete source deduplication remain unresolved; no verified per-cast units or zero histogram.",
-    "Historical 253 effective skill report lacks ore identity and complete profile; accessory skill references do not resolve the 63/83 beta ore-skill conflict or current threshold."
+    "Historical 253 effective skill report lacks ore identity and complete profile; accessory skill references do not resolve the 63/83 beta ore-skill conflict or current threshold.",
+    "Historical CraftSim pre-2.1 salvage export/profile defects identified; no original cohort linked to either defect, so no retrospective numerical correction."
   ],
   "exhausted_sources": [
     {
@@ -4369,9 +4373,30 @@
         "https://www.wowhead.com/item=191465/saxifrage"
       ],
       "reason": "No qualifying new ore/mill operation series, supported mean or rank correction. Bugy, Jallfo, Aary, Liqourice5, zez5sj and mixed-stage Prismatic 17n69p8 are already known. yxzona is a prelaunch economic discussion, not an observed milling ledger. Two newly surfaced cumulative source tables have no independently established cohort provenance: Pelisse 202465 and Shikaar Scout Grips 197645, five occurrence rows preserved as held only. No full alias deduplication or current applicability; no new evidence JSONL."
+    },
+    {
+      "at": "2026-11-30T18:33:35.331Z",
+      "queries": 21,
+      "scope": "Six recent publication/export searches, six alternate original-source searches, six raw export and named processing queries, three historical CraftSim provenance queries; inspected two immutable upstream diffs and refreshed repository intake list.",
+      "whereLooked": [
+        "https://www.curseforge.com/wow/addons/craftsim/files/4346737",
+        "https://github.com/derfloh205/CraftSim/commit/d275790438404a6447f3cd0ad63ec4943ea4a72c",
+        "https://github.com/derfloh205/CraftSim/commit/6299a478d5aae33374f8b40feae9cde9da72b35e",
+        "https://www.wowhead.com/item=194545/prismatic-ore",
+        "https://www.wowhead.com/item=192870/illimited-diamond",
+        "https://www.wowhead.com/de/item=191465/steinbrich",
+        "https://www.wowhead.com/item=198418/blazing-pigment",
+        "https://www.wowhead.com/item=198413/serene-pigment",
+        "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+        "https://www.reddit.com/r/woweconomy/comments/1fveem2",
+        "https://addons.wago.io/addons/prospectmate",
+        "https://github.com/derfloh205/CraftSim/issues/149",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
+      ],
+      "reason": "No new independently grounded processing cohort. Known Bugy, superbondez, Hotfor, TheChisel, Aary, Liqourice5, Mystic and ProspectMate sources not retranscribed. New historical software provenance: CraftSim v2.1 fixed salvage requiredQuantity frame access and duplicate racial skill contribution in experimental spec mode on 2023-01-17. These are addon export/profile fixes, not measured game rates or proof a specific historical study was affected. No source-original export or measured output/cast/hit/zero fields. No new community intake issue; #97 remains latest (2026-11-28T16:59:43Z). Search coverage incomplete."
     }
   ],
-  "next_concrete_step": "Prioritize newly published operation logs and designated intake receipts for R1 Draconium and ranked milling; do not revisit exhausted source families. For held DE tables require original collection epoch, profile, event semantics and verified deduplication before admission.",
+  "next_concrete_step": "Seek genuinely new operation-level logs or designated intake receipts; require source-specific CraftSim version, mode and independent profile/denominator when relevant. Avoid repeating exhausted cohort searches, hold prior DE leads pending original event semantics and deduplication.",
   "validation": {
     "status_json": "Parsed replacement; optimistic blob-SHA update; immutable resulting commit and changed paths to be read back.",
     "new_jsonl": "None: no independently grounded new cohort or correction."
@@ -4379,13 +4404,13 @@
   "production_changed": false,
   "merge_performed": false,
   "release_performed": false,
-  "new_source_reported_numeric_rows": 5,
+  "new_source_reported_numeric_rows": 0,
   "identity_corrections": [],
-  "backlog_triage": "No assigned cutoff recatalogue. Two held source-table leads; zero admitted, no new independent casts or yields.",
+  "backlog_triage": "No assigned cutoff recatalogue; no new source cohort, no numeric admission. Historical software provenance retained as context only.",
   "current_run_context_checks": [
-    "Read current README, evidence-format, mechanics, worker role, and Dragonflight queue.",
-    "Read verified closed cutoff receipt (858b6c1bda7994c0d29f6f3d93df30f0a9b9674f); no exact keys for 202465 or 197645; no catalogue changes.",
-    "Default branch ID search, prior role status, six later DE evidence files: no exact match. Full branch historical alias deduplication is unverified."
+    "Read current README, evidence-format, mechanics, worker role and Dragonflight queue.",
+    "Read existing closed owner/Codex catalogue receipt; no assigned-source changes. Exact upstream commit strings absent from prior owned status and receipt content: true. Not proof of branch-wide novelty.",
+    "Reviewed actual two upstream diffs; latest repository intake issue #97 updated 2026-11-28T16:59:43Z; no new submission."
   ],
   "pipeline_catalogue_receipt": {
     "path": "research/coordination/backlog-catalogue-20261120.json",
@@ -4401,26 +4426,25 @@
     "scope": "Existing closure receipt and exact source-key lookup only; no assigned-source recatalogue. Absence of exact key not proof that a source is new."
   },
   "last_search_review": {
-    "at": "2026-11-30T17:34:39.326Z",
-    "queries": 23,
-    "scope": "Six post-cutoff named ore/herb/DE queries; six historical original/export alternatives; six named gear/ore/herb cross-checks; four exact gear source/corroboration queries; one material identity query; direct live item reads and scoped duplicate checks.",
+    "at": "2026-11-30T18:33:35.331Z",
+    "queries": 21,
+    "scope": "Six recent publication/export searches, six alternate original-source searches, six raw export and named processing queries, three historical CraftSim provenance queries; inspected two immutable upstream diffs and refreshed repository intake list.",
     "whereLooked": [
-      "https://www.wowhead.com/ptr/item=202465/pelisse-of-the-cinderwolf",
-      "https://www.wowhead.com/ptr-2/item=202465/pelisse-of-the-cinderwolf",
-      "https://www.wowhead.com/item=202465/pelisse-of-the-cinderwolf",
-      "https://www.wowhead.com/ptr/item=197645/shikaar-scout-grips",
-      "https://www.wowhead.com/ptr-2/item=197645/shikaar-scout-grips",
-      "https://www.wowhead.com/item=197645/shikaar-scout-grips",
-      "https://www.wowhead.com/guide/professions/enchanting/overview-dragonflight",
-      "https://www.wowhead.com/spell=374627/dragon-isles-prospecting",
+      "https://www.curseforge.com/wow/addons/craftsim/files/4346737",
+      "https://github.com/derfloh205/CraftSim/commit/d275790438404a6447f3cd0ad63ec4943ea4a72c",
+      "https://github.com/derfloh205/CraftSim/commit/6299a478d5aae33374f8b40feae9cde9da72b35e",
+      "https://www.wowhead.com/item=194545/prismatic-ore",
+      "https://www.wowhead.com/item=192870/illimited-diamond",
+      "https://www.wowhead.com/de/item=191465/steinbrich",
+      "https://www.wowhead.com/item=198418/blazing-pigment",
+      "https://www.wowhead.com/item=198413/serene-pigment",
       "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
-      "https://www.reddit.com/r/woweconomy/comments/zez5sj",
-      "https://www.reddit.com/r/woweconomy/comments/17n69p8",
-      "https://www.reddit.com/r/woweconomy/comments/yxzona",
-      "https://www.wowhead.com/news/dragonflight-jewelcrafting-analysis-wowhead-economy-weekly-wrap-up-249-329385",
-      "https://www.wowhead.com/item=191465/saxifrage"
+      "https://www.reddit.com/r/woweconomy/comments/1fveem2",
+      "https://addons.wago.io/addons/prospectmate",
+      "https://github.com/derfloh205/CraftSim/issues/149",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
     ],
-    "reason": "No qualifying new ore/mill operation series, supported mean or rank correction. Bugy, Jallfo, Aary, Liqourice5, zez5sj and mixed-stage Prismatic 17n69p8 are already known. yxzona is a prelaunch economic discussion, not an observed milling ledger. Two newly surfaced cumulative source tables have no independently established cohort provenance: Pelisse 202465 and Shikaar Scout Grips 197645, five occurrence rows preserved as held only. No full alias deduplication or current applicability; no new evidence JSONL."
+    "reason": "No new independently grounded processing cohort. Known Bugy, superbondez, Hotfor, TheChisel, Aary, Liqourice5, Mystic and ProspectMate sources not retranscribed. New historical software provenance: CraftSim v2.1 fixed salvage requiredQuantity frame access and duplicate racial skill contribution in experimental spec mode on 2023-01-17. These are addon export/profile fixes, not measured game rates or proof a specific historical study was affected. No source-original export or measured output/cast/hit/zero fields. No new community intake issue; #97 remains latest (2026-11-28T16:59:43Z). Search coverage incomplete."
   },
   "held_source_lead": {
     "source_url": "https://www.reddit.com/r/woweconomy/comments/1ecaqi9",
@@ -7104,5 +7128,55 @@
     "build": null,
     "baseline_admission": false,
     "limits": "No source collection epoch, actual completed operation denominator, output units, original item variant/ilevel, zero-inclusive ledger or profile. Displayed range is not an observed histogram. No exact key in verified cutoff receipt, default-branch exact ID search returned no results, no ID match in previous owned status or six post-cutoff DE evidence files; full historical alias deduplication not proven. No new baseline or JSONL. Unlisted Resonant Crystal remains unknown, not zero."
+  },
+  "craftsim_20230117_export_profile_guard": {
+    "classification": "Dated upstream software provenance; not a processing sample, game hotfix, or baseline coefficient.",
+    "published": "2023-01-17",
+    "release": "2.1",
+    "supported_game_version": "10.0.2",
+    "source_commits": [
+      {
+        "sha": "d275790438404a6447f3cd0ad63ec4943ea4a72c",
+        "at": "2023-01-17T05:08:40Z",
+        "file": "Data/DataExport.lua",
+        "finding": "exportRecipeData changed salvageAllocation.requiredQuantity from schematicForm.salvageSlot.quantityRequired to ProfessionsFrame.CraftingPage.SchematicForm.salvageSlot.quantityRequired. TOC 2.0 -> 2.1; release notes describe salvage recipe error fix. No evidence of a particular wrong numeric batch or observed outcome."
+      },
+      {
+        "sha": "6299a478d5aae33374f8b40feae9cde9da72b35e",
+        "at": "2023-01-17T05:32:20Z",
+        "file": "Data/DataExport.lua",
+        "finding": "handlePlayerProfessionStatsV2 stopped separately adding racialSkill to stats.skill, skillNoReagents and skillNoItems; release notes state duplicate racial bonuses in experimental spec-data mode. Do not subtract a guessed skill adjustment from source profiles."
+      }
+    ],
+    "sources": [
+      "https://www.curseforge.com/wow/addons/craftsim/files/4346737",
+      "https://github.com/derfloh205/CraftSim/commit/d275790438404a6447f3cd0ad63ec4943ea4a72c",
+      "https://github.com/derfloh205/CraftSim/commit/6299a478d5aae33374f8b40feae9cde9da72b35e"
+    ],
+    "relevant_spellIDs": [
+      374627,
+      382981
+    ],
+    "inputItemIDs": [
+      189143,
+      188658,
+      190311,
+      190395,
+      194545,
+      191467,
+      191464
+    ],
+    "outputItemIDs": null,
+    "casts": null,
+    "castsWithDrop": null,
+    "totalQuantity": null,
+    "histogram": null,
+    "zeroOutcomes": null,
+    "skill": null,
+    "specialization": null,
+    "refundQuantity": null,
+    "baseline_admission": false,
+    "limits": "No original player export, affected source linkage, exact earliest affected version or measured material result. The multicraft formula diff in the same commit concerns generic model calculation, not evidence that multicraft applies to DF prospecting. Do not retroactively reject or modify source cohorts, infer exact racial skill bonuses from commented constants, or infer actual cast counts from requiredQuantity.",
+    "request_to_master": "For any newly obtained DF-era CraftSim export, retain exact addon version and experimental mode, verify source recipe requiredQuantity and skill profile independently, and separate model estimates from observations. No code or schema changes."
   }
 }
