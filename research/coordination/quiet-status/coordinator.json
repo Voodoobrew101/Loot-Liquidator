@@ -1,65 +1,60 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-01T13:05:22.196Z",
-  "status": "ACTIVE_PRE_PATCH_PRODUCT_SCOPE_VERIFIED_NO_NUMERICAL_ADMISSION",
+  "updated_at": "2026-12-01T14:04:04.749Z",
+  "status": "ACTIVE_NATIVE_TABLE_ALTERNATIVES_SCREENED_NO_NUMERICAL_ADMISSION",
   "task_ids": [
-    "T0026",
+    "T0049",
     "T0048",
     "T0052"
   ],
   "exact_gaps_targeted": [
-    "Correctly scope incoming December 1 Retail conversion and disenchant eligibility receipts by actual product/build; locate an alternative exact native restriction-diff source without repeating inaccessible CSV requests."
+    "Find independent exact-build ItemSparse retrieval route for outstanding cross-build eligibility restriction; seek new original Retail processing receipts without recycling exhausted sources."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "checkedAt": "2026-12-01T13:05:22.196Z",
+      "checkedAt": "2026-12-01T14:04:04.749Z",
       "mainPin": "8ed1468755f21dcd928af457d654ba782d193e65",
-      "researchPin": "4e69ca887debfbb345c4bab42d9bd1451baf6808",
-      "scope": "New December 1 product-channel snapshot and candidate alternative DB2 diff source; not a live-client test or repeated patch-note review.",
-      "productSnapshotUTC": "2026-12-01T02:20:00Z",
-      "retail": {
-        "product": "wow",
-        "build": "12.1.5.70961",
-        "sequence": 4164868,
-        "buildConfig": "505802ef9c3ac9cfbaea9006ce9e464c"
-      },
-      "ptr": {
-        "product": "wowt",
-        "build": "12.1.7.71138",
-        "sequence": 4164866,
-        "buildConfig": "aa0645983c15994b824fc273cc32f285"
-      },
-      "sharedCDNConfig": "3c3def2b9b626e766a04acde614eb5f4",
-      "finding": "The published product snapshot still distinguishes the two builds even with the same CDN config. A new 12.1.7 PTR distribution or addon compatibility label is not evidence that an operation occurred on live 12.1.7. Snapshot is earlier than this review; do not claim present server deployment or maintenance completion.",
-      "alternativeDB2Diff": {
-        "source": "https://cludes.github.io/blizzard-api-tracker/",
-        "updatedUTC": "2026-12-01T01:40:54Z",
-        "lastTrackedBuild": "12.1.5.70961",
-        "status": "No DB2 changes yet; explicitly says results populate only after two consecutive tracked builds. Zero displayed changes is missing comparison, not evidence of invariant flags or processing yields.",
-        "itemSparseRowsRecovered": 0
-      },
-      "patchNotes": "Previously screened November 30 official notes remain unchanged in relevant scope; no new numeric conversion coefficient or current-build eligibility established.",
+      "researchPinReviewed": "0f40e286aa5c34f4fe51380f351bc84a7704d99b",
+      "scope": "Alternative native table retrieval feasibility; no repeated failed Wago CSV request, no full catalogue replay.",
+      "sources": [
+        {
+          "source": "https://github.com/maxdekrieger/wow-csv-from-db2s/tree/472d3a30957eb702a319a73e489407489d5aa429",
+          "finding": "Pinned archive tip changes files under Dragonflight 10.1.7.51485. Exact lower-case itemsparse.csv paths for 12.1.5.70961 and 12.1.7.70493 both return 404. No matching table bytes obtained; do not treat absence at these paths as absence of game flags."
+        },
+        {
+          "source": "https://github.com/herodope/wow-datamine",
+          "finding": "Extractor is explicitly WoW Forever wowf, local-install based; raw extracted out/ and reports/ are ignored, not public checked-in Retail data. Its method distinguishes shipped DB2 and hotfix overlay, which must remain separate in any future Retail comparison."
+        },
+        {
+          "source": "https://github.com/VoxCore84/wago-db2",
+          "finding": "Query server uses externally downloaded Wago CSVs, not an independently supplied build-matched data archive; does not solve missing bytes."
+        },
+        {
+          "source": "https://archive.wow.tools/",
+          "finding": "Public CDN archive documents raw CASC files and build-config recovery using archive-compatible extraction tools, not ready ItemSparse CSVs. A possible independent retrieval route for an authorized execution environment; neither required build payload nor flags recovered here."
+        },
+        {
+          "source": "https://github.com/Marlamin/DBC2CSV",
+          "finding": "Documented decoder needs separately extracted DB2 and compatible DBCache hotfix overlay. Need record of build, locale, definition commit, raw/hotfix hashes and same flag columns for valid comparison."
+        }
+      ],
       "newIndependentOperations": 0,
       "newActiveAdmissions": 0,
-      "sourceLinks": [
-        "https://www.blizztrack.com/view/wow",
-        "https://www.blizztrack.com/view/wowt",
-        "https://cludes.github.io/blizzard-api-tracker/",
-        "https://news.blizzard.com/en-us/article/24317868/midnight-echoes-of-the-worldcore-content-update-notes"
-      ]
+      "disposition": "No native data or observed cohort recovered. Preserve the existing restriction gate; do not equate static client flags with measured yields or claim live-client validation. Avoid repeating these archive searches until exact bytes or a new release becomes available."
     }
   ],
   "source_links": [
-    "https://www.blizztrack.com/view/wow",
-    "https://www.blizztrack.com/view/wowt",
-    "https://cludes.github.io/blizzard-api-tracker/",
-    "https://news.blizzard.com/en-us/article/24317868/midnight-echoes-of-the-worldcore-content-update-notes"
+    "https://github.com/maxdekrieger/wow-csv-from-db2s/tree/472d3a30957eb702a319a73e489407489d5aa429",
+    "https://github.com/herodope/wow-datamine",
+    "https://github.com/VoxCore84/wago-db2",
+    "https://archive.wow.tools/",
+    "https://github.com/Marlamin/DBC2CSV"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "d6164a71da1b3f4fa8a76cf6017c4011a036f884",
-  "verified_commit_sha": "4e69ca887debfbb345c4bab42d9bd1451baf6808",
-  "checked_research_branch_head_before_status_write": "4e69ca887debfbb345c4bab42d9bd1451baf6808",
+  "previous_checkpoint": "5f38c332f39c6629b6ec7bb39c3d20ead24ff281",
+  "verified_commit_sha": "0f40e286aa5c34f4fe51380f351bc84a7704d99b",
+  "checked_research_branch_head_before_status_write": "0f40e286aa5c34f4fe51380f351bc84a7704d99b",
   "main_head_checked": "8ed1468755f21dcd928af457d654ba782d193e65",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -75,7 +70,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "reviewedResearchHead": "4e69ca887debfbb345c4bab42d9bd1451baf6808",
+    "reviewedResearchHead": "0f40e286aa5c34f4fe51380f351bc84a7704d99b",
     "reviewedMain": "8ed1468755f21dcd928af457d654ba782d193e65",
     "reviewedInstructions": [
       "charter",
@@ -87,15 +82,16 @@
       "master role",
       "queue",
       "strategy",
-      "flags.jsonl",
-      "build preparation and review entry points"
+      "flags",
+      "current catalogue receipt",
+      "build preparation and review source"
     ],
-    "workerReports": "Four role status files read at pinned 4e69ca88; no independent new numerical cohorts reported.",
-    "CI": "PR-triggered workflow lookups returned no runs at exact main and reviewed research pins; PRs 22/23 closed; issue 97 still open with one held-format intake comment. No new CI or runtime tests executed.",
+    "workerReports": "Four pinned role status files read; no new independent physical cohorts reported.",
+    "CI": "PR-triggered workflow lookups returned zero runs for reviewed main/research heads; not a passing test. Issue 97 comments still contain the held-format intake request only.",
     "executedChecks": [
-      "Read distinct Retail and PTR product version/config records at matching source timestamp",
-      "Read alternative DB2 tracker baseline-only disclosure",
-      "Verify official notes against retained earlier patch scope"
+      "Pinned third-party archive exact CSV paths (two 404s)",
+      "Read alternate extraction projects' product, public-data and hotfix semantics",
+      "Screened fresh publication searches; prior cited original comments and cross-flavor results excluded"
     ],
     "compiledRuntimeExecuted": false,
     "liveClientExecuted": false,
@@ -217,9 +213,10 @@
     "2026-12-01T10:06:27.945Z: SenseOS 12.1.5.70340 released-content catalogue checked; metadata only, no scoped yield, operation count or recipe linkage. Official November 30 patch notes were already reviewed in latest_worldcore_profession_scope; no repeated admission. Reopen only new actual receipts, accessible schematic mapping or newer build-specific proof.",
     "2026-12-01T11:04:46.699Z: Almar Botanica/Utgarde companion route guides and original run math reviewed. New Utgarde intended uncommon-armor-only/normal-difficulty selection documented. Video attempts throttled, raw-vs-adjusted quantities unresolved. Do not repeat unchanged pages or count mirror/index as independent studies; reopen only accessible original receipts or demonstrable scoped historical consumer gap.",
     "2026-12-01T12:06:38.043Z: Nov30 What to Disenchant 1.1.3 (9926678) uses TSM-derived Retail estimate rather than an independent conversion table; Easy Disenchant Retail 1.4.2 (9928675) UI fix only; Salvager 0.4.30 (9932291) Forever. Reopen only actual source-supported Retail quantities, matched operation receipts or new capture contract; do not repeat these unchanged releases.",
-    "2026-12-01T13:05:22.196Z: December 1 BlizzTrack product snapshots distinguish wow 70961 from wowt 71138; Blizzard API Tracker has one tracked build and explicitly no comparative DB2 output yet. Reopen only on actual product promotion, populated relevant native diff or exact new source receipts. Do not repeat previously screened patch notes or infer unchanged restrictions from an empty tracker."
+    "2026-12-01T13:05:22.196Z: December 1 BlizzTrack product snapshots distinguish wow 70961 from wowt 71138; Blizzard API Tracker has one tracked build and explicitly no comparative DB2 output yet. Reopen only on actual product promotion, populated relevant native diff or exact new source receipts. Do not repeat previously screened patch notes or infer unchanged restrictions from an empty tracker.",
+    "2026-12-01T14:04:04.749Z: maxdekrieger archive pinned 472d3a3 has no CSV at the two tested 12.x paths; herodope is local Forever only; VoxCore84 depends on Wago. Raw CASC archive and DBC2CSV are potential extraction tooling, not obtained native data. Do not repeat unchanged source searches; reopen on exact pinned Retail bytes/hotfix overlay or fresh independent physical receipt."
   ],
-  "next_concrete_step": "Seek newly published original Retail operation receipts after confirmed regional product promotion, preserving actual client build, variant, rank/profile, matched quantities and refund basis. For restriction mismatch use exact old/new native ItemSparse bytes and flags; do not substitute dashboard zero or promote PTR receipts. Preserve all pending source-field masks and existing holds; no cutoff replay or parallel community intake.",
+  "next_concrete_step": "Prioritize newly published original post-promotion Retail operation receipts with actual build/variant, rank/profile, matched quantities and refund basis. For native restriction comparison, use authorized exact-build CASC extraction or newly available pinned table bytes, recording separate shipped and hotfix hashes; do not repeatedly probe missing archives. Preserve ten pending confidence mask candidates and all existing holds. No cutoff replay or competing community intake.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -2792,5 +2789,36 @@
       "https://cludes.github.io/blizzard-api-tracker/",
       "https://news.blizzard.com/en-us/article/24317868/midnight-echoes-of-the-worldcore-content-update-notes"
     ]
+  },
+  "latest_native_table_alternative_sources": {
+    "checkedAt": "2026-12-01T14:04:04.749Z",
+    "mainPin": "8ed1468755f21dcd928af457d654ba782d193e65",
+    "researchPinReviewed": "0f40e286aa5c34f4fe51380f351bc84a7704d99b",
+    "scope": "Alternative native table retrieval feasibility; no repeated failed Wago CSV request, no full catalogue replay.",
+    "sources": [
+      {
+        "source": "https://github.com/maxdekrieger/wow-csv-from-db2s/tree/472d3a30957eb702a319a73e489407489d5aa429",
+        "finding": "Pinned archive tip changes files under Dragonflight 10.1.7.51485. Exact lower-case itemsparse.csv paths for 12.1.5.70961 and 12.1.7.70493 both return 404. No matching table bytes obtained; do not treat absence at these paths as absence of game flags."
+      },
+      {
+        "source": "https://github.com/herodope/wow-datamine",
+        "finding": "Extractor is explicitly WoW Forever wowf, local-install based; raw extracted out/ and reports/ are ignored, not public checked-in Retail data. Its method distinguishes shipped DB2 and hotfix overlay, which must remain separate in any future Retail comparison."
+      },
+      {
+        "source": "https://github.com/VoxCore84/wago-db2",
+        "finding": "Query server uses externally downloaded Wago CSVs, not an independently supplied build-matched data archive; does not solve missing bytes."
+      },
+      {
+        "source": "https://archive.wow.tools/",
+        "finding": "Public CDN archive documents raw CASC files and build-config recovery using archive-compatible extraction tools, not ready ItemSparse CSVs. A possible independent retrieval route for an authorized execution environment; neither required build payload nor flags recovered here."
+      },
+      {
+        "source": "https://github.com/Marlamin/DBC2CSV",
+        "finding": "Documented decoder needs separately extracted DB2 and compatible DBCache hotfix overlay. Need record of build, locale, definition commit, raw/hotfix hashes and same flag columns for valid comparison."
+      }
+    ],
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0,
+    "disposition": "No native data or observed cohort recovered. Preserve the existing restriction gate; do not equate static client flags with measured yields or claim live-client validation. Avoid repeating these archive searches until exact bytes or a new release becomes available."
   }
 }
