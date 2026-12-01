@@ -1,61 +1,50 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-01T00:01:14.512Z",
-  "status": "ACTIVE_FIXED_RECIPE_RANK_AND_PROFESSION_SCOPE_RECONCILIATION",
+  "updated_at": "2026-12-01T01:00:37.705Z",
+  "status": "ACTIVE_FIXED_RECIPE_ADMISSION_GATE_IDENTIFIED",
   "task_ids": [
     "T0026",
     "T0039",
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "Midnight ore-to-ingot/alloy recipe identities, cost units and profession scope; distinguish fixed nominal recipe quantities from measured output-rank shares and observed processing yield. Target existing scoped records only, not the cutoff catalogue."
+    "Three Midnight Blacksmithing ingot/alloy recipes 1230761–1230763: identify exact legacy-method admission/cost barrier versus mere profession fallback; preserve deterministic nominal quantities and alternative ranks without creating measured output rates. No cutoff re-catalogue."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "recipe_identity_corroboration_only",
+      "kind": "static_admission_contract",
       "recipeIDs": [
         1230761,
         1230762,
         1230763
       ],
-      "outputRankAlternatives": [
-        [
-          238197,
-          238198
-        ],
-        [
-          238202,
-          238203
-        ],
-        [
-          238204,
-          238205
-        ]
+      "originalRows": [
+        "midnight-20261031-018",
+        "midnight-20261031-019",
+        "midnight-20261031-020"
       ],
+      "finding": "All three source rows are type recipe, method Smelt, inputItemID null, extra reagent IDs null, profession stated only in prose. The compiler rejects multi-reagent Smelt research records before profession resolution; even single-reagent Smelt with explicit Blacksmithing is incompatible with the compiler's Mining-only mapping. Thus adding a profession field alone is not a fix for this path. Craft accepts explicit Blacksmithing but requires exact recipe and expansion, resolved input identities and correct costs/rank alternatives. This is a source-level gate, not proof the recipes are missing from all current runtime paths.",
       "newIndependentOperations": 0,
       "newActiveAdmissions": 0
     }
   ],
   "source_links": [
-    "https://wowgoldfarms.com/guides/retail/best-ore-to-farm-midnight/",
-    "https://www.wowhead.com/spell=1230761/refulgent-copper-ingot",
-    "https://www.wowhead.com/ptr/spell=1230762/gloaming-alloy",
-    "https://thewowdb.com/item/refulgent-copper-ingot-238197/",
-    "https://thewowdb.com/item/refulgent-copper-ingot-238198/",
-    "https://thewowdb.com/item/gloaming-alloy-238202/",
-    "https://thewowdb.com/item/gloaming-alloy-238203/",
-    "https://thewowdb.com/item/sterling-alloy-238204/",
-    "https://thewowdb.com/item/sterling-alloy-238205/"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tools/compile_itemdb.lua#L13-L22",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tools/compile_itemdb.lua#L253-L286",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tools/research_methods.py",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/ConversionEngine.lua#L794-L834",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e83bbba604425040b49abd9c58f937a5a7fe506e/research/v3/evidence/midnight/2026-10-31T0810-crest-exchanges-and-alloys.jsonl",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/database/research/reviewed-operation-aliases.json"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "updated_at": "2026-11-30T22:58:23.161Z",
-    "status": "ACTIVE_NEW_LIBRARY_RELEASE_SCOPE_SCREEN_NO_NUMERIC_ADMISSION",
-    "verified_commit_sha": "34c836e3cb9b905458d3788b3a2cff2ee2600d76"
+    "updated_at": "2026-12-01T00:01:14.512Z",
+    "status": "ACTIVE_FIXED_RECIPE_RANK_AND_PROFESSION_SCOPE_RECONCILIATION",
+    "verified_commit_sha": "a1d8d16f288415863f7ea924b6d5a0e4a11cdc46"
   },
-  "verified_commit_sha": "a1d8d16f288415863f7ea924b6d5a0e4a11cdc46",
-  "checked_research_branch_head_before_status_write": "a1d8d16f288415863f7ea924b6d5a0e4a11cdc46",
+  "verified_commit_sha": "e83bbba604425040b49abd9c58f937a5a7fe506e",
+  "checked_research_branch_head_before_status_write": "e83bbba604425040b49abd9c58f937a5a7fe506e",
   "main_head_checked": "8ed1468755f21dcd928af457d654ba782d193e65",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -71,7 +60,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "reviewedResearchHead": "a1d8d16f288415863f7ea924b6d5a0e4a11cdc46",
+    "reviewedResearchHead": "e83bbba604425040b49abd9c58f937a5a7fe506e",
     "reviewedMain": "8ed1468755f21dcd928af457d654ba782d193e65",
     "reviewedInstructions": [
       "charter",
@@ -80,27 +69,25 @@
       "v3 README",
       "evidence-format",
       "mechanics",
-      "queue.json",
+      "queue",
       "strategy",
-      "flags.jsonl"
+      "flags",
+      "master and worker roles"
     ],
     "pipelineBlobs": {
       "prepare": "7bb3056a15c08ffd1f43eb65a85364e3ed2243c9",
-      "review": "e0ae3c25b634bb702af79654b439fdc100b5c3ae"
+      "review": "e0ae3c25b634bb702af79654b439fdc100b5c3ae",
+      "compiler": "a9327338ab9e4197232c1910064712c0126c8969"
     },
     "mainCI": {
       "run": 46469404533,
       "head": "8ed1468755f21dcd928af457d654ba782d193e65",
       "conclusion": "success",
-      "source": "https://github.com/Voodoobrew101/Loot-Liquidator/actions/runs/46469404533",
       "executedByThisRun": false
     },
-    "historicalPRs": {
-      "22": "closed unmerged",
-      "23": "closed unmerged"
-    },
-    "workerReports": "Four current role reports read; no new independent numerical cohort.",
-    "newTestsExecuted": 0
+    "workerReports": "Four role status records read; no independently verified new numerical cohort. Legacy held one reported gem from three unspecified stacks, not admitted.",
+    "newTestsExecuted": 0,
+    "limitation": "Large generated runtime returned empty; static gate only, no compiled consumer replay or new coverage measurement."
   },
   "blockers": [
     "Issue 97 newly held on Nov 28: canonical intake lacks cast-transfer/4 craft-groups-zlib-ascii13 decoder; exact data remains unassessed. Designated community intake requested complete pages. If format persists, separate scoped compatibility implementation with bounded decode, original payload hash, context/operation identity/zero preservation and strict existing validator tests; no bypass or independent data PR.",
@@ -204,9 +191,10 @@
     "2026-11-30T21:06:54.988Z: Original Tiga 422266/3 is verified for one reported crystal unit and qualitative shard occurrence only. No exact completed N, shard total, per-event range, item/class, skill or build. Reopen only with actual source ledger or independent matched scoped observations; no extrapolated 1/6.",
     "2026-11-30T22:04:53.283Z: Nov 30 official Echoes of the Worldcore content update note 24317868 (forum 2433723, dated complete Blue Tracker mirror) does not identify a processing quantity/rank/occurrence change; gathering Deftness changes speed and order cooldown waiver is separate from concentration and refund. Reopen on deployed-build-specific conversion changes, exact stat coefficient or new receipt. Searches returned already archived Cardinalai/Perridan 242620 and Jacara 2272506/2277117; no new independent denominator.",
     "2026-11-30T22:58:23.161Z: LibItemDB 1.14.0 changelog and flavor-specific coverage screen; no conversion yields or at-cast eligibility verified, exact package source unavailable. ManaCode explicitly original 3.3.5a despite Retail label; Goldstep Forever only. Do not revisit unchanged versions absent exact Retail source package/build or real processing data.",
-    "2026-12-01T00:01:14.512Z: Fixed ingot/alloy guide and linked rank IDs corroborated existing three recipe vectors. Old recipe identities already archived; do not re-transcribe these as new observations or infer Gold rank probability from price comparisons. Reopen only exact compiled operation eligibility/cost/rank consumer proof or new independent scoped data."
+    "2026-12-01T00:01:14.512Z: Fixed ingot/alloy guide and linked rank IDs corroborated existing three recipe vectors. Old recipe identities already archived; do not re-transcribe these as new observations or infer Gold rank probability from price comparisons. Reopen only exact compiled operation eligibility/cost/rank consumer proof or new independent scoped data.",
+    "2026-12-01T01:00:37.705Z: Exact source records, legacy Smelt profession mapping, multi-reagent compiler rejection and existing aliases screened. Do not repeat unchanged static gate or rank-guide review. Reopen only exact native/compiled recipe membership, source-specific admitted facts, newly scoped original data or separately authorized regression."
   ],
-  "next_concrete_step": "Verify exact compiled three-recipe profession and rank/cost contract when current pinned build is accessible; retain pending confidence masks, seek genuinely new original Retail processing receipts, avoid re-screening unchanged guide or cutoff sources.",
+  "next_concrete_step": "Obtain readable exact-pin compiled/native recipe records or a reproducible scoped build fixture for 1230761–1230763; prove membership, proper Blacksmithing eligibility, complete rank-aware cost and valuation rather than repeating unchanged static gate. Continue genuinely new evidence and retain all confidence-mask candidates.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -2080,6 +2068,28 @@
       "Check exact compiled records for the three spells, source classification, explicit Blacksmithing and all extra reagent ranks/costs.",
       "Verify Blacksmithing-only and Mining-only character profiles, method/recipe eligibility, unknown output rank and missing-price behavior; test synthetic prices and actual tooltip; do not treat deterministic nominal output as measured proc-adjusted mean.",
       "Do not price both rank alternatives or add the copper chain and ingot cost twice."
+    ],
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0
+  },
+  "latest_midnight_fixed_recipe_admission_gate": {
+    "checkedAt": "2026-12-01T01:00:37.705Z",
+    "mainPin": "8ed1468755f21dcd928af457d654ba782d193e65",
+    "researchPin": "e83bbba604425040b49abd9c58f937a5a7fe506e",
+    "sourceBlob": "29618fa9534b3859c621cb3e0f900a77fe13199e",
+    "compilerBlob": "a9327338ab9e4197232c1910064712c0126c8969",
+    "methodContractBlob": "eb07abed147259f6fac0afb1cd15f40c3a630f36",
+    "aliasBlob": "53a11e79759159a4b4784b15a6020951a2c62d65",
+    "runtimeBlob": "90f4ac39bfa9f843476269b1f7ddd50df89ba44d",
+    "runtimeRead": "Empty content even on 1–5 line request; full compiled membership and live eligibility not established.",
+    "sourceState": "Three original rows have method Smelt; prose explicitly Blacksmithing; all primary input item IDs and auxiliary reagent IDs null. The older three mirror recipe rows lack spell IDs as well. No exact matching spell IDs or three original record IDs in readable reviewed-operation-aliases.json.",
+    "staticGate": "compile_itemdb.lua lines 13–22, 258–268 reject multi-reagent legacy Smelt and reject Blacksmithing profession on Smelt; Craft requires explicit compatible profession and exact recipe/era. research_methods.py independently maps Smelt to Mining and Craft to explicit profession. ConversionEngine.lua 794–800 subtracts priced extra reagents and marks unknown costs; not evidence these recipes are actually admitted.",
+    "disposition": "Preserve as recipe facts and a targeted engineering handoff, not empirical yield rows or new catalogue decisions. Do not relabel source or invent IDs/rank shares. Check native learned recipe/catalog paths before claiming absence or implementing static alternatives. Existing owner catalogue receipt remains closed; no duplicate review.",
+    "regression": [
+      "Mining-only must not authorize Blacksmithing recipe; Blacksmithing-only still needs learned recipe/profile/eligibility.",
+      "Exact all reagent rank alternatives and amounts; unknown rank or price cannot become a complete net valuation.",
+      "One nominal output, not both rank alternatives; no unverified Multicraft or Resourcefulness assumption.",
+      "Exact pinned compiled membership and actual offline decision+tooltip replay before proposing a scoped code repair."
     ],
     "newIndependentOperations": 0,
     "newActiveAdmissions": 0
