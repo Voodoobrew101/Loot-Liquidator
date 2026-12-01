@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-01T15:11:05.009Z",
+  "updated_at": "2026-12-01T16:15:44.965Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -2437,8 +2437,11 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.wowhead.com/ptr-2/item=250029/devouring-reavers-support-straps",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316"
+    "https://github.com/RobinLanderloos/DustOrGold/commit/fe07c605447414988ac83792947cf765f7b8f73e",
+    "https://github.com/RobinLanderloos/DustOrGold/commit/db8aa42599049d224082a9373862fedd21018fda",
+    "https://overgear.com/guides/wow/12-1-7-overview/",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24317679/midnight-echoes-of-the-worldcore-arrives-on-december-1",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
   "blockers": [
     "272246 Miststalker's Wristbands: historical build70783 ilvl305/292 successful events and separate 12.1.5 ilvl305/295 equipped variants do not establish present-client at-cast eligibility/rate; require joined item instance/bonus, output-rank, zero-inclusive ledger with skill/spec/build and independent 140-row Looter cohort check. Nov 22 build70961 source has no retained 272246 event; two other epic armor IDs at 305 do not resolve target.",
@@ -6007,52 +6010,93 @@
         "observation_date": null
       },
       "reason": "Search index exposes 9 operations and same-name 5/9 and 4/9 occurrence rows, but direct PTR-2 page (lines 15–39) lacks the underlying table and shows only generic item level 44. The indexed 289 Myth 6/6 tooltip is a selected variant, not linked to an operation. Unknown observation date, rank IDs, actual build/flavor and source overlap; may be part of cutoff catalogue. No new independent study, verified hits, rate, eligibility rule or inferred zeros. Revisit only with original linked receipt or raw table and disjointness proof."
+    },
+    {
+      "url": "https://github.com/RobinLanderloos/DustOrGold/commit/fe07c605447414988ac83792947cf765f7b8f73e",
+      "published": "2026-11-30",
+      "task_id": "T0026",
+      "disposition": "excluded_new_direct_forever_specific_eligibility_delta",
+      "source_reported": {
+        "client_interface": 16001,
+        "item_ids": [
+          11287,
+          11288,
+          11289,
+          11290
+        ],
+        "item_sparse_flag": "0x8000",
+        "retail_completed_casts": null,
+        "retail_output_quantities": null
+      },
+      "reason": "Direct commit and changed Facts.lua/CLAUDE.md explicitly scope refusal of four enchanter-made wands to WoW Forever. No Retail Midnight observation, no claim of a transferable item flag or eligibility rule for 272246, and no quantified material outcomes."
+    },
+    {
+      "url": "https://github.com/RobinLanderloos/DustOrGold/commit/db8aa42599049d224082a9373862fedd21018fda",
+      "published": "2026-11-30",
+      "version": "0.3.0",
+      "task_id": "T0026",
+      "disposition": "excluded_new_direct_forever_price_provider_delta",
+      "reason": "Direct commit diff retains Interface 16001 and changes material price precedence, price display and synthetic price tests. No published Retail cast log or measured material yields; no admission and no price imports."
+    },
+    {
+      "url": "https://overgear.com/guides/wow/12-1-7-overview/",
+      "published": "2026-11-30",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "new_region_epoch_context_only",
+      "reason": "Dated publisher overview distinguishes Dec 1 Americas from Dec 2 Europe after regional maintenance, corroborating the existing official regional-maintenance announcement. It supplies no actual observed post-maintenance build/session, item-instance receipts, or change in targeted processing rates. No reclassification of earlier or PTR observations."
     }
   ],
-  "next_concrete_step": "Seek genuinely new original Retail 12.1.7 post-maintenance processing receipts (actual observed build, not addon compatibility), prioritizing 272246 joined at-cast variant/skill/spec, ranked 237362/237363 Tin, 237359/237361 Copper, 237364/237365 Silver with Diamond unlock and refunds, then ten-herb mills. Revisit held #97 only upon accepted replacement/authorized format support; no rechecks of unchanged Looter snippets or cutoff catalogue.",
-  "verified_base_commit_sha": "643a61b8b24a07e88e565037c0195a3ae0824d79",
+  "next_concrete_step": "Seek genuinely new original Retail 12.1.7 post-maintenance processing receipts (actual observed build and region, not release date/addon compatibility), prioritizing 272246 joined at-cast variant/skill/spec, ranked 237362/237363 Tin, 237359/237361 Copper, 237364/237365 Silver with Diamond unlock and refunds, then ten-herb mills. Revisit held #97 only upon accepted replacement/authorized format support; no rechecks of unchanged Looter snippets, collector revisions or cutoff catalogue.",
+  "verified_base_commit_sha": "ed32195c088dae9a830507d5f8b9c5de89a4d201",
   "commit_sha": null,
   "verified_commit_sha": null,
   "commit_note": "Status commit SHA verified externally by exact commit and branch read-back; self-SHA cannot be embedded.",
   "new_leads_screened": [
     {
-      "url": "https://www.wowhead.com/ptr-2/item=250029/devouring-reavers-support-straps",
-      "task_ids": [
-        "T0026"
-      ],
-      "disposition": "held_index_only_unverified_cohort_identity_and_epoch",
+      "url": "https://github.com/RobinLanderloos/DustOrGold/commit/fe07c605447414988ac83792947cf765f7b8f73e",
+      "published": "2026-11-30",
+      "task_id": "T0026",
+      "disposition": "excluded_new_direct_forever_specific_eligibility_delta",
       "source_reported": {
-        "inputItemID": 250029,
-        "inputName": "Devouring Reaver's Support Straps",
-        "indexed_page_flavor": "12.1.5 PTR",
-        "indexed_reported_aggregate_operations": 9,
-        "indexed_reported_positive_occurrences": [
-          {
-            "outputName": "Dawn Crystal",
-            "outputItemID": null,
-            "outputRank": null,
-            "hits": 5
-          },
-          {
-            "outputName": "Dawn Crystal",
-            "outputItemID": null,
-            "outputRank": null,
-            "hits": 4
-          }
+        "client_interface": 16001,
+        "item_ids": [
+          11287,
+          11288,
+          11289,
+          11290
         ],
-        "indexed_selected_preview_item_level": 289,
-        "direct_generic_item_level": 44,
-        "completed_casts_verified": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "at_cast_ilvl": null,
-        "skill": null,
-        "specialization": null,
-        "build": null,
-        "observation_date": null
+        "item_sparse_flag": "0x8000",
+        "retail_completed_casts": null,
+        "retail_output_quantities": null
       },
-      "reason": "Search index exposes 9 operations and same-name 5/9 and 4/9 occurrence rows, but direct PTR-2 page (lines 15–39) lacks the underlying table and shows only generic item level 44. The indexed 289 Myth 6/6 tooltip is a selected variant, not linked to an operation. Unknown observation date, rank IDs, actual build/flavor and source overlap; may be part of cutoff catalogue. No new independent study, verified hits, rate, eligibility rule or inferred zeros. Revisit only with original linked receipt or raw table and disjointness proof."
+      "reason": "Direct commit and changed Facts.lua/CLAUDE.md explicitly scope refusal of four enchanter-made wands to WoW Forever. No Retail Midnight observation, no claim of a transferable item flag or eligibility rule for 272246, and no quantified material outcomes."
+    },
+    {
+      "url": "https://github.com/RobinLanderloos/DustOrGold/commit/db8aa42599049d224082a9373862fedd21018fda",
+      "published": "2026-11-30",
+      "version": "0.3.0",
+      "task_id": "T0026",
+      "disposition": "excluded_new_direct_forever_price_provider_delta",
+      "reason": "Direct commit diff retains Interface 16001 and changes material price precedence, price display and synthetic price tests. No published Retail cast log or measured material yields; no admission and no price imports."
+    },
+    {
+      "url": "https://overgear.com/guides/wow/12-1-7-overview/",
+      "published": "2026-11-30",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "new_region_epoch_context_only",
+      "reason": "Dated publisher overview distinguishes Dec 1 Americas from Dec 2 Europe after regional maintenance, corroborating the existing official regional-maintenance announcement. It supplies no actual observed post-maintenance build/session, item-instance receipts, or change in targeted processing rates. No reclassification of earlier or PTR observations."
     }
   ],
   "catalogue_checkpoint": {
@@ -6068,20 +6112,20 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "1e19e6f0224f025ab700086dff4fd2026e157e00",
+  "previous_verified_status_commit_sha": "4c439aadccd59e4e861ca0a4d9dbbdfeefc385f5",
   "current_search_delta": {
-    "date_window": "2026-11-20 through 2026-12-01; recent 12–30 day discovery windows; source date verified separately",
+    "date_window": "2026-11-20 through 2026-12-01; prioritize original post-maintenance data with explicit observed build",
     "channels": [
-      "Targeted original Retail disenchant results by material and Miststalker's Wristbands; ranked Tin/Copper/Silver and Diamond; ten-herb mills and pigment outputs",
-      "Recent Reddit and Blizzard forum reports; GitHub published receipt datasets; French/German targeted searches; direct item-page check",
-      "Exact community intake #97 and new-issue search"
+      "Targeted English/German/Chinese searches for original DE, Tin/Diamond prospecting and milling yields, spreadsheets and dated receipts",
+      "GitHub repository discovery for recently pushed disenchant, prospecting and milling sources; compared prior exhausted source URLs and exact latest commits before inspecting two new DustOrGold revisions",
+      "Recent repository issues and patch region epoch"
     ],
-    "result": "No new independent qualifying numerical cohort. New indexed PTR-2 item 250029 reference is unverified on the direct page; no rank, event-linked level, observation epoch or independent source. Previously screened JD3K, Disenchantry, Sintezza, ProfitProphet and leveling guides are not re-transcribed. French wow.gg guide gives a pre-cutoff planned 12 prospects / 60 copper ore, not observed yields. Search engines returned no qualifying recent original post; no assertion of exhaustive absence. No recataloguing.",
+    "result": "No newly qualifying Retail empirical cohort. Previously screened item 250047/249956 aggregates, Easy Disenchant 1.4.2, Bue Tin video and old guides not re-transcribed. ProspectHelper/MillHelper heads unchanged from prior screened revisions. DustOrGold's two Nov 30 commits are Forever-specific eligibility and pricing changes, not new Retail observations. Region launch dates are context only, not proof of actual observed 12.1.7 casts. No cutoff catalogue duplication.",
     "issue97": {
       "state": "open",
       "comments": 1,
       "updated_at": "2026-11-28T16:59:43Z",
-      "disposition": "unchanged held cast-transfer/4; dedicated intake requests original Export pages; no newly created issue since Nov 28 returned"
+      "disposition": "unchanged held cast-transfer/4; no newer issue in recent list"
     }
   }
 }
