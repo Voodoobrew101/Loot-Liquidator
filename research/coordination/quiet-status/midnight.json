@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-01T21:15:23.645Z",
+  "updated_at": "2026-12-01T22:08:34.800Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -2437,8 +2437,8 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://blizzardwatch.com/2026/12/01/a-long-world-of-warcraft-maintenance-for-the-launch-of-midnight-patch-12-1-7/",
-    "https://thewowdb.com/news/retail-ptr-12-1-7-23685/",
+    "https://www.curseforge.com/wow/addons/michs-data-export/files/9955589",
+    "https://www.curseforge.com/wow/addons/loot-pro",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
   "blockers": [
@@ -6201,18 +6201,47 @@
         "totalQuantity": null
       },
       "reason": "Direct client-diff page lines 81 and 107–164 explicitly distinguishes test build 71087 from website Retail header 70961, and lists three changed item names; no target item-instance receipts or actual cast observations. The earlier detection date is not a newly dated study; no cutoff catalogue work or rate inference from selected client diff. Publication date not stated."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/michs-data-export/files/9955589",
+      "publisher": "caedesque",
+      "published": "2026-12-01",
+      "version": "1.1.7",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "excluded_new_forever_inventory_snapshot_not_processing_receipts",
+      "reason": "Direct version page lines 155–192 identifies Forever 1.60.1 only; project description identifies carried-item and bank CSV snapshots for inventory pricing. No published Retail cast-linked input/output events, completed operation count, refund basis, or zero-inclusive material ledger. No cross-flavor admission."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/loot-pro",
+      "publisher": "Wheelbarrel00",
+      "published": "2026-11-14",
+      "version": "3.2.1",
+      "task_ids": [
+        "T0026",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "newly_surfaced_pre_cutoff_loot_ui_not_processing_study",
+      "reason": "Direct project lines 56–152 show Nov 14 latest release; description distinguishes loot recap from crafting/refunds, and session data is not persisted across logout. No public processing cohort, input-linked output histogram, or actual at-cast build. No cutoff recataloguing."
     }
   ],
-  "next_concrete_step": "After region-specific maintenance actually ends, seek new participant-published Retail receipts with observed build and item-instance links, starting with 272246, then ranked Tin/Diamond capstone and unlock, Copper/Silver, and ten-herb milling. Check official live build or participant session evidence rather than PTR/compatibility metadata. Reopen #97 only on changed intake; skip unchanged sources.",
-  "verified_base_commit_sha": "f8e44cc5af48b96f845075ec203032e817923e6c",
+  "next_concrete_step": "Seek original participant-published receipts following actual regional maintenance completion, prioritizing 272246 item-instance-linked DE and ranked 237362/237363 prospecting with 242608 unlock/capstone context, then Copper/Silver and milling. Reopen #97 only upon changed intake or reviewed parser support. Skip unchanged and non-processing sources.",
+  "verified_base_commit_sha": "b430ed07d506ea3020f21b0c2ad84b4ec8838822",
   "commit_sha": null,
   "verified_commit_sha": null,
   "commit_note": "Self-referential commit SHA cannot be embedded; verify resulting status commit and branch blob externally.",
   "new_leads_screened": [
     {
-      "url": "https://blizzardwatch.com/2026/12/01/a-long-world-of-warcraft-maintenance-for-the-launch-of-midnight-patch-12-1-7/",
-      "publisher": "Elizabeth Harper / Blizzard Watch",
+      "url": "https://www.curseforge.com/wow/addons/michs-data-export/files/9955589",
+      "publisher": "caedesque",
       "published": "2026-12-01",
+      "version": "1.1.7",
       "task_ids": [
         "T0026",
         "T0049",
@@ -6220,43 +6249,21 @@
         "T0039",
         "T0045"
       ],
-      "disposition": "new_regional_maintenance_window_context_only",
-      "source_reported": {
-        "patch": "12.1.7",
-        "scheduled_US_maintenance_start": "2026-12-01T07:00:00-08:00",
-        "scheduled_US_maintenance_end": "2026-12-01T15:00:00-08:00",
-        "actual_US_reopening_time": null,
-        "observed_live_build": null,
-        "completed_casts": null
-      },
-      "reason": "Direct current article lines 35–52 reports US Midnight scheduled offline 07:00–15:00 Pacific and still offline at its last update; Classic and Forever already returned. Linked official support schedule redirected to login, so actual reopening not independently verified. Do not label pre-maintenance observations or PTR build as live post-maintenance results; no evidence of changed processing yields."
+      "disposition": "excluded_new_forever_inventory_snapshot_not_processing_receipts",
+      "reason": "Direct version page lines 155–192 identifies Forever 1.60.1 only; project description identifies carried-item and bank CSV snapshots for inventory pricing. No published Retail cast-linked input/output events, completed operation count, refund basis, or zero-inclusive material ledger. No cross-flavor admission."
     },
     {
-      "url": "https://thewowdb.com/news/retail-ptr-12-1-7-23685/",
-      "publisher": "TheWoWDB",
-      "published": null,
+      "url": "https://www.curseforge.com/wow/addons/loot-pro",
+      "publisher": "Wheelbarrel00",
+      "published": "2026-11-14",
+      "version": "3.2.1",
       "task_ids": [
         "T0026",
-        "T0049",
-        "T0005",
         "T0039",
         "T0045"
       ],
-      "disposition": "newly_screened_ptr_build_provenance_not_observed_cohort",
-      "source_reported": {
-        "first_detected": "2026-11-20",
-        "client_flavor": "Retail PTR",
-        "client_build": "12.1.7.71087",
-        "compared_build": "12.1.7.70986",
-        "reported_changed_records": 134,
-        "reported_changed_items": 3,
-        "website_current_retail_header": "12.1.5.70961",
-        "observed_live_build": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null
-      },
-      "reason": "Direct client-diff page lines 81 and 107–164 explicitly distinguishes test build 71087 from website Retail header 70961, and lists three changed item names; no target item-instance receipts or actual cast observations. The earlier detection date is not a newly dated study; no cutoff catalogue work or rate inference from selected client diff. Publication date not stated."
+      "disposition": "newly_surfaced_pre_cutoff_loot_ui_not_processing_study",
+      "reason": "Direct project lines 56–152 show Nov 14 latest release; description distinguishes loot recap from crafting/refunds, and session data is not persisted across logout. No public processing cohort, input-linked output histogram, or actual at-cast build. No cutoff recataloguing."
     }
   ],
   "catalogue_checkpoint": {
@@ -6272,19 +6279,19 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "657563133fc14bee2882cf759f5fa28585df9a3f",
+  "previous_verified_status_commit_sha": "b795cb38d13d408e21096790cf2fd9e8a0144322",
   "current_search_delta": {
     "date_window": "2026-11-20 through 2026-12-01",
     "channels": [
-      "Recent named DE gear, Tin/Copper/Silver prospecting and pigment milling participant reports (Reddit, Blizzard forums, Wowhead, public GitHub); JD3K and Cardinalai returned unchanged and already recorded.",
-      "Regional maintenance reporting and new-to-status PTR build provenance; no source recataloguing."
+      "Recent public participant searches for named DE gear, ranked Tin/Diamond, Copper/Silver and pigment milling across Wowhead, Reddit, Blizzard forums and GitHub; no new original numeric results surfaced. Existing guides and known JD3K/other cohorts not re-transcribed.",
+      "Newly surfaced publisher export/loot tools and silver market snapshot screened against exhausted-source list."
     ],
-    "result": "No newly grounded processing cohort; US scheduled maintenance 07:00–15:00 Pacific on Dec 1 and actual live reopening/build not verified. 71087 identified as PTR first detected Nov 20, not proof of live processing epoch. Official Nov 30 patch notes already logged, no duplicate. No new numerical evidence file.",
+    "result": "No newly grounded Retail processing cohort. New Dec 1 Mich export is Forever inventory snapshot, not an operation ledger; Loot Pro is pre-cutoff UI, not a published study; auction snapshots do not measure prospecting. No verified post-maintenance US live build or new receipts. No evidence file created.",
     "issue97": {
       "state": "open",
       "comments": 1,
       "updated_at": "2026-11-28T16:59:43Z",
-      "disposition": "Unchanged; held cast-transfer/4; no accepted replacement observed."
+      "disposition": "Unchanged since last check; held cast-transfer/4; no replacement intake observed."
     }
   }
 }
