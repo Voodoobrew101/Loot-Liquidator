@@ -1,84 +1,137 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-01T04:59:48.586Z",
-  "status": "ACTIVE_ODIOUS_ALLOY_AVAILABILITY_CONFLICT",
+  "updated_at": "2026-12-01T06:06:10.448Z",
+  "status": "ACTIVE_PTR_LIVE_RESTRICTION_PROVENANCE",
   "task_ids": [
     "T0026",
-    "T0049"
+    "T0049",
+    "T0048",
+    "T0045"
   ],
   "exact_gaps_targeted": [
-    "Determine whether Odious Alloy's catalogued item IDs and spell establish a usable Retail conversion, versus a PTR-only or unreleased recipe."
+    "Verify current Retail vs PTR provenance for packaged native hard restrictions and November 25 processing skill-band guides, and identify exact consumer scope without changing eligibility policy."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "checkedAt": "2026-12-01T04:59:48.586Z",
+      "checkedAt": "2026-12-01T06:06:10.448Z",
       "mainPin": "8ed1468755f21dcd928af457d654ba782d193e65",
-      "researchPin": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
-      "recipeSpellID": 1291682,
-      "sourceRecordID": "midnight-20261031-13004",
-      "candidateOutputItemIDs": [
-        273056,
-        273057
+      "researchPin": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
+      "sourcePublication": "2026-11-25",
+      "liveProduct": {
+        "build": "12.1.5.70961",
+        "channel": "wow",
+        "firstSeen": "2026-11-17"
+      },
+      "testProduct": {
+        "build": "12.1.7.71087",
+        "channel": "wowt",
+        "firstSeen": "2026-11-24"
+      },
+      "restrictionSnapshot": {
+        "build": "12.1.7.70493",
+        "channel": "wowt PTR",
+        "firstSeen": "2026-10-22",
+        "blob": "e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03",
+        "declaredRows": 176747,
+        "declaredNoDisenchantIDs": 21061,
+        "declaredProcessingHints": 140
+      },
+      "sourceFindings": [
+        "The two Nov25 leveling guides say their underlying recipe extraction is 12.1.7.71087, although the Jewelcrafting page banner says current Retail 12.1.5.70961. Independent product histories distinguish the PTR build from live.",
+        "The JC guide's 10–15 Prospecting band and Inscription guide's 10–20 Milling band are theoretical trivial-skill windows, not measured skill-up chances. The JC guide lists no reagent for Prospecting despite spell 1231127 requiring five ore. The public spell catalog corroborates difficulty tuples 1/10/12/15 (Prospect) and 1/10/15/20 (Mill), not per-cast skill-up probability or current learned-recipe state. Mill spell 1269575 explicitly requires ten herbs.",
+        "Nov25 specialization guides leave stat coefficient placeholders unresolved; per-ore Diamond unlocks, quality vs quantity and speed distinctions are corroborative only. No new measured sample, mean or coefficient."
       ],
-      "newIdentityCorroboration": "Roguery's Method guide dated 2026-08-09 explicitly links Odious Alloy to PTR item 273056; target timed out. Independent hyperlink corroborates candidate 273056 name only, not rank, actual native mapping or yield.",
-      "availabilityConflict": [
+      "consumerTrace": [
         {
-          "published": "2026-06-20",
-          "source": "https://us.forums.blizzard.com/en/wow/t/new-recipes-in-121/2318513",
-          "author": "Teishoku-2133907",
-          "finding": "Pre-release recipe listing, explicitly not all recipes working; no known consuming recipes at that time."
+          "path": "tools/compile_itemdb.lua",
+          "lines": "865–873",
+          "observation": "Copies static restriction list and build metadata; labels DB2 authoritative."
         },
         {
-          "published": "2026-07-27",
-          "source": "https://www.reddit.com/r/woweconomy/comments/1v7t0qe/1210_professions_scrapped/",
-          "author": "HawkHonest5882",
-          "finding": "Firsthand player report alloy absent from candidate PTR Blacksmithing menu. Reply from HarryNohara asserts it did not reach final build and was used for three decor recipes; secondary claim, not native proof."
+          "path": "LootLiquidator/Database.lua",
+          "lines": "527–545",
+          "observation": "Unpacks static noDisenchant IDs to item-wide flags and records build."
         },
         {
-          "published": "2026-08-09",
-          "source": "https://www.method.gg/guides/all-profession-changes-and-new-recipes-in-wow-midnight-patch-12-1",
-          "author": "Roguery",
-          "finding": "Later guide lists alloy as new 12.1 recipe but uses PTR link; not a verified learned schematic or successful craft."
+          "path": "LootLiquidator/Core.lua",
+          "lines": "1350–1370",
+          "observation": "Research-native proof entries are build checked, while packaged native IDs bypass that match and can return global denial. No runtime comparison against packaged r.build in this function."
+        },
+        {
+          "path": "tests/test_scoped_disenchant_restrictions.lua",
+          "lines": "74–81",
+          "observation": "Existing fixture explicitly preserves packaged native flags on build mismatch. Static read only; test not run."
         }
       ],
-      "nativeReads": "Build 12.1.5.70783 ItemSparse filtered ID and CraftingData endpoints inaccessible; no DB2 rows recovered. Prior tagged Retail addon classification remains identity-only.",
-      "dedupe": "Default-branch code search for exact Reddit post and Blizzard topic IDs returned zero hits; not exhaustive across all archives. Prior cutoff record preserved; no recatalogue.",
-      "liveEligibility": null,
-      "rankAssignments": null,
-      "outputCount": null,
-      "casts": null,
-      "mean": null,
-      "probability": null,
-      "disposition": "HOLD_POSSIBLY_UNRELEASED_RECIPE: do not recommend from catalog/spell presence alone; do not globally blacklist based on one PTR report. Require exact build-tagged native learned recipe or historical read-only schematic/DB2 recipe-result linkage. If unavailable move to unrelated new original Retail ledgers, not repeated guide searches.",
-      "newIndependentOperations": 0,
-      "newActiveAdmissions": 0,
+      "membershipSpotCheck": {
+        "present": [
+          251799
+        ],
+        "absent": [
+          272246,
+          251786,
+          251258,
+          271457,
+          245707,
+          245708,
+          245709,
+          245710,
+          237875,
+          233527
+        ],
+        "scope": "Exact numeric membership in static noDE source only, not actual live eligibility. No matched live positive operation for 251799 identified."
+      },
+      "disposition": "POTENTIAL_CROSS_BUILD_GLOBAL_ELIGIBILITY_GATE: exact snapshot epoch confirmed, not a confirmed false denial. Preserve hard flags until a version-matched comparison or actual contradictory positive event is verified. Do not broadly remove flags, overwrite runtime, import PTR recipe bands as live, or change pricing.",
+      "next": "Obtain read-only live 12.1.5.70961 ItemSparse flags with source hash and compare exact IDs/flags to 70493 snapshot, prioritize changed NO_DISENCHANT and processable flags with observed Retail cohorts; then scoped compiled consumer regression through normal implementation ownership. For skill-up use verified current native recipe state, not inferred chance.",
       "sourceLinks": [
-        "https://www.reddit.com/r/woweconomy/comments/1v7t0qe/1210_professions_scrapped/",
-        "https://us.forums.blizzard.com/en/wow/t/new-recipes-in-121/2318513",
-        "https://www.method.gg/guides/all-profession-changes-and-new-recipes-in-wow-midnight-patch-12-1",
-        "https://www.wowhead.com/ptr/item=273056/odious-alloy",
-        "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter%5BID%5D=273056",
-        "https://wago.tools/db2/CraftingData?build=12.1.5.70783"
-      ]
+        "https://wowgoldfarms.com/guides/retail/jewelcrafting-leveling-midnight/",
+        "https://wowgoldfarms.com/guides/retail/inscription-leveling-midnight/",
+        "https://www.blizztrack.com/view/wowt",
+        "https://www.blizztrack.com/view/wow?type=versions",
+        "https://postgame.news/builds/blizzard/wowt",
+        "https://postgame.news/games/world-of-warcraft",
+        "https://www.wowhead.com/spell=1231127/midnight-prospecting",
+        "https://www.wowhead.com/spell=1269575/midnight-milling",
+        "https://wowgoldfarms.com/guides/retail/jewelcrafting-specializations-midnight/",
+        "https://wowgoldfarms.com/guides/retail/enchanting-specializations-midnight/",
+        "https://wowgoldfarms.com/guides/retail/inscription-specializations-midnight/",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/database/sources/DB2Restrictions.lua",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/Core.lua#L1350-L1370",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/Database.lua#L527-L545",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tools/compile_itemdb.lua#L865-L873",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tests/test_scoped_disenchant_restrictions.lua"
+      ],
+      "newIndependentOperations": 0,
+      "newActiveAdmissions": 0
     }
   ],
   "source_links": [
-    "https://www.reddit.com/r/woweconomy/comments/1v7t0qe/1210_professions_scrapped/",
-    "https://us.forums.blizzard.com/en/wow/t/new-recipes-in-121/2318513",
-    "https://www.method.gg/guides/all-profession-changes-and-new-recipes-in-wow-midnight-patch-12-1",
-    "https://www.wowhead.com/ptr/item=273056/odious-alloy",
-    "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter%5BID%5D=273056",
-    "https://wago.tools/db2/CraftingData?build=12.1.5.70783"
+    "https://wowgoldfarms.com/guides/retail/jewelcrafting-leveling-midnight/",
+    "https://wowgoldfarms.com/guides/retail/inscription-leveling-midnight/",
+    "https://www.blizztrack.com/view/wowt",
+    "https://www.blizztrack.com/view/wow?type=versions",
+    "https://postgame.news/builds/blizzard/wowt",
+    "https://postgame.news/games/world-of-warcraft",
+    "https://www.wowhead.com/spell=1231127/midnight-prospecting",
+    "https://www.wowhead.com/spell=1269575/midnight-milling",
+    "https://wowgoldfarms.com/guides/retail/jewelcrafting-specializations-midnight/",
+    "https://wowgoldfarms.com/guides/retail/enchanting-specializations-midnight/",
+    "https://wowgoldfarms.com/guides/retail/inscription-specializations-midnight/",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/database/sources/DB2Restrictions.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/Core.lua#L1350-L1370",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/Database.lua#L527-L545",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tools/compile_itemdb.lua#L865-L873",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tests/test_scoped_disenchant_restrictions.lua"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "updated_at": "2026-12-01T04:02:28.896Z",
-    "status": "ACTIVE_ODIOUS_ALLOY_OUTPUT_IDENTITY_CANDIDATES",
-    "verified_commit_sha": "a49a7ca07131f9a746e6bf0d1dc415dda7cb3684"
+    "updated_at": "2026-12-01T04:59:48.586Z",
+    "status": "ACTIVE_ODIOUS_ALLOY_AVAILABILITY_CONFLICT",
+    "verified_commit_sha": "f013d8b482c4535b67a94e80b40ea9a66e45018d"
   },
-  "verified_commit_sha": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
-  "checked_research_branch_head_before_status_write": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
+  "verified_commit_sha": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
+  "checked_research_branch_head_before_status_write": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
   "main_head_checked": "8ed1468755f21dcd928af457d654ba782d193e65",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -94,7 +147,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "reviewedResearchHead": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
+    "reviewedResearchHead": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
     "reviewedMain": "8ed1468755f21dcd928af457d654ba782d193e65",
     "reviewedInstructions": [
       "charter",
@@ -115,14 +168,14 @@
       "executedByThisRun": false
     },
     "researchCI": {
-      "run": 46577753595,
-      "head": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
+      "run": 46584988537,
+      "head": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
       "conclusion": "success",
       "executedByThisRun": false
     },
-    "workerDelta": "Compared 9f5a6994adc7a6bbedb9d34e9ead7055392d2a10 to reviewed head: four worker status files only; reports read, all report no new independent numerical cohort.",
+    "workerReports": "Read midnight, dragonflight, legacy, war-within statuses; no new current Retail standalone numerical cohort claimed.",
     "newTestsExecuted": 0,
-    "limitation": "Source-only verification; no current native schematic, build artifact replay, actual-client test or numeric admission."
+    "limitation": "Static source and independent public build-history verification only. No exact live DB2 export, actual compiled-runtime replay, or live character test."
   },
   "blockers": [
     "Issue 97 newly held on Nov 28: canonical intake lacks cast-transfer/4 craft-groups-zlib-ascii13 decoder; exact data remains unassessed. Designated community intake requested complete pages. If format persists, separate scoped compatibility implementation with bounded decode, original payload hash, context/operation identity/zero preservation and strict existing validator tests; no bypass or independent data PR.",
@@ -153,7 +206,8 @@
     "Five new item-scoped TWW cumulative references: all source marginals sum to denominator but no joint observation/empty-operation proof, at-cast bonus or build/skill. Native hard restriction absence resolves only one exclusion question; obtain actual item-instance and profile coverage, dedupe prior output-side aliases and verify scoped consumer before any numerical admission. Do not convert older catalog flags into global prohibition.",
     "New concrete 173201→172230 three-profile reference example reproduces the existing scope-blind reference-range aggregation in an isolated function probe. Full effective-row admission, ordinary anchor, exact field masks and current runtime impact are not established; no code or data change outside owned status.",
     "T0048 explicit zero total for 219948 in 10 historic green disenchants: ordinary code supports zero mean but no inferred chance from total alone; actual catalogue field and current consumer scope unknown. Verify exact scoped fact/model receipt before engineering; no global zero, no new sample weighting.",
-    "251258: current native at-cast item/bonus/ilvl/build and full rank-specific outputs remain unknown; neither missing registry identity nor old native hard-list absence proves a successful current cast. No new global restriction or sample. Preserve single original 59-counter cohort, require scoped proof or actual consumer mismatch."
+    "251258: current native at-cast item/bonus/ilvl/build and full rank-specific outputs remain unknown; neither missing registry identity nor old native hard-list absence proves a successful current cast. No new global restriction or sample. Preserve single original 59-counter cohort, require scoped proof or actual consumer mismatch.",
+    "Confirmed packaged DB2 restriction source 12.1.7.70493 is Oct22 PTR while Nov30 live is 12.1.5.70961. Static code and existing test preserve its native hard flags across build mismatch. Exact live counterpart and changed-flag/affected-record diff missing; do not assert false denial or remove all native flags. Separate implementation review only if a specific mismatch is proven."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -231,9 +285,10 @@
     "2026-12-01T02:01:22.491Z: Native learned Craft discovery, eligibility, cost and rank fallback path inspected at 8ed1468755f21dcd928af457d654ba782d193e65; do not repeat static reads unless main changes. Reopen only exact per-recipe native schematic, compiled record/actual offline fixture, or new independent source; no inferred rates.",
     "2026-12-01T03:01:05.046Z: EzDisenchant 1.4.0 file 9880514 new delta explicitly Forever learning, prior and retention separation; BambyWorth 0.2.5 file 9844177 changes price suffix guard/cache, documented bundle Forever; Sintezza Forever. No participant Retail ledger exposed. Do not repeat unchanged releases; reopen only a changed Retail capture contract, original matched historical export, or exact scoped consumer proof.",
     "2026-12-01T04:02:28.896Z: Odious Alloy spell 1291682 older PTR row already archived; exact candidate output IDs now located in tagged Retail BetterBags source. Direct Wowhead and nether item pages unavailable. Do not repeat unchanged guide/datamine scans or treat category as profession/rank proof; reopen on actual native item/schematic linkage or independent operation ledger.",
-    "2026-12-01T04:59:48.586Z: Odious Alloy newly located July 27 candidate PTR absence report and Aug 9 Method PTR item hyperlink; conflicting guide scope does not establish release availability. Build-pinned DB2 endpoints inaccessible. Do not repeat these unchanged sources; reopen on exact native result and learned availability or a new independent source."
+    "2026-12-01T04:59:48.586Z: Odious Alloy newly located July 27 candidate PTR absence report and Aug 9 Method PTR item hyperlink; conflicting guide scope does not establish release availability. Build-pinned DB2 endpoints inaccessible. Do not repeat these unchanged sources; reopen on exact native result and learned availability or a new independent source.",
+    "2026-12-01T06:06:10.448Z: Nov25 wowgoldfarms JC/Inscription leveling and three specialization guides screened: PTR skill bands and unresolved stat placeholders, no new conversion yields. Reopen only version-matched native recipe or original processing results."
   ],
-  "next_concrete_step": "Deprioritize Odious Alloy until an exact dated native learned schematic/DB2 result link becomes available; seek a genuinely new independently scoped Retail operation ledger or a specific unresolved consumer field with actual evidence. Preserve pending confidence masks and catalogue ownership.",
+  "next_concrete_step": "Obtain read-only live 12.1.5.70961 ItemSparse flags with source hash and compare exact IDs/flags to 70493 snapshot, prioritize changed NO_DISENCHANT and processable flags with observed Retail cohorts; then scoped compiled consumer regression through normal implementation ownership. For skill-up use verified current native recipe state, not inferred chance. Keep Odious Alloy held and all ten prior confidence candidates unchanged.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -2319,5 +2374,97 @@
       "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter%5BID%5D=273056",
       "https://wago.tools/db2/CraftingData?build=12.1.5.70783"
     ]
+  },
+  "latest_ptr_live_restriction_provenance": {
+    "checkedAt": "2026-12-01T06:06:10.448Z",
+    "mainPin": "8ed1468755f21dcd928af457d654ba782d193e65",
+    "researchPin": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
+    "sourcePublication": "2026-11-25",
+    "liveProduct": {
+      "build": "12.1.5.70961",
+      "channel": "wow",
+      "firstSeen": "2026-11-17"
+    },
+    "testProduct": {
+      "build": "12.1.7.71087",
+      "channel": "wowt",
+      "firstSeen": "2026-11-24"
+    },
+    "restrictionSnapshot": {
+      "build": "12.1.7.70493",
+      "channel": "wowt PTR",
+      "firstSeen": "2026-10-22",
+      "blob": "e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03",
+      "declaredRows": 176747,
+      "declaredNoDisenchantIDs": 21061,
+      "declaredProcessingHints": 140
+    },
+    "sourceFindings": [
+      "The two Nov25 leveling guides say their underlying recipe extraction is 12.1.7.71087, although the Jewelcrafting page banner says current Retail 12.1.5.70961. Independent product histories distinguish the PTR build from live.",
+      "The JC guide's 10–15 Prospecting band and Inscription guide's 10–20 Milling band are theoretical trivial-skill windows, not measured skill-up chances. The JC guide lists no reagent for Prospecting despite spell 1231127 requiring five ore. The public spell catalog corroborates difficulty tuples 1/10/12/15 (Prospect) and 1/10/15/20 (Mill), not per-cast skill-up probability or current learned-recipe state. Mill spell 1269575 explicitly requires ten herbs.",
+      "Nov25 specialization guides leave stat coefficient placeholders unresolved; per-ore Diamond unlocks, quality vs quantity and speed distinctions are corroborative only. No new measured sample, mean or coefficient."
+    ],
+    "consumerTrace": [
+      {
+        "path": "tools/compile_itemdb.lua",
+        "lines": "865–873",
+        "observation": "Copies static restriction list and build metadata; labels DB2 authoritative."
+      },
+      {
+        "path": "LootLiquidator/Database.lua",
+        "lines": "527–545",
+        "observation": "Unpacks static noDisenchant IDs to item-wide flags and records build."
+      },
+      {
+        "path": "LootLiquidator/Core.lua",
+        "lines": "1350–1370",
+        "observation": "Research-native proof entries are build checked, while packaged native IDs bypass that match and can return global denial. No runtime comparison against packaged r.build in this function."
+      },
+      {
+        "path": "tests/test_scoped_disenchant_restrictions.lua",
+        "lines": "74–81",
+        "observation": "Existing fixture explicitly preserves packaged native flags on build mismatch. Static read only; test not run."
+      }
+    ],
+    "membershipSpotCheck": {
+      "present": [
+        251799
+      ],
+      "absent": [
+        272246,
+        251786,
+        251258,
+        271457,
+        245707,
+        245708,
+        245709,
+        245710,
+        237875,
+        233527
+      ],
+      "scope": "Exact numeric membership in static noDE source only, not actual live eligibility. No matched live positive operation for 251799 identified."
+    },
+    "disposition": "POTENTIAL_CROSS_BUILD_GLOBAL_ELIGIBILITY_GATE: exact snapshot epoch confirmed, not a confirmed false denial. Preserve hard flags until a version-matched comparison or actual contradictory positive event is verified. Do not broadly remove flags, overwrite runtime, import PTR recipe bands as live, or change pricing.",
+    "next": "Obtain read-only live 12.1.5.70961 ItemSparse flags with source hash and compare exact IDs/flags to 70493 snapshot, prioritize changed NO_DISENCHANT and processable flags with observed Retail cohorts; then scoped compiled consumer regression through normal implementation ownership. For skill-up use verified current native recipe state, not inferred chance.",
+    "sourceLinks": [
+      "https://wowgoldfarms.com/guides/retail/jewelcrafting-leveling-midnight/",
+      "https://wowgoldfarms.com/guides/retail/inscription-leveling-midnight/",
+      "https://www.blizztrack.com/view/wowt",
+      "https://www.blizztrack.com/view/wow?type=versions",
+      "https://postgame.news/builds/blizzard/wowt",
+      "https://postgame.news/games/world-of-warcraft",
+      "https://www.wowhead.com/spell=1231127/midnight-prospecting",
+      "https://www.wowhead.com/spell=1269575/midnight-milling",
+      "https://wowgoldfarms.com/guides/retail/jewelcrafting-specializations-midnight/",
+      "https://wowgoldfarms.com/guides/retail/enchanting-specializations-midnight/",
+      "https://wowgoldfarms.com/guides/retail/inscription-specializations-midnight/",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/database/sources/DB2Restrictions.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/Core.lua#L1350-L1370",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/Database.lua#L527-L545",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tools/compile_itemdb.lua#L865-L873",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tests/test_scoped_disenchant_restrictions.lua"
+    ],
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0
   }
 }
