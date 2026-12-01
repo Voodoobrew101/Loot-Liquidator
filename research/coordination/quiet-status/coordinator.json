@@ -1,92 +1,84 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-01T04:02:28.896Z",
-  "status": "ACTIVE_ODIOUS_ALLOY_OUTPUT_IDENTITY_CANDIDATES",
+  "updated_at": "2026-12-01T04:59:48.586Z",
+  "status": "ACTIVE_ODIOUS_ALLOY_AVAILABILITY_CONFLICT",
   "task_ids": [
     "T0026",
     "T0049"
   ],
   "exact_gaps_targeted": [
-    "Recover missing output identities and mandatory reagent identities for Midnight Blacksmithing spell 1291682 without duplicating the original cutoff recipe or inventing rank/availability."
+    "Determine whether Odious Alloy's catalogued item IDs and spell establish a usable Retail conversion, versus a PTR-only or unreleased recipe."
   ],
   "newly_verified_fields_cohorts": [
     {
+      "checkedAt": "2026-12-01T04:59:48.586Z",
+      "mainPin": "8ed1468755f21dcd928af457d654ba782d193e65",
+      "researchPin": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
       "recipeSpellID": 1291682,
-      "recipeName": "Odious Alloy",
-      "profession": "Blacksmithing",
       "sourceRecordID": "midnight-20261031-13004",
-      "existingSourceFile": "research/v3/evidence/midnight/2026-10-31T0411-prospect-de-catchup-and-exclusions.jsonl",
-      "existingSourceBlob": "c8e295bba0738a71a131f56989fde659f739e7dd",
       "candidateOutputItemIDs": [
         273056,
         273057
       ],
-      "outputRankAssignments": null,
-      "outputQuantity": null,
-      "outputItemToSpellNativeMapping": null,
-      "sourceProvenance": {
-        "repository": "N6REJ/BetterBags_Bears_Ultimate",
-        "tag": "2026.8.21",
-        "commit": "e1b7867c3ed7c21e10d8aba309efb5468cf2993f",
-        "blob": "3ef76008b6123eeec4c6de447ed4274e978f8499",
-        "path": "Databases/Midnight/Midnight_Mining.lua",
-        "releaseFileID": 8704015,
-        "releaseFlavor": "Retail 12.1.0",
-        "releasePublished": "2026-08-22"
-      },
-      "candidateInputs": [
+      "newIdentityCorroboration": "Roguery's Method guide dated 2026-08-09 explicitly links Odious Alloy to PTR item 273056; target timed out. Independent hyperlink corroborates candidate 273056 name only, not rank, actual native mapping or yield.",
+      "availabilityConflict": [
         {
-          "name": "Umbral Tin Ore",
-          "count": 6,
-          "alternativeItemIDs": [
-            237362,
-            237363
-          ]
+          "published": "2026-06-20",
+          "source": "https://us.forums.blizzard.com/en/wow/t/new-recipes-in-121/2318513",
+          "author": "Teishoku-2133907",
+          "finding": "Pre-release recipe listing, explicitly not all recipes working; no known consuming recipes at that time."
         },
         {
-          "name": "Refulgent Copper Ingot",
-          "count": 3,
-          "alternativeItemIDs": [
-            238197,
-            238198
-          ]
+          "published": "2026-07-27",
+          "source": "https://www.reddit.com/r/woweconomy/comments/1v7t0qe/1210_professions_scrapped/",
+          "author": "HawkHonest5882",
+          "finding": "Firsthand player report alloy absent from candidate PTR Blacksmithing menu. Reply from HarryNohara asserts it did not reach final build and was used for three decor recipes; secondary claim, not native proof."
         },
         {
-          "name": "Luminant Flux",
-          "count": 4,
-          "itemID": 243060
+          "published": "2026-08-09",
+          "source": "https://www.method.gg/guides/all-profession-changes-and-new-recipes-in-wow-midnight-patch-12-1",
+          "author": "Roguery",
+          "finding": "Later guide lists alloy as new 12.1 recipe but uses PTR link; not a verified learned schematic or successful craft."
         }
       ],
-      "optionalReagent": "Artisan's Authenticity slot #396; not mandatory",
-      "eligibility": null,
+      "nativeReads": "Build 12.1.5.70783 ItemSparse filtered ID and CraftingData endpoints inaccessible; no DB2 rows recovered. Prior tagged Retail addon classification remains identity-only.",
+      "dedupe": "Default-branch code search for exact Reddit post and Blizzard topic IDs returned zero hits; not exhaustive across all archives. Prior cutoff record preserved; no recatalogue.",
+      "liveEligibility": null,
+      "rankAssignments": null,
+      "outputCount": null,
       "casts": null,
       "mean": null,
       "probability": null,
-      "sourceScope": "Newly located source code corroborates item-name/ID candidates and known input alternatives, not exact native slot/quality or output mapping. Localized live-facing spell and skill catalog show same recipe and reagent counts; source/skill unknown, no execution proof. Spell effect value 1 is not a verified output count. Direct item and nether tooltip reads failed. 12.1.0.69933 secondary datamine explicitly omitted missing reagent/result information; 12.1.5.70783 catalogue lists fixed flux but excludes ranked slot information by methodology. Do not assume absence means invalid or that bag classification proves Mining skill. Default branch code searches returned zero exact hits for 273056 and 273057; not proof of absence from generated artifacts or all branches.",
-      "disposition": "HOLD_NATIVE_OUTPUT_RANK_AND_RECIPE_AVAILABILITY; preserve candidate identities for exact read-only native schematic/client DB2 verification, never price both outputs or infer rank from ID order. Existing source is in owner cutoff corpus; no re-catalogue or duplicate measurement. Keep explicit Blacksmithing and optional reagent semantics.",
+      "disposition": "HOLD_POSSIBLY_UNRELEASED_RECIPE: do not recommend from catalog/spell presence alone; do not globally blacklist based on one PTR report. Require exact build-tagged native learned recipe or historical read-only schematic/DB2 recipe-result linkage. If unavailable move to unrelated new original Retail ledgers, not repeated guide searches.",
       "newIndependentOperations": 0,
-      "newActiveAdmissions": 0
+      "newActiveAdmissions": 0,
+      "sourceLinks": [
+        "https://www.reddit.com/r/woweconomy/comments/1v7t0qe/1210_professions_scrapped/",
+        "https://us.forums.blizzard.com/en/wow/t/new-recipes-in-121/2318513",
+        "https://www.method.gg/guides/all-profession-changes-and-new-recipes-in-wow-midnight-patch-12-1",
+        "https://www.wowhead.com/ptr/item=273056/odious-alloy",
+        "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter%5BID%5D=273056",
+        "https://wago.tools/db2/CraftingData?build=12.1.5.70783"
+      ]
     }
   ],
   "source_links": [
-    "https://github.com/N6REJ/BetterBags_Bears_Ultimate/blob/e1b7867c3ed7c21e10d8aba309efb5468cf2993f/Databases/Midnight/Midnight_Mining.lua",
-    "https://www.curseforge.com/wow/addons/betterbags-bears-ultimate/files/8704015",
-    "https://www.wowhead.com/de/spell=1291682/abscheuliche-legierung",
-    "https://www.wowhead.com/skill=164/blacksmithing",
-    "https://www.wowhead.com/ptr-2/spell=1291682/odious-alloy",
-    "https://wowgoldfarms.com/guides/retail/umbral-tin-ore-midnight/",
-    "https://legacyofwarcraft.com/db/retail/professions/blacksmithing.html",
-    "https://thewowdb.com/material/luminant-flux-243060/"
+    "https://www.reddit.com/r/woweconomy/comments/1v7t0qe/1210_professions_scrapped/",
+    "https://us.forums.blizzard.com/en/wow/t/new-recipes-in-121/2318513",
+    "https://www.method.gg/guides/all-profession-changes-and-new-recipes-in-wow-midnight-patch-12-1",
+    "https://www.wowhead.com/ptr/item=273056/odious-alloy",
+    "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter%5BID%5D=273056",
+    "https://wago.tools/db2/CraftingData?build=12.1.5.70783"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "updated_at": "2026-12-01T03:01:05.046Z",
-    "status": "ACTIVE_NEW_RELEASE_FLAVOR_SCOPE_SCREEN",
-    "verified_commit_sha": "a22e3ae37065c17ade7428acb8fb770e07bdcda6"
+    "updated_at": "2026-12-01T04:02:28.896Z",
+    "status": "ACTIVE_ODIOUS_ALLOY_OUTPUT_IDENTITY_CANDIDATES",
+    "verified_commit_sha": "a49a7ca07131f9a746e6bf0d1dc415dda7cb3684"
   },
-  "verified_commit_sha": "a49a7ca07131f9a746e6bf0d1dc415dda7cb3684",
-  "checked_research_branch_head_before_status_write": "a49a7ca07131f9a746e6bf0d1dc415dda7cb3684",
+  "verified_commit_sha": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
+  "checked_research_branch_head_before_status_write": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
   "main_head_checked": "8ed1468755f21dcd928af457d654ba782d193e65",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -102,7 +94,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "reviewedResearchHead": "a49a7ca07131f9a746e6bf0d1dc415dda7cb3684",
+    "reviewedResearchHead": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
     "reviewedMain": "8ed1468755f21dcd928af457d654ba782d193e65",
     "reviewedInstructions": [
       "charter",
@@ -114,8 +106,7 @@
       "queue",
       "strategy",
       "flags",
-      "master role",
-      "build-review and preparation entry points"
+      "master role"
     ],
     "mainCI": {
       "run": 46469404533,
@@ -124,14 +115,14 @@
       "executedByThisRun": false
     },
     "researchCI": {
-      "run": 46571055714,
-      "head": "a49a7ca07131f9a746e6bf0d1dc415dda7cb3684",
+      "run": 46577753595,
+      "head": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
       "conclusion": "success",
       "executedByThisRun": false
     },
-    "workerDelta": "Compared previous coordinator commit 1014842bbb3b5cb3e5acbab673066b263efc9c72 to a49a7ca07131f9a746e6bf0d1dc415dda7cb3684; four role-status files only. Read all four reports; no new independent cohort reported.",
+    "workerDelta": "Compared 9f5a6994adc7a6bbedb9d34e9ead7055392d2a10 to reviewed head: four worker status files only; reports read, all report no new independent numerical cohort.",
     "newTestsExecuted": 0,
-    "limitation": "Read-only source inspection; no exact native output mapping, current client/operation receipts, full build or actual consumer replay."
+    "limitation": "Source-only verification; no current native schematic, build artifact replay, actual-client test or numeric admission."
   },
   "blockers": [
     "Issue 97 newly held on Nov 28: canonical intake lacks cast-transfer/4 craft-groups-zlib-ascii13 decoder; exact data remains unassessed. Designated community intake requested complete pages. If format persists, separate scoped compatibility implementation with bounded decode, original payload hash, context/operation identity/zero preservation and strict existing validator tests; no bypass or independent data PR.",
@@ -239,9 +230,10 @@
     "2026-12-01T01:00:37.705Z: Exact source records, legacy Smelt profession mapping, multi-reagent compiler rejection and existing aliases screened. Do not repeat unchanged static gate or rank-guide review. Reopen only exact native/compiled recipe membership, source-specific admitted facts, newly scoped original data or separately authorized regression.",
     "2026-12-01T02:01:22.491Z: Native learned Craft discovery, eligibility, cost and rank fallback path inspected at 8ed1468755f21dcd928af457d654ba782d193e65; do not repeat static reads unless main changes. Reopen only exact per-recipe native schematic, compiled record/actual offline fixture, or new independent source; no inferred rates.",
     "2026-12-01T03:01:05.046Z: EzDisenchant 1.4.0 file 9880514 new delta explicitly Forever learning, prior and retention separation; BambyWorth 0.2.5 file 9844177 changes price suffix guard/cache, documented bundle Forever; Sintezza Forever. No participant Retail ledger exposed. Do not repeat unchanged releases; reopen only a changed Retail capture contract, original matched historical export, or exact scoped consumer proof.",
-    "2026-12-01T04:02:28.896Z: Odious Alloy spell 1291682 older PTR row already archived; exact candidate output IDs now located in tagged Retail BetterBags source. Direct Wowhead and nether item pages unavailable. Do not repeat unchanged guide/datamine scans or treat category as profession/rank proof; reopen on actual native item/schematic linkage or independent operation ledger."
+    "2026-12-01T04:02:28.896Z: Odious Alloy spell 1291682 older PTR row already archived; exact candidate output IDs now located in tagged Retail BetterBags source. Direct Wowhead and nether item pages unavailable. Do not repeat unchanged guide/datamine scans or treat category as profession/rank proof; reopen on actual native item/schematic linkage or independent operation ledger.",
+    "2026-12-01T04:59:48.586Z: Odious Alloy newly located July 27 candidate PTR absence report and Aug 9 Method PTR item hyperlink; conflicting guide scope does not establish release availability. Build-pinned DB2 endpoints inaccessible. Do not repeat these unchanged sources; reopen on exact native result and learned availability or a new independent source."
   ],
-  "next_concrete_step": "Verify 273056/273057 names, quality ranks, actual recipe output linkage, amount and learned eligibility with a dated native schematic or DB2 source; only then evaluate scoped Craft consumer at synthetic prices. Otherwise seek independent Retail operation logs rather than repeat this unchanged source. Keep pending masks and owner catalogue untouched.",
+  "next_concrete_step": "Deprioritize Odious Alloy until an exact dated native learned schematic/DB2 result link becomes available; seek a genuinely new independently scoped Retail operation ledger or a specific unresolved consumer field with actual evidence. Preserve pending confidence masks and catalogue ownership.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -2275,6 +2267,57 @@
       "https://wowgoldfarms.com/guides/retail/umbral-tin-ore-midnight/",
       "https://legacyofwarcraft.com/db/retail/professions/blacksmithing.html",
       "https://thewowdb.com/material/luminant-flux-243060/"
+    ]
+  },
+  "latest_odious_alloy_availability_conflict": {
+    "checkedAt": "2026-12-01T04:59:48.586Z",
+    "mainPin": "8ed1468755f21dcd928af457d654ba782d193e65",
+    "researchPin": "2f2fba07817ffa059edd8d16c7180e9027dfe501",
+    "recipeSpellID": 1291682,
+    "sourceRecordID": "midnight-20261031-13004",
+    "candidateOutputItemIDs": [
+      273056,
+      273057
+    ],
+    "newIdentityCorroboration": "Roguery's Method guide dated 2026-08-09 explicitly links Odious Alloy to PTR item 273056; target timed out. Independent hyperlink corroborates candidate 273056 name only, not rank, actual native mapping or yield.",
+    "availabilityConflict": [
+      {
+        "published": "2026-06-20",
+        "source": "https://us.forums.blizzard.com/en/wow/t/new-recipes-in-121/2318513",
+        "author": "Teishoku-2133907",
+        "finding": "Pre-release recipe listing, explicitly not all recipes working; no known consuming recipes at that time."
+      },
+      {
+        "published": "2026-07-27",
+        "source": "https://www.reddit.com/r/woweconomy/comments/1v7t0qe/1210_professions_scrapped/",
+        "author": "HawkHonest5882",
+        "finding": "Firsthand player report alloy absent from candidate PTR Blacksmithing menu. Reply from HarryNohara asserts it did not reach final build and was used for three decor recipes; secondary claim, not native proof."
+      },
+      {
+        "published": "2026-08-09",
+        "source": "https://www.method.gg/guides/all-profession-changes-and-new-recipes-in-wow-midnight-patch-12-1",
+        "author": "Roguery",
+        "finding": "Later guide lists alloy as new 12.1 recipe but uses PTR link; not a verified learned schematic or successful craft."
+      }
+    ],
+    "nativeReads": "Build 12.1.5.70783 ItemSparse filtered ID and CraftingData endpoints inaccessible; no DB2 rows recovered. Prior tagged Retail addon classification remains identity-only.",
+    "dedupe": "Default-branch code search for exact Reddit post and Blizzard topic IDs returned zero hits; not exhaustive across all archives. Prior cutoff record preserved; no recatalogue.",
+    "liveEligibility": null,
+    "rankAssignments": null,
+    "outputCount": null,
+    "casts": null,
+    "mean": null,
+    "probability": null,
+    "disposition": "HOLD_POSSIBLY_UNRELEASED_RECIPE: do not recommend from catalog/spell presence alone; do not globally blacklist based on one PTR report. Require exact build-tagged native learned recipe or historical read-only schematic/DB2 recipe-result linkage. If unavailable move to unrelated new original Retail ledgers, not repeated guide searches.",
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0,
+    "sourceLinks": [
+      "https://www.reddit.com/r/woweconomy/comments/1v7t0qe/1210_professions_scrapped/",
+      "https://us.forums.blizzard.com/en/wow/t/new-recipes-in-121/2318513",
+      "https://www.method.gg/guides/all-profession-changes-and-new-recipes-in-wow-midnight-patch-12-1",
+      "https://www.wowhead.com/ptr/item=273056/odious-alloy",
+      "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter%5BID%5D=273056",
+      "https://wago.tools/db2/CraftingData?build=12.1.5.70783"
     ]
   }
 }
