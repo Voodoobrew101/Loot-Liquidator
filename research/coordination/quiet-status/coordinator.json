@@ -1,137 +1,156 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-01T06:06:10.448Z",
-  "status": "ACTIVE_PTR_LIVE_RESTRICTION_PROVENANCE",
+  "updated_at": "2026-12-01T06:58:29.817Z",
+  "status": "ACTIVE_NATIVE_RESTRICTION_BOUNDED_CAPTURE_CHECK",
   "task_ids": [
     "T0026",
     "T0049",
-    "T0048",
-    "T0045"
+    "T0048"
   ],
   "exact_gaps_targeted": [
-    "Verify current Retail vs PTR provenance for packaged native hard restrictions and November 25 processing skill-band guides, and identify exact consumer scope without changing eligibility policy."
+    "Check whether an already independently reviewed, exact-build completed Disenchant capture contradicts packaged PTR global noDisenchant membership; do not recatalogue the owner backlog."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "checkedAt": "2026-12-01T06:06:10.448Z",
+      "checkedAt": "2026-12-01T06:58:29.817Z",
       "mainPin": "8ed1468755f21dcd928af457d654ba782d193e65",
-      "researchPin": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
-      "sourcePublication": "2026-11-25",
-      "liveProduct": {
-        "build": "12.1.5.70961",
-        "channel": "wow",
-        "firstSeen": "2026-11-17"
+      "researchPin": "270f4cd08e46dff50d28068f5132ec2c418f1a9a",
+      "restrictionSourceBuild": "12.1.7.70493",
+      "restrictionCount": 21061,
+      "sourceBlobs": {
+        "database/sources/DB2Restrictions.lua": "e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03",
+        "research/community/submissions/issue-94-57b718aa0124de2b/staged-baselines.json": "d24a98648fb29ed2fd8aa7c8ce34a2d0bd6311b8",
+        "research/community/submissions/issue-94-57b718aa0124de2b/review.json": "80b7461ed18b4bac5a0610397bde89d3a05a636a"
       },
-      "testProduct": {
-        "build": "12.1.7.71087",
-        "channel": "wowt",
-        "firstSeen": "2026-11-24"
-      },
-      "restrictionSnapshot": {
-        "build": "12.1.7.70493",
-        "channel": "wowt PTR",
-        "firstSeen": "2026-10-22",
-        "blob": "e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03",
-        "declaredRows": 176747,
-        "declaredNoDisenchantIDs": 21061,
-        "declaredProcessingHints": 140
-      },
-      "sourceFindings": [
-        "The two Nov25 leveling guides say their underlying recipe extraction is 12.1.7.71087, although the Jewelcrafting page banner says current Retail 12.1.5.70961. Independent product histories distinguish the PTR build from live.",
-        "The JC guide's 10–15 Prospecting band and Inscription guide's 10–20 Milling band are theoretical trivial-skill windows, not measured skill-up chances. The JC guide lists no reagent for Prospecting despite spell 1231127 requiring five ore. The public spell catalog corroborates difficulty tuples 1/10/12/15 (Prospect) and 1/10/15/20 (Mill), not per-cast skill-up probability or current learned-recipe state. Mill spell 1269575 explicitly requires ten herbs.",
-        "Nov25 specialization guides leave stat coefficient placeholders unresolved; per-ore Diamond unlocks, quality vs quantity and speed distinctions are corroborative only. No new measured sample, mean or coefficient."
-      ],
-      "consumerTrace": [
-        {
-          "path": "tools/compile_itemdb.lua",
-          "lines": "865–873",
-          "observation": "Copies static restriction list and build metadata; labels DB2 authoritative."
-        },
-        {
-          "path": "LootLiquidator/Database.lua",
-          "lines": "527–545",
-          "observation": "Unpacks static noDisenchant IDs to item-wide flags and records build."
-        },
-        {
-          "path": "LootLiquidator/Core.lua",
-          "lines": "1350–1370",
-          "observation": "Research-native proof entries are build checked, while packaged native IDs bypass that match and can return global denial. No runtime comparison against packaged r.build in this function."
-        },
-        {
-          "path": "tests/test_scoped_disenchant_restrictions.lua",
-          "lines": "74–81",
-          "observation": "Existing fixture explicitly preserves packaged native flags on build mismatch. Static read only; test not run."
-        }
-      ],
-      "membershipSpotCheck": {
-        "present": [
-          251799
+      "scope": "Exact static ID intersection of already archived issue #94 staged complete DE cohorts, not a fresh study or live-client eligibility test. Reviewed subset is a subset of staged, never additive.",
+      "allStagedDE": {
+        "cohorts": 50,
+        "operations": 480,
+        "uniqueInputIDs": [
+          205310,
+          221197,
+          221252,
+          221797,
+          223400,
+          223924,
+          223927,
+          224665,
+          224678,
+          224707,
+          225642,
+          225643,
+          225644,
+          225645,
+          225646,
+          225668,
+          226072,
+          226099,
+          226169,
+          229019,
+          229023,
+          229026,
+          229036,
+          229093,
+          231118,
+          231468,
+          244752,
+          268249
         ],
-        "absent": [
-          272246,
-          251786,
-          251258,
-          271457,
-          245707,
-          245708,
-          245709,
-          245710,
-          237875,
-          233527
-        ],
-        "scope": "Exact numeric membership in static noDE source only, not actual live eligibility. No matched live positive operation for 251799 identified."
+        "restrictionMatches": []
       },
-      "disposition": "POTENTIAL_CROSS_BUILD_GLOBAL_ELIGIBILITY_GATE: exact snapshot epoch confirmed, not a confirmed false denial. Preserve hard flags until a version-matched comparison or actual contradictory positive event is verified. Do not broadly remove flags, overwrite runtime, import PTR recipe bands as live, or change pricing.",
-      "next": "Obtain read-only live 12.1.5.70961 ItemSparse flags with source hash and compare exact IDs/flags to 70493 snapshot, prioritize changed NO_DISENCHANT and processable flags with observed Retail cohorts; then scoped compiled consumer regression through normal implementation ownership. For skill-up use verified current native recipe state, not inferred chance.",
-      "sourceLinks": [
-        "https://wowgoldfarms.com/guides/retail/jewelcrafting-leveling-midnight/",
-        "https://wowgoldfarms.com/guides/retail/inscription-leveling-midnight/",
-        "https://www.blizztrack.com/view/wowt",
-        "https://www.blizztrack.com/view/wow?type=versions",
-        "https://postgame.news/builds/blizzard/wowt",
-        "https://postgame.news/games/world-of-warcraft",
-        "https://www.wowhead.com/spell=1231127/midnight-prospecting",
-        "https://www.wowhead.com/spell=1269575/midnight-milling",
-        "https://wowgoldfarms.com/guides/retail/jewelcrafting-specializations-midnight/",
-        "https://wowgoldfarms.com/guides/retail/enchanting-specializations-midnight/",
-        "https://wowgoldfarms.com/guides/retail/inscription-specializations-midnight/",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/database/sources/DB2Restrictions.lua",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/Core.lua#L1350-L1370",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/Database.lua#L527-L545",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tools/compile_itemdb.lua#L865-L873",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tests/test_scoped_disenchant_restrictions.lua"
-      ],
+      "build70961StagedDE": {
+        "cohorts": 30,
+        "operations": 32,
+        "uniqueInputIDs": [
+          205310,
+          221197,
+          221252,
+          221797,
+          223400,
+          223924,
+          223927,
+          224665,
+          224678,
+          224707,
+          225642,
+          225643,
+          225644,
+          225645,
+          225646,
+          225668,
+          226072,
+          226099,
+          226169,
+          229019,
+          229023,
+          229026,
+          229036,
+          229093,
+          231118,
+          231468,
+          268249
+        ],
+        "restrictionMatches": []
+      },
+      "reviewedDE": {
+        "cohorts": 26,
+        "operations": 27,
+        "uniqueInputIDs": [
+          205310,
+          221197,
+          221252,
+          221797,
+          223400,
+          223924,
+          223927,
+          224665,
+          224678,
+          224707,
+          225642,
+          225643,
+          225644,
+          225645,
+          225646,
+          225668,
+          229019,
+          229023,
+          229026,
+          229036,
+          229093,
+          231118,
+          268249
+        ],
+        "restrictionMatches": []
+      },
+      "liveCSV": {
+        "url": "https://wago.tools/db2/ItemSparse/csv?build=12.1.5.70961",
+        "result": "Direct curl failed DNS (6); web could not retrieve exact build CSV or table page. No live DB2 flags or hash obtained."
+      },
+      "disposition": "No positive counterexample to packaged restriction list in the bounded staged issue #94 sample. This cannot establish current live DB2 equality or rule out false denials elsewhere. Keep existing flags and exact-build comparison blocker.",
       "newIndependentOperations": 0,
-      "newActiveAdmissions": 0
+      "newActiveAdmissions": 0,
+      "sourceLinks": [
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/database/sources/DB2Restrictions.lua",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/research/community/submissions/issue-94-57b718aa0124de2b/staged-baselines.json",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/research/community/submissions/issue-94-57b718aa0124de2b/review.json"
+      ]
     }
   ],
   "source_links": [
-    "https://wowgoldfarms.com/guides/retail/jewelcrafting-leveling-midnight/",
-    "https://wowgoldfarms.com/guides/retail/inscription-leveling-midnight/",
-    "https://www.blizztrack.com/view/wowt",
-    "https://www.blizztrack.com/view/wow?type=versions",
-    "https://postgame.news/builds/blizzard/wowt",
-    "https://postgame.news/games/world-of-warcraft",
-    "https://www.wowhead.com/spell=1231127/midnight-prospecting",
-    "https://www.wowhead.com/spell=1269575/midnight-milling",
-    "https://wowgoldfarms.com/guides/retail/jewelcrafting-specializations-midnight/",
-    "https://wowgoldfarms.com/guides/retail/enchanting-specializations-midnight/",
-    "https://wowgoldfarms.com/guides/retail/inscription-specializations-midnight/",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/database/sources/DB2Restrictions.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/Core.lua#L1350-L1370",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/LootLiquidator/Database.lua#L527-L545",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tools/compile_itemdb.lua#L865-L873",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/tests/test_scoped_disenchant_restrictions.lua"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/research/community/submissions/issue-94-57b718aa0124de2b/staged-baselines.json",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/research/community/submissions/issue-94-57b718aa0124de2b/review.json",
+    "https://wago.tools/db2/ItemSparse/csv?build=12.1.5.70961"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "updated_at": "2026-12-01T04:59:48.586Z",
-    "status": "ACTIVE_ODIOUS_ALLOY_AVAILABILITY_CONFLICT",
-    "verified_commit_sha": "f013d8b482c4535b67a94e80b40ea9a66e45018d"
+    "updated_at": "2026-12-01T06:06:10.448Z",
+    "status": "ACTIVE_PTR_LIVE_RESTRICTION_PROVENANCE",
+    "verified_commit_sha": "8e8e5dacdf6897066add649d3280a5b2d05c58a7"
   },
-  "verified_commit_sha": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
-  "checked_research_branch_head_before_status_write": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
+  "verified_commit_sha": "270f4cd08e46dff50d28068f5132ec2c418f1a9a",
+  "checked_research_branch_head_before_status_write": "270f4cd08e46dff50d28068f5132ec2c418f1a9a",
   "main_head_checked": "8ed1468755f21dcd928af457d654ba782d193e65",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -147,12 +166,12 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "reviewedResearchHead": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
+    "reviewedResearchHead": "270f4cd08e46dff50d28068f5132ec2c418f1a9a",
     "reviewedMain": "8ed1468755f21dcd928af457d654ba782d193e65",
     "reviewedInstructions": [
       "charter",
       "three-pass plan",
-      "pass-1 checkpoint",
+      "pass-1",
       "v3 README",
       "evidence-format",
       "mechanics",
@@ -168,14 +187,20 @@
       "executedByThisRun": false
     },
     "researchCI": {
-      "run": 46584988537,
-      "head": "bbf907d39e6384ad5f0ad85627009929e97e6d67",
+      "run": 46592144226,
+      "head": "270f4cd08e46dff50d28068f5132ec2c418f1a9a",
       "conclusion": "success",
       "executedByThisRun": false
     },
-    "workerReports": "Read midnight, dragonflight, legacy, war-within statuses; no new current Retail standalone numerical cohort claimed.",
-    "newTestsExecuted": 0,
-    "limitation": "Static source and independent public build-history verification only. No exact live DB2 export, actual compiled-runtime replay, or live character test."
+    "workerReports": "Read four current worker status files; compare since prior coordinator checkpoint shows only those four worker status files modified. No new source additions in that delta.",
+    "executedChecks": [
+      "Parsed all 21061 unique native restriction IDs from complete Lua source",
+      "Intersected staged and reviewed complete DE cohorts against restriction IDs",
+      "Attempted exact live DB2 fetch; unsuccessful"
+    ],
+    "compiledRuntimeExecuted": false,
+    "liveClientExecuted": false,
+    "productionChanges": false
   },
   "blockers": [
     "Issue 97 newly held on Nov 28: canonical intake lacks cast-transfer/4 craft-groups-zlib-ascii13 decoder; exact data remains unassessed. Designated community intake requested complete pages. If format persists, separate scoped compatibility implementation with bounded decode, original payload hash, context/operation identity/zero preservation and strict existing validator tests; no bypass or independent data PR.",
@@ -207,7 +232,8 @@
     "New concrete 173201→172230 three-profile reference example reproduces the existing scope-blind reference-range aggregation in an isolated function probe. Full effective-row admission, ordinary anchor, exact field masks and current runtime impact are not established; no code or data change outside owned status.",
     "T0048 explicit zero total for 219948 in 10 historic green disenchants: ordinary code supports zero mean but no inferred chance from total alone; actual catalogue field and current consumer scope unknown. Verify exact scoped fact/model receipt before engineering; no global zero, no new sample weighting.",
     "251258: current native at-cast item/bonus/ilvl/build and full rank-specific outputs remain unknown; neither missing registry identity nor old native hard-list absence proves a successful current cast. No new global restriction or sample. Preserve single original 59-counter cohort, require scoped proof or actual consumer mismatch.",
-    "Confirmed packaged DB2 restriction source 12.1.7.70493 is Oct22 PTR while Nov30 live is 12.1.5.70961. Static code and existing test preserve its native hard flags across build mismatch. Exact live counterpart and changed-flag/affected-record diff missing; do not assert false denial or remove all native flags. Separate implementation review only if a specific mismatch is proven."
+    "Confirmed packaged DB2 restriction source 12.1.7.70493 is Oct22 PTR while Nov30 live is 12.1.5.70961. Static code and existing test preserve its native hard flags across build mismatch. Exact live counterpart and changed-flag/affected-record diff missing; do not assert false denial or remove all native flags. Separate implementation review only if a specific mismatch is proven.",
+    "Exact issue94 staged cohort intersection found zero overlaps across 50 DE cohorts/480 operations, including 30 build70961 cohorts/32 operations and 26 reviewed cohorts/27 operations (overlapping subsets). Not proof of absence of false denials outside this bounded capture. Live 70961 ItemSparse CSV unavailable in this run; obtain pinned bytes/hash via authorized implementation environment rather than repeat inaccessible endpoint probes."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -288,7 +314,7 @@
     "2026-12-01T04:59:48.586Z: Odious Alloy newly located July 27 candidate PTR absence report and Aug 9 Method PTR item hyperlink; conflicting guide scope does not establish release availability. Build-pinned DB2 endpoints inaccessible. Do not repeat these unchanged sources; reopen on exact native result and learned availability or a new independent source.",
     "2026-12-01T06:06:10.448Z: Nov25 wowgoldfarms JC/Inscription leveling and three specialization guides screened: PTR skill bands and unresolved stat placeholders, no new conversion yields. Reopen only version-matched native recipe or original processing results."
   ],
-  "next_concrete_step": "Obtain read-only live 12.1.5.70961 ItemSparse flags with source hash and compare exact IDs/flags to 70493 snapshot, prioritize changed NO_DISENCHANT and processable flags with observed Retail cohorts; then scoped compiled consumer regression through normal implementation ownership. For skill-up use verified current native recipe state, not inferred chance. Keep Odious Alloy held and all ten prior confidence candidates unchanged.",
+  "next_concrete_step": "Retain exact live ItemSparse comparison as pending for an environment able to retrieve pinned CSV. Do not repeat this bounded capture intersection without a new capture or restriction revision. Prioritize new complete Retail operation receipts and exact item-instance/skill/rank profiles; reopen global flag risk on specific verified contradictory operation or live-build diff. All ten existing confidence correction candidates preserved.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -2466,5 +2492,129 @@
     ],
     "newIndependentOperations": 0,
     "newActiveAdmissions": 0
+  },
+  "latest_native_restriction_capture_intersection": {
+    "checkedAt": "2026-12-01T06:58:29.817Z",
+    "mainPin": "8ed1468755f21dcd928af457d654ba782d193e65",
+    "researchPin": "270f4cd08e46dff50d28068f5132ec2c418f1a9a",
+    "restrictionSourceBuild": "12.1.7.70493",
+    "restrictionCount": 21061,
+    "sourceBlobs": {
+      "database/sources/DB2Restrictions.lua": "e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03",
+      "research/community/submissions/issue-94-57b718aa0124de2b/staged-baselines.json": "d24a98648fb29ed2fd8aa7c8ce34a2d0bd6311b8",
+      "research/community/submissions/issue-94-57b718aa0124de2b/review.json": "80b7461ed18b4bac5a0610397bde89d3a05a636a"
+    },
+    "scope": "Exact static ID intersection of already archived issue #94 staged complete DE cohorts, not a fresh study or live-client eligibility test. Reviewed subset is a subset of staged, never additive.",
+    "allStagedDE": {
+      "cohorts": 50,
+      "operations": 480,
+      "uniqueInputIDs": [
+        205310,
+        221197,
+        221252,
+        221797,
+        223400,
+        223924,
+        223927,
+        224665,
+        224678,
+        224707,
+        225642,
+        225643,
+        225644,
+        225645,
+        225646,
+        225668,
+        226072,
+        226099,
+        226169,
+        229019,
+        229023,
+        229026,
+        229036,
+        229093,
+        231118,
+        231468,
+        244752,
+        268249
+      ],
+      "restrictionMatches": []
+    },
+    "build70961StagedDE": {
+      "cohorts": 30,
+      "operations": 32,
+      "uniqueInputIDs": [
+        205310,
+        221197,
+        221252,
+        221797,
+        223400,
+        223924,
+        223927,
+        224665,
+        224678,
+        224707,
+        225642,
+        225643,
+        225644,
+        225645,
+        225646,
+        225668,
+        226072,
+        226099,
+        226169,
+        229019,
+        229023,
+        229026,
+        229036,
+        229093,
+        231118,
+        231468,
+        268249
+      ],
+      "restrictionMatches": []
+    },
+    "reviewedDE": {
+      "cohorts": 26,
+      "operations": 27,
+      "uniqueInputIDs": [
+        205310,
+        221197,
+        221252,
+        221797,
+        223400,
+        223924,
+        223927,
+        224665,
+        224678,
+        224707,
+        225642,
+        225643,
+        225644,
+        225645,
+        225646,
+        225668,
+        229019,
+        229023,
+        229026,
+        229036,
+        229093,
+        231118,
+        268249
+      ],
+      "restrictionMatches": []
+    },
+    "liveCSV": {
+      "url": "https://wago.tools/db2/ItemSparse/csv?build=12.1.5.70961",
+      "result": "Direct curl failed DNS (6); web could not retrieve exact build CSV or table page. No live DB2 flags or hash obtained."
+    },
+    "disposition": "No positive counterexample to packaged restriction list in the bounded staged issue #94 sample. This cannot establish current live DB2 equality or rule out false denials elsewhere. Keep existing flags and exact-build comparison blocker.",
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0,
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/database/sources/DB2Restrictions.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/research/community/submissions/issue-94-57b718aa0124de2b/staged-baselines.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/8ed1468755f21dcd928af457d654ba782d193e65/research/community/submissions/issue-94-57b718aa0124de2b/review.json"
+    ]
   }
 }
