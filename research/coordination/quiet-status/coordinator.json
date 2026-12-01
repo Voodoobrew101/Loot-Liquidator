@@ -1,33 +1,61 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-11-30T22:58:23.161Z",
-  "status": "ACTIVE_NEW_LIBRARY_RELEASE_SCOPE_SCREEN_NO_NUMERIC_ADMISSION",
+  "updated_at": "2026-12-01T00:01:14.512Z",
+  "status": "ACTIVE_FIXED_RECIPE_RANK_AND_PROFESSION_SCOPE_RECONCILIATION",
   "task_ids": [
     "T0026",
     "T0039",
-    "T0045",
-    "T0048",
-    "T0049"
+    "T0045"
   ],
   "exact_gaps_targeted": [
-    "Newly released cross-flavor item libraries and processing tools: distinguish Retail item identity metadata from measured per-operation conversion quantities or reference coefficients; avoid importing emulator/Forever tables under misleading Retail distribution labels."
+    "Midnight ore-to-ingot/alloy recipe identities, cost units and profession scope; distinguish fixed nominal recipe quantities from measured output-rank shares and observed processing yield. Target existing scoped records only, not the cutoff catalogue."
   ],
-  "newly_verified_fields_cohorts": [],
+  "newly_verified_fields_cohorts": [
+    {
+      "kind": "recipe_identity_corroboration_only",
+      "recipeIDs": [
+        1230761,
+        1230762,
+        1230763
+      ],
+      "outputRankAlternatives": [
+        [
+          238197,
+          238198
+        ],
+        [
+          238202,
+          238203
+        ],
+        [
+          238204,
+          238205
+        ]
+      ],
+      "newIndependentOperations": 0,
+      "newActiveAdmissions": 0
+    }
+  ],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/libitemdb/files/9936152",
-    "https://www.curseforge.com/wow/addons/libitemdb",
-    "https://www.curseforge.com/wow/addons/manacode-market-based-auction",
-    "https://www.curseforge.com/wow/addons/goldstep-disenchant"
+    "https://wowgoldfarms.com/guides/retail/best-ore-to-farm-midnight/",
+    "https://www.wowhead.com/spell=1230761/refulgent-copper-ingot",
+    "https://www.wowhead.com/ptr/spell=1230762/gloaming-alloy",
+    "https://thewowdb.com/item/refulgent-copper-ingot-238197/",
+    "https://thewowdb.com/item/refulgent-copper-ingot-238198/",
+    "https://thewowdb.com/item/gloaming-alloy-238202/",
+    "https://thewowdb.com/item/gloaming-alloy-238203/",
+    "https://thewowdb.com/item/sterling-alloy-238204/",
+    "https://thewowdb.com/item/sterling-alloy-238205/"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "updated_at": "2026-11-30T22:04:53.283Z",
-    "status": "ACTIVE_NEW_CONTENT_UPDATE_SCOPE_SCREEN_NO_NUMERIC_ADMISSION",
-    "verified_commit_sha": "b7ff3898dcaa385428ba316cc4004ff7f878bb01"
+    "updated_at": "2026-11-30T22:58:23.161Z",
+    "status": "ACTIVE_NEW_LIBRARY_RELEASE_SCOPE_SCREEN_NO_NUMERIC_ADMISSION",
+    "verified_commit_sha": "34c836e3cb9b905458d3788b3a2cff2ee2600d76"
   },
-  "verified_commit_sha": "34c836e3cb9b905458d3788b3a2cff2ee2600d76",
-  "checked_research_branch_head_before_status_write": "34c836e3cb9b905458d3788b3a2cff2ee2600d76",
+  "verified_commit_sha": "a1d8d16f288415863f7ea924b6d5a0e4a11cdc46",
+  "checked_research_branch_head_before_status_write": "a1d8d16f288415863f7ea924b6d5a0e4a11cdc46",
   "main_head_checked": "8ed1468755f21dcd928af457d654ba782d193e65",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -43,7 +71,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "reviewedResearchHead": "34c836e3cb9b905458d3788b3a2cff2ee2600d76",
+    "reviewedResearchHead": "a1d8d16f288415863f7ea924b6d5a0e4a11cdc46",
     "reviewedMain": "8ed1468755f21dcd928af457d654ba782d193e65",
     "reviewedInstructions": [
       "charter",
@@ -52,7 +80,7 @@
       "v3 README",
       "evidence-format",
       "mechanics",
-      "queue",
+      "queue.json",
       "strategy",
       "flags.jsonl"
     ],
@@ -60,8 +88,18 @@
       "prepare": "7bb3056a15c08ffd1f43eb65a85364e3ed2243c9",
       "review": "e0ae3c25b634bb702af79654b439fdc100b5c3ae"
     },
-    "mainPRWorkflowLookup": "no PR-triggered runs returned by commit-filtered connector; no fresh CI asserted",
-    "workerReports": "four current role files read; no new numerical cohorts reported",
+    "mainCI": {
+      "run": 46469404533,
+      "head": "8ed1468755f21dcd928af457d654ba782d193e65",
+      "conclusion": "success",
+      "source": "https://github.com/Voodoobrew101/Loot-Liquidator/actions/runs/46469404533",
+      "executedByThisRun": false
+    },
+    "historicalPRs": {
+      "22": "closed unmerged",
+      "23": "closed unmerged"
+    },
+    "workerReports": "Four current role reports read; no new independent numerical cohort.",
     "newTestsExecuted": 0
   },
   "blockers": [
@@ -165,9 +203,10 @@
     "2026-11-30T19:58:41.014Z: New Pushnarity guide has contradictory Recycling output direction and no measured output ledger; wow-farming.info counts are shopping budgets; Reddit 1uazf2f/1rhizlv are schematic discovery discussion without material yield. Goblinomics current pinned capture/aggregation blobs identical to prior audit. No repeat unless source publishes exact corrected recipe/selector scope or original independent material output ledger.",
     "2026-11-30T21:06:54.988Z: Original Tiga 422266/3 is verified for one reported crystal unit and qualitative shard occurrence only. No exact completed N, shard total, per-event range, item/class, skill or build. Reopen only with actual source ledger or independent matched scoped observations; no extrapolated 1/6.",
     "2026-11-30T22:04:53.283Z: Nov 30 official Echoes of the Worldcore content update note 24317868 (forum 2433723, dated complete Blue Tracker mirror) does not identify a processing quantity/rank/occurrence change; gathering Deftness changes speed and order cooldown waiver is separate from concentration and refund. Reopen on deployed-build-specific conversion changes, exact stat coefficient or new receipt. Searches returned already archived Cardinalai/Perridan 242620 and Jacara 2272506/2277117; no new independent denominator.",
-    "2026-11-30T22:58:23.161Z: LibItemDB 1.14.0 changelog and flavor-specific coverage screen; no conversion yields or at-cast eligibility verified, exact package source unavailable. ManaCode explicitly original 3.3.5a despite Retail label; Goldstep Forever only. Do not revisit unchanged versions absent exact Retail source package/build or real processing data."
+    "2026-11-30T22:58:23.161Z: LibItemDB 1.14.0 changelog and flavor-specific coverage screen; no conversion yields or at-cast eligibility verified, exact package source unavailable. ManaCode explicitly original 3.3.5a despite Retail label; Goldstep Forever only. Do not revisit unchanged versions absent exact Retail source package/build or real processing data.",
+    "2026-12-01T00:01:14.512Z: Fixed ingot/alloy guide and linked rank IDs corroborated existing three recipe vectors. Old recipe identities already archived; do not re-transcribe these as new observations or infer Gold rank probability from price comparisons. Reopen only exact compiled operation eligibility/cost/rank consumer proof or new independent scoped data."
   ],
-  "next_concrete_step": "Seek genuinely new published Retail operation ledger or exact scoped mean; prioritize pending field-mask consumer regression when exact pinned build execution is available. Keep issue97 held pending accepted transport, and do not repeat unchanged library releases or old guide searches.",
+  "next_concrete_step": "Verify exact compiled three-recipe profession and rank/cost contract when current pinned build is accessible; retain pending confidence masks, seek genuinely new original Retail processing receipts, avoid re-screening unchanged guide or cutoff sources.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -1932,6 +1971,116 @@
       "source": "https://www.curseforge.com/wow/addons/goldstep-disenchant",
       "scope": "Forever 1.60.1 only; exclude."
     },
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0
+  },
+  "latest_midnight_fixed_recipe_rank_review": {
+    "checkedAt": "2026-12-01T00:01:14.512Z",
+    "mainPin": "8ed1468755f21dcd928af457d654ba782d193e65",
+    "researchPin": "a1d8d16f288415863f7ea924b6d5a0e4a11cdc46",
+    "source": "https://wowgoldfarms.com/guides/retail/best-ore-to-farm-midnight/",
+    "published": "2026-10-08",
+    "sourceScope": "Secondary Retail datamine/market guide. Recipe reagent vectors and exact linked Silver/Gold output IDs corroborated; author's Gold conversion share is explicitly unmeasured. Not a new sample or price source.",
+    "existingSourceFiles": [
+      {
+        "path": "research/v3/evidence/midnight/2026-10-31T0810-crest-exchanges-and-alloys.jsonl",
+        "blob": "29618fa9534b3859c621cb3e0f900a77fe13199e",
+        "ids": [
+          "midnight-20261031-018",
+          "midnight-20261031-019",
+          "midnight-20261031-020"
+        ]
+      },
+      {
+        "path": "research/v3/evidence/midnight/2026-10-30T1831-smelting-and-disenchant-references.jsonl",
+        "blob": "2af46a7beee9b93ebfa57175f50066f0073e394f",
+        "ids": [
+          "midnight-20261030-710",
+          "midnight-20261030-711",
+          "midnight-20261030-712"
+        ]
+      }
+    ],
+    "recipes": [
+      {
+        "spell": 1230761,
+        "profession": "Blacksmithing",
+        "input": "Refulgent Copper Ore",
+        "batch": 5,
+        "extras": [
+          {
+            "name": "Luminant Flux",
+            "count": 2
+          }
+        ],
+        "nominalOutput": 1,
+        "outputAlternatives": {
+          "rank1": 238197,
+          "rank2": 238198
+        },
+        "directSpellScope": "Retail page"
+      },
+      {
+        "spell": 1230762,
+        "profession": "Blacksmithing",
+        "input": "Umbral Tin Ore",
+        "batch": 6,
+        "extras": [
+          {
+            "name": "Refulgent Copper Ingot",
+            "count": 3
+          },
+          {
+            "name": "Luminant Flux",
+            "count": 4
+          }
+        ],
+        "nominalOutput": 1,
+        "outputAlternatives": {
+          "rank1": 238202,
+          "rank2": 238203
+        },
+        "directSpellScope": "PTR page corroborates already archived recipe, not current execution"
+      },
+      {
+        "spell": 1230763,
+        "profession": "Blacksmithing",
+        "input": "Brilliant Silver Ore",
+        "batch": 6,
+        "extras": [
+          {
+            "name": "Refulgent Copper Ingot",
+            "count": 3
+          },
+          {
+            "name": "Luminant Flux",
+            "count": 4
+          }
+        ],
+        "nominalOutput": 1,
+        "outputAlternatives": {
+          "rank1": 238204,
+          "rank2": 238205
+        },
+        "directSpellScope": "Existing archived recipe plus secondary guide; live spell page not independently retrieved this run"
+      }
+    ],
+    "rankProbability": null,
+    "actualOperations": null,
+    "actualOutputMean": null,
+    "statBonus": null,
+    "staticConsumer": {
+      "databaseBlob": "57e504362575f75dbbb8d3799e1ff27c5fdf4fe0",
+      "modelBlob": "d47d782960da1b3110c3d92ba180db5e92a8db63",
+      "professionsBlob": "85d2fa9384b580330cb14a4e11fee3e580a31b53",
+      "finding": "Historical recipe records use Smelt with no explicit profession field; current Database.lua:626 falls back Smelt to Mining when profession omitted, whereas Blacksmithing is registered as Craft in ProfessionModels.lua:223-224. Explicit correct profession can override metadata fallback; tooltip method scope is separate. Do not infer actual active model misclassification: generated ItemDBRuntime returned no readable contents, no exact compiled rows or consumer run."
+    },
+    "disposition": "Preserve exact alternatives as identity corroboration for existing recipes, not two outputs per craft. Do not price 21-ore flattened chain as six-ore direct craft; cost 3 ingots or evaluate their separate chain once, not both. Do not add unknown rank/proc assumptions, zero costs, or observed samples. No cutoff edits or new numerical admission.",
+    "requiredRegression": [
+      "Check exact compiled records for the three spells, source classification, explicit Blacksmithing and all extra reagent ranks/costs.",
+      "Verify Blacksmithing-only and Mining-only character profiles, method/recipe eligibility, unknown output rank and missing-price behavior; test synthetic prices and actual tooltip; do not treat deterministic nominal output as measured proc-adjusted mean.",
+      "Do not price both rank alternatives or add the copper chain and ingot cost twice."
+    ],
     "newIndependentOperations": 0,
     "newActiveAdmissions": 0
   }
