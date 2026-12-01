@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-01T16:15:44.965Z",
+  "updated_at": "2026-12-01T17:08:16.919Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -2437,10 +2437,9 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/RobinLanderloos/DustOrGold/commit/fe07c605447414988ac83792947cf765f7b8f73e",
-    "https://github.com/RobinLanderloos/DustOrGold/commit/db8aa42599049d224082a9373862fedd21018fda",
-    "https://overgear.com/guides/wow/12-1-7-overview/",
-    "https://worldofwarcraft.blizzard.com/en-us/news/24317679/midnight-echoes-of-the-worldcore-arrives-on-december-1",
+    "https://www.curseforge.com/wow/addons/sktools/files/9943137",
+    "https://www.curseforge.com/wow/addons/blackthornes-tradeskills/files/9947457",
+    "https://www.curseforge.com/wow/addons/ncb",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
   "blockers": [
@@ -6050,53 +6049,81 @@
       ],
       "disposition": "new_region_epoch_context_only",
       "reason": "Dated publisher overview distinguishes Dec 1 Americas from Dec 2 Europe after regional maintenance, corroborating the existing official regional-maintenance announcement. It supplies no actual observed post-maintenance build/session, item-instance receipts, or change in targeted processing rates. No reclassification of earlier or PTR observations."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/sktools/files/9943137",
+      "publisher": "Silverkitty",
+      "published": "2026-12-01",
+      "version": "1.6.21 · builds 2026.12.01",
+      "task_ids": [
+        "T0026",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "excluded_new_release_delta_pvp_build_data_not_processing_observations",
+      "reason": "Direct version-specific file lines 169–208 says the addon code is unchanged and only the daily builds data was refreshed. Project description lines 199–202 identifies PvP build data; lines 225–231 describe processing shortcuts and batching, not empirical results. Supports Retail 12.1.5/12.1.0/12.0.7 and Forever, not a receipt tied to live 12.1.7. No completed operations, ranked material IDs, quantities, hits, zeros, or skill/spec at cast published."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/blackthornes-tradeskills/files/9947457",
+      "published": "2026-12-01",
+      "version": "1.55.1-forever",
+      "task_id": "T0026",
+      "disposition": "excluded_new_indexed_forever_release_not_retail_receipts",
+      "reason": "Publisher-indexed version title explicitly Forever; indexed historical changelog uses interface 16001 and distinguishes Salvager and ordinary disenchant records. Direct open returned DisabledError, so current version-specific details remain unverified. Neither historical code features nor private logs are published Retail observations; no cross-flavor rate or eligibility inference."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/ncb",
+      "publisher": "nok_kan",
+      "published": "2026-12-01",
+      "version": "1.0.0",
+      "task_ids": [
+        "T0026",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "excluded_new_indexed_cast_visualization_not_processing_receipts",
+      "reason": "Publisher-indexed project supports Retail 12.1.7 and Forever; profession-themed cast animation covers disenchant, prospect and mill, with simulated preview casts. No linked material outputs or completed processing dataset. Direct open returned DisabledError; no claim about unseen source code or observation completeness. Compatibility does not establish actual observed build."
     }
   ],
   "next_concrete_step": "Seek genuinely new original Retail 12.1.7 post-maintenance processing receipts (actual observed build and region, not release date/addon compatibility), prioritizing 272246 joined at-cast variant/skill/spec, ranked 237362/237363 Tin, 237359/237361 Copper, 237364/237365 Silver with Diamond unlock and refunds, then ten-herb mills. Revisit held #97 only upon accepted replacement/authorized format support; no rechecks of unchanged Looter snippets, collector revisions or cutoff catalogue.",
-  "verified_base_commit_sha": "ed32195c088dae9a830507d5f8b9c5de89a4d201",
+  "verified_base_commit_sha": "07dce6da37eb9705082495c08f54132aac193029",
   "commit_sha": null,
   "verified_commit_sha": null,
   "commit_note": "Status commit SHA verified externally by exact commit and branch read-back; self-SHA cannot be embedded.",
   "new_leads_screened": [
     {
-      "url": "https://github.com/RobinLanderloos/DustOrGold/commit/fe07c605447414988ac83792947cf765f7b8f73e",
-      "published": "2026-11-30",
-      "task_id": "T0026",
-      "disposition": "excluded_new_direct_forever_specific_eligibility_delta",
-      "source_reported": {
-        "client_interface": 16001,
-        "item_ids": [
-          11287,
-          11288,
-          11289,
-          11290
-        ],
-        "item_sparse_flag": "0x8000",
-        "retail_completed_casts": null,
-        "retail_output_quantities": null
-      },
-      "reason": "Direct commit and changed Facts.lua/CLAUDE.md explicitly scope refusal of four enchanter-made wands to WoW Forever. No Retail Midnight observation, no claim of a transferable item flag or eligibility rule for 272246, and no quantified material outcomes."
-    },
-    {
-      "url": "https://github.com/RobinLanderloos/DustOrGold/commit/db8aa42599049d224082a9373862fedd21018fda",
-      "published": "2026-11-30",
-      "version": "0.3.0",
-      "task_id": "T0026",
-      "disposition": "excluded_new_direct_forever_price_provider_delta",
-      "reason": "Direct commit diff retains Interface 16001 and changes material price precedence, price display and synthetic price tests. No published Retail cast log or measured material yields; no admission and no price imports."
-    },
-    {
-      "url": "https://overgear.com/guides/wow/12-1-7-overview/",
-      "published": "2026-11-30",
+      "url": "https://www.curseforge.com/wow/addons/sktools/files/9943137",
+      "publisher": "Silverkitty",
+      "published": "2026-12-01",
+      "version": "1.6.21 · builds 2026.12.01",
       "task_ids": [
         "T0026",
-        "T0049",
-        "T0005",
         "T0039",
         "T0045"
       ],
-      "disposition": "new_region_epoch_context_only",
-      "reason": "Dated publisher overview distinguishes Dec 1 Americas from Dec 2 Europe after regional maintenance, corroborating the existing official regional-maintenance announcement. It supplies no actual observed post-maintenance build/session, item-instance receipts, or change in targeted processing rates. No reclassification of earlier or PTR observations."
+      "disposition": "excluded_new_release_delta_pvp_build_data_not_processing_observations",
+      "reason": "Direct version-specific file lines 169–208 says the addon code is unchanged and only the daily builds data was refreshed. Project description lines 199–202 identifies PvP build data; lines 225–231 describe processing shortcuts and batching, not empirical results. Supports Retail 12.1.5/12.1.0/12.0.7 and Forever, not a receipt tied to live 12.1.7. No completed operations, ranked material IDs, quantities, hits, zeros, or skill/spec at cast published."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/blackthornes-tradeskills/files/9947457",
+      "published": "2026-12-01",
+      "version": "1.55.1-forever",
+      "task_id": "T0026",
+      "disposition": "excluded_new_indexed_forever_release_not_retail_receipts",
+      "reason": "Publisher-indexed version title explicitly Forever; indexed historical changelog uses interface 16001 and distinguishes Salvager and ordinary disenchant records. Direct open returned DisabledError, so current version-specific details remain unverified. Neither historical code features nor private logs are published Retail observations; no cross-flavor rate or eligibility inference."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/ncb",
+      "publisher": "nok_kan",
+      "published": "2026-12-01",
+      "version": "1.0.0",
+      "task_ids": [
+        "T0026",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "excluded_new_indexed_cast_visualization_not_processing_receipts",
+      "reason": "Publisher-indexed project supports Retail 12.1.7 and Forever; profession-themed cast animation covers disenchant, prospect and mill, with simulated preview casts. No linked material outputs or completed processing dataset. Direct open returned DisabledError; no claim about unseen source code or observation completeness. Compatibility does not establish actual observed build."
     }
   ],
   "catalogue_checkpoint": {
@@ -6112,20 +6139,20 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "4c439aadccd59e4e861ca0a4d9dbbdfeefc385f5",
+  "previous_verified_status_commit_sha": "d2dc8ec5e95c9fe0ee28d7a88ece5723f5457020",
   "current_search_delta": {
-    "date_window": "2026-11-20 through 2026-12-01; prioritize original post-maintenance data with explicit observed build",
+    "date_window": "2026-11-21 through 2026-12-01; prioritize original post-maintenance Retail sessions",
     "channels": [
-      "Targeted English/German/Chinese searches for original DE, Tin/Diamond prospecting and milling yields, spreadsheets and dated receipts",
-      "GitHub repository discovery for recently pushed disenchant, prospecting and milling sources; compared prior exhausted source URLs and exact latest commits before inspecting two new DustOrGold revisions",
-      "Recent repository issues and patch region epoch"
+      "Fresh exact-name DE, Tin and pigment search; targeted recent Reddit/Blizzard forum results and original profession logs",
+      "New Dec 1 CurseForge version-specific release screening, compared with owned exhausted list",
+      "Recent repository issues and change trigger for #97"
     ],
-    "result": "No newly qualifying Retail empirical cohort. Previously screened item 250047/249956 aggregates, Easy Disenchant 1.4.2, Bue Tin video and old guides not re-transcribed. ProspectHelper/MillHelper heads unchanged from prior screened revisions. DustOrGold's two Nov 30 commits are Forever-specific eligibility and pricing changes, not new Retail observations. Region launch dates are context only, not proof of actual observed 12.1.7 casts. No cutoff catalogue duplication.",
+    "result": "No newly qualifying Retail empirical cohort. JD3K, Bue and pre-existing guides returned by search were not re-transcribed; official content notes already screened. SKTools 1.6.21 Dec 1 daily refresh is PvP build data, Blackthornes release is Forever, Nokkan cast bar is visualization only. No new numeric fields advanced; no duplicate evidence or empty file.",
     "issue97": {
       "state": "open",
       "comments": 1,
       "updated_at": "2026-11-28T16:59:43Z",
-      "disposition": "unchanged held cast-transfer/4; no newer issue in recent list"
+      "disposition": "unchanged held cast-transfer/4; recent issue search returned no results, not proof of no other issues"
     }
   }
 }
