@@ -1,68 +1,95 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-01T23:05:02.632Z",
-  "status": "ACTIVE_PROFITHUB_RETAIL_SALVAGE_SOURCE_LEAD_NO_NEW_ADMISSION",
+  "updated_at": "2026-12-02T00:02:28.800Z",
+  "status": "ACTIVE_NEW_LEGACY_POSITIVE_ENTRY_SCOPE_REVIEW_NO_ADMISSION",
   "task_ids": [
-    "T0039",
-    "T0045",
-    "T0026"
+    "T0042",
+    "T0047",
+    "T0052"
   ],
   "exact_gaps_targeted": [
-    "Identify post-cutoff Retail salvage calculator/operation-recording source, provenance, source lineage, and whether versioned source or original player observations are accessible."
+    "New legacy 40959 source: resolve positive-entry arithmetic vs cast-level evidence and possible historical range leakage through existing adapter; distinguish valid conditional facts from unconditional EV."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "checkedAt": "2026-12-01T23:05:02.632Z",
+      "checkedAt": "2026-12-02T00:02:28.800Z",
       "mainPin": "e3f9f229f4b6e9d83a2c7437026139485153b108",
-      "researchPin": "83d7230eeecc681414981cb6cf0585115ae5e7cf",
-      "scope": "New post-cutoff published software release lead for T0039/T0045/T0026, not a study or confirmed observed yield.",
+      "researchPin": "35e409c821b0e8c2ecd8e61eec8e9606acb34880",
+      "scope": "Post-cutoff new legacy source; targeted independent arithmetic and actual adapter routing check, not recataloguing or independent new study.",
+      "sourceBlobSHA": "d875a969c2318ea804db53e8e14e097407747ae5",
+      "studyKey": "wowhead-41122-commenter-282402-chestpiece-original",
       "sourceLinks": [
-        "https://www.curseforge.com/wow/addons/profithub-queue",
-        "https://www.curseforge.com/wow/addons/profithub-queue/files/9943518",
-        "https://www.curseforge.com/wow/addons/profithub-disenchant/files/9917025"
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/35e409c821b0e8c2ecd8e61eec8e9606acb34880/research/v3/evidence/legacy/2026-12-01T2239-reinforced-cobalt-chestpiece-positive-bins.jsonl",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e3f9f229f4b6e9d83a2c7437026139485153b108/tools/research_v3_to_baselines.py#L346-L364",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e3f9f229f4b6e9d83a2c7437026139485153b108/database/research/retail-admission.json",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e3f9f229f4b6e9d83a2c7437026139485153b108/tools/research_build_review.py#L190-L204"
       ],
-      "sourceIdentity": {
-        "author": "imagen",
-        "projectID": 1579734,
-        "fileID": 9943518,
-        "version": "3.0.0112.1",
-        "published": "2026-12-01",
-        "advertisedFlavors": [
-          "Retail 12.1.5",
-          "Forever 1.60.1"
-        ],
-        "predecessorDisenchantProjectID": 1574553,
-        "predecessorMigrationFileID": 9917025,
-        "predecessorMigrationDate": "2026-11-29"
-      },
       "findings": [
-        "Author describes Retail-only session craft logs with procs and a salvage profitability simulator for prospecting, milling and similar recipes. 'Real output' does not identify whether quantities are native recipe data, observed historical means, or assumptions; no numeric output is published in description.",
-        "Nov29 predecessor changelog explicitly moves disenchanting into Crafting & Profit, so treat these modules as one software lineage, not two independent study sources.",
-        "Dec1 changelog describes price recalculation, reagent pricing options and progress-bar UI changes, not a new conversion dataset. The package supports two game flavors; insist on explicit per-record Retail context and actual build, not add-on release date or interface version."
+        {
+          "inputItemID": 40959,
+          "outputItemID": 34054,
+          "sourceRecordID": "legacy-20261201-2239rc001",
+          "positiveBins": {
+            "2": 25,
+            "3": 21,
+            "4": 21,
+            "5": 15
+          },
+          "reportedEntries": 82,
+          "weightedUnits": 272,
+          "reportedUnits": 278,
+          "unresolvedDifference": 6,
+          "conditionalMean": null,
+          "reason": "Conflicting source totals; preserve separate statements, do not select one or call 82 a verified H."
+        },
+        {
+          "inputItemID": 40959,
+          "outputItemID": 34055,
+          "sourceRecordID": "legacy-20261201-2239rc002",
+          "positiveBins": {
+            "1": 12,
+            "2": 13
+          },
+          "reportedEntries": 25,
+          "weightedUnits": 38,
+          "positiveEntryMean": {
+            "numerator": 38,
+            "denominator": 25,
+            "value": 1.52
+          },
+          "reason": "Arithmetic agrees with reported units. Descriptive mean per reported positive entry only; unknown completeness, unique operation identity, skill, build, ilvl and zeros. Not P(hit), unconditional EV, independent sample or current Retail coefficient."
+        },
+        {
+          "inputItemID": 40959,
+          "outputItemID": 34052,
+          "sourceRecordID": "legacy-20261201-2239rc003",
+          "reportedUnits": 2,
+          "positiveEntries": null,
+          "reason": "Quantity alone does not prove two hits."
+        }
       ],
-      "packageInspection": {
-        "attemptedURL": "https://edge.forgecdn.net/files/9943/518/ProfitHUB_Queue-3.0.0112.1.zip",
-        "result": "curl exit 6: Could not resolve host; ZIP bytes, source code, hash and capture/storage fields unavailable.",
-        "originalPlayerReceipt": null,
-        "observedCasts": null,
-        "hitCount": null,
-        "totalQuantity": null
+      "consumerRouting": {
+        "finding": "All three rows sourceKind=reference and casts=null. Current reference_ranges accepts positive integer minSeen/maxSeen for exact method/input/output/batch without profile/epoch keys; ordinary matching anchor required for downstream use. The new study key and row IDs are absent from exact main retail-admission exclusions; narrative hold alone is not a demonstrated machine quarantine. 34054 (2–5) and 34055 (1–2) are therefore potential range candidates if effective loader rows survive and a matching ordinary model exists. 34052 has no range. No exact anchor established by default-branch search; no loader or runtime execution and no assertion that the rows reached production. Existing reviewed-reference exception applies only exact reviewed prior hashes; do not relabel as study.",
+        "policyBlobSHA": "40f757b24a6778e6e593a7e964d4b7cbee1b4093"
       },
       "newIndependentOperations": 0,
       "newActiveAdmissions": 0,
-      "disposition": "Candidate original source of calculator or session observations. Obtain pinned package and inspect salvage table provenance, unit basis, input/output rank and recipe identity, profile/epoch segmentation, zero/refund handling and capture completeness; only then review valid reference or actual observations. No claim that the author publishes a usable numerical dataset or that migrated modules share actual observations."
+      "next": "Verify effective rows, ordinary anchor and exact compiled range consumer; preserve 34055 conditional source fact separately even if dust conflict holds. If cross-epoch range leakage proven, use scoped metadata/adapter review, not blanket input exclusion; maintain unknown N and H."
     }
   ],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/profithub-queue",
-    "https://www.curseforge.com/wow/addons/profithub-queue/files/9943518",
-    "https://www.curseforge.com/wow/addons/profithub-disenchant/files/9917025"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/35e409c821b0e8c2ecd8e61eec8e9606acb34880/research/v3/evidence/legacy/2026-12-01T2239-reinforced-cobalt-chestpiece-positive-bins.jsonl",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e3f9f229f4b6e9d83a2c7437026139485153b108/tools/research_v3_to_baselines.py#L346-L364",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e3f9f229f4b6e9d83a2c7437026139485153b108/database/research/retail-admission.json",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e3f9f229f4b6e9d83a2c7437026139485153b108/tools/research_build_review.py#L190-L204"
   ],
-  "evidence_files": [],
-  "previous_checkpoint": "b430ed07d506ea3020f21b0c2ad84b4ec8838822",
-  "verified_commit_sha": "83d7230eeecc681414981cb6cf0585115ae5e7cf",
-  "checked_research_branch_head_before_status_write": "83d7230eeecc681414981cb6cf0585115ae5e7cf",
+  "evidence_files": [
+    "research/v3/evidence/legacy/2026-12-01T2239-reinforced-cobalt-chestpiece-positive-bins.jsonl"
+  ],
+  "previous_checkpoint": "f067642e9acf367fab7a1c76ed68ab8196177737",
+  "verified_commit_sha": "35e409c821b0e8c2ecd8e61eec8e9606acb34880",
+  "checked_research_branch_head_before_status_write": "35e409c821b0e8c2ecd8e61eec8e9606acb34880",
   "main_head_checked": "e3f9f229f4b6e9d83a2c7437026139485153b108",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -78,7 +105,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "reviewedResearchHead": "83d7230eeecc681414981cb6cf0585115ae5e7cf",
+    "reviewedResearchHead": "35e409c821b0e8c2ecd8e61eec8e9606acb34880",
     "reviewedMain": "e3f9f229f4b6e9d83a2c7437026139485153b108",
     "reviewedInstructions": [
       "charter",
@@ -87,15 +114,15 @@
       "v3 README",
       "evidence-format",
       "mechanics",
-      "queue",
+      "queue.json",
       "strategy",
-      "flags",
+      "flags.jsonl",
       "build review and preparation source"
     ],
-    "CI": "Observed Verify five-agent completion run 46761995914 success at 83d7230eeecc681414981cb6cf0585115ae5e7cf. No coordinator tests executed.",
+    "CI": "Commit workflow-run query returned no PR-triggered runs for exact research pin; no fresh CI pass claimed. No coordinator build/tests executed.",
     "executedChecks": [
-      "Read current published project description and pinned release changelogs; attempted bounded ZIP retrieval, failed DNS.",
-      "Checked current main tools source and PR22/23 closed/unmerged; issue97 has no new pages/comment since Nov28. No intake or engineering performed."
+      "Read actual new three-row source blob; independently checked positive-bin arithmetic and exact source IDs, read exact-main reference range and review routing and admission policy; no matching ordinary anchor established by code search.",
+      "Official November 30 patch notes already recorded; no duplicate source weighting. ProfitHUB public source search did not locate accessible package source; no repeated package download."
     ],
     "compiledRuntimeExecuted": false,
     "liveClientExecuted": false,
@@ -132,7 +159,8 @@
     "T0048 explicit zero total for 219948 in 10 historic green disenchants: ordinary code supports zero mean but no inferred chance from total alone; actual catalogue field and current consumer scope unknown. Verify exact scoped fact/model receipt before engineering; no global zero, no new sample weighting.",
     "251258: current native at-cast item/bonus/ilvl/build and full rank-specific outputs remain unknown; neither missing registry identity nor old native hard-list absence proves a successful current cast. No new global restriction or sample. Preserve single original 59-counter cohort, require scoped proof or actual consumer mismatch.",
     "Confirmed packaged DB2 restriction source 12.1.7.70493 is Oct22 PTR while Nov30 live is 12.1.5.70961. Static code and existing test preserve its native hard flags across build mismatch. Exact live counterpart and changed-flag/affected-record diff missing; do not assert false denial or remove all native flags. Separate implementation review only if a specific mismatch is proven.",
-    "Exact issue94 staged cohort intersection found zero overlaps across 50 DE cohorts/480 operations, including 30 build70961 cohorts/32 operations and 26 reviewed cohorts/27 operations (overlapping subsets). Not proof of absence of false denials outside this bounded capture. Live 70961 ItemSparse CSV unavailable in this run; obtain pinned bytes/hash via authorized implementation environment rather than repeat inaccessible endpoint probes."
+    "Exact issue94 staged cohort intersection found zero overlaps across 50 DE cohorts/480 operations, including 30 build70961 cohorts/32 operations and 26 reviewed cohorts/27 operations (overlapping subsets). Not proof of absence of false denials outside this bounded capture. Live 70961 ItemSparse CSV unavailable in this run; obtain pinned bytes/hash via authorized implementation environment rather than repeat inaccessible endpoint probes.",
+    "New 40959 historical reference study: 34054 source bins disagree with reported Q by six; 34055 38/25 is positive-entry mean only. Existing sourceKind reference prevents ordinary sample inflation but scoped range propagation through exact method/item/output/batch could occur if eligible ordinary anchor exists; no exact loader/compiled test or current Retail epoch applicability. Narrative hold not present as an exact main exclusion. Do not deploy blanket quarantine or new rates."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -226,9 +254,10 @@
     "2026-12-01T19:02:43.967Z: Aetherlume comments and Scalewoven Hide datamine corroborate existing named-family mappings, not quantitative outcomes. March 2–3 recipe-discovery discussion has approximate stock/output anecdotes only. Reopen only exact rank/profile/output ledger or demonstrated selector mapping conflict.",
     "2026-12-01T20:57:14Z: December 1 Forever forum 2434180/2434255 are not Retail yield sources; 1rrn6of already indexed. Static at-cast specialization read and trait cache invalidation checked; reopen on actual scoped changed-allocation receipt or exact consumer mismatch, not another unchanged guide or event-source reread.",
     "2026-12-01T22:03:47Z: VoidProf README and ProfessionData crosswalk already indexed by Midnight; newly inspected Planner has same Nov 3 range in older/current revisions and 1.2/herb fallback; no original log. Do not revisit unchanged code or promote net-delta positive windows into completed casts. Reopen only independently attributable actual original log, scoped new export or changed receipt schema.",
-    "2026-12-01T23:05:02.632Z: ProfitHUB Disenchant 9917025 and Crafting & Profit 9943518 public descriptions/release notes screened; same migrated module lineage, no exposed numerical table or operation receipt. Package retrieval DNS failed. Reopen only actual package bytes or published original scoped player logs; do not keep rereading unchanged listing."
+    "2026-12-01T23:05:02.632Z: ProfitHUB Disenchant 9917025 and Crafting & Profit 9943518 public descriptions/release notes screened; same migrated module lineage, no exposed numerical table or operation receipt. Package retrieval DNS failed. Reopen only actual package bytes or published original scoped player logs; do not keep rereading unchanged listing.",
+    "2026-12-02T00:02:28.800Z: 282402 source mirrors already inspected by legacy worker; independently checked new row arithmetic and main range routing. Do not revisit mirrors; reopen on actual original ledger or effective-row/compiled consumer test. Nov30 patch note already recorded; ProfitHUB public search no package source."
   ],
-  "next_concrete_step": "T0039/T0045: inspect exact ProfitHUB Queue 9943518 package only when bytes or an independently attributable public receipt is accessible; distinguish model constants and observations, explicit Retail flavor/build, input/output identity/rank, gross/net quantity and zero/refund counts. Otherwise seek new complete post-maintenance Retail receipts. Preserve all ten pending confidence corrections, prior scope holds and owner catalogue receipt; no repeated source screens.",
+  "next_concrete_step": "Verify effective rows, ordinary anchor and exact compiled range consumer; preserve 34055 conditional source fact separately even if dust conflict holds. If cross-epoch range leakage proven, use scoped metadata/adapter review, not blanket input exclusion; maintain unknown N and H. Preserve ten pending confidence corrections and existing catalogue receipt. ProfitHUB only reopen on pinned package bytes or actual published scoped receipts.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -3175,5 +3204,70 @@
     "newIndependentOperations": 0,
     "newActiveAdmissions": 0,
     "disposition": "Candidate original source of calculator or session observations. Obtain pinned package and inspect salvage table provenance, unit basis, input/output rank and recipe identity, profile/epoch segmentation, zero/refund handling and capture completeness; only then review valid reference or actual observations. No claim that the author publishes a usable numerical dataset or that migrated modules share actual observations."
+  },
+  "latest_reinforced_cobalt_positive_entry_scope": {
+    "checkedAt": "2026-12-02T00:02:28.800Z",
+    "mainPin": "e3f9f229f4b6e9d83a2c7437026139485153b108",
+    "researchPin": "35e409c821b0e8c2ecd8e61eec8e9606acb34880",
+    "scope": "Post-cutoff new legacy source; targeted independent arithmetic and actual adapter routing check, not recataloguing or independent new study.",
+    "sourceBlobSHA": "d875a969c2318ea804db53e8e14e097407747ae5",
+    "studyKey": "wowhead-41122-commenter-282402-chestpiece-original",
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/35e409c821b0e8c2ecd8e61eec8e9606acb34880/research/v3/evidence/legacy/2026-12-01T2239-reinforced-cobalt-chestpiece-positive-bins.jsonl",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e3f9f229f4b6e9d83a2c7437026139485153b108/tools/research_v3_to_baselines.py#L346-L364",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e3f9f229f4b6e9d83a2c7437026139485153b108/database/research/retail-admission.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e3f9f229f4b6e9d83a2c7437026139485153b108/tools/research_build_review.py#L190-L204"
+    ],
+    "findings": [
+      {
+        "inputItemID": 40959,
+        "outputItemID": 34054,
+        "sourceRecordID": "legacy-20261201-2239rc001",
+        "positiveBins": {
+          "2": 25,
+          "3": 21,
+          "4": 21,
+          "5": 15
+        },
+        "reportedEntries": 82,
+        "weightedUnits": 272,
+        "reportedUnits": 278,
+        "unresolvedDifference": 6,
+        "conditionalMean": null,
+        "reason": "Conflicting source totals; preserve separate statements, do not select one or call 82 a verified H."
+      },
+      {
+        "inputItemID": 40959,
+        "outputItemID": 34055,
+        "sourceRecordID": "legacy-20261201-2239rc002",
+        "positiveBins": {
+          "1": 12,
+          "2": 13
+        },
+        "reportedEntries": 25,
+        "weightedUnits": 38,
+        "positiveEntryMean": {
+          "numerator": 38,
+          "denominator": 25,
+          "value": 1.52
+        },
+        "reason": "Arithmetic agrees with reported units. Descriptive mean per reported positive entry only; unknown completeness, unique operation identity, skill, build, ilvl and zeros. Not P(hit), unconditional EV, independent sample or current Retail coefficient."
+      },
+      {
+        "inputItemID": 40959,
+        "outputItemID": 34052,
+        "sourceRecordID": "legacy-20261201-2239rc003",
+        "reportedUnits": 2,
+        "positiveEntries": null,
+        "reason": "Quantity alone does not prove two hits."
+      }
+    ],
+    "consumerRouting": {
+      "finding": "All three rows sourceKind=reference and casts=null. Current reference_ranges accepts positive integer minSeen/maxSeen for exact method/input/output/batch without profile/epoch keys; ordinary matching anchor required for downstream use. The new study key and row IDs are absent from exact main retail-admission exclusions; narrative hold alone is not a demonstrated machine quarantine. 34054 (2–5) and 34055 (1–2) are therefore potential range candidates if effective loader rows survive and a matching ordinary model exists. 34052 has no range. No exact anchor established by default-branch search; no loader or runtime execution and no assertion that the rows reached production. Existing reviewed-reference exception applies only exact reviewed prior hashes; do not relabel as study.",
+      "policyBlobSHA": "40f757b24a6778e6e593a7e964d4b7cbee1b4093"
+    },
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0,
+    "next": "Verify effective rows, ordinary anchor and exact compiled range consumer; preserve 34055 conditional source fact separately even if dust conflict holds. If cross-epoch range leakage proven, use scoped metadata/adapter review, not blanket input exclusion; maintain unknown N and H."
   }
 }
