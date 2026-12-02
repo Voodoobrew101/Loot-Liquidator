@@ -1,87 +1,28 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-02T03:02:41.601Z",
-  "status": "ACTIVE_NEW_LEDGER_SCHEMA_SCOPE_NO_NUMERIC_ADMISSION",
+  "updated_at": "2026-12-02T04:03:05.411Z",
+  "status": "ACTIVE_NEW_RELEASE_SCREEN_NO_NUMERIC_ADMISSION",
   "task_ids": [
-    "T0039",
-    "T0045",
+    "T0026",
+    "T0048",
     "T0047",
     "T0052"
   ],
   "exact_gaps_targeted": [
-    "New versioned Retail financial ledger: determine whether actual salvage and disenchant output receipts retain full input/output, denominator, rank, profile and physical refund units."
+    "New Dec 1 Disenchantry release: whether source offers independent, matched Retail DE operation receipts with at-cast item/bonus, build, rank, skill/spec and complete output denominators."
   ],
-  "newly_verified_fields_cohorts": [
-    {
-      "checkedAt": "2026-12-02T03:02:41.601Z",
-      "mainPin": "e3f9f229f4b6e9d83a2c7437026139485153b108",
-      "researchPinReviewed": "57db3409e54220040c7dd517c2f80a78693ec239",
-      "scope": "New December 1 release source screening for physical processing receipts; no replay of cutoff catalogue.",
-      "sourceIdentity": {
-        "name": "Craftonomics (formerly Craft Profit)",
-        "version": "5.30.0",
-        "releaseFileID": 9959099,
-        "commit": "67bcec3f39db39db22fd509daf9d84353e588aba",
-        "blobs": {
-          "Results.lua": "61bd709de469276a00365630917eab690bbe3b57",
-          "Ledger.lua": "7438ce91ae880b1958e0f705480fdeb86ab166cc",
-          "Procs.lua": "5fb3afeb2bc6c2b9a155714d5f190a4f0a9ca855"
-        }
-      },
-      "findings": [
-        {
-          "field": "salvage receipts",
-          "detail": "CraftSalvage start hook retains recipeID, requested repeat count and optional matching UI model, not salvage input selector. TRADE_SKILL_ITEM_CRAFTED_RESULT feeds financial ledger. Persisted craft rows contain timestamp, character/profession, recipeID, one itemID/rank/qty and financial quantities; qty coerces missing/zero to one, missing item/model may skip entry. No explicit operation ID, exact input selector/batch, full output vector, refund vector, build or skill/profile. Used rows only record consumed materials already known as crafted items; not a complete input ledger. A populated export may support limited positive output facts but no general completed-cast denominator or yield from ledger row counts."
-        },
-        {
-          "field": "disenchant receipts",
-          "detail": "Disenchant spell success opens a three-second time window; loot reader captures positive loot only. The input is inferred from the first declining itemID among known crafted items, not an exact at-cast itemLink. RecordDisenchant skips empty loot and writes one row per material using spell 13262; source item only appears in used ledger if known and costToMake succeeds. Time grouping cannot establish exact source, joint cohort, missing/zero outcomes or denominator."
-        },
-        {
-          "field": "proc sizes",
-          "detail": "Positive multicraft ratios use extra/(quantity-extra); resourcefulnessShare samples capped gold-value returned/basic-cost ratio, not material-unit savings. Character/profession aggregate has no recipe-specific profile or all-cast denominator. Base 1.25 extra and 0.30 saved are explicit estimates until 10 positive procs, not observed coefficients; no authorization to enable Multicraft or import this generic price-weighted ratio as physical yield."
-        },
-        {
-          "field": "secondary source",
-          "detail": "Callipso Used In v1.1.2 (Nov 30) explicitly omits salvage recipes, including prospecting and milling. Publisher describes game-client recipe inventory with live learned-recipe flags, not processing evidence; missing salvage rows are not evidence of ineligibility."
-        }
-      ],
-      "sourceLinks": [
-        "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Results.lua#L305-L369",
-        "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Ledger.lua#L1283-L1332",
-        "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Gone.lua#L545-L647",
-        "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Ledger.lua#L1399-L1445",
-        "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Procs.lua#L10-L33",
-        "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Procs.lua#L186-L202",
-        "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Ledger.lua#L46-L76",
-        "https://www.curseforge.com/wow/addons/craftonomics/files/9959099",
-        "https://www.curseforge.com/wow/addons/callipsousedin"
-      ],
-      "observedOperations": null,
-      "independentCohortsAdded": 0,
-      "admittedModels": 0,
-      "actualUserSavedVariablesAvailable": false,
-      "compiledRuntimeExecuted": false
-    }
-  ],
+  "newly_verified_fields_cohorts": [],
   "source_links": [
-    "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Results.lua#L305-L369",
-    "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Ledger.lua#L1283-L1332",
-    "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Gone.lua#L545-L647",
-    "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Ledger.lua#L1399-L1445",
-    "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Procs.lua#L10-L33",
-    "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Procs.lua#L186-L202",
-    "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Ledger.lua#L46-L76",
-    "https://www.curseforge.com/wow/addons/craftonomics/files/9959099",
-    "https://www.curseforge.com/wow/addons/callipsousedin"
+    "https://www.curseforge.com/wow/addons/disenchantry/files/9952318",
+    "https://www.curseforge.com/wow/addons/disenchantry/files/all"
   ],
   "evidence_files": [
     "research/v3/evidence/legacy/2026-12-01T2239-reinforced-cobalt-chestpiece-positive-bins.jsonl"
   ],
-  "previous_checkpoint": "fd04f7b5326407f2b8b8e2b3dc7f01c8fe73fe6f",
-  "verified_commit_sha": "57db3409e54220040c7dd517c2f80a78693ec239",
-  "checked_research_branch_head_before_status_write": "57db3409e54220040c7dd517c2f80a78693ec239",
+  "previous_checkpoint": "5e49a71c1b1720101ce5b1d1128501f931a8d5e8",
+  "verified_commit_sha": "18332b551a7c561b457944fd4cc84bc585048ad4",
+  "checked_research_branch_head_before_status_write": "18332b551a7c561b457944fd4cc84bc585048ad4",
   "main_head_checked": "e3f9f229f4b6e9d83a2c7437026139485153b108",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -97,26 +38,24 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "reviewedResearchHead": "57db3409e54220040c7dd517c2f80a78693ec239",
+    "reviewedResearchHead": "18332b551a7c561b457944fd4cc84bc585048ad4",
     "reviewedMain": "e3f9f229f4b6e9d83a2c7437026139485153b108",
     "reviewedInstructions": [
       "charter",
       "three-pass plan",
       "pass-1",
       "v3 README",
-      "master role",
       "evidence format",
       "mechanics",
       "queue",
       "strategy",
-      "flags",
-      "build review and preparation source"
+      "flags"
     ],
-    "CI": "Read jobs from existing main Validate consolidated addon run 46698494524: lupa-shim and lua51 success. Commit workflow lookup returned no PR-triggered runs for main or reviewed research head; no fresh exact-head research CI asserted.",
+    "CI": "GitHub Actions list directly confirms existing Verify five-agent completion run 46804909165 success at reviewed research head; not a fresh test executed here.",
     "executedChecks": [
-      "Compared prior coordinator commit to research head: four quiet-status files only. Read four worker reports; no new independent cohort in reported scope.",
-      "Verified public release-linked repository main at 67bcec3f39db39db22fd509daf9d84353e588aba. Read exact-pin result capture, ledger persistence, disenchant input inference, positive proc learning and source descriptions.",
-      "No compiler, Lua or live-client execution; no actual player ledger obtained."
+      "Compared previous coordinator checkpoint to research head: four worker status files changed only; each report states no new independent numerical cohort.",
+      "Screened new public release file 9952318, checked published flavor/version and changelog absence; exact CDN retrieval failed DNS.",
+      "No new numeric evidence, compiler or Lua execution, no in-game tests."
     ],
     "compiledRuntimeExecuted": false,
     "liveClientExecuted": false,
@@ -253,9 +192,10 @@
     "2026-12-02T00:02:28.800Z: 282402 source mirrors already inspected by legacy worker; independently checked new row arithmetic and main range routing. Do not revisit mirrors; reopen on actual original ledger or effective-row/compiled consumer test. Nov30 patch note already recorded; ProfitHUB public search no package source.",
     "2026-12-02T01:05:21.645Z: Exact ordinary 40959 baseline anchor check complete for pinned main; adjacent 40955/40957 and category keys cannot substitute. Reopen only on effective exact current anchor, new scoped evidence or compiled proof; do not repeat unchanged committed file scan.",
     "2026-12-02T01:57:44.556Z: SimpleTradeSkillExporter tse-v1.5.0 exact tagged Retail Lua is learned-recipe label/link inventory, no batch/selector or yield receipts, filtered omissions not evidence of unlearned status. Mich's Data Export and Profession Diary Forever-only. Reopen only changed export schema or actual new scoped Retail recipe/operation data.",
-    "2026-12-02T03:02:41.601Z: Craftonomics 5.30.0 exact source shows incomplete physical input/outcome ledger, positive-only proc aggregates and heuristic disenchant linkage. Callipso Used In v1.1.2 explicitly omits salvage. Reopen on changed schema or independent original complete scoped Retail logs; do not count financial rows, requested casts or timestamp grouping as sample N."
+    "2026-12-02T03:02:41.601Z: Craftonomics 5.30.0 exact source shows incomplete physical input/outcome ledger, positive-only proc aggregates and heuristic disenchant linkage. Callipso Used In v1.1.2 explicitly omits salvage. Reopen on changed schema or independent original complete scoped Retail logs; do not count financial rows, requested casts or timestamp grouping as sample N.",
+    "2026-12-02T04:03:05.411Z: Disenchantry 1.3.4 (9952318) has no changelog, mixed game flavors and no public matched operations; exact ZIP retrieval DNS failed. Reopen only with accessible changed package or original scoped Retail ledger; no repeat listing review."
   ],
-  "next_concrete_step": "Seek newly published complete matched Retail operation receipts with actual build, item/rank, required and consumed quantities, full output/zero vector and profile; preserve ten scoped confidence-mask candidates and owner catalogue receipt. Reopen Craftonomics only with genuine scoped source data or changed capture schema; no repeated listing or financial-ledger transcription.",
+  "next_concrete_step": "Seek new original Retail operation receipts with explicit build, complete item/bonus/rank and profile, required/consumed input, complete output/zero and refund vectors; do not repeat previously screened software listings. Preserve ten scoped confidence correction candidates; full exact-pin loader/consumer regression still outstanding.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -3379,6 +3319,36 @@
       "https://github.com/Archydude/Craftonomics/blob/67bcec3f39db39db22fd509daf9d84353e588aba/Ledger.lua#L46-L76",
       "https://www.curseforge.com/wow/addons/craftonomics/files/9959099",
       "https://www.curseforge.com/wow/addons/callipsousedin"
+    ],
+    "observedOperations": null,
+    "independentCohortsAdded": 0,
+    "admittedModels": 0,
+    "actualUserSavedVariablesAvailable": false,
+    "compiledRuntimeExecuted": false
+  },
+  "latest_disenchantry_134_release_screen": {
+    "checkedAt": "2026-12-02T04:03:05.411Z",
+    "mainPin": "e3f9f229f4b6e9d83a2c7437026139485153b108",
+    "researchPinReviewed": "18332b551a7c561b457944fd4cc84bc585048ad4",
+    "scope": "Post-cutoff new release screening for exact Retail disenchanting physical receipts; no replay of already catalogued sources.",
+    "sourceIdentity": {
+      "name": "Disenchantry",
+      "author": "x_Raven_x",
+      "projectID": 1704637,
+      "fileID": 9952318,
+      "version": "1.3.4",
+      "published": "2026-12-01",
+      "advertisedRetailVersion": "12.1.5",
+      "mixedFlavors": true
+    },
+    "findings": [
+      "New 1.3.4 release is distinct from previously screened 1.3.2; author file page explicitly has no changelog. Release listing alone does not identify any changed receipt schema or a Retail conversion table.",
+      "The same file advertises multiple Classic/Forever and Retail flavors. No per-operation build, source item variant, output vector or independent study is available on the file page; do not treat the publication date, interface version or ZIP size as observed Retail data.",
+      "Attempted the exact versioned CDN package download once; DNS resolution failed (curl exit 6). No source bytes, hash or schema comparison verified. Do not infer changed or unchanged internals from public listing."
+    ],
+    "sourceLinks": [
+      "https://www.curseforge.com/wow/addons/disenchantry/files/9952318",
+      "https://www.curseforge.com/wow/addons/disenchantry/files/all"
     ],
     "observedOperations": null,
     "independentCohortsAdded": 0,
