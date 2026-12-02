@@ -1,28 +1,29 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-02T19:05:24.284Z",
-  "status": "active_new_retail_epoch_scope",
+  "updated_at": "2026-12-02T19:58:56.105Z",
+  "status": "active_new_live_patch_scope",
   "task_ids": [
     "T0052",
     "T0026"
   ],
   "exact_gaps_targeted": [
-    "New Retail build distribution and applicability of packaged native disenchant restrictions; distinguish current source build, player at-cast build, temporary content access, and numerical output evidence."
+    "12.1.7 official profession changes versus old client-table effects; identify exact Midnight gathering nodes, distinguish timing, cooldown, gathering and conversion effects. Build-matched native disenchant flag delta remains open."
   ],
   "newly_verified_fields_cohorts": [
-    "December 2 03:33 UTC product snapshot: US and EU 12.1.7.71240, CN/KR/TW/SG/XX still 12.1.5.70961. Prior Dec 1 22:41 UTC US version label 12.1.7.71238 but reported Build ID 71235; preserve both fields without resolving the mismatch. Official December 2 known issues confirms content live but reports temporary Dragonflight raid/dungeon access issue, not a DE rule. Main packaged restriction source is still 12.1.7.70493; current denial function permits packaged native IDs without matching current build. No new conversion rates or actual restriction-bit differences verified."
+    "November 30 official 12.1.7 notes confirm increased Deftness for Midnight Bountiful Harvests and Plentiful Ores, and Patron Order completion no longer consumes recipe cooldowns. No numeric Deftness change or milestone is given. Main build 70961 catalog maps the named Midnight nodes to Herbalism 104481/line 2912 and Mining 105568/line 2916; neither pinned parent node has a Deftness-labelled base entry or milestone. The old data has distinct skill, Finesse, Perception and two Herbalism gathering min/max bonuses. Do not infer replacement or addition at specific milestones, alter existing yields or apply gathering timing to processing. Patron cooldown exception is not generic crafting cooldown removal."
   ],
   "source_links": [
-    "https://www.blizztrack.com/view/wow",
-    "https://us.forums.blizzard.com/en/wow/t/midnight-echoes-of-the-worldcore-content-update-known-issues-and-information/2435304/1",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/database/sources/DB2Restrictions.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/LootLiquidator/Core.lua#L1350-L1370"
+    "https://worldofwarcraft.blizzard.com/en-us/news/24317868/midnight-echoes-of-the-worldcore-content-update-notes",
+    "https://pullwise.gg/updates/news-2026-12-01-worldcore-patch-notes",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/database/research/profession-effect-catalog-70961.json",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/database/research/profession-effect-coverage.json",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/tools/profession_effect_inventory.py#L387-L388"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "919f45f3c683d508572fb8ad09b7ff64a4e395ba",
-  "verified_commit_sha": "cd667e51278bbc9430e37a6aafa650dfc2097afd",
-  "checked_research_branch_head_before_status_write": "cd667e51278bbc9430e37a6aafa650dfc2097afd",
+  "previous_checkpoint": "3e551bc1eac8cb5a93a4d61e81ed3c6ab84d9bd4",
+  "verified_commit_sha": "1185fde66715975d7f103f3a022f927cb3498b24",
+  "checked_research_branch_head_before_status_write": "1185fde66715975d7f103f3a022f927cb3498b24",
   "main_head_checked": "1106ecfb598d3b02a1bafbf75d610179206dbad8",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -38,10 +39,11 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read owner charter, plan and PASS-1, research README, evidence schema, mechanics, queue, strategy, flags, master role and prior checkpoint; reviewed four worker reports at cd667e51. Comparison from previous checkpoint to cd667e51 showed only four worker-status changes. Main push workflow 46930117322 completed success (Validate consolidated addon); research cd667e51 push query returned no runs. Directly read current main restriction header, Core denial function and build review entry points. No local compiler, full resolver, Lua or live-game test executed."
+    "Source-original official patch note and dated independent mirror read. Parsed exact committed profession effect catalog and coverage JSON for two named Midnight nodes, inspected all 20 milestones (9 Herbalism, 11 Mining), base entries, and inventory classification. No matching Deftness entries in either pinned parent node, no exact new numeric magnitude or location established. Read current main build pipeline, research instructions, queue, flags, prior checkpoint and four recent worker reports; no new worker numerical admissions reported. Main CI 46930117322 completed success (read only); PR22/23 closed unmerged, no action. Exact 71240 ItemSparse CSV not accessible through public endpoint in this run. No full compiler, local Lua, resolver, tooltip or live-client tests executed."
   ],
   "blockers": [
-    "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them."
+    "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
+    "Need current-build TraitNode/entry/definition and profession effect table/hotfix provenance for the named two nodes, including exact affected ranks and amounts. Official note does not establish whether old effects changed or new entries appeared. No new active admissions; do not claim consumer verification."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -147,9 +149,10 @@
     "2026-12-02T16:03:07.044Z: 8-file exact 13856/14132 Dream Dust raw projection and ordinary runtime category 14132 inspected. Four Svstoned mirror copies and independent Thottbot one-cast row versus nominal three-crafted row identified. Do not repeat unchanged targeted reads; reopen with effective-loader/consumer verification or independent applicable modern evidence.",
     "2026-12-02T16:59:39.151Z: Croda Dec 2011 blog original and Feb 2012 commenter directly read, no further denominator/profile/rank or recipe evidence. July page inaccessible this run. Do not re-read or repeat two mean transcriptions without new exact provenance or consumer proof.",
     "2026-12-02T18:01:45.386Z: Dustmonger 1.0.0 exact file 9632387 is Forever 1.60.1 only; guide odds and Classic epic assumptions, local learning is not published Retail receipts. Dusterist 1.2.2 explicitly Forever, uses ForeverForge Auction's existing verdict rather than new observed output. Reopen only separately scoped Retail release or independently published matched receipts. 257849 and zouxlol Whiptail source copies already archived; do not re-transcribe.",
-    "2026-12-02T19:05:24.284Z: Dec 2 03:33 UTC BlizzTrack snapshot and Blizzard known-issues post read; no repeat of Nov30 profession notes, no new conversion coefficient. Alternative DB2 tracker unchanged at Dec1 01:40 UTC, 70961 and no comparison data. Reopen when exact new DB2 bytes or changed source are available."
+    "2026-12-02T19:05:24.284Z: Dec 2 03:33 UTC BlizzTrack snapshot and Blizzard known-issues post read; no repeat of Nov30 profession notes, no new conversion coefficient. Alternative DB2 tracker unchanged at Dec1 01:40 UTC, 70961 and no comparison data. Reopen when exact new DB2 bytes or changed source are available.",
+    "2026-12-02T19:58:56.105Z: official 12.1.7 notes now checked; two named gathering nodes scoped against 70961 parent catalog; no numeric new Deftness or affected rank given. Patron cooldown exception, Wormhole fix and gathering time are not conversion returns. Reopen only new exact-build effect rows or independent scoped operation data. 71240 ItemSparse CSV endpoint inaccessible; do not keep repeating same failed URL unchanged."
   ],
-  "next_concrete_step": "Obtain build-matched native restriction/processable flag differences or a source-supported contradictory positive operation, with item variant and actual client build; then request scoped consumer proof. Seek only new original Retail receipts, not repeated unchanged sources.",
+  "next_concrete_step": "Seek newly available exact-build 71240 profession effect and ItemSparse restriction deltas, or genuinely new published independent Retail operation evidence. Preserve earlier candidate masks and do not repeat official notes or old catalogue node scan unchanged.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -4997,5 +5000,77 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/database/sources/DB2Restrictions.lua",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/LootLiquidator/Core.lua#L1350-L1370"
     ]
+  },
+  "latest_dec2_official_profession_patch_scope": {
+    "checkedAt": "2026-12-02T19:58:56.105Z",
+    "mainRevision": "1106ecfb598d3b02a1bafbf75d610179206dbad8",
+    "researchRevisionRead": "1185fde66715975d7f103f3a022f927cb3498b24",
+    "patch": "12.1.7",
+    "officialPostDate": "2026-11-30",
+    "catalogBuild": "12.1.5.70961",
+    "catalogBlob": "604c91a2f39761035b781dd230eb05538b74cebd",
+    "coverageBlob": "6feb80b3b88ad83d36f32e6ea19aa10ca44c8a70",
+    "inventoryCodeBlob": "801c1fb92b5516ab9becfd151fc5f2a3fdd0a3c1",
+    "nodes": [
+      {
+        "profession": "Herbalism",
+        "expansionID": 11,
+        "lineID": 2912,
+        "nodeID": 104481,
+        "name": "Bountiful Harvests",
+        "oldBaseEntries": [
+          129113,
+          129107
+        ],
+        "oldMilestoneCount": 9,
+        "oldDeftnessEntries": [],
+        "oldGatheringRangeEffects": [
+          {
+            "entryID": 129102,
+            "points": 20,
+            "dimension": "maximum",
+            "amount": 1
+          },
+          {
+            "entryID": 129098,
+            "points": 40,
+            "dimension": "minimum",
+            "amount": 1
+          }
+        ],
+        "newDeftnessAmount": null,
+        "newAffectedRank": null
+      },
+      {
+        "profession": "Mining",
+        "expansionID": 11,
+        "lineID": 2916,
+        "nodeID": 105568,
+        "name": "Plentiful Ores",
+        "oldBaseEntries": [
+          130286,
+          130282
+        ],
+        "oldMilestoneCount": 11,
+        "oldDeftnessEntries": [],
+        "newDeftnessAmount": null,
+        "newAffectedRank": null
+      }
+    ],
+    "patronCooldown": {
+      "scope": "Patron Order completion only",
+      "numericYieldChange": null
+    },
+    "scope": "Official patch semantics and exact old parent node metadata only; no child-node exhaustive scan, new DB2 diff or current character observation.",
+    "sourceLinks": [
+      "https://worldofwarcraft.blizzard.com/en-us/news/24317868/midnight-echoes-of-the-worldcore-content-update-notes",
+      "https://pullwise.gg/updates/news-2026-12-01-worldcore-patch-notes",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/database/research/profession-effect-catalog-70961.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/database/research/profession-effect-coverage.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/tools/profession_effect_inventory.py#L387-L388"
+    ],
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0,
+    "productionChanged": false
   }
 }
