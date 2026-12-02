@@ -1,29 +1,29 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-02T19:58:56.105Z",
-  "status": "active_new_live_patch_scope",
+  "updated_at": "2026-12-02T21:10:39.328Z",
+  "status": "active_new_upstream_release_screen",
   "task_ids": [
     "T0052",
     "T0026"
   ],
   "exact_gaps_targeted": [
-    "12.1.7 official profession changes versus old client-table effects; identify exact Midnight gathering nodes, distinguish timing, cooldown, gathering and conversion effects. Build-matched native disenchant flag delta remains open."
+    "New Dec 2 TSM Retail 12.1.7 release: distinguish available auction pricing interface from newly supplied conversion statistics; no duplicate historic TSM table work."
   ],
   "newly_verified_fields_cohorts": [
-    "November 30 official 12.1.7 notes confirm increased Deftness for Midnight Bountiful Harvests and Plentiful Ores, and Patron Order completion no longer consumes recipe cooldowns. No numeric Deftness change or milestone is given. Main build 70961 catalog maps the named Midnight nodes to Herbalism 104481/line 2912 and Mining 105568/line 2916; neither pinned parent node has a Deftness-labelled base entry or milestone. The old data has distinct skill, Finesse, Perception and two Herbalism gathering min/max bonuses. Do not infer replacement or addition at specific milestones, alter existing yields or apply gathering timing to processing. Patron cooldown exception is not generic crafting cooldown removal."
+    "Publisher release 9968615 documents 12.1.7 compatibility and UI/login/auction-duration changes, not a Retail numerical conversion update. Exact package not retrieved; actual current Destroy data remains unverified. Zero independent operations and zero new numerical admissions."
   ],
   "source_links": [
-    "https://worldofwarcraft.blizzard.com/en-us/news/24317868/midnight-echoes-of-the-worldcore-content-update-notes",
-    "https://pullwise.gg/updates/news-2026-12-01-worldcore-patch-notes",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/database/research/profession-effect-catalog-70961.json",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/database/research/profession-effect-coverage.json",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/tools/profession_effect_inventory.py#L387-L388"
+    "https://www.curseforge.com/wow/addons/tradeskill-master/files/9968615",
+    "https://support.tradeskillmaster.com/en_US/known_issues/known-issues-in-retail-wow",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/LootLiquidator/Core.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/LootLiquidator/TSMOperations.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/docs/CURRENT-BASELINE-REVIEW.md"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "3e551bc1eac8cb5a93a4d61e81ed3c6ab84d9bd4",
-  "verified_commit_sha": "1185fde66715975d7f103f3a022f927cb3498b24",
-  "checked_research_branch_head_before_status_write": "1185fde66715975d7f103f3a022f927cb3498b24",
+  "previous_checkpoint": "3f4380403b87dea5d93b7319cc289d309844363c",
+  "verified_commit_sha": "85ef530fc5c8b44b3abc9f78ca1b7bf63874ebb3",
+  "checked_research_branch_head_before_status_write": "85ef530fc5c8b44b3abc9f78ca1b7bf63874ebb3",
   "main_head_checked": "1106ecfb598d3b02a1bafbf75d610179206dbad8",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -39,11 +39,12 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Source-original official patch note and dated independent mirror read. Parsed exact committed profession effect catalog and coverage JSON for two named Midnight nodes, inspected all 20 milestones (9 Herbalism, 11 Mining), base entries, and inventory classification. No matching Deftness entries in either pinned parent node, no exact new numeric magnitude or location established. Read current main build pipeline, research instructions, queue, flags, prior checkpoint and four recent worker reports; no new worker numerical admissions reported. Main CI 46930117322 completed success (read only); PR22/23 closed unmerged, no action. Exact 71240 ItemSparse CSV not accessible through public endpoint in this run. No full compiler, local Lua, resolver, tooltip or live-client tests executed."
+    "Read current main charter, three-pass plan/PASS-1, research instructions/schema/mechanics/queue/strategy/flags and current verified catalogue receipt. Research head 85ef530fc5c8b44b3abc9f78ca1b7bf63874ebb3 CI 46965522023 success; main CI 46930117322 success, read only. PR22/23 closed unmerged, no action. Read four current worker status reports (20:12–20:38 UTC), no reported independent numerical cohort; not a substitute for original source validation. Fresh official publisher changelog and support page read, current main pricing API excerpts and frozen data documentation checked; CDN download failed DNS. No full compiler, Lua, resolver, tooltip or live-client tests executed."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
-    "Need current-build TraitNode/entry/definition and profession effect table/hotfix provenance for the named two nodes, including exact affected ranks and amounts. Official note does not establish whether old effects changed or new entries appeared. No new active admissions; do not claim consumer verification."
+    "Need current-build TraitNode/entry/definition and profession effect table/hotfix provenance for the named two nodes, including exact affected ranks and amounts. Official note does not establish whether old effects changed or new entries appeared. No new active admissions; do not claim consumer verification.",
+    "Exact new TSM package bytes and table-level diff unavailable (CDN DNS failure); release notes alone cannot verify conversion data or live pricing API compatibility. Prior native restriction/effect and ten scoped correction blockers remain."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -150,9 +151,10 @@
     "2026-12-02T16:59:39.151Z: Croda Dec 2011 blog original and Feb 2012 commenter directly read, no further denominator/profile/rank or recipe evidence. July page inaccessible this run. Do not re-read or repeat two mean transcriptions without new exact provenance or consumer proof.",
     "2026-12-02T18:01:45.386Z: Dustmonger 1.0.0 exact file 9632387 is Forever 1.60.1 only; guide odds and Classic epic assumptions, local learning is not published Retail receipts. Dusterist 1.2.2 explicitly Forever, uses ForeverForge Auction's existing verdict rather than new observed output. Reopen only separately scoped Retail release or independently published matched receipts. 257849 and zouxlol Whiptail source copies already archived; do not re-transcribe.",
     "2026-12-02T19:05:24.284Z: Dec 2 03:33 UTC BlizzTrack snapshot and Blizzard known-issues post read; no repeat of Nov30 profession notes, no new conversion coefficient. Alternative DB2 tracker unchanged at Dec1 01:40 UTC, 70961 and no comparison data. Reopen when exact new DB2 bytes or changed source are available.",
-    "2026-12-02T19:58:56.105Z: official 12.1.7 notes now checked; two named gathering nodes scoped against 70961 parent catalog; no numeric new Deftness or affected rank given. Patron cooldown exception, Wormhole fix and gathering time are not conversion returns. Reopen only new exact-build effect rows or independent scoped operation data. 71240 ItemSparse CSV endpoint inaccessible; do not keep repeating same failed URL unchanged."
+    "2026-12-02T19:58:56.105Z: official 12.1.7 notes now checked; two named gathering nodes scoped against 70961 parent catalog; no numeric new Deftness or affected rank given. Patron cooldown exception, Wormhole fix and gathering time are not conversion returns. Reopen only new exact-build effect rows or independent scoped operation data. 71240 ItemSparse CSV endpoint inaccessible; do not keep repeating same failed URL unchanged.",
+    "2026-12-02T21:10:39.328Z: TSM 4.15.11 file 9968615 changelog and Aug 11 Retail known issues checked; no disclosed new Retail conversion rates. CDN retrieval failed DNS. Do not repeat unchanged notes or failed direct URL without changed access/new package. LibItemDB v1.14.0 and Disenchantry 1.3.4 already screened."
   ],
-  "next_concrete_step": "Seek newly available exact-build 71240 profession effect and ItemSparse restriction deltas, or genuinely new published independent Retail operation evidence. Preserve earlier candidate masks and do not repeat official notes or old catalogue node scan unchanged.",
+  "next_concrete_step": "Seek genuinely new original Retail processing data or exact current build restriction/effect or TSM package bytes; keep pricing, conversion and historical applicability separate. Preserve ten candidates; no duplicate catalogue, old release notes or exhausted source reads.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -5072,5 +5074,32 @@
     "newIndependentOperations": 0,
     "newActiveAdmissions": 0,
     "productionChanged": false
+  },
+  "latest_dec2_tsm_release_scope": {
+    "checkedAt": "2026-12-02T21:10:39.328Z",
+    "mainRevision": "1106ecfb598d3b02a1bafbf75d610179206dbad8",
+    "researchRevisionRead": "85ef530fc5c8b44b3abc9f78ca1b7bf63874ebb3",
+    "sourceVersion": "4.15.11",
+    "fileID": 9968615,
+    "published": "2026-12-02",
+    "retailCompatibility": "12.1.7",
+    "publisherChangelog": "Retail compatibility/login repair and named tabs; shared auction time-left repair; other noted changes Classic/Forever. No disclosed Retail conversion data or Destroy rate changes.",
+    "publisherKnownIssues": {
+      "updated": "2026-08-11",
+      "scope": "Publisher support still states no Destroy data for items added in/after Dragonflight; version predates current release, so not conclusive proof of current package contents."
+    },
+    "packageRetrieval": "Attempted direct CDN download; curl exit 6, DNS resolution failed, zero bytes. No ZIP, code diff, table hash or live API values inspected.",
+    "consumerScope": "Current main Core.lua search result shows Price uses optional TSM_API.GetCustomPriceValue via pcall and positive-value gate. TSMOperations.lua uses same API for price expressions; documented frozen itemTSM.lua conversion reference is separate from live auction-price updates. Retail compatibility tag and fixes do not prove a new applicable yield model or resolve missing prices.",
+    "disposition": "No new numerical or identity admissions, no reimport or revision of frozen conversion table. Reopen only on exact new package bytes, publisher-confirmed Retail conversion changes or independently scoped original observations. Earlier LibItemDB v1.14.0 and Disenchantry 1.3.4 were already screened; do not repeat.",
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0,
+    "productionChanged": false,
+    "sourceLinks": [
+      "https://www.curseforge.com/wow/addons/tradeskill-master/files/9968615",
+      "https://support.tradeskillmaster.com/en_US/known_issues/known-issues-in-retail-wow",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/LootLiquidator/Core.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/LootLiquidator/TSMOperations.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1106ecfb598d3b02a1bafbf75d610179206dbad8/docs/CURRENT-BASELINE-REVIEW.md"
+    ]
   }
 }
