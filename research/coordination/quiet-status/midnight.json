@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-02T03:11:53.459Z",
+  "updated_at": "2026-12-02T04:16:12.254Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -2437,11 +2437,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://blizztrack.com/view/wow",
-    "https://blizztrack.com/config/wow/bc/c544b0d0125d6370eab346a3b0af4d06",
-    "https://blizztrack.com/config/wow/bc/26049e5a01e8a904e59a48720fb2c065",
-    "https://blizztrack.com/view/wowt",
-    "https://us.forums.blizzard.com/en/wow/t/big-update-time-again/2434394",
+    "https://www.curseforge.com/wow/addons/tradewright/files/9938206",
+    "https://github.com/ukon1990/Tradewright/blob/58c7dcc296aef8ec17dea9acac20c2f0212d4e10/src/Tradewright/src/data/Tradewright_SourceData.lua",
+    "https://github.com/ukon1990/Tradewright/blob/58c7dcc296aef8ec17dea9acac20c2f0212d4e10/src/Tradewright/src/data/Tradewright_SalvageData.lua",
+    "https://www.curseforge.com/wow/addons/profession-profit-tracker",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
   "blockers": [
@@ -6396,50 +6395,105 @@
         "totalQuantity": null
       },
       "reason": "Direct BlizzTrack Retail product snapshot lines 17–36, 40–127 and 149–165 establishes new US distribution epoch, prior US 71138 and other listed regions still 70961. Retail version-name suffix 71238 conflicts with displayed Build ID 71235; linked exact build config lines 19–36 says WOW-71238patch12.1.7_Retail, uid wow. Separate PTR page lines 17–54 has build ID 71238 but a distinct config/product. Prior Retail config confirms 71138. Preserve all literals without harmonizing discrepancy or treating CDN metadata as player GetBuildInfo, observed cast, or actual realm availability. Dec 1 forum download discussion confirms participant patch-download context, not processing receipts or exact reopening. No rate change or yield inferred."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/tradewright/files/9938206",
+      "publisher": "ukon1990",
+      "published": "2026-11-30",
+      "version": "1.2.1",
+      "task_ids": [
+        "T0026",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "new_release_delta_unchanged_public_data_blobs_no_new_cohort",
+      "source_reported": {
+        "supported_retail_version": "12.1.7",
+        "supported_forever_version": "1.60.1",
+        "checked_source_head": "58c7dcc296aef8ec17dea9acac20c2f0212d4e10",
+        "source_data_blob": "ec07b48784d647672a006f02b90c551a2c936d93",
+        "salvage_data_blob": "37a5990e1c6e42cfc47f87c38ee37d827b461da1",
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "related_sources": [
+        "https://github.com/ukon1990/Tradewright/blob/58c7dcc296aef8ec17dea9acac20c2f0212d4e10/src/Tradewright/src/data/Tradewright_SourceData.lua",
+        "https://github.com/ukon1990/Tradewright/blob/58c7dcc296aef8ec17dea9acac20c2f0212d4e10/src/Tradewright/src/data/Tradewright_SalvageData.lua"
+      ],
+      "reason": "Version-specific release lines 175–208 describe profession UI and a consumed reagent-stack error fix, not observed yields. The independently checked November 30 upstream head retains the exact two previously screened data blob SHAs: empty collected source map and no Retail bundled salvage yields. No assumption about private SavedVariables or identity of release zip with upstream head. No re-transcription or admission; only revisit on new data blobs or a public cast-linked export."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/profession-profit-tracker",
+      "publisher": "goroar",
+      "published": "2026-11-30",
+      "version": "0.17.1",
+      "task_ids": [
+        "T0026",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "excluded_post_cutoff_forever_only_price_calculator",
+      "reason": "Direct publisher lines 105–160 scope the latest release to Forever 1.60.1 and describe known recipe costs, auction sales and inventory; no Retail process observations or completed cast/zero-inclusive ledger."
     }
   ],
-  "next_concrete_step": "Seek new player-published post-maintenance Retail receipts with actual GetBuildInfo, region, complete at-cast item/bonus/ilvl, skill/spec, input/output ranks, operation counts and zero-inclusive outputs. Keep CDN version/build discrepancy and regional rollout separate from observed sessions. Then Tin/Diamond unlock, refund-aware Copper/Silver and milling cohorts. Revisit issue #97 only on intake/parser change; no repeated static builds or cutoff studies.",
-  "verified_base_commit_sha": "5e49a71c1b1720101ce5b1d1128501f931a8d5e8",
+  "next_concrete_step": "Seek new public player receipts after regional 12.1.7 rollout: exact at-cast build, gear variant/bonus/ilvl and profession skill/spec, or ore/herb input rank, complete gross operations/refunds and output ranks/zero-inclusive ledger. For Tradewright, only a changed public salvage/source blob or genuine original export is a trigger. Await dedicated issue #97 change; no cutoff recataloguing or repeated static tables.",
+  "verified_base_commit_sha": "1e11caa22ffb49cecd93f01d00948372d761f684",
   "commit_sha": null,
   "verified_commit_sha": null,
   "commit_note": "Self-referential commit SHA cannot be embedded; verify resulting status commit and branch blob externally.",
   "new_leads_screened": [
     {
-      "url": "https://blizztrack.com/view/wow",
-      "related_sources": [
-        "https://blizztrack.com/config/wow/bc/c544b0d0125d6370eab346a3b0af4d06",
-        "https://blizztrack.com/config/wow/bc/26049e5a01e8a904e59a48720fb2c065",
-        "https://blizztrack.com/view/wowt",
-        "https://us.forums.blizzard.com/en/wow/t/big-update-time-again/2434394"
-      ],
-      "published": "2026-12-01",
+      "url": "https://www.curseforge.com/wow/addons/tradewright/files/9938206",
+      "publisher": "ukon1990",
+      "published": "2026-11-30",
+      "version": "1.2.1",
       "task_ids": [
         "T0026",
-        "T0049",
-        "T0005",
         "T0039",
         "T0045"
       ],
-      "disposition": "new_verified_regional_distribution_build_context_not_observed_cast",
+      "disposition": "new_release_delta_unchanged_public_data_blobs_no_new_cohort",
       "source_reported": {
-        "snapshot_utc": "2026-12-01T22:41:00Z",
-        "US_retail_version_name": "12.1.7.71238",
-        "US_retail_version_table_build_id": 71235,
-        "US_retail_config_build_name": "WOW-71238patch12.1.7_Retail",
-        "US_retail_config_uid": "wow",
-        "previous_snapshot_utc": "2026-12-01T21:49:00Z",
-        "previous_US_retail_version_name": "12.1.7.71138",
-        "previous_US_retail_build_id": 71138,
-        "EU_CN_KR_TW_SG_retail_version_name": "12.1.5.70961",
-        "PTR_version_name": "12.1.7.71238",
-        "PTR_build_id": 71238,
-        "actual_US_reopening_time": null,
-        "observed_session_build": null,
+        "supported_retail_version": "12.1.7",
+        "supported_forever_version": "1.60.1",
+        "checked_source_head": "58c7dcc296aef8ec17dea9acac20c2f0212d4e10",
+        "source_data_blob": "ec07b48784d647672a006f02b90c551a2c936d93",
+        "salvage_data_blob": "37a5990e1c6e42cfc47f87c38ee37d827b461da1",
+        "inputItemID": null,
+        "outputItemID": null,
         "completed_casts": null,
         "castsWithDrop": null,
-        "totalQuantity": null
+        "totalQuantity": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
       },
-      "reason": "Direct BlizzTrack Retail product snapshot lines 17–36, 40–127 and 149–165 establishes new US distribution epoch, prior US 71138 and other listed regions still 70961. Retail version-name suffix 71238 conflicts with displayed Build ID 71235; linked exact build config lines 19–36 says WOW-71238patch12.1.7_Retail, uid wow. Separate PTR page lines 17–54 has build ID 71238 but a distinct config/product. Prior Retail config confirms 71138. Preserve all literals without harmonizing discrepancy or treating CDN metadata as player GetBuildInfo, observed cast, or actual realm availability. Dec 1 forum download discussion confirms participant patch-download context, not processing receipts or exact reopening. No rate change or yield inferred."
+      "related_sources": [
+        "https://github.com/ukon1990/Tradewright/blob/58c7dcc296aef8ec17dea9acac20c2f0212d4e10/src/Tradewright/src/data/Tradewright_SourceData.lua",
+        "https://github.com/ukon1990/Tradewright/blob/58c7dcc296aef8ec17dea9acac20c2f0212d4e10/src/Tradewright/src/data/Tradewright_SalvageData.lua"
+      ],
+      "reason": "Version-specific release lines 175–208 describe profession UI and a consumed reagent-stack error fix, not observed yields. The independently checked November 30 upstream head retains the exact two previously screened data blob SHAs: empty collected source map and no Retail bundled salvage yields. No assumption about private SavedVariables or identity of release zip with upstream head. No re-transcription or admission; only revisit on new data blobs or a public cast-linked export."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/profession-profit-tracker",
+      "publisher": "goroar",
+      "published": "2026-11-30",
+      "version": "0.17.1",
+      "task_ids": [
+        "T0026",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "excluded_post_cutoff_forever_only_price_calculator",
+      "reason": "Direct publisher lines 105–160 scope the latest release to Forever 1.60.1 and describe known recipe costs, auction sales and inventory; no Retail process observations or completed cast/zero-inclusive ledger."
     }
   ],
   "catalogue_checkpoint": {
@@ -6455,19 +6509,19 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "0923c1285357feef195051eca487e383a3f8a922",
+  "previous_verified_status_commit_sha": "9704875d5e54c430d625ae46383d4c01ac05c768",
   "current_search_delta": {
-    "date_window": "2026-11-25 through 2026-12-01 (local), emphasis on Dec 1 newly published results",
+    "date_window": "2026-11-20 through 2026-12-01 (local), focused on post-cutoff public data and new release deltas",
     "channels": [
-      "Fresh named Midnight DE, ore/Diamond and milling searches across web, Reddit, Blizzard forums, GitHub and CurseForge indexing; no independent post-maintenance item-linked processing receipt surfaced. Older guides and Forever-only results not retranscribed.",
-      "New regional Retail and PTR version snapshots and two exact Retail configuration files verified. Dec 1 player patch-download thread provides no completed processing data."
+      "Named DE/wristband, Tin/Diamond, Copper/Silver, and pigment/milling searches across web, Wowhead, Reddit indexing, CurseForge and current upstream GitHub release data. Previously recorded JD3K and selected wrist variants not recopied. Older Glimmering Powder knowledge-catch-up discussion and PTR-only indexed results are not target material cohorts; no cutoff recataloguing.",
+      "Verified new Tradewright release change and exact upstream data blob identity; screened newly surfaced Forever profit tool."
     ],
-    "result": "New distribution-build provenance only: US Retail version name 12.1.7.71238 versus version-table build ID 71235; linked Retail config names 71238, previous US 71138; other listed Retail regions still 70961. PTR 71238 is separate. No at-cast build, item/rank/skill fields or numerical cohorts verified. No evidence JSONL or cutoff recataloguing.",
+    "result": "No independent new numerical material cohort. Tradewright 1.2.1 reports UI/reagent handling fixes; public source and salvage data blobs unchanged. No observed item/skill/build/rank, completed operations, output hits, totals or zero-inclusive distributions verified. No evidence JSONL.",
     "issue97": {
       "state": "open",
       "comments": 1,
       "updated_at": "2026-11-28T16:59:43Z",
-      "disposition": "Metadata unchanged; dedicated intake holds unsupported cast-transfer/4. No duplicate parser/admission work."
+      "disposition": "Metadata unchanged; dedicated intake holds unsupported cast-transfer/4. No repeated parser/admission work."
     }
   }
 }
