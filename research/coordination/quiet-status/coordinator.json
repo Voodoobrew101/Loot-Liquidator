@@ -1,28 +1,32 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-02T21:57:25.001Z",
-  "status": "active_new_capture_source_scope_screen",
+  "updated_at": "2026-12-02T22:58:10.536Z",
+  "status": "active_source_export_semantics_verified",
   "task_ids": [
-    "T0026",
     "T0039",
-    "T0048"
+    "T0040",
+    "T0045"
   ],
   "exact_gaps_targeted": [
-    "New-to-coordinator source leads for matched disenchant operations and resourcefulness input savings, distinguishing guild/private data and craft-cost modeling from published Retail output vectors."
+    "Follow up Dragonflight worker's newly reported CraftSim 1.7.7 CSV lead by examining the exact tagged source; distinguish recipe metadata and simulated allocations from completed processing observations."
   ],
   "newly_verified_fields_cohorts": [
-    "Rat Pack 1.3.8 (Nov 29, file 9917374) is explicitly Forever 1.60.1 and guild-restricted; its Classic priors, separate buffed/unbuffed results and 20-result threshold are not Retail evidence. My Crafting Buttons (Retail, Nov 13 listing) describes a disenchant selection UI and patron-order resourcefulness cost weighting using theoretical values below 100 crafts, blended values from 100–300, personal values above 300. These are author-described model thresholds, not observed sample counts, universal coefficients or conversion yields. Neither listing contains a qualifying published operation-linked Retail vector."
+    "Exact CraftSim 1.7.7 (2023-01-12, Retail 10.0.2) /craftsim export serializes current recipe scalar fields, profession stat values and selected/allocated reagent IDs and amounts, not a completed-craft ledger. The current recipe can come from simulation mode. baseItemAmount is the recipe schematic min/max midpoint and expectedQuality comes from recipe operation information; neither is an observed mean or output rank. The exporter omits the nested result table. This establishes a version-specific provenance guard for historical spreadsheets, not a new quantity or empirical sample."
   ],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/rat-pack",
-    "https://www.curseforge.com/wow/addons/rat-pack/files/9917374",
-    "https://www.curseforge.com/wow/addons/my-crafting-buttons"
+    "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/CraftSim.toc",
+    "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/Main/CraftSim.lua#L219-L249",
+    "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/Main/CraftSim.lua#L289-L294",
+    "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/Data/DataExport.lua#L372-L425",
+    "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/Data/DataExport.lua#L552-L575",
+    "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/Data/DataExport.lua#L974-L1022",
+    "https://www.curseforge.com/wow/addons/craftsim/files/4328492"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "fc45d7253f78f17b0bc902b818b184c159f5b9ac",
-  "verified_commit_sha": "eb7adb63924d1c50de0bc398dd2d966a803e0a6e",
-  "checked_research_branch_head_before_status_write": "eb7adb63924d1c50de0bc398dd2d966a803e0a6e",
+  "previous_checkpoint": "1b1944f0143f8a3141eb34d69096745871aa44e0",
+  "verified_commit_sha": "fb23cc32dbb026ed83a219c120b6cecf5b383990",
+  "checked_research_branch_head_before_status_write": "fb23cc32dbb026ed83a219c120b6cecf5b383990",
   "main_head_checked": "1106ecfb598d3b02a1bafbf75d610179206dbad8",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -38,7 +42,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Fetched main charter, research README, evidence-format, mechanics, queue, strategy, flags.jsonl, three-pass plan/PASS-1, current catalogue receipt and current main review/build entry points. Main push CI 46930117322 and research push CI 46976796954 reported success at checked revisions (not tests executed in this run). Fresh publisher descriptions and exact Rat Pack release listing inspected; no package code or raw exports inspected. No compiler, Lua, tooltip, or live-client tests executed."
+    "Read main charter, three-pass plan/PASS-1, current research README, evidence-format, mechanics, queue, strategy, flags, current coordinator and worker checkpoints and main build/review entry points. Compared previous research status commit to fb23cc32dbb026ed83a219c120b6cecf5b383990; three changed worker status files only. Existing main CI 46930117322, research CI 46986707584 at fb23cc32dbb026ed83a219c120b6cecf5b383990 and integration CI 41484262496 reported success; not tests executed this run. 13 in-process source-text assertions passed on exact historical CraftSim tag. No Lua, compiler, build, runtime, live client, workbook or player data replay."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -152,9 +156,10 @@
     "2026-12-02T19:05:24.284Z: Dec 2 03:33 UTC BlizzTrack snapshot and Blizzard known-issues post read; no repeat of Nov30 profession notes, no new conversion coefficient. Alternative DB2 tracker unchanged at Dec1 01:40 UTC, 70961 and no comparison data. Reopen when exact new DB2 bytes or changed source are available.",
     "2026-12-02T19:58:56.105Z: official 12.1.7 notes now checked; two named gathering nodes scoped against 70961 parent catalog; no numeric new Deftness or affected rank given. Patron cooldown exception, Wormhole fix and gathering time are not conversion returns. Reopen only new exact-build effect rows or independent scoped operation data. 71240 ItemSparse CSV endpoint inaccessible; do not keep repeating same failed URL unchanged.",
     "2026-12-02T21:10:39.328Z: TSM 4.15.11 file 9968615 changelog and Aug 11 Retail known issues checked; no disclosed new Retail conversion rates. CDN retrieval failed DNS. Do not repeat unchanged notes or failed direct URL without changed access/new package. LibItemDB v1.14.0 and Disenchantry 1.3.4 already screened.",
-    "2026-12-02T21:57:25.001Z: Rat Pack 1.3.8 (9917374) is Forever and guild-only; Classic prior and guild results not Retail. My Crafting Buttons published description documents selection UI and patron-order resourcefulness cost estimator, not a published matched Retail conversion ledger. Do not repeat unchanged listings; reopen only if independently scoped original exported results or versioned processing data become available."
+    "2026-12-02T21:57:25.001Z: Rat Pack 1.3.8 (9917374) is Forever and guild-only; Classic prior and guild results not Retail. My Crafting Buttons published description documents selection UI and patron-order resourcefulness cost estimator, not a published matched Retail conversion ledger. Do not repeat unchanged listings; reopen only if independently scoped original exported results or versioned processing data become available.",
+    "2026-12-02T22:58:10.536Z: CraftSim 1.7.7 exact tag inspected after new DF worker lead. Recipe snapshot CSV, simulation possible, schematic midpoint not measured output; no direct completed operation vector. Reopen only actual player result log or new independently scoped historical original, not unchanged CSV release."
   ],
-  "next_concrete_step": "Seek new original Retail operation-linked data, exact native restriction/effect bytes or independently scoped receipt; prioritize actual source applicability/consumer gaps over repeating new addon listing screens. Existing ten masks and historical reference corrections remain unapplied pending exact effective loader and consumer proof.",
+  "next_concrete_step": "Seek independently published real operation receipts or a dated outcome-logging export with exact version and profile; do not treat CraftSim 1.7.7 recipe CSV as measured output data or repeat unchanged release screening. Preserve all pending scoped masks and historical model applicability corrections pending exact effective loader and consumer proof.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -5134,6 +5139,51 @@
       "Publisher text only; no source code, populated saved variables, or independent processing ledger inspected.",
       "Existing catalogue not reopened; no runtime or admission replay."
     ],
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0,
+    "productionChanged": false
+  },
+  "latest_craftsim_177_csv_source_review": {
+    "checkedAt": "2026-12-02T22:58:10.536Z",
+    "sourceRevision": "c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53",
+    "version": "1.7.7",
+    "published": "2023-01-12",
+    "interface": 100002,
+    "blobs": {
+      "toc": "9797eb0365c629f4f6fee77d7b3fadd93ecc1322",
+      "main": "964c8c6f98aae52ba1f0feddf7b273e83f9a6a44",
+      "export": "fa683ec0d676fd59bb4244c13a9769aebe9de04b"
+    },
+    "researchRevision": "fb23cc32dbb026ed83a219c120b6cecf5b383990",
+    "sourceLinks": [
+      "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/CraftSim.toc",
+      "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/Main/CraftSim.lua#L219-L249",
+      "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/Main/CraftSim.lua#L289-L294",
+      "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/Data/DataExport.lua#L372-L425",
+      "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/Data/DataExport.lua#L552-L575",
+      "https://github.com/derfloh205/CraftSim/blob/c4589fdf2bf0f35ba5a1afb69df93e26fd8c5f53/Data/DataExport.lua#L974-L1022",
+      "https://www.curseforge.com/wow/addons/craftsim/files/4328492"
+    ],
+    "verifiedFields": [
+      "recipe scalar fields",
+      "stat values",
+      "allocated reagent IDs and quantities",
+      "optional/finishing reagent IDs"
+    ],
+    "notVerifiedOrNotExported": [
+      "completed casts",
+      "hits",
+      "observed quantities",
+      "zero outcomes",
+      "actual output rank",
+      "observed range"
+    ],
+    "baseItemAmount": "schematic min/max midpoint, not observed mean",
+    "expectedQuality": "operationInfo.craftingQuality prediction",
+    "simulationPossible": true,
+    "resultTableExported": false,
+    "assertionsPassed": 13,
+    "scope": "Static exact-tag source inspection and textual assertions only; no public historical player CSV inspected or executed. No change to existing data dispositions without locating source-specific workbook/receipt and distinguishing its origin.",
     "newIndependentOperations": 0,
     "newActiveAdmissions": 0,
     "productionChanged": false
