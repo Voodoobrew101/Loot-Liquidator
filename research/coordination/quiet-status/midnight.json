@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-02T18:12:48.574Z",
+  "updated_at": "2026-12-02T19:07:54Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -2437,7 +2437,12 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/crystaltech/GoldAdvisorMidnight/compare/5d58abc49859c399ec174a8ce1000140f7e13bcd...e59af7cc6b3154459abb38570dba25f134f9d553",
+    "https://github.com/ZelionGG/Disenchantum/commit/325b6247667ffa85c46aaeae83527c68122bf42a",
+    "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/README.md",
+    "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/Modules/SecureDisenchant.lua#L87-L135",
+    "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/Modules/SecureDisenchant.lua#L459-L485",
+    "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/Modules/Eligibility.lua#L255-L350",
+    "https://us.forums.blizzard.com/en/wow/t/midnight-1217-info-known-issues/2431257",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
   "blockers": [
@@ -6900,39 +6905,81 @@
         "specialization": null
       },
       "reason": "Direct upstream pinned GitHub compare against 2.3.7: exactly two changed files, version increment and added Interface 120107 only; DATA_VERSION remains 22. No new material data or underlying workbook supplied in this delta. Do not re-admit the previous derived milling recipe projections or infer player observation build from TOC. Reopen only on original published receipt/workbook."
+    },
+    {
+      "url": "https://github.com/ZelionGG/Disenchantum/commit/325b6247667ffa85c46aaeae83527c68122bf42a",
+      "related_sources": [
+        "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/README.md",
+        "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/Modules/SecureDisenchant.lua#L87-L135",
+        "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/Modules/SecureDisenchant.lua#L459-L485",
+        "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/Modules/Eligibility.lua#L255-L350"
+      ],
+      "published": "2026-12-02",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_retail_compatibility_delta_session_aggregate_not_published_cohort",
+      "source_reported": {
+        "client_flavor": "Retail",
+        "supported_interface_before": 120105,
+        "supported_interface_after": 120107,
+        "changed_files": [
+          "Disenchantum.toc"
+        ],
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "at_cast_item_level": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Pinned upstream merge diff changes only the interface line. Retail-only README and inspected SecureDisenchant code distinguish successful spell events from loot-window reagent totals: session counter increments on OnCastSucceeded; reagent quantities are aggregated by output ID within a session, not persisted as input-linked per-operation rows in the inspected implementation. Eligibility is a tooltip/class/quality filter, not a documented successful event for item 272246. Public repository tree and three public issues disclose no original participant receipt ledger; no input/rank/profile-linked counts, zeros or at-cast observation build. Do not count TOC version or hypothetical session counters as empirical evidence. Reopen only for a published original, adequately scoped session/event export."
     }
   ],
-  "next_concrete_step": "Prioritize new public actual player receipt ledgers or source-linked workbooks and rank/skill/build gaps; do not re-screen unchanged compatibility-only addons, guide tables or equipment snapshots. Reopen #97 only on an accepted replacement or independently verified parser support.",
-  "verified_base_commit_sha": "919f45f3c683d508572fb8ad09b7ff64a4e395ba",
+  "next_concrete_step": "Seek new published Retail receipt ledgers/workbooks rather than unchanged compatibility releases; prioritize exact at-cast 272246 eligibility and rank-specific Tin/Diamond, Copper/Silver and milling denominators. Reopen #97 only on accepted replacement or verified parser support.",
+  "verified_base_commit_sha": "3e551bc1eac8cb5a93a4d61e81ed3c6ab84d9bd4",
   "commit_sha": null,
   "verified_commit_sha": null,
   "commit_note": "Self-referential commit SHA cannot be embedded; verify resulting status commit and branch blob externally.",
   "new_leads_screened": [
     {
-      "url": "https://github.com/crystaltech/GoldAdvisorMidnight/compare/5d58abc49859c399ec174a8ce1000140f7e13bcd...e59af7cc6b3154459abb38570dba25f134f9d553",
-      "published": "2026-12-01",
-      "version": "2.3.8",
-      "task_ids": [
-        "T0039",
-        "T0045"
+      "url": "https://github.com/ZelionGG/Disenchantum/commit/325b6247667ffa85c46aaeae83527c68122bf42a",
+      "related_sources": [
+        "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/README.md",
+        "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/Modules/SecureDisenchant.lua#L87-L135",
+        "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/Modules/SecureDisenchant.lua#L459-L485",
+        "https://github.com/ZelionGG/Disenchantum/blob/325b6247667ffa85c46aaeae83527c68122bf42a/Modules/Eligibility.lua#L255-L350"
       ],
-      "disposition": "excluded_verified_compatibility_only_delta_no_new_source_data",
+      "published": "2026-12-02",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_retail_compatibility_delta_session_aggregate_not_published_cohort",
       "source_reported": {
-        "supported_interface": 120107,
+        "client_flavor": "Retail",
+        "supported_interface_before": 120105,
+        "supported_interface_after": 120107,
         "changed_files": [
-          "GoldAdvisorMidnight/Constants.lua",
-          "GoldAdvisorMidnight/GoldAdvisorMidnight.toc"
+          "Disenchantum.toc"
         ],
-        "data_version": 22,
+        "inputItemID": null,
+        "outputItemID": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "histogram": null,
-        "actual_at_cast_build": null,
+        "at_cast_item_level": null,
+        "actual_build": null,
         "skill": null,
         "specialization": null
       },
-      "reason": "Direct upstream pinned GitHub compare against 2.3.7: exactly two changed files, version increment and added Interface 120107 only; DATA_VERSION remains 22. No new material data or underlying workbook supplied in this delta. Do not re-admit the previous derived milling recipe projections or infer player observation build from TOC. Reopen only on original published receipt/workbook."
+      "reason": "Pinned upstream merge diff changes only the interface line. Retail-only README and inspected SecureDisenchant code distinguish successful spell events from loot-window reagent totals: session counter increments on OnCastSucceeded; reagent quantities are aggregated by output ID within a session, not persisted as input-linked per-operation rows in the inspected implementation. Eligibility is a tooltip/class/quality filter, not a documented successful event for item 272246. Public repository tree and three public issues disclose no original participant receipt ledger; no input/rank/profile-linked counts, zeros or at-cast observation build. Do not count TOC version or hypothetical session counters as empirical evidence. Reopen only for a published original, adequately scoped session/event export."
     }
   ],
   "catalogue_checkpoint": {
@@ -6948,15 +6995,16 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "75feef4f8b656e2d7ec1419cd0dc5a9a3e17027d",
+  "previous_verified_status_commit_sha": "02dcb9558e9aecb0abe7cc008c1cbffa877e3dd1",
   "current_search_delta": {
     "date_window": "2026-11-20 onward; new originals only",
     "channels": [
-      "Refreshed branch and read required README, evidence format, mechanics, worker instructions and queue; retained owner catalogue decisions.",
-      "Date-constrained cross-site and German/French search for ordinary DE materials, Miststalker's Wristbands, Tin/Diamond, Copper/Silver, and pigment output counts; results returned existing JD3K/guide data, unrelated or pre-cutoff sources, and current equipment/market displays, not new independent observation cohorts.",
-      "Verified pinned GoldAdvisorMidnight 2.3.7 to 2.3.8 compare; no new material data.",
-      "GitHub recent issue listing: #97 unchanged since Nov 28; no new export submission or accepted replacement."
+      "Refreshed branch and read all five required research documents; current README confirms cutoff catalogue closure; no reassignment or recataloguing.",
+      "Date-constrained public search for target gear, ordinary disenchanting, Tin/Diamond, Copper/Silver and pigment outcomes found existing guides, non-Retail sources and unrelated results; no original new receipt ledger.",
+      "Newly located Disenchantum upstream 2026-12-02 change: pinned interface-only diff, examined session aggregation and eligibility source, repository tree and public issues. No observed Retail material cohort published.",
+      "Official customer support 12.1.7 information post confirms patch label, not exact at-cast build or new processing observations; linked Retail hotfix page could not be retrieved. No assumption of stable rates.",
+      "Recent repository issue listing still shows #97 unchanged since 2026-11-28; no accepted replacement or newly submitted export."
     ],
-    "result": "No new empirical numerical or at-cast identity fields. No evidence JSONL added. Existing holds preserved."
+    "result": "No newly verified numerical fields or at-cast identity. No evidence JSONL created. Existing holds preserved."
   }
 }
