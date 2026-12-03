@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-03T05:14:51.382Z",
+  "updated_at": "2026-12-03T06:13:52.632Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -2538,9 +2538,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/RoboToolsDev/robotools-addons/commit/b60a667389353891470a77e44d0865d8e9e3b056",
-    "https://github.com/Retik-s-Team/bloodfang-guild-addon/commit/36ade952848d2412fd7257083710994161f6fa87",
-    "https://github.com/Bempis-linux/wow-forever-addon-dopamine-loot/commit/65466ea299120793483bd819d8b87740a5653fe7"
+    "https://github.com/TankerALane/Tradebook/commit/398bfd2131de13d8e427f7721fc446200fdd9700",
+    "https://github.com/Havokzz/Auctionator_VendorSniper/commit/5a7d87ae114c19a6a9129c4147eef22a28bcd89b",
+    "https://github.com/gusnino123/goonberg/commit/5dbf30f00d881d448f801c96859fa37427559010",
+    "https://lfcarry.com/guides/wow-midnight-herbalism-leveling"
   ],
   "blockers": [
     "272246 Miststalker's Wristbands: historical build70783 ilvl305/292 successful events and separate 12.1.5 ilvl305/295 equipped variants do not establish present-client at-cast eligibility/rate; require joined item instance/bonus, output-rank, zero-inclusive ledger with skill/spec/build and independent 140-row Looter cohort check. Nov 22 build70961 source has no retained 272246 event; two other epic armor IDs at 305 do not resolve target.",
@@ -7679,22 +7680,18 @@
       },
       "reason": "Pinned docs/skillup.md records a real cast UI test on Dec 2 and a second attempt at displaying the item icon. Craft.lua changes lock-event and cast-target detection; no output receipt, exact input ID, yield or completed cohort count established. Explicitly Forever; no transfer to Retail.",
       "screened_on": "2026-12-03T05:14:51.382Z"
-    }
-  ],
-  "next_concrete_step": "Prioritize genuinely new public receipt exports, explicit observed operation/input means, or post-patch item-instance-linked outcomes; seek independent rank/skill/zero-inclusive evidence before reopening existing holds. Ignore loot assignment events and Forever UI/TSM releases unless independent Retail observation data appears.",
-  "verified_base_commit_sha": "6a98b999b88a7d0a93b5b21f641457ec0abfcae4",
-  "commit_sha": null,
-  "verified_commit_sha": null,
-  "commit_note": "Self hash cannot be embedded in same commit; verify externally at resulting commit and branch. Prior status blob matched pinned dec0951a.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://github.com/RoboToolsDev/robotools-addons/commit/b60a667389353891470a77e44d0865d8e9e3b056",
-      "published": "2026-12-02",
+      "url": "https://github.com/TankerALane/Tradebook/commit/398bfd2131de13d8e427f7721fc446200fdd9700",
+      "related_sources": [
+        "https://github.com/TankerALane/Tradebook/blob/398bfd2131de13d8e427f7721fc446200fdd9700/README.md"
+      ],
+      "published": null,
       "task_ids": [
         "T0026",
         "T0049"
       ],
-      "disposition": "excluded_new_pinned_wrong_client_tsm_action_logic",
+      "disposition": "excluded_new_revision_wrong_client",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -7706,43 +7703,26 @@
         "actual_build": null,
         "skill": null,
         "specialization": null,
-        "version": "1.6.7",
-        "client": "Forever"
+        "client": "Forever 1.60.1",
+        "reported_aggregate_disenchants": 539,
+        "reported_bands": 25,
+        "prior_aggregate": 537,
+        "changed_output_id": 10940
       },
-      "reason": "Pinned CHANGELOG and README identify Forever TSM suite. Patch updates mail destinations and price suggestion logic, including rejecting DE on enchanting materials; workflow explicitly packages Forever only. No independent Retail receipt cohort or transferable eligibility/yield.",
-      "screened_on": "2026-12-03T05:14:51.382Z"
+      "reason": "New revision delta only: changelog now reports 539 observations in 25 bands; two changed band rows add one observation each, both material 10940. Pinned README explicitly targets WoW Forever 1.60.1. This is a non-Retail aggregate revision, not a separate independent cohort. No transfer to Midnight.",
+      "screened_on": "2026-12-03T06:13:52.632Z"
     },
     {
-      "url": "https://github.com/Retik-s-Team/bloodfang-guild-addon/commit/36ade952848d2412fd7257083710994161f6fa87",
+      "url": "https://github.com/Havokzz/Auctionator_VendorSniper/commit/5a7d87ae114c19a6a9129c4147eef22a28bcd89b",
+      "related_sources": [
+        "https://github.com/Havokzz/Auctionator_VendorSniper/blob/5a7d87ae114c19a6a9129c4147eef22a28bcd89b/Auctionator_VendorSniper/Disenchant.lua"
+      ],
       "published": null,
       "task_ids": [
         "T0026",
         "T0049"
       ],
-      "disposition": "excluded_new_pinned_loot_assignment_not_processing",
-      "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "histogram": null,
-        "zero_outcomes": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null
-      },
-      "reason": "Pinned contract and master-looter patch record assignment of gear to designated enchanter with an override reason; DE decision is a destination, not successful destruction or a material receipt. Tests use synthetic raider/item fixtures. No processing denominator, output or character profession profile in inspected delta.",
-      "screened_on": "2026-12-03T05:14:51.382Z"
-    },
-    {
-      "url": "https://github.com/Bempis-linux/wow-forever-addon-dopamine-loot/commit/65466ea299120793483bd819d8b87740a5653fe7",
-      "published": "2026-12-02",
-      "task_ids": [
-        "T0026",
-        "T0049"
-      ],
-      "disposition": "excluded_new_pinned_forever_cast_icon_test",
+      "disposition": "excluded_new_pinned_forever_reference_model",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -7755,10 +7735,178 @@
         "skill": null,
         "specialization": null,
         "client": "Forever",
-        "reported_input_name": "Rough Boomstick"
+        "table_blob": "36e6c943c39d0024ded7d8b52a7c699306cec8b1"
       },
-      "reason": "Pinned docs/skillup.md records a real cast UI test on Dec 2 and a second attempt at displaying the item icon. Craft.lua changes lock-event and cast-target detection; no output receipt, exact input ID, yield or completed cohort count established. Explicitly Forever; no transfer to Retail.",
-      "screened_on": "2026-12-03T05:14:51.382Z"
+      "reason": "New bag recommendation and auction-by-link patch uses existing DE value routine. Pinned DE table explicitly describes classic-era materials and typical chances from published data for Forever. No independent Retail event counts, actual instance profile or measured yield; no transfer of rates or prices.",
+      "screened_on": "2026-12-03T06:13:52.632Z"
+    },
+    {
+      "url": "https://github.com/gusnino123/goonberg/commit/5dbf30f00d881d448f801c96859fa37427559010",
+      "related_sources": [
+        "https://github.com/gusnino123/goonberg/blob/5dbf30f00d881d448f801c96859fa37427559010/README.md",
+        "https://github.com/gusnino123/goonberg/blob/5dbf30f00d881d448f801c96859fa37427559010/Ledger.lua"
+      ],
+      "published": null,
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_pinned_forever_ledger_code",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "client": "Forever",
+        "ledger_entry_version": 3
+      },
+      "reason": "Pinned README targets Forever. New cast-start/success and loot-closure ledger code records purchased items by name only, omits farmed items, and reclassifies historical uses for accounting. No original Retail receipt export in inspected diff; missing loot or write-offs cannot establish measured zeros. No numerical transfer.",
+      "screened_on": "2026-12-03T06:13:52.632Z"
+    },
+    {
+      "url": "https://lfcarry.com/guides/wow-midnight-herbalism-leveling",
+      "published": "2026-11-21",
+      "task_ids": [
+        "T0045"
+      ],
+      "disposition": "excluded_gathering_guide_not_milling",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Updated guide describes gathering skill windows, infused herb nodes and gathering materials, not completed milling or pigment receipts. No observed per-input or per-operation pigment yield.",
+      "screened_on": "2026-12-03T06:13:52.632Z"
+    }
+  ],
+  "next_concrete_step": "Seek genuinely new public Retail receipt exports or explicitly reported per-operation/input means with item/rank/profile scope. Do not reopen unchanged sources or non-Retail ledger revisions without an independent Retail dataset; preserve existing holds.",
+  "verified_base_commit_sha": "e594bf32e666a230b00554b013555bde5912447a",
+  "commit_sha": null,
+  "verified_commit_sha": null,
+  "commit_note": "Self hash cannot be embedded in the same commit; verify externally at resulting commit and branch. Prior status blob matched pinned 946a73ae.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/TankerALane/Tradebook/commit/398bfd2131de13d8e427f7721fc446200fdd9700",
+      "related_sources": [
+        "https://github.com/TankerALane/Tradebook/blob/398bfd2131de13d8e427f7721fc446200fdd9700/README.md"
+      ],
+      "published": null,
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_revision_wrong_client",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "client": "Forever 1.60.1",
+        "reported_aggregate_disenchants": 539,
+        "reported_bands": 25,
+        "prior_aggregate": 537,
+        "changed_output_id": 10940
+      },
+      "reason": "New revision delta only: changelog now reports 539 observations in 25 bands; two changed band rows add one observation each, both material 10940. Pinned README explicitly targets WoW Forever 1.60.1. This is a non-Retail aggregate revision, not a separate independent cohort. No transfer to Midnight.",
+      "screened_on": "2026-12-03T06:13:52.632Z"
+    },
+    {
+      "url": "https://github.com/Havokzz/Auctionator_VendorSniper/commit/5a7d87ae114c19a6a9129c4147eef22a28bcd89b",
+      "related_sources": [
+        "https://github.com/Havokzz/Auctionator_VendorSniper/blob/5a7d87ae114c19a6a9129c4147eef22a28bcd89b/Auctionator_VendorSniper/Disenchant.lua"
+      ],
+      "published": null,
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_pinned_forever_reference_model",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "client": "Forever",
+        "table_blob": "36e6c943c39d0024ded7d8b52a7c699306cec8b1"
+      },
+      "reason": "New bag recommendation and auction-by-link patch uses existing DE value routine. Pinned DE table explicitly describes classic-era materials and typical chances from published data for Forever. No independent Retail event counts, actual instance profile or measured yield; no transfer of rates or prices.",
+      "screened_on": "2026-12-03T06:13:52.632Z"
+    },
+    {
+      "url": "https://github.com/gusnino123/goonberg/commit/5dbf30f00d881d448f801c96859fa37427559010",
+      "related_sources": [
+        "https://github.com/gusnino123/goonberg/blob/5dbf30f00d881d448f801c96859fa37427559010/README.md",
+        "https://github.com/gusnino123/goonberg/blob/5dbf30f00d881d448f801c96859fa37427559010/Ledger.lua"
+      ],
+      "published": null,
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_pinned_forever_ledger_code",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "client": "Forever",
+        "ledger_entry_version": 3
+      },
+      "reason": "Pinned README targets Forever. New cast-start/success and loot-closure ledger code records purchased items by name only, omits farmed items, and reclassifies historical uses for accounting. No original Retail receipt export in inspected diff; missing loot or write-offs cannot establish measured zeros. No numerical transfer.",
+      "screened_on": "2026-12-03T06:13:52.632Z"
+    },
+    {
+      "url": "https://lfcarry.com/guides/wow-midnight-herbalism-leveling",
+      "published": "2026-11-21",
+      "task_ids": [
+        "T0045"
+      ],
+      "disposition": "excluded_gathering_guide_not_milling",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Updated guide describes gathering skill windows, infused herb nodes and gathering materials, not completed milling or pigment receipts. No observed per-input or per-operation pigment yield.",
+      "screened_on": "2026-12-03T06:13:52.632Z"
     }
   ],
   "catalogue_checkpoint": {
@@ -7774,13 +7922,13 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "dec0951af07cf7ba78696bfd8750925e24e5cd43",
+  "previous_verified_status_commit_sha": "946a73ae16aeb4510dfdf40af51bf40b98b8c100",
   "current_search_delta": {
     "date_window": "post-cutoff through this run",
     "channels": [
-      "Refreshed branch and read required instructions and Midnight queue; verified prior status blob against pinned dec0951a.",
-      "Targeted fresh web searches for Miststalker's Wristbands, ranked ore, Diamond and pigment results yielded existing guides, market data or already-known item previews, not new original numerical receipts.",
-      "Fresh GitHub commit search for prospecting, milling and disenchanting; inspected three previously unlisted pinned changes. Excluded two Forever UI changes and one loot-assignment change. No independent Retail numerical cohort in inspected sources."
+      "Refreshed exact branch head and read required README, evidence format, mechanics, worker role and Midnight queue. Root AGENTS.md absent (404). Prior status blob matched pinned 946a73ae.",
+      "Fresh web searches for target item, ranked ore, Diamond and pigment results; additional site-restricted Reddit and Blizzard searches. No new independent receipts. Existing Bue video and guide references not re-transcribed; video frames not inspected. Newly found herbalism guide is gathering only.",
+      "Inspected three previously unlisted pinned GitHub commit deltas, all explicitly Forever; one updates aggregate 537 to 539, others modify recommendation or ledger logic. No independent Retail cohort."
     ],
     "result": "No new original numerical cohort or identity/profile correction. No new evidence file. Issue #97 not rechecked; no cutoff catalogue work."
   }
