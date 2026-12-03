@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-03T21:13:47.925Z",
-  "status": "active_no_new_independent_cohort",
+  "updated_at": "2026-12-03T22:11:42.273Z",
+  "status": "active_held_new_public_aggregate_source_access",
   "task_ids": [
     "T0026",
     "T0049",
@@ -2617,6 +2617,48 @@
         ]
       },
       "reason": "Indexed live-page result reports 12 and two same-name rows (9,3). Direct page confirms item name and live page selector, generic ilvl44, but omits JS table and exact output links. No evidence that indexed sample is new or independent of cutoff catalogue, no verified actual build/variant/profile or receipt distribution. Preserve as a source-access lead only; no new evidence rows."
+    },
+    {
+      "url": "https://github.com/ukon1990/wow-auction-engine/commit/e2e99defcdf310279aa54eaafa53e1ef531dacd5",
+      "related_sources": [
+        "https://github.com/ukon1990/wow-auction-engine/blob/e2e99defcdf310279aa54eaafa53e1ef531dacd5/docs/destroy-value.md",
+        "https://github.com/ukon1990/wow-auction-engine/blob/e2e99defcdf310279aa54eaafa53e1ef531dacd5/backend/src/main/kotlin/net/jonasmf/auctionengine/addon/SalvageStatsRepository.kt",
+        "https://github.com/ukon1990/wow-auction-engine/blob/e2e99defcdf310279aa54eaafa53e1ef531dacd5/openapi/components/schemas/item-destroy.yml"
+      ],
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045"
+      ],
+      "disposition": "held_new_public_aggregate_api_candidate_not_observed_data",
+      "source_reported": {
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "attempted_item_ids": [
+          237362,
+          272246,
+          236761
+        ],
+        "documented_group_min_casts_for_value": 20
+      },
+      "reason": "New Tradewright commit documents opt-in community salvage aggregation and a public GET /items/{itemId}/destroy endpoint. Exact ore/herb group IDs and output IDs, reported per-input/per-cast means, casts and collector counts could be useful if a real Retail response is accessible. Code sums per-collector/epoch inputs, casts and single counts; chance uses SUM(hits)/SUM(single), capped at 1, NOT necessarily all casts; Retail DE drops item-level band and pools by expansion, rarity and armor/weapon; no at-cast skill/spec/build, histograms or raw cohort provenance exposed by public response schema. Legacy missing inputs excluded for mill/prospect. Docs mention about nine herbs per cast, not a verified recipe batch; do not assume refunds, gross inputs or a 10-herb observed denominator. No actual community response obtained: documented host tw.jonaskf.net root and public item endpoints for 237362 and 272246 inaccessible, documented alias ee.jonaskf.net item endpoints for 237362 and 236761 also inaccessible in web tool. No deployed status, participant data, counts, means, ranks, probabilities or prices established; test fixtures not evidence. Reopen on accessible real public API data or independently published original export; verify source flavor, contributor/epoch overlap, numerator/denominator and units, not by reverse engineering rounded values. No private data or contact attempted.",
+      "screened_on": "2026-12-03T22:11:42.273Z"
     }
   ],
   "newly_verified_fields_or_cohorts": [],
@@ -2625,8 +2667,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://wowauctionhouse.com/guides/midnight-jewelcrafting-gems-and-prospecting/",
-    "https://wowauctionhouse.com/guides/midnight-mining-and-ore-market/"
+    "https://github.com/ukon1990/wow-auction-engine/commit/e2e99defcdf310279aa54eaafa53e1ef531dacd5",
+    "https://www.wowhead.com/ptr-2/item=248059/golden-city-dagger",
+    "https://github.com/doodadrood/Profitable/commit/d77319ef1a840ba5e3f2e11387594fc6479cb4b8",
+    "https://github.com/gdevxy/dustythready/commit/887ff6280cc9576201d4ec03f9926b75f8b1210c"
   ],
   "blockers": [
     "272246 Miststalker's Wristbands: historical build70783 ilvl305/292 successful events and separate 12.1.5 ilvl305/295 equipped variants do not establish present-client at-cast eligibility/rate; require joined item instance/bonus, output-rank, zero-inclusive ledger with skill/spec/build and independent 140-row Looter cohort check. Nov 22 build70961 source has no retained 272246 event; two other epic armor IDs at 305 do not resolve target.",
@@ -2635,7 +2679,8 @@
     "249958: only indexed PTR 40/22/16 same-family counts; no original table in direct page, exact output IDs, independent source epoch, rank, skill or at-cast variant. Do not recheck unchanged snippets; require raw source table or an independent event export.",
     "Goldsmith Oct 13 original-account aggregate: full GoldsmithDB.salvageRuns or zero-inclusive receipt export unavailable; bag decreases and timed positive gains cannot establish actual cast denominator, gross input/refunds, output event completeness, cohort overlap or Diamond unlock/skill profile. Preserve as held raw source; Master to review explicit net-input basis if a schema/estimator change is needed.",
     "July PvP source 1v6iriu: rank-labelled totals preserved; exact input IDs/variant, cast ledger, full source dedup and effective skill still needed. Do not derive N from conquest budget or crystal counts.",
-    "Community issue #97: prior intake hold retained, not freshly checked this run; requires complete unmodified export or verified parser support. Dedicated intake owns review."
+    "Community issue #97: prior intake hold retained, not freshly checked this run; requires complete unmodified export or verified parser support. Dedicated intake owns review.",
+    "Tradewright public aggregate API documented 2026-12-03 but no response accessible; Retail DE drops actual ilvl, no exact cohort/profile or full zeros exposed, chance denominator single casts only. No numeric evidence until actual public response and scope/lineage review."
   ],
   "exhausted_sources": [
     {
@@ -8661,54 +8706,28 @@
         "skill": null,
         "specialization": null
       }
-    }
-  ],
-  "next_concrete_step": "Seek newly published independent Retail processing receipt logs with exact input/output ranks, gross/net and refund accounting, zero-inclusive operations, actual build/item variant and skill/spec, or explicit measured per-input means. Do not revisit unchanged indexed Looter/guide/market revisions or unavailable workbooks without new material or access.",
-  "commit_sha": null,
-  "verified_commit_sha": null,
-  "commit_note": "Required README, evidence format, mechanics, worker role and queue fetched from current research branch; head 89a3190c1a86832cd6f28c9e57519b04cb72a90a confirmed unchanged before write. Prior status commit content SHA matched live blob. Status-only contents update guarded by current blob SHA; resulting commit must be verified by read-back, not self-referential.",
-  "new_leads_screened": [
-    {
-      "url": "https://wowauctionhouse.com/guides/midnight-jewelcrafting-gems-and-prospecting/",
-      "published": "2026-12-02",
-      "task_ids": [
-        "T0005",
-        "T0039",
-        "T0003",
-        "T0002"
-      ],
-      "disposition": "held_indexed_market_scan_no_processing_observations",
-      "reason": "New Dec 2 guide search result explicitly attributes numbers to site auction scans, with Dec 3 10:36 UTC market snapshot for ore, prisms and lenses. Listed quantities are not gross/net input counts or receipts. Full page inaccessible via direct open; classification limited to indexed excerpt. No rank-linked operation ledger, actual output yields or Eversong Diamond unlock observations established. Reopen only on new empirical source material.",
-      "screened_on": "2026-12-03T21:13:47.925Z",
-      "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
-        "outputRank": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null
-      }
     },
     {
-      "url": "https://wowauctionhouse.com/guides/midnight-mining-and-ore-market/",
-      "published": "2026-12-02",
-      "task_ids": [
-        "T0005",
-        "T0003",
-        "T0002"
+      "url": "https://github.com/ukon1990/wow-auction-engine/commit/e2e99defcdf310279aa54eaafa53e1ef531dacd5",
+      "related_sources": [
+        "https://github.com/ukon1990/wow-auction-engine/blob/e2e99defcdf310279aa54eaafa53e1ef531dacd5/docs/destroy-value.md",
+        "https://github.com/ukon1990/wow-auction-engine/blob/e2e99defcdf310279aa54eaafa53e1ef531dacd5/backend/src/main/kotlin/net/jonasmf/auctionengine/addon/SalvageStatsRepository.kt",
+        "https://github.com/ukon1990/wow-auction-engine/blob/e2e99defcdf310279aa54eaafa53e1ef531dacd5/openapi/components/schemas/item-destroy.yml"
       ],
-      "disposition": "held_indexed_market_scan_no_processing_observations",
-      "reason": "Companion Dec 2 guide describes mining supply and auction scan at same Dec 3 10:36 UTC timestamp. Not independent processing evidence; displayed ore/ingot listing quantities do not identify completed prospects, refunds, material hits or specialization. Full page inaccessible; no assertion about undisplayed content.",
-      "screened_on": "2026-12-03T21:13:47.925Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045"
+      ],
+      "disposition": "held_new_public_aggregate_api_candidate_not_observed_data",
       "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
-        "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
@@ -8716,8 +8735,219 @@
         "histogram": null,
         "actual_build": null,
         "skill": null,
-        "specialization": null
-      }
+        "specialization": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "attempted_item_ids": [
+          237362,
+          272246,
+          236761
+        ],
+        "documented_group_min_casts_for_value": 20
+      },
+      "reason": "New Tradewright commit documents opt-in community salvage aggregation and a public GET /items/{itemId}/destroy endpoint. Exact ore/herb group IDs and output IDs, reported per-input/per-cast means, casts and collector counts could be useful if a real Retail response is accessible. Code sums per-collector/epoch inputs, casts and single counts; chance uses SUM(hits)/SUM(single), capped at 1, NOT necessarily all casts; Retail DE drops item-level band and pools by expansion, rarity and armor/weapon; no at-cast skill/spec/build, histograms or raw cohort provenance exposed by public response schema. Legacy missing inputs excluded for mill/prospect. Docs mention about nine herbs per cast, not a verified recipe batch; do not assume refunds, gross inputs or a 10-herb observed denominator. No actual community response obtained: documented host tw.jonaskf.net root and public item endpoints for 237362 and 272246 inaccessible, documented alias ee.jonaskf.net item endpoints for 237362 and 236761 also inaccessible in web tool. No deployed status, participant data, counts, means, ranks, probabilities or prices established; test fixtures not evidence. Reopen on accessible real public API data or independently published original export; verify source flavor, contributor/epoch overlap, numerator/denominator and units, not by reverse engineering rounded values. No private data or contact attempted.",
+      "screened_on": "2026-12-03T22:11:42.273Z"
+    },
+    {
+      "url": "https://www.wowhead.com/ptr-2/item=248059/golden-city-dagger",
+      "related_sources": [
+        "https://www.wowhead.com/item=248059/golden-city-dagger",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/7c6ba5e661f7119690157603df04b56fdc35b212/research/v3/evidence/midnight/20261119T0717-three-rare-weapon-source-counts.jsonl"
+      ],
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "duplicate_reference_aggregate",
+      "source_reported": {
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "inputItemID": 248059,
+        "outputName": "Eversinging Dust",
+        "outputItemID": null,
+        "outputRank": null,
+        "indexed_aggregate": 11,
+        "indexed_occurrences": 11,
+        "indexed_range": [
+          1,
+          3
+        ]
+      },
+      "reason": "Indexed live and PTR table matches existing midnight-20261119-0717-001 exactly; verified branch evidence blob 3d7f587104a7a3362c5c01ab34e6784f10ba4cc0. Direct pages omit table. No independent cohort, rank identity or observed at-cast variant; 44/227 are display examples. No new records.",
+      "screened_on": "2026-12-03T22:11:42.273Z"
+    },
+    {
+      "url": "https://github.com/doodadrood/Profitable/commit/d77319ef1a840ba5e3f2e11387594fc6479cb4b8",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_forever_eligibility_rules_and_tests",
+      "source_reported": {
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "inputItemID": null,
+        "outputItemID": null
+      },
+      "reason": "Pinned diff explicitly adds Forever wand exclusions for 247789,249144,249232,249234,249237,249385 and synthetic tests, not Retail DE observations. No transfer of eligibility or yields.",
+      "screened_on": "2026-12-03T22:11:42.273Z"
+    },
+    {
+      "url": "https://github.com/gdevxy/dustythready/commit/887ff6280cc9576201d4ec03f9926b75f8b1210c",
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "excluded_derived_reagent_advice",
+      "source_reported": {
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "inputItemID": null,
+        "outputItemID": null
+      },
+      "reason": "Pinned diff computes expected material using existing chance and midpoint of bounds for advice, not new receipt data. No independent measurements.",
+      "screened_on": "2026-12-03T22:11:42.273Z"
+    }
+  ],
+  "next_concrete_step": "Prioritize a newly accessible real Tradewright public Retail processing response or original exported cohort, with explicit gross/net input, single-vs-all-cast denominator, ranks, identity/profile and independent source lineage; use only supported reported means with unknowns retained. If access stays unavailable, move to other newly published original receipt sources, not unchanged snippets or repeated failed endpoint calls.",
+  "commit_sha": null,
+  "verified_commit_sha": null,
+  "commit_note": "Required instructions and queue read and pinned blob revisions confirmed at 7c6ba5e661f7119690157603df04b56fdc35b212; prior status commit matches live blob. Guarded contents update only, no evidence or shared writes; resulting commit verified externally by read-back, not self-referential.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/ukon1990/wow-auction-engine/commit/e2e99defcdf310279aa54eaafa53e1ef531dacd5",
+      "related_sources": [
+        "https://github.com/ukon1990/wow-auction-engine/blob/e2e99defcdf310279aa54eaafa53e1ef531dacd5/docs/destroy-value.md",
+        "https://github.com/ukon1990/wow-auction-engine/blob/e2e99defcdf310279aa54eaafa53e1ef531dacd5/backend/src/main/kotlin/net/jonasmf/auctionengine/addon/SalvageStatsRepository.kt",
+        "https://github.com/ukon1990/wow-auction-engine/blob/e2e99defcdf310279aa54eaafa53e1ef531dacd5/openapi/components/schemas/item-destroy.yml"
+      ],
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045"
+      ],
+      "disposition": "held_new_public_aggregate_api_candidate_not_observed_data",
+      "source_reported": {
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "attempted_item_ids": [
+          237362,
+          272246,
+          236761
+        ],
+        "documented_group_min_casts_for_value": 20
+      },
+      "reason": "New Tradewright commit documents opt-in community salvage aggregation and a public GET /items/{itemId}/destroy endpoint. Exact ore/herb group IDs and output IDs, reported per-input/per-cast means, casts and collector counts could be useful if a real Retail response is accessible. Code sums per-collector/epoch inputs, casts and single counts; chance uses SUM(hits)/SUM(single), capped at 1, NOT necessarily all casts; Retail DE drops item-level band and pools by expansion, rarity and armor/weapon; no at-cast skill/spec/build, histograms or raw cohort provenance exposed by public response schema. Legacy missing inputs excluded for mill/prospect. Docs mention about nine herbs per cast, not a verified recipe batch; do not assume refunds, gross inputs or a 10-herb observed denominator. No actual community response obtained: documented host tw.jonaskf.net root and public item endpoints for 237362 and 272246 inaccessible, documented alias ee.jonaskf.net item endpoints for 237362 and 236761 also inaccessible in web tool. No deployed status, participant data, counts, means, ranks, probabilities or prices established; test fixtures not evidence. Reopen on accessible real public API data or independently published original export; verify source flavor, contributor/epoch overlap, numerator/denominator and units, not by reverse engineering rounded values. No private data or contact attempted.",
+      "screened_on": "2026-12-03T22:11:42.273Z"
+    },
+    {
+      "url": "https://www.wowhead.com/ptr-2/item=248059/golden-city-dagger",
+      "related_sources": [
+        "https://www.wowhead.com/item=248059/golden-city-dagger",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/7c6ba5e661f7119690157603df04b56fdc35b212/research/v3/evidence/midnight/20261119T0717-three-rare-weapon-source-counts.jsonl"
+      ],
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "duplicate_reference_aggregate",
+      "source_reported": {
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "inputItemID": 248059,
+        "outputName": "Eversinging Dust",
+        "outputItemID": null,
+        "outputRank": null,
+        "indexed_aggregate": 11,
+        "indexed_occurrences": 11,
+        "indexed_range": [
+          1,
+          3
+        ]
+      },
+      "reason": "Indexed live and PTR table matches existing midnight-20261119-0717-001 exactly; verified branch evidence blob 3d7f587104a7a3362c5c01ab34e6784f10ba4cc0. Direct pages omit table. No independent cohort, rank identity or observed at-cast variant; 44/227 are display examples. No new records.",
+      "screened_on": "2026-12-03T22:11:42.273Z"
+    },
+    {
+      "url": "https://github.com/doodadrood/Profitable/commit/d77319ef1a840ba5e3f2e11387594fc6479cb4b8",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_forever_eligibility_rules_and_tests",
+      "source_reported": {
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "inputItemID": null,
+        "outputItemID": null
+      },
+      "reason": "Pinned diff explicitly adds Forever wand exclusions for 247789,249144,249232,249234,249237,249385 and synthetic tests, not Retail DE observations. No transfer of eligibility or yields.",
+      "screened_on": "2026-12-03T22:11:42.273Z"
+    },
+    {
+      "url": "https://github.com/gdevxy/dustythready/commit/887ff6280cc9576201d4ec03f9926b75f8b1210c",
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "excluded_derived_reagent_advice",
+      "source_reported": {
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "inputItemID": null,
+        "outputItemID": null
+      },
+      "reason": "Pinned diff computes expected material using existing chance and midpoint of bounds for advice, not new receipt data. No independent measurements.",
+      "screened_on": "2026-12-03T22:11:42.273Z"
     }
   ],
   "catalogue_checkpoint": {
@@ -8733,13 +8963,13 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "13d49c711c46efa578941eaa22c8b59f11c59110",
+  "previous_verified_status_commit_sha": "44c3a09a5ffc7b8fc86b9e626defe199b4b502ba",
   "current_search_delta": {
     "date_window": "2026-11-20 through 2026-12-03",
     "channels": [
-      "Targeted recent original DE, ore prospecting and pigment milling searches across indexed web sources; exact known JD3K/Cardinalai, 260370 and 248077 results matched exhausted-source records and were not treated as new cohorts. Two new market guide excerpts examined; direct full-page access failed.",
-      "GitHub recent global commit searches for DE, WoW prospecting and Midnight milling: known Quillfred and Advisor revisions skipped; newly inspected EllesmereUI bc9824a6ba98321ca3149dbaa4dca3b34e126940 changes a Forever flight timer only (irrelevant search false positive, not a processing source). No new original Retail cohort."
+      "Targeted DE, Tin/Diamond, Silver and milling web searches: existing Looter/leveling/market material deduplicated; 248059 confirmed existing branch row.",
+      "Recent global GitHub commit search: new Tradewright API candidate inspected in pinned docs, schema and implementation; public endpoints inaccessible. Forever wand rules and derived advice excluded; unrelated Minecraft plugin, raid distribution simulator and other-game art false positives ignored."
     ],
-    "result": "Zero numeric or identity advances. No new evidence JSONL. No workbook or release archive inspection, no Issue #97 review (dedicated intake owns it), no cutoff recataloguing. No changes to existing evidence or estimates."
+    "result": "Zero numerical or identity fields advanced; no new evidence JSONL. No new workbook or release archive inspection, no issue #97 review (dedicated intake), no cutoff recataloguing. No data, code, schedule or release changes."
   }
 }
