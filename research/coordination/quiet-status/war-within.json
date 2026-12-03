@@ -1,21 +1,21 @@
 {
   "role": "war-within",
-  "updated_at": "2026-12-03T00:26:01.904Z",
-  "status": "Resolved raw ranked material identities and positive-stack quantities in two previously held mixed-era Looter aggregates; neither admits a TWW-specific numerical baseline.",
+  "updated_at": "2026-12-03T01:18:07.758Z",
+  "status": "Recovered original live rank/stack fields for previously held Warsculptor's Cloak and newly surfaced Warsculptor's Armguards cumulative tables; reference-only, no independently verified new operations.",
   "task_ids": [
     "T0048",
-    "T0007",
+    "T0040",
     "T0009",
+    "T0007",
     "T0010",
-    "T0011",
-    "T0012"
+    "T0011"
   ],
   "exact_gaps_targeted": [
-    "T0048: exact ranked material IDs and positive-stack distributions for held 224739/224735 item-side aggregates; do not use mixed-era totals as TWW denominators.",
-    "T0007/T0009: new Bismuth/Ironclaw post-hotfix original paired processing logs.",
-    "T0010/T0011/T0012: new Khaz Algar herb/rank completed mill ledgers."
+    "T0048: exact crystal identities, hit/quantity/stack fields for Warsculptor's Cloak 211979 and Armguards 211980.",
+    "T0040/T0007/T0009: original post-cutoff ore rank and refund-aware operation logs.",
+    "T0010/T0011: original Khaz Algar ranked milling operation logs."
   ],
-  "source_branch_head_reviewed": "2567bbcdb24de349242170c6e22557541f470223",
+  "source_branch_head_reviewed": "22e24d5e383fa9e6d4b489092851ede89a51b211",
   "source_policy": "Reuse existing scoped catalogue decisions; seek only genuinely new independent observations. No recatalogue, code changes, or in-game tests.",
   "study_backlog_triage": [
     {
@@ -3340,16 +3340,68 @@
       "reason": "New source-scope screen of the generic Disenchant spell's currently indexed cross-expansion Looter table. It aggregates item-level bands spanning multiple expansions and overlapping rarity strata: for example rare items ilvl 11–623 with a Storm Dust occurrence row, and epic items ilvl 25–623/662 with separate same-name Storm Dust rows. The text view does not identify exact rank links or expansion-specific input IDs, cohort membership, skill, build, zero-output operations or physical output stacks. These rows cannot be isolated as TWW operations, and aggregate Looter membership can overlap earlier item-side cohorts. Do not use the generic denominator as TWW N or infer a rank, current rate, or independent yield. This is an exclusion/scope decision only; no re-transcription or numerical evidence."
     },
     {
-      "status": "held",
-      "scope": "held-ptr-rank-identity-unresolved",
-      "source": "https://www.wowhead.com/ptr-2/item=211979/warsculptors-cloak",
-      "original_cohort": null,
-      "existing_ids": null,
+      "status": "reviewable",
+      "scope": "reviewable-original-rank-stack-trigger-resolved-reference-only",
+      "source": "https://www.wowhead.com/item=211979/warsculptors-cloak",
+      "original_cohort": "Wowhead Looter cumulative 211979, N=19",
       "exact_inputs": [
         211979
       ],
-      "outputs": "Refulgent Crystal (three rank-unresolved rows)",
-      "reason": "Indexed PTR 12.1.5 item-side Warsculptor's Cloak table reports 19 disenchants and three separate same-name Refulgent Crystal occurrence rows (9, 8, 2 out of 19). Item version list identifies epic variants, but at-cast bonus/ilvl and profile are unresolved. Original live item URL denied by robots; opened PTR text omitted the Looter table and rank links, so exact output IDs/ranks and positive stack distributions could not be verified. Do not assign the three occurrences to ranks by position, assume one unit per hit, infer an empty-cast count from the sum, or treat this cumulative PTR snapshot as independent live Retail evidence. Exact input 211979; source scope is not listed in cutoff manifest or previous owned status. Hold until original rank links, stack data and lineage are available."
+      "outputs": [
+        {
+          "outputItemID": 219952,
+          "outputRank": 1,
+          "castsWithDrop": 9,
+          "totalQuantity": 9,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 10,
+            "1": 9
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-001"
+        },
+        {
+          "outputItemID": 219954,
+          "outputRank": 2,
+          "castsWithDrop": 8,
+          "totalQuantity": 8,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 11,
+            "1": 8
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-002"
+        },
+        {
+          "outputItemID": 219955,
+          "outputRank": 3,
+          "castsWithDrop": 2,
+          "totalQuantity": 2,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 17,
+            "1": 2
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-003"
+        }
+      ],
+      "reason": "Matches the previously held PTR-2 aggregate 19 operations and 9/8/2 occurrences; not a new independent cohort. Raw listview supplied ranked identities, fixed stacks, material occurrence counts and denominator; no measured profile or independent cohort.",
+      "evidence": "research/v3/evidence/war-within/2026-12-03T0118-warsculptor-ranked-stack-reference.jsonl"
     },
     {
       "status": "held",
@@ -3929,35 +3981,101 @@
         }
       ],
       "reason": "One prior 84-operation cohort, same four occurrence counts as three prior evidence sets. Final-source-decisions identifies exact rank and positive-stack distribution as missing. New raw HTML live item listview supplies both, not additional N. 22 formerly unknown fields (4 IDs, 4 ranks, 4 totals, 4 histograms, 6 min/max values; dust range was already recorded), 14 numeric stack fields of these. No gear-rarity baseline; at-cast rarity/variant, skill, epoch and eligibility unknown. Do not double count aliases or turn missing materials into zero."
+    },
+    {
+      "status": "reviewable",
+      "scope": "reviewable-new-item-specific-cumulative-reference-only",
+      "source": "https://www.wowhead.com/item=211980/warsculptors-armguards",
+      "original_cohort": "Wowhead Looter cumulative 211980, N=34",
+      "exact_inputs": [
+        211980
+      ],
+      "outputs": [
+        {
+          "outputItemID": 219952,
+          "outputRank": 1,
+          "castsWithDrop": 16,
+          "totalQuantity": 16,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 18,
+            "1": 16
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-004"
+        },
+        {
+          "outputItemID": 219954,
+          "outputRank": 2,
+          "castsWithDrop": 6,
+          "totalQuantity": 6,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 28,
+            "1": 6
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-005"
+        },
+        {
+          "outputItemID": 219955,
+          "outputRank": 3,
+          "castsWithDrop": 10,
+          "totalQuantity": 10,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 24,
+            "1": 10
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-006"
+        }
+      ],
+      "reason": "New item-specific reference source not found in prior owned status, cutoff source manifest, or named evidence filenames. Indexed older 33-operation snapshot is not independent; no delta cohort or overlap-free new operations claimed. Raw listview supplied ranked identities, fixed stacks, material occurrence counts and denominator; no measured profile or independent cohort.",
+      "evidence": "research/v3/evidence/war-within/2026-12-03T0118-warsculptor-ranked-stack-reference.jsonl"
     }
   ],
   "triage_counts": {
     "admitted": 5,
-    "reviewable": 62,
-    "held": 214,
+    "reviewable": 64,
+    "held": 213,
     "duplicate": 10
   },
-  "newly_verified_fields": 24,
+  "newly_verified_fields": 39,
   "newly_verified_cohorts": 0,
   "new_estimator_eligible_numeric_yield_records": 0,
-  "new_reference_only_numeric_records": 0,
+  "new_reference_only_numeric_records": 6,
   "new_no_disenchant_records": 0,
   "new_condition_records": 0,
-  "numeric_fields_advanced": 12,
-  "evidence_file": null,
-  "evidence_files": [],
+  "numeric_fields_advanced": 27,
+  "evidence_file": "research/v3/evidence/war-within/2026-12-03T0118-warsculptor-ranked-stack-reference.jsonl",
+  "evidence_files": [
+    "research/v3/evidence/war-within/2026-12-03T0118-warsculptor-ranked-stack-reference.jsonl"
+  ],
   "evidence_source_links": [
-    "https://www.wowhead.com/item=224739/lumbermasters-mantle",
-    "https://www.wowhead.com/item=224735/blackened-bone-necklace"
+    "https://www.wowhead.com/item=211979/warsculptors-cloak",
+    "https://www.wowhead.com/item=211980/warsculptors-armguards"
   ],
   "latest_preexisting_evidence_file": "research/v3/evidence/war-within/2026-12-02T2321-azra-shoulderguards-live-ranked-stack-correction.jsonl",
-  "verified_commit_sha": "2567bbcdb24de349242170c6e22557541f470223",
-  "verification": "Pinned required documents and queue read, scoped catalogue receipt verified (731 sources closed; no matching 224739/224735 source keys), new raw live HTML extracted for two post-cutoff held aggregates. Exact row counts and unique positive-stack integer reconstruction validated. 24 TWW material row fields advanced: six exact IDs, six ranks, six positive-stack occurrence distributions and six reconstructed aggregate quantities; legacy identities and stack fields also retained, not counted. No TWW denominator/hit/zero inferred. Only owned status path updated with blob SHA guard; exact resulting commit read-back separately.",
+  "verified_commit_sha": "22e24d5e383fa9e6d4b489092851ede89a51b211",
+  "verification": "Read required rules and queue; checked closed 731-source manifest and owned source/status history; original live raw HTML id=disenchanting supplied ranked IDs, fixed stack [1,1] and exact occurrence counts. Verified material-specific histogram arithmetic; 18 previously missing fields for 211979 (IDs/ranks/totals/min/max/histograms), 21 newly recorded output fields for 211980 (IDs/ranks/hits/totals/min/max/histograms); 27 numeric stack/hit fields, excluding identity/rank. No independent added N; two permitted paths committed atomically using non-force expected-head lease. Exact read-back performed after commit. verified_commit_sha denotes reviewed parent; evidence/status commit is the commit containing this record.",
   "blockers": [
-    "224739: 43 row occurrences / 40 reported disenchants; 224735: 196 / 177. Legacy and TWW materials coexist; no exact at-cast variant/rarity, epoch, skill or per-era cast mapping. Keep both held, no eligible reference fallback.",
-    "No newly published independent rank-specific ore/herb ledger in targeted current search; true completed operation/hit/zero/refund context still missing.",
-    "Reuse scoped catalogue decisions; do not re-catalogue unchanged sources or perform in-game tests.",
-    "Issue #97 last checked previous run, held by designated intake for unsupported cast-transfer/4; no independent decoding."
+    "No at-cast rarity/variant/ilvl, skill/spec, collection epoch, build or complete all-material empty-event log for 211979/211980. Reference-only, not eligible group baseline or independent N.",
+    "No new paired rank-specific ore/herb processing receipt surfaced in post-cutoff search; known LotzBoi guide and aggregate disenchant tables are not new evidence.",
+    "Reuse scoped catalogue decisions; do not recatalogue unchanged sources or perform in-game tests.",
+    "Issue #97 last checked previously; designated intake holds unsupported cast-transfer/4; no independent decoding."
   ],
   "exhausted_sources": [
     "2026-11-20: Reddit 1ftqzxp historical shatter original/commenter estimates inspected; new but unfit for direct DE numeric admission without distinct recipe method/raw ledger; do not scrape it repeatedly without author export.",
@@ -4169,30 +4287,31 @@
     "2026-12-02T21:18:02.042Z: Recent publication-only screening yielded older knowledge catch-up estimates, existing inscription shopping table, market grouping and housing or older hotfix material. No new original paired processing receipt; avoid repeating unchanged sources.",
     "2026-12-02T22:21:52.975Z: Alternative-language firsthand-operation search surfaced localized item/recipe and gathering metadata, markets and old hotfix mirrors; newly indexed gathering/XP data are not a paired processing ledger. No re-query absent a concrete original-data change.",
     "2026-12-02T23:21:54.782Z: 229077 raw rank/stack trigger resolved; same 84 operation denominator as cutoff aliases. Do not revisit until changed source profile/epoch or independently collected logs.",
-    "2026-12-03T00:26:01.904Z: 224739 and 224735 direct live raw rank/stack trigger resolved, but mixed-era denominators still held; no re-query absent independently scoped at-cast variant/epoch/operation data."
+    "2026-12-03T00:26:01.904Z: 224739 and 224735 direct live raw rank/stack trigger resolved, but mixed-era denominators still held; no re-query absent independently scoped at-cast variant/epoch/operation data.",
+    "2026-12-03T01:18:07.758Z: Warsculptor's Cloak 211979 and Armguards 211980 live rank/stack extraction completed; do not revisit without exact at-cast profile/epoch or independent source trigger."
   ],
-  "next_concrete_step": "Do not revisit these unchanged cumulative tables absent a concrete era/variant/cast mapping trigger. Seek new original paired rank-specific ore/herb logs or independently scoped TWW gear profiles; keep designated intake separate.",
-  "previous_status_updated_at": "2026-12-02T23:21:54.782Z",
+  "next_concrete_step": "Seek independent original per-rank physical processing exports or a specific new at-cast identity/profile trigger. No repeat of these unchanged cumulative tables or catalogue source reviews.",
+  "previous_status_updated_at": "2026-12-03T00:26:01.904Z",
   "production_merge": false,
   "release": false,
   "validation_bypass": false,
   "pr_created": false,
   "notification_requested": false,
   "last_source_scan": {
-    "checked_at_utc": "2026-12-03T00:26:01.904Z",
+    "checked_at_utc": "2026-12-03T01:18:07.758Z",
     "methods": [
-      "Read pinned repository rules and queue, current owner catalogue receipt and prior status.",
-      "Fresh post-cutoff searches for Bismuth prospecting, Mycobloom milling and Storm Dust disenchant results; directly retrieved live raw HTML for two held identity/stack gaps."
+      "Required repository files/queue and catalogue manifest read; owned status checked for source overlap.",
+      "Post-cutoff web searches for ore, milling and disenchant physical logs; targeted original live raw HTML for Warsculptor's Cloak and Armguards."
     ],
     "results": [
-      "New direct raw listviews recover exact six TWW material IDs/ranks and positive-stack distributions/quantities, but cannot isolate TWW-era operations from the mixed-era aggregate.",
-      "Recent index results otherwise expose already known LotzBoi milling guidance and cross-expansion disenchant spell tables, no new independent paired processing ledger."
+      "Recovered exact ranked fixed-stack reference fields from two live cumulative tables, no independently verified added operations.",
+      "No new rank-specific ore/herb ledger; search results were guide copies, crafting requirements and cross-expansion tables."
     ],
     "source_links": [
-      "https://www.wowhead.com/item=224739/lumbermasters-mantle",
-      "https://www.wowhead.com/item=224735/blackened-bone-necklace",
-      "https://www.wowhead.com/item=224804/blossom-pigment",
-      "https://www.wowhead.com/spell=13262/disenchant"
+      "https://www.wowhead.com/item=211979/warsculptors-cloak",
+      "https://www.wowhead.com/item=211980/warsculptors-armguards",
+      "https://www.wowhead.com/ptr-2/item=211979/warsculptors-cloak",
+      "https://www.wowhead.com/item=224804/blossom-pigment"
     ]
   },
   "source_integrity_findings": [
@@ -18750,6 +18869,150 @@
       "patch": null,
       "refund_basis": null,
       "detail": "New direct live raw HTML extraction, id='disenchanting', note and _totalCount match previously held aggregate; count/outof, stack and pctstack preserved. Integer positive stack occurrence counts uniquely reconstruct reported rounded percentages (or fixed stack); reconstructed quantity applies ONLY to cumulative mixed-era material row, not isolated TWW operations. Legacy material rows preserved for scope diagnosis, not imported to legacy evidence. No distinct cast assignments or era partition. Per-material TWW operation denominator, hits, zeros, complete histogram, at-cast rarity/bonus/ilvl, skill/spec/build remain unknown. No baseline/reference EV row emitted because reference fallback could admit mixed-era quantities. No new independent sample or duplicate mirrored counts. Previous hold remains; exact rank and positive stack fields now resolved."
+    },
+    {
+      "checked_at_utc": "2026-12-03T01:18:07.758Z",
+      "source": "https://www.wowhead.com/item=211979/warsculptors-cloak",
+      "method": "Disenchant",
+      "status": "reviewable-original-rank-stack-trigger-resolved-reference-only",
+      "inputItemID": 211979,
+      "inputName": "Warsculptor's Cloak",
+      "casts": 19,
+      "inputsPerCast": 1,
+      "outputs": [
+        {
+          "outputItemID": 219952,
+          "outputRank": 1,
+          "castsWithDrop": 9,
+          "totalQuantity": 9,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 10,
+            "1": 9
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-001"
+        },
+        {
+          "outputItemID": 219954,
+          "outputRank": 2,
+          "castsWithDrop": 8,
+          "totalQuantity": 8,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 11,
+            "1": 8
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-002"
+        },
+        {
+          "outputItemID": 219955,
+          "outputRank": 3,
+          "castsWithDrop": 2,
+          "totalQuantity": 2,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 17,
+            "1": 2
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-003"
+        }
+      ],
+      "independent_new_operations": 0,
+      "all_material_zero_outcomes": null,
+      "skill": null,
+      "specialization": null,
+      "build": null,
+      "patch": null,
+      "refund_basis": null,
+      "detail": "Matches the previously held PTR-2 aggregate 19 operations and 9/8/2 occurrences; not a new independent cohort. Raw listview supplied ranked identities, fixed stacks, material occurrence counts and denominator; no measured profile or independent cohort.",
+      "evidence": "research/v3/evidence/war-within/2026-12-03T0118-warsculptor-ranked-stack-reference.jsonl"
+    },
+    {
+      "checked_at_utc": "2026-12-03T01:18:07.758Z",
+      "source": "https://www.wowhead.com/item=211980/warsculptors-armguards",
+      "method": "Disenchant",
+      "status": "reviewable-new-item-specific-cumulative-reference-only",
+      "inputItemID": 211980,
+      "inputName": "Warsculptor's Armguards",
+      "casts": 34,
+      "inputsPerCast": 1,
+      "outputs": [
+        {
+          "outputItemID": 219952,
+          "outputRank": 1,
+          "castsWithDrop": 16,
+          "totalQuantity": 16,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 18,
+            "1": 16
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-004"
+        },
+        {
+          "outputItemID": 219954,
+          "outputRank": 2,
+          "castsWithDrop": 6,
+          "totalQuantity": 6,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 28,
+            "1": 6
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-005"
+        },
+        {
+          "outputItemID": 219955,
+          "outputRank": 3,
+          "castsWithDrop": 10,
+          "totalQuantity": 10,
+          "minSeen": 1,
+          "maxSeen": 1,
+          "histogram": {
+            "0": 24,
+            "1": 10
+          },
+          "raw_stack": [
+            1,
+            1
+          ],
+          "evidence_id": "war-within-20261203-0118-warsculptor-006"
+        }
+      ],
+      "independent_new_operations": 0,
+      "all_material_zero_outcomes": null,
+      "skill": null,
+      "specialization": null,
+      "build": null,
+      "patch": null,
+      "refund_basis": null,
+      "detail": "New item-specific reference source not found in prior owned status, cutoff source manifest, or named evidence filenames. Indexed older 33-operation snapshot is not independent; no delta cohort or overlap-free new operations claimed. Raw listview supplied ranked identities, fixed stacks, material occurrence counts and denominator; no measured profile or independent cohort.",
+      "evidence": "research/v3/evidence/war-within/2026-12-03T0118-warsculptor-ranked-stack-reference.jsonl"
     }
   ],
   "last_source_commit_pending": false
