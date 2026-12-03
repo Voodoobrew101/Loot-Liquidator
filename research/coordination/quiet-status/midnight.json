@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-03T11:15:36.079Z",
+  "updated_at": "2026-12-03T12:12:32.208Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -2538,7 +2538,9 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/Pints-Addons/PintsQuestBook/commit/74d88ce21de4a46580c25ff7a968499770046942"
+    "https://github.com/chsko/better-ah/commit/9cd8adee729c7ecc546b54a7797432606a0fe821",
+    "https://github.com/WoW-Companion/advisor/commit/4282664602a157082f332e51035b43b1bc1df1f0",
+    "https://github.com/Quillfred/Wow-Professions-Forever/commit/bd35cf34b42e100d2e0f3232025e3674080b0c13"
   ],
   "blockers": [
     "272246 Miststalker's Wristbands: historical build70783 ilvl305/292 successful events and separate 12.1.5 ilvl305/295 equipped variants do not establish present-client at-cast eligibility/rate; require joined item instance/bonus, output-rank, zero-inclusive ledger with skill/spec/build and independent 140-row Looter cohort check. Nov 22 build70961 source has no retained 272246 event; two other epic armor IDs at 305 do not resolve target.",
@@ -8128,23 +8130,17 @@
       },
       "reason": "Pinned revision adds quest objective acquisition labels. NS.ItemSource merely detects material names ending in Essence, Dust or Shard or equal to Nexus Crystal and labels them as disenchanting; no input-linked empirical counts, material ranks, profession profile or completed events. Changelog also explicitly discusses Forever client. No Retail yield or eligibility transfer.",
       "screened_on": "2026-12-03T11:15:36.079Z"
-    }
-  ],
-  "next_concrete_step": "Seek newly published Retail input-linked receipt logs or source-stated physical means with actual operation/input denominator; prioritize DE at-cast instance and profile plus ore rank and refund separation. Reopen 251253 only on original source access or independent events; do not re-screen unchanged guides, equipped-only previews, or existing cutoff scopes.",
-  "verified_base_commit_sha": "1ccf0ef643e7fea0922dbff4e4042eb979f4d98d",
-  "commit_sha": null,
-  "verified_commit_sha": null,
-  "commit_note": "Previous status commit and current branch blob match 18e642a2c5a6d3f33bb764c3e3095f662d0f33e8. Five required research files fetched at pinned base. Resulting status SHA is self-referential and cannot be embedded; verify by exact commit and current branch read-back.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://github.com/Pints-Addons/PintsQuestBook/commit/74d88ce21de4a46580c25ff7a968499770046942",
-      "published": null,
+      "url": "https://github.com/chsko/better-ah/commit/9cd8adee729c7ecc546b54a7797432606a0fe821",
+      "disposition": "excluded_accounting_code_and_synthetic_tests",
+      "reason": "Cost allocation revision uses market value and test fixtures, including legacy item 10940; no observed Retail inputs or physical receipt data in changed files.",
       "task_ids": [
-        "T0026"
+        "T0026",
+        "T0049"
       ],
-      "disposition": "excluded_quest_source_label_not_processing_observation",
+      "screened_on": "2026-12-03T12:12:32.208Z",
       "source_reported": {
-        "version": "1.9.28",
         "inputItemID": null,
         "outputItemID": null,
         "completed_casts": null,
@@ -8155,9 +8151,124 @@
         "actual_build": null,
         "skill": null,
         "specialization": null
-      },
-      "reason": "Pinned revision adds quest objective acquisition labels. NS.ItemSource merely detects material names ending in Essence, Dust or Shard or equal to Nexus Crystal and labels them as disenchanting; no input-linked empirical counts, material ranks, profession profile or completed events. Changelog also explicitly discusses Forever client. No Retail yield or eligibility transfer.",
-      "screened_on": "2026-12-03T11:15:36.079Z"
+      }
+    },
+    {
+      "url": "https://github.com/WoW-Companion/advisor/commit/4282664602a157082f332e51035b43b1bc1df1f0",
+      "disposition": "excluded_derivative_dataset",
+      "reason": "Benchmark explicitly consumes Everloot bands, lacks jewelcrafting recipes and disenchant skill; new query routing is not an independent cohort.",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "screened_on": "2026-12-03T12:12:32.208Z",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://github.com/Quillfred/Wow-Professions-Forever/commit/bd35cf34b42e100d2e0f3232025e3674080b0c13",
+      "disposition": "excluded_non_retail_vendor_tooltip",
+      "reason": "Forever vendor tooltip revision and synthetic tests; no Retail disenchant eligibility or measured output counts.",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "screened_on": "2026-12-03T12:12:32.208Z",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    }
+  ],
+  "next_concrete_step": "Seek newly published Retail input-linked receipt logs or source-stated physical means with actual operation/input denominator; prioritize DE at-cast instance and profile plus ore rank and refund separation. Reopen 251253 only on original source access or independent events; do not re-screen unchanged guides, equipped-only previews, or existing cutoff scopes.",
+  "verified_base_commit_sha": "cd38f6963c82d6aa9cbfb1861904ca575301989d",
+  "commit_sha": null,
+  "verified_commit_sha": null,
+  "commit_note": "Branch head refreshed; required files read on branch. Status-only CAS update against current blob; resulting commit SHA verified externally by read-back, not embedded in self-referential file.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/chsko/better-ah/commit/9cd8adee729c7ecc546b54a7797432606a0fe821",
+      "disposition": "excluded_accounting_code_and_synthetic_tests",
+      "reason": "Cost allocation revision uses market value and test fixtures, including legacy item 10940; no observed Retail inputs or physical receipt data in changed files.",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "screened_on": "2026-12-03T12:12:32.208Z",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://github.com/WoW-Companion/advisor/commit/4282664602a157082f332e51035b43b1bc1df1f0",
+      "disposition": "excluded_derivative_dataset",
+      "reason": "Benchmark explicitly consumes Everloot bands, lacks jewelcrafting recipes and disenchant skill; new query routing is not an independent cohort.",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "screened_on": "2026-12-03T12:12:32.208Z",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://github.com/Quillfred/Wow-Professions-Forever/commit/bd35cf34b42e100d2e0f3232025e3674080b0c13",
+      "disposition": "excluded_non_retail_vendor_tooltip",
+      "reason": "Forever vendor tooltip revision and synthetic tests; no Retail disenchant eligibility or measured output counts.",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "screened_on": "2026-12-03T12:12:32.208Z",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
     }
   ],
   "catalogue_checkpoint": {
@@ -8173,14 +8284,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "2ff88856d579aa08e8fae6e4da5ed8422bdfc740",
+  "previous_verified_status_commit_sha": "ea24c4611afa603329fc1744a5cdc55501b17326",
   "current_search_delta": {
     "date_window": "Post-cutoff public search through 2026-12-03",
     "channels": [
-      "Read five required files at pinned base; current queue reviewed for Midnight tasks. Root AGENTS.md returned 404 on branch.",
-      "Fresh date-constrained web queries for DE, rank-specific ore, Diamond and milling; search results mostly known references or wrong-client material. No new source cohort. The 249956 indexed PTR table is already held as an overlapping snapshot; 272246 preview/equipped levels are already documented, not at-cast receipts.",
-      "Date-filtered public commit searches for disenchant, prospecting, milling and exact named materials Eversinging Dust, Umbral Tin, Powder Pigment; exact-name commit searches returned no results. Pinned new quest-book revision screened; previously recorded VendorSniper and RoboTools revisions not added again."
+      "Fresh branch read of five required research files and own status; root AGENTS.md not found.",
+      "Date-constrained DE, ore/Diamond and milling web search: JD3K existing ore test, unmeasured enchanting guide and shopping-list milling route; no new independently grounded cohort.",
+      "Dec 3 commit search for disenchant, prospecting and milling; inspected three previously unlisted DE revisions, excluded as accounting, derivative data and non-Retail."
     ],
-    "result": "No new numerical or at-cast identity fields. No new evidence JSONL. 251253 original table, workbook access and Issue #97 not independently resolved/rechecked this run. No other files or schedule changed."
+    "result": "No new numeric/identity fields or evidence JSONL. Existing denominators, workbook access and current at-cast profiles unresolved. Issue #97 not rechecked. No schedule, other worker or release changes."
   }
 }
