@@ -1,32 +1,31 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T19:01:52.712Z",
-  "status": "active_new_retail_export_lead_no_numeric_admission",
+  "updated_at": "2026-12-04T19:57:04.239Z",
+  "status": "active_new_capture_source_contract_review_no_numeric_admission",
   "task_ids": [
     "T0026",
     "T0049",
     "T0003"
   ],
   "exact_gaps_targeted": [
-    "Find an independent existing Retail export with exact processing input, output rank, profile and complete operation counts, rather than another cumulative table. Determine whether a dual-flavor recorder actually offers relevant Retail data."
+    "Determine whether a newly identified loot-history source captures matched Retail inputs, rank, recipe and completed operations including zeros, rather than only positive acquired quantities."
   ],
   "newly_verified_fields_cohorts": [
-    "New producer lead: Fionor's ForeverStats project 1769711 explicitly supports Retail; the October 30 v0.63.0 release (9377899) added processing to gathering tracking and per-tab export. Current Retail v0.91.1 file 9959094 is dated Dec 1; Dec 4 v0.92.0 file 10036963 is Forever-only. Publisher describes local saved data and CSV export, not public populated processing cohorts. Capture/export contract not verified.",
-    "Imagen's new Dec 3 Disenchanting 3.1.0312.1 remains dual-flavor, but publisher limits material quantity/chance preview to Forever; ProfitHUB file 10017599 notes minor UI and Retail compatibility-marker changes only. No new Retail coefficients established."
+    "MyLootHistory 2.10.1 source at 880aa0b5 preserves received item/variant links in raw storage, but its Item GUID handling discards the GUID and does not resolve consumed item IDs; source type container/crafted/pushed cannot establish processing method or operation. CSV aggregates output quantities across selected histories and omits variant links, input and operation identities. No complete denominator or independent cohort established."
   ],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/forever-stats",
-    "https://www.curseforge.com/wow/addons/forever-stats/files/9377899",
-    "https://www.curseforge.com/wow/addons/forever-stats/files/9959094",
-    "https://www.curseforge.com/wow/addons/forever-stats/files/10036963",
-    "https://www.curseforge.com/wow/addons/disenchanting",
-    "https://www.curseforge.com/wow/addons/profithub/files/10017599"
+    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/MyLootHistory.toc",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/Core.lua#L117-L186",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Source.lua#L99-L151",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Database.lua#L204-L301",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Report.lua#L159-L220",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Export.lua"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "6acc3251d6e9f0c51f419fbdcb8bc140408cae48",
-  "verified_commit_sha": "385fc75ef66a49fc2530d9d97b86d59c4c2753a9",
-  "checked_research_branch_head_before_status_write": "385fc75ef66a49fc2530d9d97b86d59c4c2753a9",
+  "previous_checkpoint": "ff8970537738913c206bc38bd7d6e0af42018ac3",
+  "verified_commit_sha": "cba515a0dcc158a04d752afd68efe2ae355ad081",
+  "checked_research_branch_head_before_status_write": "cba515a0dcc158a04d752afd68efe2ae355ad081",
   "main_head_checked": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -42,8 +41,8 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read charter, Pass 1 and plan, current v3 instructions, queue, flags, strategy, schema, mechanics, role, catalogue receipt, build pipeline source and four worker reports. Exact research head 385fc75e had successful Verify five-agent completion run 47400315325; observed CI only, no local runtime test.",
-    "Checked current and earlier publisher file pages for exact versions, dates and flavor. Attempted exact Retail package fetch; DNS failed for mediafilez.forgecdn.net. No downloaded archive or actual export inspected. Preserved all ten mask candidate rows in seven groups; no original evidence or production modifications."
+    "Refreshed main, research, owner integration and catalogue branch heads; read charter, pass plan and checkpoint, research instructions/schema/mechanics/queue/strategy/flags, master role, catalogue handoff, main build pipeline entry points and four worker checkpoints. Observed exact research CI 47411607959 and main CI 47382492344 successful; historical PRs #22/#23 closed without merge. No CI or local addon tests executed by coordinator.",
+    "Read exact pinned MyLootHistory source files, not a release archive or populated SavedVariables. Inspected loot registration, source typing and GUID loss, raw record fields, aggregation and CSV schema. No in-game tests. All ten existing mask candidates across seven groups preserved unchanged."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -92,7 +91,8 @@
     "2026-12-04T16:05:37.648Z: Uncommon weapon rank-2 mean missing in committed exact-key static rows; runtime applicability, fresh exact-pin generated data, original source cohort identities and skill/class scope unverified. No new active admission.",
     "248074 bonus-selected display does not isolate underlying recorded variant; need raw matched successful operations, rank links and at-cast rarity/level/skill/build or a scoped published mean before rank-2 fallback admission. Current source page counts are already catalogued and no new eligible independent ledger found.",
     "2026-12-04T18:06:28.563Z: 12.2 PTR raw ItemSparse/SpellEffect/trait/hotfix row joins not recovered; tracker zero reflects unpopulated diff and aggregate provider counts compare to older PTR 70340 rather than current Retail. No new scoped Retail operation receipt or original class-specific expected quantity; no numerical model change. Issue 97 is not authorized for this coordinator to admit outside intake review.",
-    "2026-12-04T19:01:52.712Z: ForeverStats Retail 0.91.1 exact package and populated export unavailable; DNS lookup failed. Need actual exported data or source showing matched input/operation/output identity, completed-cast denominator, zero handling, skill/rank/build and source lineage. Do not assume gathering event count is processing N. Dec 4 0.92.0 is Forever-only. No numerical admission."
+    "2026-12-04T19:01:52.712Z: ForeverStats Retail 0.91.1 exact package and populated export unavailable; DNS lookup failed. Need actual exported data or source showing matched input/operation/output identity, completed-cast denominator, zero handling, skill/rank/build and source lineage. Do not assume gathering event count is processing N. Dec 4 0.92.0 is Forever-only. No numerical admission.",
+    "2026-12-04T19:57:04.239Z: MyLootHistory 2.10.1 exact source records acquisitions only; no independently matched consumed input/recipe, successful cast count, zero outcomes or at-cast profession profile. No populated export and no packaged release verification. ForeverStats exact Retail package/export remains unverified from prior run."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -239,9 +239,10 @@
     "2026-12-04T16:05:37.648Z: Generic Wowhead spell aggregate and specialization guide do not resolve original ForeverFlip cohorts or class-specific means; do not repeat until explicit source-linked scopes or operation receipts appear.",
     "2026-12-04T16:59:43.844Z: 248074 live generic/bonus and PTR 125/128/130 snapshots are not new independent cohorts; no repeated transcription without matched variant-specific receipts. General guides and reverse material aggregations lack class/profile scope. Secondary base item API mirror not an operation log.",
     "2026-12-04T18:06:28.563Z: New 1yc7bvb Runecloth Belt source explicitly Forever; BlazeDisenchant v0.2.0 and Anvilbook Export likewise non-Retail. Do not repeat for Retail. 12.2 notes concern Patron Orders; no processing yield. Reopen only on new explicit processing rule or raw native table/at-cast data.",
-    "2026-12-04T19:01:52.712Z: Disenchanting 3.1.0312.1 material preview explicitly Forever; ProfitHUB 3.1.0312.1 UI/compatibility notes not physical yields. ForeverStats release descriptions are not empirical data; reopen on exact Retail source or existing populated export, not unchanged listing."
+    "2026-12-04T19:01:52.712Z: Disenchanting 3.1.0312.1 material preview explicitly Forever; ProfitHUB 3.1.0312.1 UI/compatibility notes not physical yields. ForeverStats release descriptions are not empirical data; reopen on exact Retail source or existing populated export, not unchanged listing.",
+    "2026-12-04T19:57:04.239Z: MyLootHistory 2.10.1 pinned source reviewed; reopen only upon actual existing externally matched Retail processing receipts or capture-schema change, not unchanged loot-history CSV descriptions."
   ],
-  "next_concrete_step": "Acquire exact existing Retail ForeverStats 0.91.1 source/export if accessible or a new independent original operation receipt; inspect whether gathering export links input IDs, output IDs, operation counts and zeros rather than aggregated loot. Keep unmatched totals separate; preserve existing R1 and hold R2 pending scoped mean. No new in-game tests or repeated unchanged listing searches.",
+  "next_concrete_step": "Seek new original input-linked Retail processing receipts or an existing paired input/operation log; do not infer cast counts from MyLootHistory acquisitions, sessions or source tallies. Reopen ForeverStats only with accessible exact Retail code/export. Preserve uncommon-weapon R1 and hold R2 until scoped mean evidence.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -8536,5 +8537,45 @@
     "newNumericalAdmissions": 0,
     "runtimeTested": false,
     "productionChanged": false
+  },
+  "latest_dec4_myloothistory_capture_scope": {
+    "checkedAt": "2026-12-04T19:57:04.239Z",
+    "mainPin": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
+    "researchPin": "cba515a0dcc158a04d752afd68efe2ae355ad081",
+    "sourceRevision": "880aa0b5fdc69567b3ab1e7368e3eac581ed8286",
+    "sourceVersion": "2.10.1",
+    "sourceCommitDate": "2026-12-02T14:56:03Z",
+    "sourceReleaseQualification": "Version in pinned source; GitHub latest release endpoint reports older 2.4.0, so 2.10.1 packaged deployment not established.",
+    "sourceBlobs": {
+      "MyLootHistory.toc": "5402952f7fe8c7f8aafe74cedbd0a27dd49e19a5",
+      "Core.lua": "e296f9bcb0037b372e9974c2cab989bda486e19d",
+      "data/Source.lua": "44dde5a3f59c1a7f6154238d6e6cb99f27127855",
+      "data/Database.lua": "5c2a9146a937ad57d6829162ab693146472495cd",
+      "data/Report.lua": "31255fe120a69a23f9b5cfd83f86943b473",
+      "data/Export.lua": "3f0465140143765fb34f23876c3be8c6a0719020"
+    },
+    "interfaceDeclarations": [
+      120107,
+      16001
+    ],
+    "scope": [
+      "Core observes chat loot messages; quantity and received item link are parsed, source and zone are captured before asynchronous item info loading. Quest items and optionally zero-vendor-price items are excluded.",
+      "Source.lua maps Item GUID to container kind but npcIdFrom does not derive an ID for Item GUIDs; readLootWindow takes first recognized loot slot source, getCurrentSource keeps only kind/id and discards GUID. Crafted/pushed fallback is generic; no exact consumed item/recipe recovered by this path.",
+      "Database stores received quantity, timestamp, session, zone, sellPrice, source, received-item record/link and variant override. SessionID is not operation identity. No completed-cast denominator, input consumption, zero-outcome record or at-cast profession profile in examined entry path.",
+      "Report merges by output item ID across selected histories; CSV emits totalQuantity, source/character/zone quantity tallies, quality and first/last dates rather than operation or variant links. Counts are acquired units, not casts or hit counts."
+    ],
+    "disposition": "Existing raw SavedVariables may contribute output-quantity facts only with external independently matched processing log and known flavor/profile; CSV alone cannot establish input-specific EV or probabilities. No populated export or runtime executed; no new empirical cohort.",
+    "newIndependentRetailOperations": 0,
+    "newNumericalAdmissions": 0,
+    "runtimeTested": false,
+    "productionChanged": false,
+    "sourceLinks": [
+      "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/MyLootHistory.toc",
+      "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/Core.lua#L117-L186",
+      "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Source.lua#L99-L151",
+      "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Database.lua#L204-L301",
+      "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Report.lua#L159-L220",
+      "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Export.lua"
+    ]
   }
 }
