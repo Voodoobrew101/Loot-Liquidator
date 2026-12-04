@@ -1,115 +1,92 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T06:45:32.740Z",
-  "status": "active_new_historical_source_held_denominator_variant",
+  "updated_at": "2026-12-04T07:46:50.104Z",
+  "status": "active_new_nonretail_buffed_cohort_held",
   "task_ids": [
     "T0047",
     "T0052",
-    "T0042",
     "T0022",
-    "T0044"
+    "T0044",
+    "T0042",
+    "T0050"
   ],
   "exact_gaps_targeted": [
-    "24995/25003/30364 exact profile and completed disenchant logs; 36909/23424 original prospecting totals/hit denominators",
-    "Standing legacy: original Cataclysm prospecting and jewelry disenchant quantities, resolve crafted versus destroyed item counts"
+    "24995 and matched TBC armor/weapon exact Retail item profiles, casts and output histograms; 36909/23424 prospecting N/H/Q",
+    "Standing legacy: published completed disenchant counts and modifier context"
   ],
   "newly_verified_fields_cohorts": [
     {
-      "source": "https://alaeriel.blogspot.com/2012/03/",
-      "publication": "2012-03-18",
-      "scope": "historical held, not admitted",
-      "prospect": {
-        "inputItemID": 52185,
-        "reportedStacks": 159,
-        "outputItemID": 52190,
-        "totalQuantity": 38,
-        "casts": null
+      "source": "https://www.reddit.com/r/woweconomy/comments/1yc7bvb/runecloth_belt_disenchant_test_with_buff_45_belts/",
+      "publication": "2026-12-03",
+      "scope": "Forever buffed; flavor inferred from context, excluded from Retail",
+      "inputItemID": 13856,
+      "inputName": "Runecloth Belt",
+      "reportedCompletedCasts": 45,
+      "crafted": 16,
+      "bought": 29,
+      "referenceInputProfile": {
+        "quality": "Uncommon",
+        "kind": "armor",
+        "itemLevel": 51,
+        "requiredLevel": 46
       },
-      "disenchant": [
+      "outputs": [
         {
-          "inputItemID": 52492,
-          "reportedHeading": 26,
-          "outputs": {
-            "52719": 58
-          }
+          "itemID": 11176,
+          "totalQuantity": 149,
+          "minSeen": 2,
+          "maxSeen": 6
         },
         {
-          "inputItemID": 52306,
-          "reportedHeading": 120,
-          "retainedBlue": 7,
-          "outputs": {
-            "52555": 193,
-            "52718": 59
-          }
+          "itemID": 16202,
+          "totalQuantity": 14,
+          "minSeen": 1,
+          "maxSeen": 3
         },
         {
-          "inputItemID": 52307,
-          "reportedHeading": 60,
-          "retainedBlue": 5,
-          "outputs": {
-            "52555": 86,
-            "52718": 26
-          }
-        },
-        {
-          "inputItemID": null,
-          "candidateInputItemID": 52308,
-          "sourceName": "Hessonite Ring",
-          "reportedHeading": 60,
-          "retainedBlue": 10,
-          "outputs": {
-            "52555": 114,
-            "52718": 36
-          }
-        },
-        {
-          "inputItemID": 52309,
-          "reportedHeading": 50,
-          "retainedBlue": 4,
-          "outputs": {
-            "52555": 76,
-            "52718": 40
-          }
+          "itemID": 14343,
+          "totalQuantity": 2,
+          "minSeen": null,
+          "maxSeen": null
         }
       ],
-      "casts": null,
       "castsWithDrop": null,
       "histogram": null,
+      "zeros": null,
       "skill": null,
-      "patch": null
+      "specialization": null,
+      "collectionBuild": null,
+      "referenceBuild": "1.60.1.71139",
+      "buff": "Arcane Salvager context, exact uptime unknown"
     }
   ],
   "source_urls": [
-    "https://alaeriel.blogspot.com/2012/03/",
-    "https://alaeriel.blogspot.com/2012/03/prospecting-this-weeks-ore.html",
-    "https://www.wowhead.com/item=52306/jasper-ring",
-    "https://www.wowhead.com/item=52308/hessonite-band",
-    "https://www.wowhead.com/item=52309/nightstone-choker",
-    "https://goblinexchange.com/en/wow/item/52307",
-    "https://www.wowhead.com/ptr-2/item=52185/elementium-ore",
-    "https://thewowdb.com/item/inferno-ruby-52190/",
-    "https://legacyofwarcraft.com/db/retail/item/52718.html",
-    "https://legacyofwarcraft.com/db/retail/item/52719.html"
+    "https://www.reddit.com/r/woweconomy/comments/1yc7bvb/runecloth_belt_disenchant_test_with_buff_45_belts/",
+    "https://raiddex.com/en/wow-forever/items/runecloth-belt",
+    "https://wowdb.dev/item/11176",
+    "https://wowdb.dev/item/16202",
+    "https://wowdb.dev/item/14343",
+    "https://foreverdiff.com/compare/1.15.9.70576__1.60.1.71139/",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-11-2026"
   ],
-  "numeric_summary": "One new-to-owned-status historical source; 159 Elementium stacks -> 38 Inferno Ruby; five named jewelry batch headings and nine reported output totals preserved. No verified completed DE denominators or new target Retail cohort.",
+  "numeric_summary": "45 reported completed buffed Runecloth Belt disenchants, three output totals and two positive ranges; non-Retail hold, no new target Retail cohort.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Pinned Journalator source establishes conditional item-container attribution and missing completed-operation denominator. No qualifying new target numerical cohorts.",
-  "verified_parent_sha": "e237eb3aa96fb6ed991f2c1cdec3def455bf8f3a",
-  "verified_commit_sha": "e237eb3aa96fb6ed991f2c1cdec3def455bf8f3a",
-  "commit_note": "Verified pre-write branch head and owned status blob; resulting commit independently checked after write; self-referential commit SHA cannot be embedded in itself.",
+  "preserved_prior_status_summary": "One new-to-owned-status historical source; 159 Elementium stacks -> 38 Inferno Ruby; five named jewelry batch headings and nine reported output totals preserved. No verified completed DE denominators or new target Retail cohort.",
+  "verified_parent_sha": "3cca7e17a48d6d4a9408d00c2ee566e6ecbddb8b",
+  "verified_commit_sha": "3cca7e17a48d6d4a9408d00c2ee566e6ecbddb8b",
+  "commit_note": "Verified pre-write branch head and current owned status blob; resulting commit checked after write. Self-referential commit SHA cannot be embedded in itself.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": 0,
-    "held": "One new historical report, six batch sections; exact counts/variant/epoch unresolved.",
-    "duplicate": "Existing qoothecat and Kaliope historical records, current item profile and mining-reference results not reimported; T0053 done.",
+    "held": "One new post-cutoff non-Retail buffed cohort; no cross-flavor admission.",
+    "duplicate": "Known target reference profiles and historical prospecting tables not reimported. T0053 done.",
     "cutoff": "No reopening of assigned scopes."
   },
   "blockers": [
-    "Original 24995 and matched Retail operation log/hit histograms still unavailable; Wowhead page extraction does not expose required DE rows.",
-    "Cobalt/Fel Iron searches returned already-known historical reference or mining (not prospecting) results.",
-    "Historical Alaeriel report does not establish whether jewelry batch headings include retained blue procs; direct original post and full screenshot not accessible, exact item profile/skill/build/zero/hit/refund context unknown."
+    "Original target Retail operation logs, per-output hits/zero counts and histograms still unavailable.",
+    "New 45-belt report is Forever-context, not Retail; exact collection build, buff uptime, skill, hits and matched unbuffed control absent; direct Reddit page unavailable, indexed author text only."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -2496,10 +2473,24 @@
       ],
       "disposition": "Newly located original Cataclysm-era player account; held for denominator, variant and historical applicability review",
       "reason": "Jennie Durren, Alaeriel's WoW Stuff, March 18 2012, monthly archive lines 133–174, reports prospecting all 159 stacks of Elementium Ore 52185, 38 Inferno Ruby 52190; full gem screenshot is not exposed in extracted page and direct post failed. Source reports jewelry craft/disenchant batch headings and retained blue items: Carnelian Spikes 52492 heading 26, Greater Celestial Essence 52719 total 58; Jasper Ring 52306 heading 120, Hypnotic Dust 52555 total 193, Lesser Celestial Essence 52718 total 59, 7 blue rings retained; Alicite Pendant 52307 heading 60, 52555=86, 52718=26, 5 blue necks retained; Hessonite Ring (source wording, likely Hessonite Band 52308; exact source itemLink unknown) heading 60, 52555=114, 52718=36, 10 blue rings retained; Nightstone Choker 52309 heading 50, 52555=76, 52718=40, 4 blue necks retained. Do not assume headings are completed DE counts rather than craft counts inclusive of rare procs, do not subtract rare counts to invent exact denominators, do not use conversions of lesser essences as separate DE outputs. No exact quality-specific itemLinks, measured hits, explicit zero rows, conditional histograms, skill, Bountiful Bags status, specialization, refunds or exact client build/hotfix. Historical date is publication only. Raw quantities preserved for review, no current Retail estimates, prices or gameplay. Source name and URL absent from current compact cutoff manifest, owned status and default-branch exact-name/URL search; not proof of global novelty. No safe new exact-operation evidence JSONL yet."
+    },
+    {
+      "task": "T0042/T0050 standing legacy DE",
+      "source": [
+        "https://www.reddit.com/r/woweconomy/comments/1yc7bvb/runecloth_belt_disenchant_test_with_buff_45_belts/",
+        "https://raiddex.com/en/wow-forever/items/runecloth-belt",
+        "https://wowdb.dev/item/11176",
+        "https://wowdb.dev/item/16202",
+        "https://wowdb.dev/item/14343",
+        "https://foreverdiff.com/compare/1.15.9.70576__1.60.1.71139/",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-11-2026"
+      ],
+      "disposition": "New post-cutoff firsthand non-Retail buffed cohort; held outside Retail",
+      "reason": "December 3 2026 Reddit original indexed post and author follow-up report all 45 Runecloth Belts (13856) disenchanted: 16 crafted and 29 AH-bought. Output totals Dream Dust 11176=149, Lesser Eternal Essence 16202=14, Small Brilliant Shard 14343=2. Reported buffed positive ranges 2–6 dust and 1–3 essence, compared by author to unbuffed reference 2–5 and 1–2, not an observed matched control. No hits, zero counts, shard range, histogram or separate crafted/bought outcomes. Source comment context specifically discusses Arcane Salvager (279985), a Forever-only camp object in client comparison 1.60.1.71139; Blizzard Forever hotfix text confirms bonus application to lower-level enchanters, not the coefficient. Forever DB maps 13856 to uncommon ilvl51 cloth armor, requires level46; separate output ID references are client build 1.60.1.71139, not proven study build. Flavor inferred from buff context and matching Forever profile, never treat as Retail; actual author skill, client build, hotfix, exact buff uptime and source item links unknown. Another commenter claims roughly 5,000 unspecified items and estimates 50% chance of +1, not a measured input-specific rate or independent verified denominator. Direct Reddit open failed; indexed original text includes author confirmation of all 45. No price values retained. Post ID absent from current 731-source cutoff manifest and prior owned status; no claim of exhaustive global deduplication. No new target Retail operation rows found; previous reference results for 24995/25003/36909/23424 not reimported; token T0053 remains done."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek independently published modern Retail operation-linked records; for Alaeriel only revisit if original screenshot or author clarification of crafted vs DE counts and exact variants is recovered. Request Master evaluate historical total-only rows without inferred denominators.",
+  "next_concrete_step": "Prioritize newly published Retail original data with consumed item links and completed operation/output receipts; avoid repeating exhausted reference tables and Forever buff studies. Revisit held historical rows only on genuinely new source clarification.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -2509,26 +2500,23 @@
   },
   "sources_reviewed_this_run": [
     {
-      "task": "T0042 standing legacy DE/prospecting research",
+      "task": "T0042/T0050 standing legacy DE",
       "source": [
-        "https://alaeriel.blogspot.com/2012/03/",
-        "https://alaeriel.blogspot.com/2012/03/prospecting-this-weeks-ore.html",
-        "https://www.wowhead.com/item=52306/jasper-ring",
-        "https://www.wowhead.com/item=52308/hessonite-band",
-        "https://www.wowhead.com/item=52309/nightstone-choker",
-        "https://goblinexchange.com/en/wow/item/52307",
-        "https://www.wowhead.com/ptr-2/item=52185/elementium-ore",
-        "https://thewowdb.com/item/inferno-ruby-52190/",
-        "https://legacyofwarcraft.com/db/retail/item/52718.html",
-        "https://legacyofwarcraft.com/db/retail/item/52719.html"
+        "https://www.reddit.com/r/woweconomy/comments/1yc7bvb/runecloth_belt_disenchant_test_with_buff_45_belts/",
+        "https://raiddex.com/en/wow-forever/items/runecloth-belt",
+        "https://wowdb.dev/item/11176",
+        "https://wowdb.dev/item/16202",
+        "https://wowdb.dev/item/14343",
+        "https://foreverdiff.com/compare/1.15.9.70576__1.60.1.71139/",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-11-2026"
       ],
-      "disposition": "Newly located original Cataclysm-era player account; held for denominator, variant and historical applicability review",
-      "reason": "Jennie Durren, Alaeriel's WoW Stuff, March 18 2012, monthly archive lines 133–174, reports prospecting all 159 stacks of Elementium Ore 52185, 38 Inferno Ruby 52190; full gem screenshot is not exposed in extracted page and direct post failed. Source reports jewelry craft/disenchant batch headings and retained blue items: Carnelian Spikes 52492 heading 26, Greater Celestial Essence 52719 total 58; Jasper Ring 52306 heading 120, Hypnotic Dust 52555 total 193, Lesser Celestial Essence 52718 total 59, 7 blue rings retained; Alicite Pendant 52307 heading 60, 52555=86, 52718=26, 5 blue necks retained; Hessonite Ring (source wording, likely Hessonite Band 52308; exact source itemLink unknown) heading 60, 52555=114, 52718=36, 10 blue rings retained; Nightstone Choker 52309 heading 50, 52555=76, 52718=40, 4 blue necks retained. Do not assume headings are completed DE counts rather than craft counts inclusive of rare procs, do not subtract rare counts to invent exact denominators, do not use conversions of lesser essences as separate DE outputs. No exact quality-specific itemLinks, measured hits, explicit zero rows, conditional histograms, skill, Bountiful Bags status, specialization, refunds or exact client build/hotfix. Historical date is publication only. Raw quantities preserved for review, no current Retail estimates, prices or gameplay. Source name and URL absent from current compact cutoff manifest, owned status and default-branch exact-name/URL search; not proof of global novelty. No safe new exact-operation evidence JSONL yet."
+      "disposition": "New post-cutoff firsthand non-Retail buffed cohort; held outside Retail",
+      "reason": "December 3 2026 Reddit original indexed post and author follow-up report all 45 Runecloth Belts (13856) disenchanted: 16 crafted and 29 AH-bought. Output totals Dream Dust 11176=149, Lesser Eternal Essence 16202=14, Small Brilliant Shard 14343=2. Reported buffed positive ranges 2–6 dust and 1–3 essence, compared by author to unbuffed reference 2–5 and 1–2, not an observed matched control. No hits, zero counts, shard range, histogram or separate crafted/bought outcomes. Source comment context specifically discusses Arcane Salvager (279985), a Forever-only camp object in client comparison 1.60.1.71139; Blizzard Forever hotfix text confirms bonus application to lower-level enchanters, not the coefficient. Forever DB maps 13856 to uncommon ilvl51 cloth armor, requires level46; separate output ID references are client build 1.60.1.71139, not proven study build. Flavor inferred from buff context and matching Forever profile, never treat as Retail; actual author skill, client build, hotfix, exact buff uptime and source item links unknown. Another commenter claims roughly 5,000 unspecified items and estimates 50% chance of +1, not a measured input-specific rate or independent verified denominator. Direct Reddit open failed; indexed original text includes author confirmation of all 45. No price values retained. Post ID absent from current 731-source cutoff manifest and prior owned status; no claim of exhaustive global deduplication. No new target Retail operation rows found; previous reference results for 24995/25003/36909/23424 not reimported; token T0053 remains done."
     }
   ],
-  "latest_run_source_date": "2012-03-18",
-  "latest_run": "One new-to-owned-status historical source; 159 Elementium stacks -> 38 Inferno Ruby; five named jewelry batch headings and nine reported output totals preserved. No verified completed DE denominators or new target Retail cohort.",
+  "latest_run_source_date": "2026-12-03",
+  "latest_run": "45 reported completed buffed Runecloth Belt disenchants, three output totals and two positive ranges; non-Retail hold, no new target Retail cohort.",
   "new_evidence_file_this_run": null,
-  "next": "Seek independently published modern Retail operation-linked records; for Alaeriel only revisit if original screenshot or author clarification of crafted vs DE counts and exact variants is recovered. Request Master evaluate historical total-only rows without inferred denominators.",
+  "next": "Prioritize newly published Retail original data with consumed item links and completed operation/output receipts; avoid repeating exhausted reference tables and Forever buff studies. Revisit held historical rows only on genuinely new source clarification.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
