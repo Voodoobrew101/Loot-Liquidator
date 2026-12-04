@@ -1,31 +1,33 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T19:57:04.239Z",
-  "status": "active_new_capture_source_contract_review_no_numeric_admission",
+  "updated_at": "2026-12-04T20:59:42.427Z",
+  "status": "active_new_third_party_candidate_and_price_scope_verified_no_numeric_admission",
   "task_ids": [
     "T0026",
     "T0049",
     "T0003"
   ],
   "exact_gaps_targeted": [
-    "Determine whether a newly identified loot-history source captures matched Retail inputs, rank, recipe and completed operations including zeros, rather than only positive acquired quantities."
+    "Determine whether EasyDisenchant 1.0.18 supplies an independent physical conversion model or native item-specific eligibility, rather than a UI candidate list and downstream monetary quotes."
   ],
   "newly_verified_fields_cohorts": [
-    "MyLootHistory 2.10.1 source at 880aa0b5 preserves received item/variant links in raw storage, but its Item GUID handling discards the GUID and does not resolve consumed item IDs; source type container/crafted/pushed cannot establish processing method or operation. CSV aggregates output quantities across selected histories and omits variant links, input and operation identities. No complete denominator or independent cohort established."
+    "Exact EasyDisenchant 1.0.18 source implements broad class/subclass/slot filters, including profession equipment; candidate inclusion is not native per-item disenchant eligibility. Its new DE quote uses TSM Destroy or Auctionator GetDisenchantPriceByItemLink, not ranked physical yields. No completed operation or loot registration in examined core/UI path."
   ],
   "source_links": [
-    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/MyLootHistory.toc",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/Core.lua#L117-L186",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Source.lua#L99-L151",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Database.lua#L204-L301",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Report.lua#L159-L220",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Export.lua"
+    "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/EasyDisenchant.toc",
+    "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/Core.lua#L34-L116",
+    "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/Core.lua#L277-L321",
+    "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/Core.lua#L376-L418",
+    "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/Core.lua#L790-L839",
+    "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/UI.lua#L186-L224",
+    "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/Pricing.lua#L10-L58",
+    "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/CHANGELOG.md"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "ff8970537738913c206bc38bd7d6e0af42018ac3",
-  "verified_commit_sha": "cba515a0dcc158a04d752afd68efe2ae355ad081",
-  "checked_research_branch_head_before_status_write": "cba515a0dcc158a04d752afd68efe2ae355ad081",
+  "previous_checkpoint": "555811c6ad4847a84e837d4836816c5cf8e0c0d1",
+  "verified_commit_sha": "4f1b2af5fd8e5632a97f6ec674fcf8fbcecd4b95",
+  "checked_research_branch_head_before_status_write": "4f1b2af5fd8e5632a97f6ec674fcf8fbcecd4b95",
   "main_head_checked": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -41,8 +43,8 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Refreshed main, research, owner integration and catalogue branch heads; read charter, pass plan and checkpoint, research instructions/schema/mechanics/queue/strategy/flags, master role, catalogue handoff, main build pipeline entry points and four worker checkpoints. Observed exact research CI 47411607959 and main CI 47382492344 successful; historical PRs #22/#23 closed without merge. No CI or local addon tests executed by coordinator.",
-    "Read exact pinned MyLootHistory source files, not a release archive or populated SavedVariables. Inspected loot registration, source typing and GUID loss, raw record fields, aggregation and CSV schema. No in-game tests. All ten existing mask candidates across seven groups preserved unchanged."
+    "Refreshed branch heads, read charter, pass plan/checkpoint, research README/schema/mechanics/queue/strategy/flags and master role, catalogue receipt, main build pipeline entry points and four worker quiet statuses. Observed research CI 47421450638 and main CI 47382492344 successful, community lastCompletedReview 2026-12-04T17:01:39.452Z. No CI triggered or tests executed. No independent replay of owner catalogue.",
+    "Pinned EasyDisenchant Core, UI, Pricing, TOC, README, changelog; inspected filters, inventory metadata, secure targeting, event registrations and monetary providers. Prior sources ProspectMate and wowgoldfarms excluded from repeat review. No packaged archive or populated data inspected. Ten pending mask rows across seven groups preserved."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -92,7 +94,8 @@
     "248074 bonus-selected display does not isolate underlying recorded variant; need raw matched successful operations, rank links and at-cast rarity/level/skill/build or a scoped published mean before rank-2 fallback admission. Current source page counts are already catalogued and no new eligible independent ledger found.",
     "2026-12-04T18:06:28.563Z: 12.2 PTR raw ItemSparse/SpellEffect/trait/hotfix row joins not recovered; tracker zero reflects unpopulated diff and aggregate provider counts compare to older PTR 70340 rather than current Retail. No new scoped Retail operation receipt or original class-specific expected quantity; no numerical model change. Issue 97 is not authorized for this coordinator to admit outside intake review.",
     "2026-12-04T19:01:52.712Z: ForeverStats Retail 0.91.1 exact package and populated export unavailable; DNS lookup failed. Need actual exported data or source showing matched input/operation/output identity, completed-cast denominator, zero handling, skill/rank/build and source lineage. Do not assume gathering event count is processing N. Dec 4 0.92.0 is Forever-only. No numerical admission.",
-    "2026-12-04T19:57:04.239Z: MyLootHistory 2.10.1 exact source records acquisitions only; no independently matched consumed input/recipe, successful cast count, zero outcomes or at-cast profession profile. No populated export and no packaged release verification. ForeverStats exact Retail package/export remains unverified from prior run."
+    "2026-12-04T19:57:04.239Z: MyLootHistory 2.10.1 exact source records acquisitions only; no independently matched consumed input/recipe, successful cast count, zero outcomes or at-cast profession profile. No populated export and no packaged release verification. ForeverStats exact Retail package/export remains unverified from prior run.",
+    "2026-12-04T20:59:42.427Z: EasyDisenchant class/slot filters and provider money estimates do not establish exact native restrictions, independent ranked outputs, actual completed casts or skill/variant applicability; no source export or packaged-byte inspection. Need exact native DB2+hotfix/at-cast record or published scoped physical mean. No new numerical admission."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -240,9 +243,10 @@
     "2026-12-04T16:59:43.844Z: 248074 live generic/bonus and PTR 125/128/130 snapshots are not new independent cohorts; no repeated transcription without matched variant-specific receipts. General guides and reverse material aggregations lack class/profile scope. Secondary base item API mirror not an operation log.",
     "2026-12-04T18:06:28.563Z: New 1yc7bvb Runecloth Belt source explicitly Forever; BlazeDisenchant v0.2.0 and Anvilbook Export likewise non-Retail. Do not repeat for Retail. 12.2 notes concern Patron Orders; no processing yield. Reopen only on new explicit processing rule or raw native table/at-cast data.",
     "2026-12-04T19:01:52.712Z: Disenchanting 3.1.0312.1 material preview explicitly Forever; ProfitHUB 3.1.0312.1 UI/compatibility notes not physical yields. ForeverStats release descriptions are not empirical data; reopen on exact Retail source or existing populated export, not unchanged listing.",
-    "2026-12-04T19:57:04.239Z: MyLootHistory 2.10.1 pinned source reviewed; reopen only upon actual existing externally matched Retail processing receipts or capture-schema change, not unchanged loot-history CSV descriptions."
+    "2026-12-04T19:57:04.239Z: MyLootHistory 2.10.1 pinned source reviewed; reopen only upon actual existing externally matched Retail processing receipts or capture-schema change, not unchanged loot-history CSV descriptions.",
+    "2026-12-04T20:59:42.427Z: EasyDisenchant 1.0.18 exact source is a candidate selection helper with downstream TSM/Auctionator DE values, not independent physical evidence. Reopen only on a changed capture/model contract or independently published processing receipts, not unchanged pricing UI."
   ],
-  "next_concrete_step": "Seek new original input-linked Retail processing receipts or an existing paired input/operation log; do not infer cast counts from MyLootHistory acquisitions, sessions or source tallies. Reopen ForeverStats only with accessible exact Retail code/export. Preserve uncommon-weapon R1 and hold R2 until scoped mean evidence.",
+  "next_concrete_step": "Seek original matched Retail processing receipts with input/output rank and complete operation/refund scope or directly sourced per-input means; do not treat third-party candidate filters or TSM/Auctionator Destroy values as native eligibility or new physical coefficients. Preserve uncommon weapon rank-1 fallback and hold rank-2 pending scoped evidence.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -8576,6 +8580,45 @@
       "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Database.lua#L204-L301",
       "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Report.lua#L159-L220",
       "https://github.com/RustyDaemon/MyLootHistory/blob/880aa0b5fdc69567b3ab1e7368e3eac581ed8286/data/Export.lua"
+    ]
+  },
+  "latest_dec4_easydisenchant_price_and_candidate_scope": {
+    "checkedAt": "2026-12-04T20:59:42.427Z",
+    "mainPin": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
+    "researchPin": "4f1b2af5fd8e5632a97f6ec674fcf8fbcecd4b95",
+    "sourceRevision": "d6140602e8b2c8c716ceb4d892997c8862e57ff6",
+    "sourceVersion": "1.0.18",
+    "changelogDate": "2026-11-25",
+    "interfaceDeclarations": [
+      120105,
+      16001
+    ],
+    "sourceBlobs": {
+      "EasyDisenchant.toc": "df948a08ddd1b4e0bdf3c69bcc880cacb42e00a5",
+      "Core.lua": "35e30cdb8e5dc87691108e58cec7079dae14202d",
+      "Pricing.lua": "7eb094cdd3b35a87de72f67a9bf3dcf82491125a",
+      "UI.lua": "bf11a84bef1cc1679f6883748339add9be8fa4b0"
+    },
+    "scope": [
+      "Core canUseItem accepts armor/weapon/profession classes or profession tool/gear equip locations; default DE rarity filter excludes quality below 2. Milling/prospecting use broad tradegoods subclass 9/7; Forever removes these two methods. These are candidate filters, not exact native eligibility or batch sizes.",
+      "Core preserves bag item link, base ID, current item level, quality and class for selection; secure button targets bag/slot. Core registers addon load, bag update, combat and skill change events, not completed casts or loot. No matched operation ledger in inspected entry path.",
+      "TSM API uses DBMarket or Destroy and Auctionator uses GetAuctionPriceByItemLink or GetDisenchantPriceByItemLink; automatic selection first valid positive monetary value. Bound items suppress AH; missing quote remains nil. Cache uses kind, preference, item link. No independently measured physical yields or rank split inferred from scalar price."
+    ],
+    "actualCasts": null,
+    "newIndependentRetailOperations": 0,
+    "newNumericalAdmissions": 0,
+    "runtimeTested": false,
+    "sourcePackageInspected": false,
+    "productionChanged": false,
+    "sourceLinks": [
+      "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/EasyDisenchant.toc",
+      "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/Core.lua#L34-L116",
+      "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/Core.lua#L277-L321",
+      "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/Core.lua#L376-L418",
+      "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/Core.lua#L790-L839",
+      "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/UI.lua#L186-L224",
+      "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/Pricing.lua#L10-L58",
+      "https://github.com/Somora/EasyDisenchant/blob/d6140602e8b2c8c716ceb4d892997c8862e57ff6/CHANGELOG.md"
     ]
   }
 }
