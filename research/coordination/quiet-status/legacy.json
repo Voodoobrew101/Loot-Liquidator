@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T14:44:21.066Z",
-  "status": "active_new_recorder_screening_no_eligible_cohort",
+  "updated_at": "2026-12-04T15:40:48.812Z",
+  "status": "active_new_mixed_dungeon_report_held",
   "task_ids": [
     "T0047",
     "T0052",
@@ -12,55 +12,47 @@
     "T0050"
   ],
   "exact_gaps_targeted": [
-    "Warmaul Legplates 24995 and matched TBC groups: current Retail item profile, completed operations, quantities, hits and zero bins",
-    "Cobalt 36909, Fel Iron 23424 and legacy herbs: original input-linked operation receipts, refunds and histograms",
-    "Newly published recorder sources: verify edition and evidence availability before interpreting counts"
+    "Warmaul Legplates 24995 and matching TBC profiles: actual completed operations, H/Q/zero bins and current item variant",
+    "Cobalt 36909 / Fel Iron 23424 / legacy milling: independent original operation-linked data",
+    "WoD legacy DE: distinguish dungeon acquisition and per-run averages from completed DE and direct outputs"
   ],
   "newly_verified_fields_cohorts": [
     {
-      "task": "T0047/T0052/T0042/T0022/T0044",
+      "task": "T0042/T0050 legacy DE standing task; T0047/T0052 context",
       "source": [
-        "https://www.curseforge.com/wow/addons/oddsandends/files/9914466",
-        "https://www.curseforge.com/wow/addons/oddsandends",
-        "https://github.com/AAMILLERDEV/LootTracker",
-        "https://www.curseforge.com/wow/addons/loottrackertbc"
+        "https://www.wowhead.com/item=115502/small-luminous-shard",
+        "https://www.wowhead.com/ptr-2/item=115502/small-luminous-shard",
+        "https://www.wowhead.com/item=109693/draenic-dust",
+        "https://www.wowhead.com/ptr-2/item=111245/luminous-shard"
       ],
-      "disposition": "New recorder leads screened; explicit non-Retail client profiles, no original outcome dataset",
-      "reason": "OddsAndEnds v0.3.4-forever file 9914466 dated 2026-11-29 explicitly targets Forever 1.60.1; author describes n/N tracking of DE, prospect, mill and containers, five-item scaling, guild synchronization and itemID-based aggregation; changelog mentions cast-event guards and mid-cast snapshot fix. No public raw source cohort, independently verified denominator/zero handling, exact input profile or Retail applicability; guild dedup claim not independently tested. LootTrackerTBC author listing describes grouping disenchant receipts by source; source repository README explicitly targets TBC Anniversary 2.5.6 and describes tracking only actual bag receipts rather than all casts. Source folder access failed, so code-level operation/zero handling and exact release correspondence unverified. Neither candidate supplies measured input/output IDs or quantities. Do not count as studies or use their supported client versions as collection builds."
-    },
-    {
-      "task": "T0022",
-      "source": [
-        "https://www.wowinterface.com/downloads/fileinfo.php?id=11762&page=14&so=DESC"
-      ],
-      "disposition": "Historical recorder behavior report, not completed prospects",
-      "reason": "Ilmarya's signed WoWInterface QuestClicks comment dated 2009-03-19 reports repeated /cast Prospecting /use Cobalt Ore macro text 15 or 20 times, including while cooking; this is an addon command-spam symptom, not observed completed casts, consumed ore, or gem results. No denominator or output quantity. Cobalt identity is 36909 from existing queue. No conversion to nominal or actual operation counts."
+      "disposition": "New-to-owned-status first-person mixed dungeon-run averages; held for wrong denominator and unresolved input/receipt attribution",
+      "reason": "Indexed original Wowhead commenter 01011011010110 reports eight Shadowmoon Burial Grounds normal runs for housing decor materials, averaging 76 Draenic Dust (109693) and 2 full Luminous Shards (111245) PER DUNGEON RUN; typical acquisition is eight blue items (sometimes one purple from last boss) plus one or two green trash drops. No explicit completed DE count, exact consumed gear IDs or item links, armor/weapon split, full run-by-run counts, raw totals, zero bins, refund, skill, spec, patch/build/hotfix or confirmation that all listed materials came directly from DE rather than subsequent shard combining or dust crafting. The source is on Small Luminous Shard 115502 but reports FULL shards 111245; do not multiply by ten or infer small-shard DE quantities. Do not multiply rounded per-run means into exact totals or use assumed gear-per-run as casts. Housing context suggests modern-era Retail but no dated comment or collection build accessible; direct source returned bot challenge, indexed Retail/PTR/German/French pages carry the same comment, not independent cohorts. Author absent from default-branch code search, owned status and exact prior WoD evidence file; item 115502 absent from compact cutoff receipt, not exhaustive branch/global dedup verification. Historical Nov 25 2014 hotfix and Nov 26 Rygarius explanation independently surfaced; existing legacy-20261119-1448-004 already records hotfix, so do not reimport; forum mirror https://www.bluetracker.gg/wow/topic/us-en/15269369152-enchanting-the-draenic-dust-problem/ corroborates but adds no numeric magnitude. Target Warmaul/Cobalt/Fel Iron searches in English, German, French and Russian returned existing reference/cohort families including surrende, Strikk3r and Kaliope; no new input-linked operation data. T0053 already done. No new numerical evidence or game actions."
     }
   ],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/oddsandends/files/9914466",
-    "https://www.curseforge.com/wow/addons/oddsandends",
-    "https://github.com/AAMILLERDEV/LootTracker",
-    "https://www.curseforge.com/wow/addons/loottrackertbc",
-    "https://www.wowinterface.com/downloads/fileinfo.php?id=11762&page=14&so=DESC"
+    "https://www.wowhead.com/item=115502/small-luminous-shard",
+    "https://www.wowhead.com/ptr-2/item=115502/small-luminous-shard",
+    "https://www.wowhead.com/item=109693/draenic-dust",
+    "https://www.wowhead.com/ptr-2/item=111245/luminous-shard",
+    "https://www.bluetracker.gg/wow/topic/us-en/15269369152-enchanting-the-draenic-dust-problem/"
   ],
-  "numeric_summary": "No new eligible measured cohort. New recorder leads explicitly target Forever 1.60.1 or TBC Anniversary 2.5.6. Historical Cobalt macro repetition count is not a prospect count.",
+  "numeric_summary": "Eight reported Shadowmoon Burial Grounds normal runs; per-run mean 109693=76, 111245=2; no verified actual DE denominator or direct-output attribution. Existing historical 2014-11-25 WoD hotfix not duplicated. No eligible new target numerical cohort.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Recovered copied 2009 PTR Titanium Ore (36910) three batches, each 70 reported prospects (not verified completed casts), 128 total Titanium Powder (46849) units across all three, 62 epic gems and 46 tracked rare gems across batches 2–3. Batch 1 rare gems not tracked; all uncommon totals unknown. Exact per-batch material quantities preserved. No new Retail numerical admission.",
-  "verified_parent_sha": "52fb77ff1cc60fd2773becc2ac9f481790fa1bd6",
-  "verified_commit_sha": "52fb77ff1cc60fd2773becc2ac9f481790fa1bd6",
-  "commit_note": "Verified pre-write branch head; new status commit SHA checked externally after SHA-conditional write (cannot self-embed).",
+  "preserved_prior_status_summary": "No new eligible measured cohort. New recorder leads explicitly target Forever 1.60.1 or TBC Anniversary 2.5.6. Historical Cobalt macro repetition count is not a prospect count.",
+  "verified_parent_sha": "8b66f0bbaf4fd1dc2221278a02f5c8ae1dab1d77",
+  "verified_commit_sha": "8b66f0bbaf4fd1dc2221278a02f5c8ae1dab1d77",
+  "commit_note": "Pre-write branch head verified; status commit verified externally after conditional contents update (cannot self-embed).",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": 0,
-    "held": "Recorder leads screened as non-Retail, no source observations; Cobalt command spam is not operations.",
-    "duplicate": "Existing historical Warmaul, Cobalt, Fel Iron, Runecloth Headband and herb studies not reimported; exact new recorder names absent from prior owned status, not exhaustive global deduplication.",
-    "cutoff": "No assigned catalogue scopes reopened; current repository receipt reports 731 sources and zero unresolved cutoff review rows."
+    "held": "One new-to-owned-status per-dungeon-run report, not per-operation output evidence.",
+    "duplicate": "2014-11-25 hotfix already recorded in legacy-20261119-1448-004; known target source families not reimported.",
+    "cutoff": "No assigned scopes reopened; compact receipt remains CLOSED_VERIFIED_CURRENT_PIPELINE with 731 sources."
   },
   "blockers": [
-    "No new public original target Retail operation logs or source-supported new means found.",
-    "New recorder leads are non-Retail; no public operation exports; LootTracker source folder retrieval failed. No verified casts, output hits, zero histograms or current profile."
+    "Original target Retail operation logs remain unavailable; no new exact input profile, casts, H/Q or zero bins.",
+    "New mixed dungeon-run report lacks direct source comment date, exact consumed IDs, actual DE counts and gross direct material receipts; source direct access blocked by challenge."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -2547,10 +2539,21 @@
       ],
       "disposition": "Historical recorder behavior report, not completed prospects",
       "reason": "Ilmarya's signed WoWInterface QuestClicks comment dated 2009-03-19 reports repeated /cast Prospecting /use Cobalt Ore macro text 15 or 20 times, including while cooking; this is an addon command-spam symptom, not observed completed casts, consumed ore, or gem results. No denominator or output quantity. Cobalt identity is 36909 from existing queue. No conversion to nominal or actual operation counts."
+    },
+    {
+      "task": "T0042/T0050 legacy DE standing task; T0047/T0052 context",
+      "source": [
+        "https://www.wowhead.com/item=115502/small-luminous-shard",
+        "https://www.wowhead.com/ptr-2/item=115502/small-luminous-shard",
+        "https://www.wowhead.com/item=109693/draenic-dust",
+        "https://www.wowhead.com/ptr-2/item=111245/luminous-shard"
+      ],
+      "disposition": "New-to-owned-status first-person mixed dungeon-run averages; held for wrong denominator and unresolved input/receipt attribution",
+      "reason": "Indexed original Wowhead commenter 01011011010110 reports eight Shadowmoon Burial Grounds normal runs for housing decor materials, averaging 76 Draenic Dust (109693) and 2 full Luminous Shards (111245) PER DUNGEON RUN; typical acquisition is eight blue items (sometimes one purple from last boss) plus one or two green trash drops. No explicit completed DE count, exact consumed gear IDs or item links, armor/weapon split, full run-by-run counts, raw totals, zero bins, refund, skill, spec, patch/build/hotfix or confirmation that all listed materials came directly from DE rather than subsequent shard combining or dust crafting. The source is on Small Luminous Shard 115502 but reports FULL shards 111245; do not multiply by ten or infer small-shard DE quantities. Do not multiply rounded per-run means into exact totals or use assumed gear-per-run as casts. Housing context suggests modern-era Retail but no dated comment or collection build accessible; direct source returned bot challenge, indexed Retail/PTR/German/French pages carry the same comment, not independent cohorts. Author absent from default-branch code search, owned status and exact prior WoD evidence file; item 115502 absent from compact cutoff receipt, not exhaustive branch/global dedup verification. Historical Nov 25 2014 hotfix and Nov 26 Rygarius explanation independently surfaced; existing legacy-20261119-1448-004 already records hotfix, so do not reimport; forum mirror https://www.bluetracker.gg/wow/topic/us-en/15269369152-enchanting-the-draenic-dust-problem/ corroborates but adds no numeric magnitude. Target Warmaul/Cobalt/Fel Iron searches in English, German, French and Russian returned existing reference/cohort families including surrende, Strikk3r and Kaliope; no new input-linked operation data. T0053 already done. No new numerical evidence or game actions."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Prioritize newly published Retail processing exports with actual input consumption, cast completion and outcome receipts. Do not re-query these non-Retail recorder listings or historical command-spam report without a new original dataset; existing target references and T0053 remain untouched.",
+  "next_concrete_step": "Seek newly published independent Retail input-linked logs; for the mixed Shadowmoon report revisit only if raw consumed-item and direct material receipts become available. Do not repeat the known hotfix or target reference families without new data.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -2560,28 +2563,20 @@
   },
   "sources_reviewed_this_run": [
     {
-      "task": "T0047/T0052/T0042/T0022/T0044",
+      "task": "T0042/T0050 legacy DE standing task; T0047/T0052 context",
       "source": [
-        "https://www.curseforge.com/wow/addons/oddsandends/files/9914466",
-        "https://www.curseforge.com/wow/addons/oddsandends",
-        "https://github.com/AAMILLERDEV/LootTracker",
-        "https://www.curseforge.com/wow/addons/loottrackertbc"
+        "https://www.wowhead.com/item=115502/small-luminous-shard",
+        "https://www.wowhead.com/ptr-2/item=115502/small-luminous-shard",
+        "https://www.wowhead.com/item=109693/draenic-dust",
+        "https://www.wowhead.com/ptr-2/item=111245/luminous-shard"
       ],
-      "disposition": "New recorder leads screened; explicit non-Retail client profiles, no original outcome dataset",
-      "reason": "OddsAndEnds v0.3.4-forever file 9914466 dated 2026-11-29 explicitly targets Forever 1.60.1; author describes n/N tracking of DE, prospect, mill and containers, five-item scaling, guild synchronization and itemID-based aggregation; changelog mentions cast-event guards and mid-cast snapshot fix. No public raw source cohort, independently verified denominator/zero handling, exact input profile or Retail applicability; guild dedup claim not independently tested. LootTrackerTBC author listing describes grouping disenchant receipts by source; source repository README explicitly targets TBC Anniversary 2.5.6 and describes tracking only actual bag receipts rather than all casts. Source folder access failed, so code-level operation/zero handling and exact release correspondence unverified. Neither candidate supplies measured input/output IDs or quantities. Do not count as studies or use their supported client versions as collection builds."
-    },
-    {
-      "task": "T0022",
-      "source": [
-        "https://www.wowinterface.com/downloads/fileinfo.php?id=11762&page=14&so=DESC"
-      ],
-      "disposition": "Historical recorder behavior report, not completed prospects",
-      "reason": "Ilmarya's signed WoWInterface QuestClicks comment dated 2009-03-19 reports repeated /cast Prospecting /use Cobalt Ore macro text 15 or 20 times, including while cooking; this is an addon command-spam symptom, not observed completed casts, consumed ore, or gem results. No denominator or output quantity. Cobalt identity is 36909 from existing queue. No conversion to nominal or actual operation counts."
+      "disposition": "New-to-owned-status first-person mixed dungeon-run averages; held for wrong denominator and unresolved input/receipt attribution",
+      "reason": "Indexed original Wowhead commenter 01011011010110 reports eight Shadowmoon Burial Grounds normal runs for housing decor materials, averaging 76 Draenic Dust (109693) and 2 full Luminous Shards (111245) PER DUNGEON RUN; typical acquisition is eight blue items (sometimes one purple from last boss) plus one or two green trash drops. No explicit completed DE count, exact consumed gear IDs or item links, armor/weapon split, full run-by-run counts, raw totals, zero bins, refund, skill, spec, patch/build/hotfix or confirmation that all listed materials came directly from DE rather than subsequent shard combining or dust crafting. The source is on Small Luminous Shard 115502 but reports FULL shards 111245; do not multiply by ten or infer small-shard DE quantities. Do not multiply rounded per-run means into exact totals or use assumed gear-per-run as casts. Housing context suggests modern-era Retail but no dated comment or collection build accessible; direct source returned bot challenge, indexed Retail/PTR/German/French pages carry the same comment, not independent cohorts. Author absent from default-branch code search, owned status and exact prior WoD evidence file; item 115502 absent from compact cutoff receipt, not exhaustive branch/global dedup verification. Historical Nov 25 2014 hotfix and Nov 26 Rygarius explanation independently surfaced; existing legacy-20261119-1448-004 already records hotfix, so do not reimport; forum mirror https://www.bluetracker.gg/wow/topic/us-en/15269369152-enchanting-the-draenic-dust-problem/ corroborates but adds no numeric magnitude. Target Warmaul/Cobalt/Fel Iron searches in English, German, French and Russian returned existing reference/cohort families including surrende, Strikk3r and Kaliope; no new input-linked operation data. T0053 already done. No new numerical evidence or game actions."
     }
   ],
-  "latest_run_source_date": "2026-11-29",
-  "latest_run": "No new eligible measured cohort. New recorder leads explicitly target Forever 1.60.1 or TBC Anniversary 2.5.6. Historical Cobalt macro repetition count is not a prospect count.",
+  "latest_run_source_date": null,
+  "latest_run": "Eight reported Shadowmoon Burial Grounds normal runs; per-run mean 109693=76, 111245=2; no verified actual DE denominator or direct-output attribution. Existing historical 2014-11-25 WoD hotfix not duplicated. No eligible new target numerical cohort.",
   "new_evidence_file_this_run": null,
-  "next": "Prioritize newly published Retail processing exports with actual input consumption, cast completion and outcome receipts. Do not re-query these non-Retail recorder listings or historical command-spam report without a new original dataset; existing target references and T0053 remain untouched.",
+  "next": "Seek newly published independent Retail input-linked logs; for the mixed Shadowmoon report revisit only if raw consumed-item and direct material receipts become available. Do not repeat the known hotfix or target reference families without new data.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
