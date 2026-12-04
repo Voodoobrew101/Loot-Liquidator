@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-04T04:15:20.556Z",
-  "status": "active_no_new_midnight_cohort",
+  "updated_at": "2026-12-04T05:15:48.791Z",
+  "status": "active_held_new_de_identity_lead_no_admitted_numeric_fields",
   "task_ids": [
     "T0026",
     "T0049",
@@ -12,7 +12,8 @@
     "T0004",
     "T0002",
     "T0006",
-    "T0045"
+    "T0045",
+    "T0025"
   ],
   "exact_gaps_targeted": [
     "T0026/T0049: 272246 actual item-level 305 versus generic 206; uncommon/rare/epic armor and weapon ordinary material outcomes with exact variant and at-cast skill/spec/build.",
@@ -2659,6 +2660,51 @@
       },
       "reason": "New Tradewright commit documents opt-in community salvage aggregation and a public GET /items/{itemId}/destroy endpoint. Exact ore/herb group IDs and output IDs, reported per-input/per-cast means, casts and collector counts could be useful if a real Retail response is accessible. Code sums per-collector/epoch inputs, casts and single counts; chance uses SUM(hits)/SUM(single), capped at 1, NOT necessarily all casts; Retail DE drops item-level band and pools by expansion, rarity and armor/weapon; no at-cast skill/spec/build, histograms or raw cohort provenance exposed by public response schema. Legacy missing inputs excluded for mill/prospect. Docs mention about nine herbs per cast, not a verified recipe batch; do not assume refunds, gross inputs or a 10-herb observed denominator. No actual community response obtained: documented host tw.jonaskf.net root and public item endpoints for 237362 and 272246 inaccessible, documented alias ee.jonaskf.net item endpoints for 237362 and 236761 also inaccessible in web tool. No deployed status, participant data, counts, means, ranks, probabilities or prices established; test fixtures not evidence. Reopen on accessible real public API data or independently published original export; verify source flavor, contributor/epoch overlap, numerator/denominator and units, not by reverse engineering rounded values. No private data or contact attempted.",
       "screened_on": "2026-12-03T22:11:42.273Z"
+    },
+    {
+      "category": "held_new_source_lead",
+      "input_id": 275225,
+      "source": "https://www.wowhead.com/ptr/item=275225/toxic-voidscythe-spaulders?bonus=12777",
+      "disposition": "held_new_item_specific_looter_index_and_conflicting_eligibility",
+      "source_original": {
+        "inputItemID": 275225,
+        "inputName": "Toxic Voidscythe Spaulders",
+        "displayed_base_ilvl": 197,
+        "indexed_selected_ilvl": 233,
+        "indexed_bonus": 12777,
+        "indexed_quality": "Epic",
+        "indexed_kind": "leather armor",
+        "indexed_ptr_snapshots": [
+          {
+            "page_label": "12.1.7 PTR",
+            "displayed_disenchants": 136,
+            "unranked_Dawn_Crystal_occurrences": [
+              69,
+              63
+            ]
+          },
+          {
+            "page_label": "12.1.5 PTR-2",
+            "displayed_disenchants": 131,
+            "unranked_Dawn_Crystal_occurrences": [
+              67,
+              60
+            ]
+          }
+        ],
+        "outputItemID": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "hold_reason": "New lead Toxic Voidscythe Spaulders item 275225: indexed PTR 12.1.7 displays 136 disenchants and Dawn Crystal occurrences 69/136, 63/136; indexed PTR-2 12.1.5 displays 131 and 67/131,60/131. Both indexed versions display base 197 and selected bonus 12777 Veteran 1/6 ilvl233 epic leather armor. Direct PTR and PTR-2 opens omit the Looter table and show base 197; PTR-2 has since switched to 12.2.0. Direct live cached page also omits the table. Direct WoWDB PTR shows Cannot be disenchanted and added-in 12.0.7 build 67227, not an at-cast build. No exact ranked output links, per-cast units, source epoch or independent operation IDs, actual ilvl/skill/spec/build. Do not subtract 136 minus 131 as an independent cohort, infer missing events are zeros, assign ranks by row order, or turn a base flag into an unconditional noDE rule. Default-branch code search only returned an unrelated hash substring; assigned-sources.json at refreshed research head contains no literal item ID/name match. This is not proof of absence in all post-cutoff evidence. Held lead only; no production admission or evidence JSONL."
     }
   ],
   "newly_verified_fields_or_cohorts": [],
@@ -2667,10 +2713,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/ZGHoll/Margin/commit/4398c4af9eca5f0897dabc77cb431d75785d7028",
-    "https://github.com/Favoritchannel/CraftPath/commit/36d3fba1eaf621b75f8b214ee53939fd5759dbd6",
-    "https://github.com/doodadrood/Profitable/commit/55fab9255839e9f12dcafc8865727ab287295a3a",
-    "https://www.curseforge.com/wow/addons/salvager/files/9973492/additional-files"
+    "https://www.wowhead.com/ptr/item=275225/toxic-voidscythe-spaulders?bonus=12777",
+    "https://www.wowhead.com/ptr-2/item=275225/toxic-voidscythe-spaulders?bonus=12777",
+    "https://www.wowhead.com/item=275225/toxic-voidscythe-spaulders",
+    "https://ptr.wowdb.com/items/275225-toxic-voidscythe-spaulders"
   ],
   "blockers": [
     "272246 Miststalker's Wristbands: historical build70783 ilvl305/292 successful events and separate 12.1.5 ilvl305/295 equipped variants do not establish present-client at-cast eligibility/rate; require joined item instance/bonus, output-rank, zero-inclusive ledger with skill/spec/build and independent 140-row Looter cohort check. Nov 22 build70961 source has no retained 272246 event; two other epic armor IDs at 305 do not resolve target.",
@@ -2680,7 +2726,8 @@
     "Goldsmith Oct 13 original-account aggregate: full GoldsmithDB.salvageRuns or zero-inclusive receipt export unavailable; bag decreases and timed positive gains cannot establish actual cast denominator, gross input/refunds, output event completeness, cohort overlap or Diamond unlock/skill profile. Preserve as held raw source; Master to review explicit net-input basis if a schema/estimator change is needed.",
     "July PvP source 1v6iriu: rank-labelled totals preserved; exact input IDs/variant, cast ledger, full source dedup and effective skill still needed. Do not derive N from conquest budget or crystal counts.",
     "Community issue #97: freshly read issue and sole intake comment; still open, last update 2026-11-28T16:59:43Z. Intake acknowledges complete pasted JSON but cast-transfer/4 unsupported; asks for complete unmodified Export pages from one snapshot. No replacement comment seen. Do not decode through an unreviewed parser, duplicate intake ownership, or count opaque payload as evidence. Dedicated intake owns review.",
-    "Tradewright public aggregate API documented 2026-12-03 but no response accessible; Retail DE drops actual ilvl, no exact cohort/profile or full zeros exposed, chance denominator single casts only. No numeric evidence until actual public response and scope/lineage review."
+    "Tradewright public aggregate API documented 2026-12-03 but no response accessible; Retail DE drops actual ilvl, no exact cohort/profile or full zeros exposed, chance denominator single casts only. No numeric evidence until actual public response and scope/lineage review.",
+    "275225 Toxic Voidscythe Spaulders: new indexed 136/69/63 and 131/67/60 Looter snapshots conflict with direct WoWDB noDE flag. Exact ranked links, full table, provenance and at-cast variant/profile needed; no independent cohort established."
   ],
   "exhausted_sources": [
     {
@@ -9205,23 +9252,107 @@
         "specialization": null
       },
       "screened_on": "2026-12-04T04:15:20.556Z"
+    },
+    {
+      "url": "https://www.wowhead.com/ptr/item=275225/toxic-voidscythe-spaulders?bonus=12777",
+      "related_sources": [
+        "https://www.wowhead.com/ptr-2/item=275225/toxic-voidscythe-spaulders?bonus=12777",
+        "https://www.wowhead.com/item=275225/toxic-voidscythe-spaulders",
+        "https://ptr.wowdb.com/items/275225-toxic-voidscythe-spaulders"
+      ],
+      "task_ids": [
+        "T0026",
+        "T0025",
+        "T0049"
+      ],
+      "disposition": "held_new_item_specific_looter_index_and_conflicting_eligibility",
+      "reason": "New lead Toxic Voidscythe Spaulders item 275225: indexed PTR 12.1.7 displays 136 disenchants and Dawn Crystal occurrences 69/136, 63/136; indexed PTR-2 12.1.5 displays 131 and 67/131,60/131. Both indexed versions display base 197 and selected bonus 12777 Veteran 1/6 ilvl233 epic leather armor. Direct PTR and PTR-2 opens omit the Looter table and show base 197; PTR-2 has since switched to 12.2.0. Direct live cached page also omits the table. Direct WoWDB PTR shows Cannot be disenchanted and added-in 12.0.7 build 67227, not an at-cast build. No exact ranked output links, per-cast units, source epoch or independent operation IDs, actual ilvl/skill/spec/build. Do not subtract 136 minus 131 as an independent cohort, infer missing events are zeros, assign ranks by row order, or turn a base flag into an unconditional noDE rule. Default-branch code search only returned an unrelated hash substring; assigned-sources.json at refreshed research head contains no literal item ID/name match. This is not proof of absence in all post-cutoff evidence. Held lead only; no production admission or evidence JSONL.",
+      "source_reported": {
+        "inputItemID": 275225,
+        "inputName": "Toxic Voidscythe Spaulders",
+        "displayed_base_ilvl": 197,
+        "indexed_selected_ilvl": 233,
+        "indexed_bonus": 12777,
+        "indexed_quality": "Epic",
+        "indexed_kind": "leather armor",
+        "indexed_ptr_snapshots": [
+          {
+            "page_label": "12.1.7 PTR",
+            "displayed_disenchants": 136,
+            "unranked_Dawn_Crystal_occurrences": [
+              69,
+              63
+            ]
+          },
+          {
+            "page_label": "12.1.5 PTR-2",
+            "displayed_disenchants": 131,
+            "unranked_Dawn_Crystal_occurrences": [
+              67,
+              60
+            ]
+          }
+        ],
+        "outputItemID": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "screened_on": "2026-12-04T05:15:48.791Z"
     }
   ],
-  "next_concrete_step": "Prioritize newly published Retail per-operation exports or actual public data response with verifiable provenance; do not repeatedly inspect minor releases of known derived valuation or Forever projects. Reopen issue #97 only with intake-verified new parser or complete pages; Tradewright only with accessible new data. Resolve 272246 instance/build/skill first, then 237362/237363 and 242608 unlock, Copper/Silver and milling.",
+  "next_concrete_step": "Seek actual public operation export or ranked original table with source provenance for 272246 and newly held 275225; do not repeat unchanged indexed PTR snapshots. Continue Tin/Diamond, Copper/Silver and milling only with new original numerical data. Reopen Tradewright or Issue #97 only on accessible new data or verified parser change.",
   "commit_sha": null,
-  "verified_commit_sha": "721aad297956c4fdeca79b5f662dede7eac1218f",
-  "commit_note": "Read five required files at pinned branch head 71efe510d95916f759ad26abf19737d5341f2bf8. Previous status content verified at 721aad297956c4fdeca79b5f662dede7eac1218f; verified_commit_sha refers to the prior immutable status, not this commit (self-reference impossible). Current write will be verified externally by commit and branch read-back.",
+  "verified_commit_sha": "195dbbfbb921e7429d6e84f13bfd79eb8e504d63",
+  "commit_note": "Read required instructions and queue at pinned branch head 4e96389dc24f0ff10f73f1e784190c1511816f21; prior immutable status blob verified at 195dbbfbb921e7429d6e84f13bfd79eb8e504d63 and matched current branch blob before conditional write. Current commit must be externally read back; self-reference impossible.",
   "new_leads_screened": [
     {
-      "url": "https://github.com/ZGHoll/Margin/commit/4398c4af9eca5f0897dabc77cb431d75785d7028",
+      "url": "https://www.wowhead.com/ptr/item=275225/toxic-voidscythe-spaulders?bonus=12777",
+      "related_sources": [
+        "https://www.wowhead.com/ptr-2/item=275225/toxic-voidscythe-spaulders?bonus=12777",
+        "https://www.wowhead.com/item=275225/toxic-voidscythe-spaulders",
+        "https://ptr.wowdb.com/items/275225-toxic-voidscythe-spaulders"
+      ],
       "task_ids": [
         "T0026",
+        "T0025",
         "T0049"
       ],
-      "disposition": "excluded_classic_reference_tables",
-      "reason": "Pinned commit MarginDisenchant.lua explicitly identifies odds as Classic tables not confirmed even for Forever; TOC interface 16001. Existing table-based valuations, no current Retail participant records or at-cast profile.",
+      "disposition": "held_new_item_specific_looter_index_and_conflicting_eligibility",
+      "reason": "New lead Toxic Voidscythe Spaulders item 275225: indexed PTR 12.1.7 displays 136 disenchants and Dawn Crystal occurrences 69/136, 63/136; indexed PTR-2 12.1.5 displays 131 and 67/131,60/131. Both indexed versions display base 197 and selected bonus 12777 Veteran 1/6 ilvl233 epic leather armor. Direct PTR and PTR-2 opens omit the Looter table and show base 197; PTR-2 has since switched to 12.2.0. Direct live cached page also omits the table. Direct WoWDB PTR shows Cannot be disenchanted and added-in 12.0.7 build 67227, not an at-cast build. No exact ranked output links, per-cast units, source epoch or independent operation IDs, actual ilvl/skill/spec/build. Do not subtract 136 minus 131 as an independent cohort, infer missing events are zeros, assign ranks by row order, or turn a base flag into an unconditional noDE rule. Default-branch code search only returned an unrelated hash substring; assigned-sources.json at refreshed research head contains no literal item ID/name match. This is not proof of absence in all post-cutoff evidence. Held lead only; no production admission or evidence JSONL.",
       "source_reported": {
-        "inputItemID": null,
+        "inputItemID": 275225,
+        "inputName": "Toxic Voidscythe Spaulders",
+        "displayed_base_ilvl": 197,
+        "indexed_selected_ilvl": 233,
+        "indexed_bonus": 12777,
+        "indexed_quality": "Epic",
+        "indexed_kind": "leather armor",
+        "indexed_ptr_snapshots": [
+          {
+            "page_label": "12.1.7 PTR",
+            "displayed_disenchants": 136,
+            "unranked_Dawn_Crystal_occurrences": [
+              69,
+              63
+            ]
+          },
+          {
+            "page_label": "12.1.5 PTR-2",
+            "displayed_disenchants": 131,
+            "unranked_Dawn_Crystal_occurrences": [
+              67,
+              60
+            ]
+          }
+        ],
         "outputItemID": null,
         "outputRank": null,
         "completed_casts": null,
@@ -9229,80 +9360,12 @@
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "actual_build": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_build": null,
         "skill": null,
         "specialization": null
       },
-      "screened_on": "2026-12-04T04:15:20.556Z"
-    },
-    {
-      "url": "https://github.com/Favoritchannel/CraftPath/commit/36d3fba1eaf621b75f8b214ee53939fd5759dbd6",
-      "task_ids": [
-        "T0026",
-        "T0049"
-      ],
-      "disposition": "excluded_forever_collector_scope",
-      "reason": "Pinned commit title explicitly WoW Forever; Collect.lua records recipes, trainers and vendors, not an observed Retail processing ledger. Generated game data excluded in .gitignore. No Retail Midnight cohorts established.",
-      "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
-        "outputRank": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null
-      },
-      "screened_on": "2026-12-04T04:15:20.556Z"
-    },
-    {
-      "url": "https://github.com/doodadrood/Profitable/commit/55fab9255839e9f12dcafc8865727ab287295a3a",
-      "task_ids": [
-        "T0026",
-        "T0049"
-      ],
-      "disposition": "excluded_derived_tooltip_and_synthetic_tests",
-      "reason": "Pinned diff adds tooltip evaluation of existing material tables with example Greater Astral Essence 11082, Soul Dust 11083, Large Glimmering Shard 11084; tests mock prices and tooltip state. No new Retail Midnight outcomes or denominators.",
-      "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
-        "outputRank": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null
-      },
-      "screened_on": "2026-12-04T04:15:20.556Z"
-    },
-    {
-      "url": "https://www.curseforge.com/wow/addons/salvager/files/9973492/additional-files",
-      "task_ids": [
-        "T0026",
-        "T0049"
-      ],
-      "disposition": "excluded_forever_release_metadata",
-      "reason": "Indexed December 2 v0.4.82 release explicitly Forever 1.60.1. Prior release/README excluded; no transfer to Retail. Archive not inspected.",
-      "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
-        "outputRank": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null
-      },
-      "screened_on": "2026-12-04T04:15:20.556Z"
+      "screened_on": "2026-12-04T05:15:48.791Z"
     }
   ],
   "catalogue_checkpoint": {
@@ -9318,14 +9381,13 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "721aad297956c4fdeca79b5f662dede7eac1218f",
+  "previous_verified_status_commit_sha": "195dbbfbb921e7429d6e84f13bfd79eb8e504d63",
   "current_search_delta": {
-    "date_window": "Post-cutoff; recent searches through 2026-12-04 UTC",
+    "date_window": "Recent results through 2026-12-03 local",
     "channels": [
-      "Recent named Midnight DE, ore, Diamond and milling searches: no new original numeric cohort surfaced. Previously exhausted guide, exporter and release results excluded from new lead count.",
-      "Recent public GitHub commit search: inspected relevant changed files for Margin, CraftPath and Profitable; Classic/Forever or derived tooltips. Broad prospecting/milling/salvage results largely unrelated. No independent receipt ledger.",
-      "Salvager v0.4.82 indexed release scope checked; no archive bytes inspected."
+      "Recent searches for Midnight DE, Umbral Tin/Eversong Diamond, Copper/Silver and milling produced already-screened guides and collectors; no new complete original cohort.",
+      "New item-specific 275225 indexed snapshots screened; direct live and PTR pages and WoWDB flag checked; cutoff assigned-sources literal ID/name check and default-branch code search completed."
     ],
-    "result": "No new quantitative or identity fields; no empty JSONL or cutoff recatalogue. No repeat Tradewright API attempts, issue #97 inspection, workbook access or archive inspection. Existing blockers retained."
+    "result": "One held source lead, no independently verified numeric baseline fields or cohort. No repeated Tradewright API calls, issue #97 review, workbook or release archive inspection. No cutoff recatalogue."
   }
 }
