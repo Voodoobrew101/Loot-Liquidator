@@ -2,8 +2,8 @@
   "role": "dragonflight",
   "agent": "dragonflight",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T03:36:32.755Z",
-  "status": "No new independent DF numerical evidence; WoWDB Profiler release-tag capture semantics screened.",
+  "updated_at": "2026-12-04T04:27:31.942Z",
+  "status": "No new independent DF numerical evidence; verified one gear duplicate and held a PTR-only occurrence lead.",
   "task_ids": [
     "T0020",
     "T0018",
@@ -16,7 +16,20 @@
     "Rank-specific Draconium 189143/188658, Serevite 190395 and Khaz'gorite, Prismatic 194545: actual completed casts, independent stage outputs, ranked units, hits, refunds and zero-inclusive histograms.",
     "Bubble Poppy 191467 and Saxifrage 191464: actual mill casts, pigment ranks and units; gear DE: exact variants, profiles and hit/conditional-stack distributions."
   ],
-  "newly_verified_fields": [],
+  "newly_verified_fields": [
+    {
+      "inputItemID": 207193,
+      "outputItemIDs": [
+        200113,
+        194124
+      ],
+      "classification": "Exact duplicate, not new evidence",
+      "existing_record_ids": [
+        "dragonflight-20261107-009",
+        "dragonflight-20261107-010"
+      ]
+    }
+  ],
   "newly_verified_cohorts": [],
   "new_numerical_measurements": 0,
   "numerical_fields_improved": [],
@@ -24,16 +37,20 @@
   "current_run_evidence_file": null,
   "evidence_file": null,
   "source_links": [
-    "https://www.curseforge.com/wow/addons/wowdb-profiler/files/9960324",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Constants.lua",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/WoWDBProfiler.toc",
     "https://www.wowhead.com/ptr/item%3D192871/illimited-diamond",
     "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+    "https://www.wowhead.com/guide/professions/jewelcrafting/leveling-dragonflight",
+    "https://www.wowhead.com/item%3D207193/zealous-pyreknights-dreamstompers",
+    "https://www.wowhead.com/ptr/item%3D207193/zealous-pyreknights-dreamstompers?bonus=9821",
+    "https://www.wowhead.com/ptr-2/item%3D207188/zealous-pyreknights-emblem?bonus=9819",
+    "https://www.wowhead.com/ptr-2/item%3D207188/zealous-pyreknights-emblem?bonus=9818",
+    "https://warcraft.wiki.gg/wiki/Zealous_Pyreknight%27s_Emblem",
+    "https://www.wowhead.com/ptr/item%3D200367/cuffs-of-the-waking-fist",
+    "https://www.curseforge.com/wow/addons/disenqueue",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
   ],
-  "verified_parent_sha": "b65ea3f6acbdb52495f32fa634057834d48b6375",
-  "verified_commit_sha": "b65ea3f6acbdb52495f32fa634057834d48b6375",
+  "verified_parent_sha": "dddfafca2d17b4e585b8b99de6275ae1ae6a2943",
+  "verified_commit_sha": "dddfafca2d17b4e585b8b99de6275ae1ae6a2943",
   "commit_sha_scope": "Read-verified pre-write branch revision; status-only resulting commit verified separately.",
   "blockers": [
     "No new independent R1 Draconium 189143, ranked Bubble Poppy 191467 or Saxifrage 191464 completed-operation ledger.",
@@ -6049,16 +6066,34 @@
         "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
       ],
       "reason": "No new independent DF cohort. Historical Bugy and generic milling table already known; recent search results do not establish new cast or yield data. WoWDB Profiler release code inspected; no actual player data. #97 unchanged. Incomplete search coverage."
+    },
+    {
+      "at": "2026-12-04T04:27:31.942Z",
+      "scope": "17 targeted queries; ranked prospecting/milling publication delta, gear variants and source dedupe, community intake",
+      "whereLooked": [
+        "https://www.wowhead.com/ptr/item%3D192871/illimited-diamond",
+        "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+        "https://www.wowhead.com/guide/professions/jewelcrafting/leveling-dragonflight",
+        "https://www.wowhead.com/item%3D207193/zealous-pyreknights-dreamstompers",
+        "https://www.wowhead.com/ptr/item%3D207193/zealous-pyreknights-dreamstompers?bonus=9821",
+        "https://www.wowhead.com/ptr-2/item%3D207188/zealous-pyreknights-emblem?bonus=9819",
+        "https://www.wowhead.com/ptr-2/item%3D207188/zealous-pyreknights-emblem?bonus=9818",
+        "https://warcraft.wiki.gg/wiki/Zealous_Pyreknight%27s_Emblem",
+        "https://www.wowhead.com/ptr/item%3D200367/cuffs-of-the-waking-fist",
+        "https://www.curseforge.com/wow/addons/disenqueue",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
+      ],
+      "reason": "17 targeted searches (ranked ore/milling, recent publication delta, gear occurrence and exporter leads). No new source-original ore or milling sample. Bugy table and generic milling range already indexed. 207193 live and PTR bonus variants reproduce 27/38 Resonant Crystal 200113 and 18/38 Vibrant Shard 194124; exact existing records dragonflight-20261107-009/010 verified at current instruction SHA. 200367 previously verified duplicate in prior status. 207188 PTR bonus 9819/9818 reproduce 17/24 Vibrant Shard 194124 (71% displayed, positive range 1–2) and 12/24 Resonant Crystal 200113 (50% displayed); live numeric table not verified, wiki identity only, exact source not found in nine checked Amirdrassil files but branch-wide deduplication and cohort completeness not established. Hold as lead, not independent data or verified denominator. Disenqueue previously known; Disenchant Buddy listing declares Classic flavors, not a player data sample. #97 open, one comment, unchanged Nov 28. Search coverage incomplete; no JSONL under Nov 19 override."
     }
   ],
-  "next_concrete_step": "Seek changed intake or genuinely new ranked ore/milling data; prioritize stage-separated successful-operation records with refunds. Never interpret WoWDB Profiler loot-window counts as completed operations.",
+  "next_concrete_step": "Prioritize genuinely changed intake and original stage-separated rank-specific operation data; do not requery exhausted 207193/200367 or treat PTR 207188 mirror as independent. Seek original live event records with complete counts/refunds.",
   "validation": {
-    "instructions_read_at": "2026-12-04T03:36:32.755Z",
-    "instruction_revision": "b65ea3f6acbdb52495f32fa634057834d48b6375",
-    "pre_write_head": "b65ea3f6acbdb52495f32fa634057834d48b6375",
+    "instructions_read_at": "2026-12-04T04:27:31.942Z",
+    "instruction_revision": "195dbbfbb921e7429d6e84f13bfd79eb8e504d63",
+    "pre_write_head": "dddfafca2d17b4e585b8b99de6275ae1ae6a2943",
     "status_json": "Parsed; optimistic blob-SHA update",
     "new_jsonl": "none under Nov 19 override",
-    "community_intake": "#97 open, 1 comment, updated 2026-11-28T16:59:43Z",
+    "community_intake": "#97 open, 1 comment, unchanged 2026-11-28T16:59:43Z",
     "production_validation": "not run; no production changes"
   },
   "production_changed": false,
@@ -6069,16 +6104,12 @@
   "backlog_triage": "Read-only owner receipt CLOSED_VERIFIED_CURRENT_PIPELINE, 731 sources; no reopening, no new admission.",
   "current_run_context_checks": [
     {
-      "source": "https://www.reddit.com/r/woweconomy/comments/zox4i7",
-      "classification": "Already documented historical nominal-ore anecdote; unknown rank per batch and uncertain stage attribution."
+      "source": "https://www.wowhead.com/item%3D207193/zealous-pyreknights-dreamstompers",
+      "classification": "Existing original cumulative table confirmed duplicate."
     },
     {
-      "source": "https://www.wowhead.com/object%3D381207/saxifrage",
-      "classification": "Gathering, not milling; excluded."
-    },
-    {
-      "source": "https://www.curseforge.com/wow/addons/disenchantry/files/9952318",
-      "classification": "Updated release metadata only; no actual sample."
+      "source": "https://www.wowhead.com/ptr-2/item%3D207188/zealous-pyreknights-emblem?bonus=9819",
+      "classification": "PTR-only occurrence table, held; source epoch, profile, live validation and full dedupe unknown."
     },
     {
       "source": "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
@@ -6099,18 +6130,8 @@
     "scope": "Read-only exact source-key check, not catalogue re-review."
   },
   "last_search_review": {
-    "at": "2026-12-04T03:36:32.755Z",
-    "scope": "16 targeted searches: post-Dec-2 Draconium, Serevite, Khaz'gorite, Prismatic Ore, Bubble Poppy, Saxifrage, DF processing logs and CurseForge exports; original Draconium and Bubble Poppy spreadsheets; recent prospecting videos; WoWDB Profiler release and source",
-    "whereLooked": [
-      "https://www.curseforge.com/wow/addons/wowdb-profiler/files/9960324",
-      "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua",
-      "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Constants.lua",
-      "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/WoWDBProfiler.toc",
-      "https://www.wowhead.com/ptr/item%3D192871/illimited-diamond",
-      "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
-      "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
-    ],
-    "reason": "No new independent DF cohort. Historical Bugy and generic milling table already known; recent search results do not establish new cast or yield data. WoWDB Profiler release code inspected; no actual player data. #97 unchanged. Incomplete search coverage."
+    "at": "2026-12-04T04:27:31.942Z",
+    "summary": "17 targeted searches (ranked ore/milling, recent publication delta, gear occurrence and exporter leads). No new source-original ore or milling sample. Bugy table and generic milling range already indexed. 207193 live and PTR bonus variants reproduce 27/38 Resonant Crystal 200113 and 18/38 Vibrant Shard 194124; exact existing records dragonflight-20261107-009/010 verified at current instruction SHA. 200367 previously verified duplicate in prior status. 207188 PTR bonus 9819/9818 reproduce 17/24 Vibrant Shard 194124 (71% displayed, positive range 1–2) and 12/24 Resonant Crystal 200113 (50% displayed); live numeric table not verified, wiki identity only, exact source not found in nine checked Amirdrassil files but branch-wide deduplication and cohort completeness not established. Hold as lead, not independent data or verified denominator. Disenqueue previously known; Disenchant Buddy listing declares Classic flavors, not a player data sample. #97 open, one comment, unchanged Nov 28. Search coverage incomplete; no JSONL under Nov 19 override."
   },
   "held_source_lead": {
     "source_url": "https://www.reddit.com/r/woweconomy/comments/1ecaqi9",
@@ -6772,7 +6793,7 @@
     "review_owner": "Loot Liquidator Community Review",
     "baseline_admission": false,
     "classification": "Held by designated intake: current intake cannot read compact cast-transfer/4; complete unmodified export pages requested. No verified expansion, outcome or duplicate staging.",
-    "last_checked_at": "2026-12-04T02:28:39.020Z",
+    "last_checked_at": "2026-12-04T04:27:31.942Z",
     "review_comment": "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316"
   },
   "haul_public_atlas_screen": {
@@ -9536,5 +9557,40 @@
     "specialization": null,
     "patch": null,
     "baseline_admission": false
+  },
+  "held_zealous_pyreknight_emblem_207188": {
+    "inputItemID": 207188,
+    "inputName": "Zealous Pyreknight's Emblem",
+    "source_urls": [
+      "https://www.wowhead.com/ptr-2/item%3D207188/zealous-pyreknights-emblem?bonus=9819",
+      "https://www.wowhead.com/ptr-2/item%3D207188/zealous-pyreknights-emblem?bonus=9818",
+      "https://warcraft.wiki.gg/wiki/Zealous_Pyreknight%27s_Emblem"
+    ],
+    "reported_denominator": 24,
+    "reported_occurrences": [
+      {
+        "outputItemID": 194124,
+        "reported_count": 17,
+        "percentShown": 71,
+        "displayed_positive_range": [
+          1,
+          2
+        ]
+      },
+      {
+        "outputItemID": 200113,
+        "reported_count": 12,
+        "percentShown": 50,
+        "displayed_positive_range": null
+      }
+    ],
+    "casts": null,
+    "castsWithDrop": null,
+    "totalQuantity": null,
+    "histogram": null,
+    "skill": null,
+    "specialization": null,
+    "collection_build": null,
+    "classification": "Held lead only; PTR mirrors do not establish a live independent cohort; limited dedupe only, not a measured probability."
   }
 }
