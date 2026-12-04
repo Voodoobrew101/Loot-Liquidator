@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T22:43:44.829Z",
-  "status": "active_no_new_eligible_cohort_new_recorder_screened",
+  "updated_at": "2026-12-04T23:36:32.322Z",
+  "status": "active_no_new_eligible_cohort_historical_model_provenance",
   "task_ids": [
     "T0047",
     "T0052",
@@ -11,35 +11,36 @@
     "T0044"
   ],
   "exact_gaps_targeted": [
-    "Exact current Retail Warmaul 24995 and matching TBC input-linked N/H/Q, profile, histograms and eligibility",
-    "Cobalt 36909 and Fel Iron 23424 independently documented input-linked operations, outputs and refunds",
-    "New publicly released processing recorder documentation and export availability"
+    "Warmaul 24995 and TBC armor/weapon exact-profile completed N/H/Q and conditional histograms",
+    "Cobalt 36909/Fel Iron 23424 original operation logs and stage-specific results",
+    "Historical model unit semantics and independence"
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/gathering/files/10029910",
-    "https://www.curseforge.com/wow/addons/gathering",
-    "https://www.wowhead.com/ptr-2/item=25159/thunderstrike-falchion",
-    "https://www.wowhead.com/mop-classic/item=25160/vengeance-blade",
-    "https://www.wowhead.com/tbc/item=31821/blade-of-retribution"
+    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/externals/disenchant_probability.lua",
+    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Disenchanting.lua",
+    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Prospecting.lua",
+    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Milling.lua",
+    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/PanelFactory.lua",
+    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Panda.toc"
   ],
-  "numeric_summary": "Screened new December 4 Gathering 2.89 release: author documents session collection statistics, not input-linked processing logs. No raw target exports or new measured fields. Identical Thunderstrike 208-operation vector and two archived weapon observations matched prior branch evidence and were not reimported. No new evidence JSONL or cutoff recatalogue.",
+  "numeric_summary": "Pinned Panda historical author source distinguishes modeled conditional quantity from per-cast probabilities: uncommon ilvl 100–120 armor 22445 75%/2–5/3.5, 22446 22%/1–2/1.5, 22449 3%/1/1; weapon swaps dust/essence chances. Reference only; uncertain lineage, no measured casts or current Retail eligibility. Cobalt/Fel Iron UI groupings not complete outcome tables. No new eligible cohort or JSONL.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Screened archived Quintessence guide (original forum thread dated 2006-12-20, edited text references 2007-08-06) and Wowhead 893008 qualitative Netherweave Pants 21852 ranges (22446: usually 1–2; 22445: often 2–4). No exact measured extrema, completed casts, hits, totals, current Retail eligibility or original collection build. Hold as historical/reference context; no new qualifying cohort, no JSONL. No assigned cutoff scopes reopened.",
-  "verified_parent_sha": "99a33b7793a24d669e091fe818df5eeea48d1fd2",
-  "verified_commit_sha": "99a33b7793a24d669e091fe818df5eeea48d1fd2",
-  "commit_note": "Verified current pre-write branch head and owned status blob; new status commit verified separately after write (cannot self-embed its SHA).",
+  "preserved_prior_status_summary": "Screened new December 4 Gathering 2.89 release: author documents session collection statistics, not input-linked processing logs. No raw target exports or new measured fields. Identical Thunderstrike 208-operation vector and two archived weapon observations matched prior branch evidence and were not reimported. No new evidence JSONL or cutoff recatalogue.",
+  "verified_parent_sha": "260a4ce38ff825c27d220f0237ee4b2e59351b1d",
+  "verified_commit_sha": "260a4ce38ff825c27d220f0237ee4b2e59351b1d",
+  "commit_note": "Verified current pre-write branch commit and owned blob; resulting status commit verified separately (cannot self-embed its SHA).",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": 0,
-    "held": "Gathering 2.89 documentation does not establish processing events; no original export.",
-    "duplicate": "Thunderstrike Falchion and two historical weapon observations already present in branch evidence.",
+    "held": "Panda old configured reference model, not empirical/current Retail; no original target exports.",
+    "duplicate": "Existing reference families not imported; exact model lineage not established.",
     "cutoff": "No assigned scopes reopened."
   },
   "blockers": [
-    "No independent current Retail source linking actual completed casts and quantities to target input variants, skill/spec and collection build.",
-    "New recorder documentation is session-level; no original target export or code audit."
+    "No new independent actual Retail target operation ledger or supported collection profile.",
+    "Panda historical reference has no cohort denominator, observed hits/totals, zeros or hotfix provenance; model conditional quantity not measured mean."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -2628,10 +2629,23 @@
       ],
       "disposition": "Duplicate leads confirmed against immutable existing branch records; no reimport",
       "reason": "Indexed PTR Thunderstrike Falchion 25159 table reports 208 operations, 22447=168 hits, 22445=30 hits, 22448=10 hits, displayed ranges 2–3/2–3/1. Exact vector matches existing legacy-20261101-12001..12003, not an independent PTR cohort. Historical Thottbot Vengeance Blade of Agility 25160 reports +43 agility and 2 Lesser Planar Essence 22447, and archived Allakhazam Blade of Retribution 31821 reports 2 Greater Planar Essence 22446; exact results already present in legacy-20261108-1957-005/006. Direct Retail Vengeance Blade tooltip displays item level 14 versus Classic 93; not collection profile proof. Retail page does not expose those archived comments. No new measured fields or historical/current eligibility proof. Other searches returned known Botanica, Kaliope, Saronite and ore table families; T0053 remains done."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/externals/disenchant_probability.lua",
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Disenchanting.lua",
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Prospecting.lua",
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Milling.lua",
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/PanelFactory.lua",
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Panda.toc"
+      ],
+      "disposition": "New-to-owned-status historical model provenance and conditional quantity semantics; derivative/reference only, no numerical admission",
+      "reason": "Pinned author repository TekNoLogic/Panda revision 9e9dd553811285cf5c1bdd33d8dd477c1968a9a7 dated 2016-08-15; TOC Interface 60000 (compatibility only). externals/disenchant_probability.lua explicitly identifies Enchantrix as source of constants, but underlying table cohort lineage is unstated. Historical uncommon ilvl 100–120 armor model: Arcane Dust 22445 75%, 2–5, conditional configured quantity 3.5; Greater Planar Essence 22446 22%, 1–2, conditional configured quantity 1.5; Large Prismatic Shard 22449 3%, 1, conditional configured quantity 1. Weapon branch swaps dust/essence probabilities, preserving quantities. For ilvl 81–99, dust 22445 75%, 2–3, conditional 2.5; Lesser Planar Essence 22447 22%, 2–3, conditional 2.5; Small Prismatic Shard 22448 3%, 1, conditional 1; weapon branch swaps probabilities. For rare ilvl 100–120: 22449 99.5% x1, Void Crystal 22450 0.5% x1. These are source-coded priors, not measured counts, and cannot resolve 24995 Retail eligibility or historical Looter 2–6 dust range conflict. HasEnoughSkill in Disenchanting.lua applies old 275 threshold for uncommon ilvl 100–120; broad DEable filter and assumed eligibility for undefined levels do not establish current live eligibility. Prospecting.lua panel groups Cobalt 36909 with common gem IDs 36917/36929/36920/36932/36923/36926, Fel Iron 23424 with 23077/21929/23112/23079/23117/23107; PanelFactory renders grouped buttons, not a full drop table or measured output occurrence list. Milling.lua groups herbs/pigments/finished inks in UI rows; no raw milling outcomes, denominators or stage-attributed yields. No new empirical N/H/Q, zero bins, refunds, skill/spec, collection build or hotfix. Do not count copied reference tables as independent or use conditional configured quantity as unconditional average. No new original target export located in targeted searches; existing reference families and ProspectMate already screened. T0053 done; no assigned cutoff recatalogue, no gameplay or prices."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published original per-operation Retail exports, explicit source-profile corrections, or stage-attributed legacy ore/herb processing records; avoid rescreening Gathering absent a new operation-specific export or code evidence.",
+  "next_concrete_step": "Seek newly published input-linked Retail operation exports or original source profile/quantity corrections; avoid reusing Panda/Enchantrix derivatives without original cohort lineage.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -2643,26 +2657,20 @@
     {
       "task": "T0047/T0052/T0042/T0022/T0044",
       "source": [
-        "https://www.curseforge.com/wow/addons/gathering/files/10029910",
-        "https://www.curseforge.com/wow/addons/gathering"
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/externals/disenchant_probability.lua",
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Disenchanting.lua",
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Prospecting.lua",
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Milling.lua",
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/PanelFactory.lua",
+        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Panda.toc"
       ],
-      "disposition": "New post-cutoff acquisition lead screened; session dashboard, not an established processing-event ledger",
-      "reason": "Direct author release 2.89 (HydraMods, December 4 2026, file 10029910) supports Retail 12.1.7 and five other listed game versions; release notes describe sortable gathering categories, an interactive session dashboard and reputation statistics. Project description describes tracking collected materials, timers and item collection rates, with category/item filters and session reset. Neither documentation establishes consumed input item IDs/variants, successful processing cast N, per-output H/Q pairing, zero-inclusive histograms, refunds or actual collection build. No public original target export located and code not audited; do not mistake aggregate loot or client compatibility for processing measurements. No new eligible cohort. Reopen only for independently linked processing/cast ledger, not generic session totals."
-    },
-    {
-      "task": "T0047/T0052",
-      "source": [
-        "https://www.wowhead.com/ptr-2/item=25159/thunderstrike-falchion",
-        "https://www.wowhead.com/mop-classic/item=25160/vengeance-blade",
-        "https://www.wowhead.com/tbc/item=31821/blade-of-retribution"
-      ],
-      "disposition": "Duplicate leads confirmed against immutable existing branch records; no reimport",
-      "reason": "Indexed PTR Thunderstrike Falchion 25159 table reports 208 operations, 22447=168 hits, 22445=30 hits, 22448=10 hits, displayed ranges 2–3/2–3/1. Exact vector matches existing legacy-20261101-12001..12003, not an independent PTR cohort. Historical Thottbot Vengeance Blade of Agility 25160 reports +43 agility and 2 Lesser Planar Essence 22447, and archived Allakhazam Blade of Retribution 31821 reports 2 Greater Planar Essence 22446; exact results already present in legacy-20261108-1957-005/006. Direct Retail Vengeance Blade tooltip displays item level 14 versus Classic 93; not collection profile proof. Retail page does not expose those archived comments. No new measured fields or historical/current eligibility proof. Other searches returned known Botanica, Kaliope, Saronite and ore table families; T0053 remains done."
+      "disposition": "New-to-owned-status historical model provenance and conditional quantity semantics; derivative/reference only, no numerical admission",
+      "reason": "Pinned author repository TekNoLogic/Panda revision 9e9dd553811285cf5c1bdd33d8dd477c1968a9a7 dated 2016-08-15; TOC Interface 60000 (compatibility only). externals/disenchant_probability.lua explicitly identifies Enchantrix as source of constants, but underlying table cohort lineage is unstated. Historical uncommon ilvl 100–120 armor model: Arcane Dust 22445 75%, 2–5, conditional configured quantity 3.5; Greater Planar Essence 22446 22%, 1–2, conditional configured quantity 1.5; Large Prismatic Shard 22449 3%, 1, conditional configured quantity 1. Weapon branch swaps dust/essence probabilities, preserving quantities. For ilvl 81–99, dust 22445 75%, 2–3, conditional 2.5; Lesser Planar Essence 22447 22%, 2–3, conditional 2.5; Small Prismatic Shard 22448 3%, 1, conditional 1; weapon branch swaps probabilities. For rare ilvl 100–120: 22449 99.5% x1, Void Crystal 22450 0.5% x1. These are source-coded priors, not measured counts, and cannot resolve 24995 Retail eligibility or historical Looter 2–6 dust range conflict. HasEnoughSkill in Disenchanting.lua applies old 275 threshold for uncommon ilvl 100–120; broad DEable filter and assumed eligibility for undefined levels do not establish current live eligibility. Prospecting.lua panel groups Cobalt 36909 with common gem IDs 36917/36929/36920/36932/36923/36926, Fel Iron 23424 with 23077/21929/23112/23079/23117/23107; PanelFactory renders grouped buttons, not a full drop table or measured output occurrence list. Milling.lua groups herbs/pigments/finished inks in UI rows; no raw milling outcomes, denominators or stage-attributed yields. No new empirical N/H/Q, zero bins, refunds, skill/spec, collection build or hotfix. Do not count copied reference tables as independent or use conditional configured quantity as unconditional average. No new original target export located in targeted searches; existing reference families and ProspectMate already screened. T0053 done; no assigned cutoff recatalogue, no gameplay or prices."
     }
   ],
   "latest_run_source_date": "2026-12-04",
-  "latest_run": "Screened new December 4 Gathering 2.89 release: author documents session collection statistics, not input-linked processing logs. No raw target exports or new measured fields. Identical Thunderstrike 208-operation vector and two archived weapon observations matched prior branch evidence and were not reimported. No new evidence JSONL or cutoff recatalogue.",
+  "latest_run": "Pinned Panda historical author source distinguishes modeled conditional quantity from per-cast probabilities: uncommon ilvl 100–120 armor 22445 75%/2–5/3.5, 22446 22%/1–2/1.5, 22449 3%/1/1; weapon swaps dust/essence chances. Reference only; uncertain lineage, no measured casts or current Retail eligibility. Cobalt/Fel Iron UI groupings not complete outcome tables. No new eligible cohort or JSONL.",
   "new_evidence_file_this_run": null,
-  "next": "Seek newly published original per-operation Retail exports, explicit source-profile corrections, or stage-attributed legacy ore/herb processing records; avoid rescreening Gathering absent a new operation-specific export or code evidence.",
+  "next": "Seek newly published input-linked Retail operation exports or original source profile/quantity corrections; avoid reusing Panda/Enchantrix derivatives without original cohort lineage.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
