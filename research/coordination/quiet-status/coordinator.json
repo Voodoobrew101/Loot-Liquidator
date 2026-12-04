@@ -1,35 +1,39 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T04:01:17.202Z",
-  "status": "active_tww_crushing_co_reagent_scope_verified",
+  "updated_at": "2026-12-04T05:05:46.978Z",
+  "status": "active_tww_crushing_cost_and_static_consumer_scope_review",
   "task_ids": [
     "T0040"
   ],
   "exact_gaps_targeted": [
-    "Resolve historical milling description versus actual recipe inputs; distinguish existing Tocket Algari Crushing physical mean and multi-reagent admission constraints from obsolete method-enum assumptions."
+    "Determine ranked nominal co-reagent identity and whether static-only Crush model reaches actual cost valuation; separate physical source mean, output grade pricing and allocation applicability."
   ],
   "newly_verified_fields_cohorts": [
-    "Independently confirmed April 17 2024 alpha 54210 milling description reuses Cooking text. Later Chopped Mycobloom spell 445117 has a five-unit effect; no one-herb milling observation or alpha native effect established.",
-    "Later PTR/localized Retail Algari Crushing 434020 explicitly requires three selected gems plus ten Bismuth; this is nominal recipe context only. Existing Tocket 200-operation/1748-output report (8.74 per reported operation) is already preserved as searched record war-within-20261118-1032-003, not a new study. Actual rank allocation, refunds, output grade and at-cast scope remain unknown.",
-    "Current main research_methods.py accepts Crush through generic method contract, with exact recipe/era/item/batch and separate reagent scope. Baseline compiler copies reagents. Old worker schema prohibition alone is stale. Current searched record and alias registry do not admit this cohort; multi-reagent pricing and actual consumer not established. Do not value crushing as a single-gem-input conversion ignoring Bismuth."
+    "Tocket original comment explicitly reports 200 operations, 1748 total, three Radiant Ruby, Bismuth R3 x9 plus R2, full blue JC gear and multicraft-specced tool. Recipe 434020 nominally consumes 3 gems and 10 Bismuth, hence 9 R3 plus 1 R2 is a plausible nominal interpretation, not verified net consumption/refund rate. Public Retail catalogue corroborates Ruby 212495, Bismuth R2 210931/R3 210932, Crushed Gemstones rank family 213219/213220/213221. Output rank split unknown; host page alone does not establish R1. No new independent casts or measured Multicraft effect.",
+    "Database.lua ResearchProcessingOperations constructs extraReagents from requiredInputs/reagents, marks incomplete contract allocationCostUnknown. ConversionEngine charges extras, gates missing inventory/price; ValueProcessingModel subtracts supplies then divides by primary input count. However resolver gate at 827–839 does not explicitly name Crush; non-fixed research operation has no salvage flag, 434020 absent from native salvage definition; absent personal estimate it does not enter that branch. Potential static-only Crush reachability gap even with complete cost contract; source trace only, not a reproduced runtime defect or evidence this cohort was admitted.",
+    "ResearchProcessingOperations deduplicates by method/profession/recipe/era/inputCount rather than allocation; ComputeEvidenceModel eligibility shown at 1175–1190 lacks explicit requiredInputs comparison and ResolveEvidenceModel cache key omits reagent contract. Potential allocation-scope issue; verify with two allocations and actual context gates before code handoff."
   ],
   "source_links": [
-    "https://www.mmo-champion.com/threads/2649254-The-War-Within-Alpha-Datamining-Build-54210-Professions",
-    "https://beta.wowdb.com/spells/445117-chopped-mycobloom",
+    "https://www.wowhead.com/item=213219/crushed-gemstones",
     "https://www.wowhead.com/ptr-2/spell=434020/algari-crushing",
-    "https://www.wowhead.com/es/spell=434020/aplastamiento-algariano",
-    "https://www.wowhead.com/ptr/item=213219/crushed-gemstones",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/6d8dd43217a50d4ef6c54fcf57f405cdfbe73c70/research/v3/evidence/war-within/2026-11-18T1032-restored-epic-knowledge-and-crushing-schema.jsonl",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/tools/research_methods.py",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/tools/research_v3_to_baselines.py#L509-L515",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/tools/curate_processing_catalogue.py#L39-L42",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/database/research/reviewed-operation-aliases.json"
+    "https://www.wowhead.com/item=212495/radiant-ruby",
+    "https://goldcap.gg/retail/us/items/210931",
+    "https://goldcap.gg/retail/us/items/210932",
+    "https://goldcap.gg/retail/us/items/213219",
+    "https://goldcap.gg/retail/us/items/213220",
+    "https://goldcap.gg/retail/us/items/213221",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Database.lua#L622-L676",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Database.lua#L1175-L1190",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Database.lua#L2039-L2060",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/ConversionEngine.lua#L750-L856",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/ConversionEngine.lua#L569-L606",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Professions.lua#L100-L106"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "c53f4adc0974ef66066a346db333b516cace22ef",
-  "verified_commit_sha": "6d8dd43217a50d4ef6c54fcf57f405cdfbe73c70",
-  "checked_research_branch_head_before_status_write": "6d8dd43217a50d4ef6c54fcf57f405cdfbe73c70",
+  "previous_checkpoint": "71efe510d95916f759ad26abf19737d5341f2bf8",
+  "verified_commit_sha": "fe140194cdc73ac9b2487d215e40dc4b1b0ddaf2",
+  "checked_research_branch_head_before_status_write": "fe140194cdc73ac9b2487d215e40dc4b1b0ddaf2",
   "main_head_checked": "e9b1623742b4eec0695fd0cf12dcf8d134003e7f",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -45,7 +49,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read current charter, owner plan/PASS1, current research instructions, schema/mechanics/queue/strategy/flags and owned status; inspected current heads, existing worker report, original alpha source, later spell pages, original comment mirror, exact historical source row and current main method/curator/compiler/alias code. Arithmetic 1748/200=8.74. Observed successful existing CI main 47156989958 and research 47261481356 at inspected pins; did not execute CI or runtime."
+    "Read current charter, integration plan/PASS-1, research README, schema/mechanics/queue/strategy/flags and status; owner catalogue receipt closed verified, not replayed; inspected pinned main compiler and runtime code and published original and item identities. Observed existing CI success research 47268903810 and main 47156989958; did not execute tests. PR22/23 closed unmerged; no changes. Initial checkpoint serialization guard assumed array, corrected to preserve existing object exactly before write."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -79,7 +83,8 @@
     "2026-12-04: Fangs historical rows route to shared gear:10:4:armor scope; source participation in actual pooled fields and exact runtime category selection are unresolved. Existing rank1/rank2 inferred EV is blocked; no assertion that Fangs causes held means or that current runtime uses them. Need exact-pin full effective row/cohort differential; direct git clone unavailable in this environment. Raw current-build ItemSparse/bonus/hotfix and scoped independent operations absent. No new admissions.",
     "2026-12-04: Worker reports build 11.2.7.64632 native rows for four exact IDs; independent Wago browser reads unavailable. Historical base rarity/flags cannot resolve observed variant or server eligibility; 236799 mixed families remain held. Need exact-pin effective cohort replay and independent raw current/at-cast context. No new numerical admissions.",
     "2026-12-04T03:05:39.454Z: Original Orbinid screenshot independently verified; no evidence of complete operation denominator, actual consumed inputs, result-specific profile, precise item links, zero-inclusive log or current live applicability. Article links cannot establish screenshot rank. Prelaunch visual 11–15 vs later 4–8 reference scope unresolved; do not turn visible extrema into active min/max or 13 into expected quantity. Full image lineage and prior source overlap unresolved.",
-    "2026-12-04T04:01:17.202Z: Exact alpha 54210 SpellEffect unavailable; historical Tocket original exact at-cast recipe/rank/output grade, Bismuth split/refunds, complete hit ledger and profile unresolved. Generic Crush support exists but full multi-input cost applicability and source admission must be proven with exact consumer. No new numerical admission or mask; no duplicate source transcription."
+    "2026-12-04T04:01:17.202Z: Exact alpha 54210 SpellEffect unavailable; historical Tocket original exact at-cast recipe/rank/output grade, Bismuth split/refunds, complete hit ledger and profile unresolved. Generic Crush support exists but full multi-input cost applicability and source admission must be proven with exact consumer. No new numerical admission or mask; no duplicate source transcription.",
+    "Algari Crushing: original output rank split, at-cast build/profile and net consumption unknown; nominal mixed Bismuth rank allocation candidate only. Static-only Crush resolution and allocation-identity/cache selection need exact-main isolated synthetic fixture without personal result, with complete ranked reagent contracts, alternate allocation, stock and missing-price cases. No runtime tests performed."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -219,7 +224,7 @@
     "2026-12-04T03:05:39.454Z: Method original article and linked screenshot verified; no repeat transcription unless additional original receipt history, image lineage, dated collection epoch or exact at-cast scope becomes available. Wiki direct reads inaccessible; rank1 candidate identity corroborated by market metadata only.",
     "2026-12-04T04:01:17.202Z: Alpha copied tooltip and Tocket 200/1748 existing original report plus later nominal co-reagent recipe corroborated. Do not repeat unchanged source or count mirrors; reopen on exact original profile/grade/cost evidence or actual multi-reagent compiled-consumer proof."
   ],
-  "next_concrete_step": "Find genuinely new original processing receipts; for existing Tocket lead, verify exact output grade/quality-pool compatibility and complete co-reagent nominal/net scope before any reviewed source correction; check compiled consumer cost accounting. Continue pending exact-pin Fangs pooled cohort differential when execution available. Preserve ten pending masks.",
+  "next_concrete_step": "On isolated exact main, verify static-only Crush using synthetic no-personal-result fixture, complete 3 Ruby/9 R3 + 1 R2 Bismuth candidate contract, second allocation with different prices, learned recipe and inventory gates, missing prices; keep unknown output split held. Confirm actual resolver/cache behavior before separate scoped implementation handoff. Continue new original receipts; preserve ten pending masks.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -7249,5 +7254,62 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/tools/curate_processing_catalogue.py#L39-L42",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/database/research/reviewed-operation-aliases.json"
     ]
+  },
+  "latest_dec4_tww_crushing_cost_consumer_review": {
+    "checkedAt": "2026-12-04T05:05:46.978Z",
+    "mainPin": "e9b1623742b4eec0695fd0cf12dcf8d134003e7f",
+    "researchPin": "fe140194cdc73ac9b2487d215e40dc4b1b0ddaf2",
+    "sourceRecordID": "war-within-20261118-1032-003",
+    "sourceReportedOperations": 200,
+    "sourceReportedTotal": 1748,
+    "sourceReportedMean": 8.74,
+    "candidateNominalReagents": [
+      {
+        "itemID": 212495,
+        "quantity": 3
+      },
+      {
+        "itemID": 210932,
+        "quantity": 9
+      },
+      {
+        "itemID": 210931,
+        "quantity": 1
+      }
+    ],
+    "nominalInterpretationOnly": true,
+    "outputFamilyIDs": [
+      213219,
+      213220,
+      213221
+    ],
+    "observedOutputRankSplit": null,
+    "actualNetConsumption": null,
+    "independentNewOperations": 0,
+    "newNumericalAdmissions": 0,
+    "findings": [
+      "Tocket original comment explicitly reports 200 operations, 1748 total, three Radiant Ruby, Bismuth R3 x9 plus R2, full blue JC gear and multicraft-specced tool. Recipe 434020 nominally consumes 3 gems and 10 Bismuth, hence 9 R3 plus 1 R2 is a plausible nominal interpretation, not verified net consumption/refund rate. Public Retail catalogue corroborates Ruby 212495, Bismuth R2 210931/R3 210932, Crushed Gemstones rank family 213219/213220/213221. Output rank split unknown; host page alone does not establish R1. No new independent casts or measured Multicraft effect.",
+      "Database.lua ResearchProcessingOperations constructs extraReagents from requiredInputs/reagents, marks incomplete contract allocationCostUnknown. ConversionEngine charges extras, gates missing inventory/price; ValueProcessingModel subtracts supplies then divides by primary input count. However resolver gate at 827–839 does not explicitly name Crush; non-fixed research operation has no salvage flag, 434020 absent from native salvage definition; absent personal estimate it does not enter that branch. Potential static-only Crush reachability gap even with complete cost contract; source trace only, not a reproduced runtime defect or evidence this cohort was admitted.",
+      "ResearchProcessingOperations deduplicates by method/profession/recipe/era/inputCount rather than allocation; ComputeEvidenceModel eligibility shown at 1175–1190 lacks explicit requiredInputs comparison and ResolveEvidenceModel cache key omits reagent contract. Potential allocation-scope issue; verify with two allocations and actual context gates before code handoff."
+    ],
+    "blocker": "Algari Crushing: original output rank split, at-cast build/profile and net consumption unknown; nominal mixed Bismuth rank allocation candidate only. Static-only Crush resolution and allocation-identity/cache selection need exact-main isolated synthetic fixture without personal result, with complete ranked reagent contracts, alternate allocation, stock and missing-price cases. No runtime tests performed.",
+    "sourceLinks": [
+      "https://www.wowhead.com/item=213219/crushed-gemstones",
+      "https://www.wowhead.com/ptr-2/spell=434020/algari-crushing",
+      "https://www.wowhead.com/item=212495/radiant-ruby",
+      "https://goldcap.gg/retail/us/items/210931",
+      "https://goldcap.gg/retail/us/items/210932",
+      "https://goldcap.gg/retail/us/items/213219",
+      "https://goldcap.gg/retail/us/items/213220",
+      "https://goldcap.gg/retail/us/items/213221",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Database.lua#L622-L676",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Database.lua#L1175-L1190",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Database.lua#L2039-L2060",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/ConversionEngine.lua#L750-L856",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/ConversionEngine.lua#L569-L606",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Professions.lua#L100-L106"
+    ],
+    "runtimeTested": false,
+    "productionChanged": false
   }
 }
