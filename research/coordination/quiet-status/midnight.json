@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-04T20:13:53.647Z",
+  "updated_at": "2026-12-04T21:11:15.296Z",
   "status": "active_no_new_admissible_numeric_fields",
   "task_ids": [
     "T0026",
@@ -2958,8 +2958,8 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/loot-pro/files/9941949",
-    "https://www.curseforge.com/wow/addons/sintezza-disenchant"
+    "https://midnighthelper.com/guides/knowledge-points/",
+    "https://thewowdb.com/guides/professions/midnight/enchanting/"
   ],
   "blockers": [
     "272246 Miststalker's Wristbands: historical build70783 ilvl305/292 successful events and separate 12.1.5 ilvl305/295 equipped variants do not establish present-client at-cast eligibility/rate; require joined item instance/bonus, output-rank, zero-inclusive ledger with skill/spec/build and independent 140-row Looter cohort check. Nov 22 build70961 source has no retained 272246 event; two other epic armor IDs at 305 do not resolve target.",
@@ -9338,23 +9338,25 @@
         "T0026",
         "T0049"
       ],
-      "disposition": "excluded_indexed_datamine_market_catalogue_no_observations",
-      "reason": "Indexed page identifies current datamine recipe catalogue and market snapshot, not completed disenchant operations. Listed build is catalogue metadata, not at-cast build. No independent source cohort or new eligibility conclusion.",
+      "disposition": "excluded_directly_verified_datamine_and_market_source",
+      "reason": "Previously indexed-only source now directly inspected, lines 81,124–176 and methodology: datamined recipe/skill trees and auction pricing, not loot receipts. Build 12.1.7.71263 is catalogue metadata only. No at-cast item profile, DE yield observations or operation count. Do not interpret recipe reagent requirements or market quantities as DE output.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "actual_at_cast_build": null,
+        "actual_build": null,
         "skill": null,
         "specialization": null,
-        "displayed_database_build": "12.1.7.71240",
-        "listed_recipe_count": 50
+        "datamine_build": "12.1.7.71263"
       },
-      "screened_on": "2026-12-04T02:09:16.643Z"
+      "screened_on": "2026-12-04T21:11:15.296Z",
+      "prior_screening": "Indexed page identifies current datamine recipe catalogue and market snapshot, not completed disenchant operations. Listed build is catalogue metadata, not at-cast build. No independent source cohort or new eligibility conclusion."
     },
     {
       "url": "https://maxdps.com/forever/professions/enchanting",
@@ -10234,25 +10236,49 @@
         "supported_version": "1.60.1"
       },
       "screened_on": "2026-12-04T20:13:53.647Z"
+    },
+    {
+      "url": "https://midnighthelper.com/guides/knowledge-points/",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0034"
+      ],
+      "disposition": "excluded_migrated_direct_guide_not_processing_measurements",
+      "reason": "Followed redirect from previously screened GitHub Pages guide to publisher's current domain. Direct lines 7,23,34–39,50–55: last checked October 3; four characters used for profession-window identifier checks. Skill-only disenchant stat guidance corroborates existing mechanics, not a four-character disenchant experiment. No input/output IDs, gear variants, receipts, cast denominator, yield or skill-stratified counts. Pre-cutoff guide not recatalogued.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "guide_check_date": "2026-10-03",
+        "characters_used_for_profession_window_checks": 4
+      },
+      "screened_on": "2026-12-04T21:11:15.296Z"
     }
   ],
   "next_concrete_step": "Seek new published input-linked receipts or independently scoped per-input/cast means, prioritizing 272246 actual variant/profile, 237362/237363 ranked ore and 242608 unlock, Copper/Silver and ten-herb mills. Reopen previously exhausted leads only on actual new receipts or changed provenance; await reviewed Issue #97 intake and actual accessible Retail aggregate API data. Do not repeat unchanged market/leveling or collector descriptions.",
   "commit_sha": null,
-  "verified_commit_sha": "8a329901a2a3384dda9f53f90fa9a4d76588789d",
-  "commit_note": "Read current instructions and queue at immutable 555811c6ad4847a84e837d4836816c5cf8e0c0d1; owned blob verified equal to previous checkpoint 8a329901a2a3384dda9f53f90fa9a4d76588789d and current branch immediately before write. New commit verified externally after write to avoid self-reference. No independent new data; no evidence JSONL.",
+  "verified_commit_sha": "f0f4f77323604ce811b95924c9ea10db1e93e162",
+  "commit_note": "Instructions and queue read at 8368573fd9837f13ef5e5fb2befdd0dba6987b69; owned blob checked against previous verified checkpoint f0f4f77323604ce811b95924c9ea10db1e93e162 and re-read from current branch immediately before update. New commit will be read back externally to avoid self-reference. No independent numeric data; no evidence JSONL.",
   "new_leads_screened": [
     {
-      "url": "https://www.curseforge.com/wow/addons/loot-pro/files/9941949",
-      "publisher": "Wheelbarrel00",
-      "version": "3.3.0",
-      "published": "2026-12-01",
+      "url": "https://midnighthelper.com/guides/knowledge-points/",
       "task_ids": [
         "T0026",
-        "T0039",
-        "T0045"
+        "T0049",
+        "T0034"
       ],
-      "disposition": "excluded_new_release_group_roll_ui_not_processing_receipts",
-      "reason": "Direct release lines 184–238: changes are group loot roll UI and automatic roll rules; Disenchant auto-roll explicitly refers to MoP Classic. Retail support version is not an at-cast build. No published input-linked processing operations, quantities, ranks or zero outcomes. Do not count fake test-mode rolls, group roll actions or downloads as completed casts. Archive not inspected.",
+      "disposition": "excluded_migrated_direct_guide_not_processing_measurements",
+      "reason": "Followed redirect from previously screened GitHub Pages guide to publisher's current domain. Direct lines 7,23,34–39,50–55: last checked October 3; four characters used for profession-window identifier checks. Skill-only disenchant stat guidance corroborates existing mechanics, not a four-character disenchant experiment. No input/output IDs, gear variants, receipts, cast denominator, yield or skill-stratified counts. Pre-cutoff guide not recatalogued.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -10266,24 +10292,19 @@
         "actual_build": null,
         "skill": null,
         "specialization": null,
-        "supported_retail_versions": [
-          "12.1.7",
-          "12.1.5"
-        ]
+        "guide_check_date": "2026-10-03",
+        "characters_used_for_profession_window_checks": 4
       },
-      "screened_on": "2026-12-04T20:13:53.647Z"
+      "screened_on": "2026-12-04T21:11:15.296Z"
     },
     {
-      "url": "https://www.curseforge.com/wow/addons/sintezza-disenchant",
-      "publisher": "SinteZza",
-      "version": "1.5.1",
-      "published": "2026-11-30",
+      "url": "https://thewowdb.com/guides/professions/midnight/enchanting/",
       "task_ids": [
         "T0026",
         "T0049"
       ],
-      "disposition": "excluded_new_release_metadata_wrong_game_flavor",
-      "reason": "Direct project lines 105–166,193–195: latest v1.5.1 targets Forever 1.60.1 only; CSV result tracking is local feature, not published Retail observations. Prior Sintezza sources excluded; this newer release confirms scope unchanged. No archive or private logs inspected.",
+      "disposition": "excluded_directly_verified_datamine_and_market_source",
+      "reason": "Previously indexed-only source now directly inspected, lines 81,124–176 and methodology: datamined recipe/skill trees and auction pricing, not loot receipts. Build 12.1.7.71263 is catalogue metadata only. No at-cast item profile, DE yield observations or operation count. Do not interpret recipe reagent requirements or market quantities as DE output.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -10297,10 +10318,9 @@
         "actual_build": null,
         "skill": null,
         "specialization": null,
-        "supported_game_flavor": "Forever",
-        "supported_version": "1.60.1"
+        "datamine_build": "12.1.7.71263"
       },
-      "screened_on": "2026-12-04T20:13:53.647Z"
+      "screened_on": "2026-12-04T21:11:15.296Z"
     }
   ],
   "catalogue_checkpoint": {
@@ -10316,13 +10336,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "8a329901a2a3384dda9f53f90fa9a4d76588789d",
+  "previous_verified_status_commit_sha": "f0f4f77323604ce811b95924c9ea10db1e93e162",
   "current_search_delta": {
-    "date_window": "2026-11-20 through current run; earlier indexed results screened against existing ledger",
+    "date_window": "2026-11-20 through current run; prior indexed sources screened against existing ledger",
     "channels": [
-      "Fresh Reddit-focused and broad Retail disenchant/prospect/mill searches",
-      "Version-specific publisher release and project documentation"
+      "Fresh Retail DE/prospect/mill and name-specific search",
+      "Reddit date-filtered searches",
+      "Public source documentation and direct migrated guide"
     ],
-    "result": "No new original Retail processing cohort or rank/profile identity. Previously recorded JD3K, Cardinalai, 272246 selected tooltip and market/leveling sources resurfaced; not retranscribed. Two release deltas inspected directly: Loot Pro group rolls (not completed processing) and Sintezza Forever-only. No archives, workbooks, video contents or Issue #97 reinspection; no cutoff recataloguing."
+    "result": "No new independent numeric processing cohort or at-cast identity. Direct publisher migration and previously indexed datamine page checked. Repeated Wowhead, leveling, market and wrong-flavor hits deduplicated rather than retranscribed. No actual API response, workbooks, archives, video contents or issue #97 reinspection; no cutoff recataloguing."
   }
 }
