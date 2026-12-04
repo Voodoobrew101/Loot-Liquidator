@@ -1,7 +1,7 @@
 {
   "role": "war-within",
-  "updated_at": "2026-12-04T03:21:27.238Z",
-  "status": "Identified alpha milling tooltip text copied from cooking description; held as historical source-context only, no independent yield cohort.",
+  "updated_at": "2026-12-04T04:26:36.595Z",
+  "status": "No new independent numerical cohort; checked current-build bracket schema continuity without treating schema as data.",
   "task_ids": [
     "T0010",
     "T0011",
@@ -13,10 +13,10 @@
     "T0048"
   ],
   "exact_gaps_targeted": [
-    "Khaz Algar Milling historical batch-size and recipe identity provenance; do not infer one-herb operations from alpha description.",
-    "Seek independent post-hotfix ranked ore/herb and gear DE ledgers with completed casts and hits."
+    "T0048: distinguish client disenchant bracket selection from skill-dependent observed yield and eligibility in current builds.",
+    "T0040/T0007–T0012: independent post-hotfix ranked ore/herb ledgers with operation and output denominators."
   ],
-  "source_branch_head_reviewed": "721aad297956c4fdeca79b5f662dede7eac1218f",
+  "source_branch_head_reviewed": "195dbbfbb921e7429d6e84f13bfd79eb8e504d63",
   "source_policy": "Reuse existing scoped catalogue decisions; seek only genuinely new independent observations. No recatalogue, code changes, or in-game tests.",
   "study_backlog_triage": [
     {
@@ -4611,14 +4611,15 @@
   "evidence_file": [],
   "evidence_files": [],
   "evidence_source_links": [
-    "https://www.mmo-champion.com/threads/2649254-The-War-Within-Alpha-Datamining-Build-54210-Professions"
+    "https://github.com/wowdev/WoWDBDefs/blob/master/definitions/ItemDisenchantLoot.dbd",
+    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter%5BExpansionID%5D=exact%3A10"
   ],
   "latest_preexisting_evidence_file": "research/v3/evidence/war-within/2026-12-03T0118-warsculptor-ranked-stack-reference.jsonl",
-  "verified_commit_sha": "721aad297956c4fdeca79b5f662dede7eac1218f",
-  "verification": "Required instructions and current queue fetched on research branch; reviewed head pinned for owned status compare-and-swap. Source text inspected, native alpha queries inaccessible. No baseline admission, full deduplication, server or generated build validation. This status references the reviewed pre-write head; resulting commit is verified externally by immutable read-back.",
+  "verified_commit_sha": "195dbbfbb921e7429d6e84f13bfd79eb8e504d63",
+  "verification": "Required five instruction/queue files fetched from research branch. Current source branch head and existing owned status blob refreshed. Verified schema source blob, not row values or production eligibility. Status-only compare-and-swap; resulting commit verified separately by immutable read-back.",
   "blockers": [
-    "Alpha native Spell/SpellEffect build 54210 inaccessible; exact recipe ID/effect and live eligibility not verified. Full source-library deduplication and prior held profile/eligibility questions remain unresolved.",
-    "No new complete independent processing ledger from targeted source searches."
+    "Build-pinned Wago ItemDisenchantLoot extracts for 11.2.7.64632 and 12.1.5.70783 unavailable in web retrieval (including CSV). Current row values, server behavior, character-profile and historical evidence deduplication not resolved.",
+    "No new independently grounded numerical cohort; no evidence JSONL or baseline changes justified."
   ],
   "exhausted_sources": [
     "2026-11-20: Reddit 1ftqzxp historical shatter original/commenter estimates inspected; new but unfit for direct DE numeric admission without distinct recipe method/raw ledger; do not scrape it repeatedly without author export.",
@@ -4853,16 +4854,17 @@
     "2026-12-03T23:16:56.109Z: Targeted 24 pre-Nov20 owned files yielded 10 exact existing records across 3 candidate inputs; no further re-transcription of these mirrors. Broad fresh searches returned known PeaEsk, Method and orangeboom sources and leveling/price data, no new independent physical ledger.",
     "2026-12-04T01:21:05.143Z: no new cohort from targeted original-data searches for Khaz Algar milling, Bismuth/Aqirite/Ironclaw prospecting and Storm Dust disenchant; known 538682, 1933547, 1g8kbaq, 1jnvht8, 1l91chl and guide/legacy hits unchanged; no re-transcription.",
     "2026-12-04T02:25:03.278Z: Native ItemDisenchantLoot 64632 rows 317–325 match already verified 56313/57212/65299 bracket metadata; no repeat admission. New visual scope at https://www.method.gg/images/uploads/guides/1008092-Milling_outcomes.jpg contains five positive entries; do not repeatedly transcribe unless complete original logs/profile become available.",
-    "2026-12-04T03:21:27.238Z: https://www.mmo-champion.com/threads/2649254-The-War-Within-Alpha-Datamining-Build-54210-Professions alpha tooltip checked; no original measured result or confirmed effect count. Do not revisit without new native build data."
+    "2026-12-04T03:21:27.238Z: https://www.mmo-champion.com/threads/2649254-The-War-Within-Alpha-Datamining-Build-54210-Professions alpha tooltip checked; no original measured result or confirmed effect count. Do not revisit without new native build data.",
+    "2026-12-04T04:26:36.595Z: Recent-year ranked prospecting/milling/DE searches returned previously reviewed 2424564 (mining), 2268859/2268773 (historical Midnight cross-era bug), orangeboom and unrelated Midnight/market pages. No re-transcription. Build-pinned bracket schema inspected, exact row endpoints inaccessible."
   ],
-  "next_concrete_step": "Seek genuinely new original post-hotfix ranked prospecting or milling exports with completed operation logs; Master may use alpha tooltip conflict only as a warning against deriving batch sizes from description text. Do not repeat unchanged guide sources.",
-  "previous_status_updated_at": "2026-12-04T02:25:03.278Z",
+  "next_concrete_step": "Do not revisit already screened general guide/forum or bracket-schema results absent changed content. Seek new original dated processing receipts or a directly accessible build-pinned client row extract; retain all previous held cohort context and escalate any schema-only distinction to Master via this status.",
+  "previous_status_updated_at": "2026-12-04T03:21:27.238Z",
   "production_merge": false,
   "release": false,
   "validation_bypass": false,
   "pr_created": false,
   "notification_requested": false,
-  "last_source_scan": "2026-12-04T03:21:27.238Z",
+  "last_source_scan": "2026-12-04T04:26:36.595Z",
   "source_integrity_findings": [
     {
       "source": "https://github.com/derfloh205/CraftSim/pull/892",
@@ -22178,6 +22180,56 @@
       "build": null,
       "refund_basis": null,
       "detail": "New alpha-era source-context check, not a measured one-herb mill. Datamined page lines 243, 597 and 616 establish wording only. Build-pinned alpha Spell and SpellEffect queries inaccessible, so cannot confirm actual effect or recipe ID. Previously verified July beta 10/5/10 and later 10-herb salvage counts remain unchanged. No independent numerical cohort, source-wide deduplication or server-side validation. Targeted searches for newer Aqirite/Ironclaw prospecting, milling and DE yielded already reviewed guide/forum references or market-only pages, not new operation ledgers."
+    },
+    {
+      "checked_at_utc": "2026-12-04T04:26:36.595Z",
+      "status": "schema-continuity-only-no-current-row-or-yield-verification",
+      "method": "Disenchant",
+      "source": "https://github.com/wowdev/WoWDBDefs/blob/master/definitions/ItemDisenchantLoot.dbd",
+      "schema_blob": "3a2ff9c57cb9e283196cade1ad0cd56db82c5d47",
+      "layout": "5845A4AA",
+      "builds": [
+        "11.2.7.64632",
+        "12.1.5.70783"
+      ],
+      "schema_fields": [
+        "ID",
+        "Subclass",
+        "Quality",
+        "MinLevel",
+        "MaxLevel",
+        "SkillRequired",
+        "ExpansionID",
+        "Class"
+      ],
+      "prior_verified_bracket_ids": [
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325
+      ],
+      "prior_verified_builds": [
+        "11.0.2.56313",
+        "11.0.5.57212",
+        "11.2.7.65299"
+      ],
+      "current_bracket_rows": null,
+      "inputItemID": null,
+      "outputItemID": null,
+      "casts": null,
+      "castsWithDrop": null,
+      "totalQuantity": null,
+      "histogram": null,
+      "zero_outcomes": null,
+      "skill": null,
+      "specialization": null,
+      "refund_basis": null,
+      "detail": "The definition places both named builds under the same layout, including unsigned 16-bit MinLevel, MaxLevel, SkillRequired and signed 8-bit ExpansionID. This is a schema check only, not row-value continuity. Prior Nov24 source finding verified historical IDs 317–325 with min 356/max999/SkillRequired0. No new observed IDs, rate or skill coefficients. TheWoWDB secondary bracket guide previously screened; its claim of min 1/current skill independence is not confirmed for these builds. Do not use schema or bracket minimum skill as observed character skill or live permission. Current DB2 row access failed; no evidence file."
     }
   ],
   "last_source_commit_pending": false
