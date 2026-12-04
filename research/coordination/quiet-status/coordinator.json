@@ -1,26 +1,27 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T07:58:01.800Z",
-  "status": "active_tww_crushing_allocation_discovery_regression_confirmed_in_isolation",
+  "updated_at": "2026-12-04T08:59:39.519Z",
+  "status": "active_crush_latent_allocation_defect_no_affected_committed_processing_rows_found",
   "task_ids": [
     "T0040"
   ],
   "exact_gaps_targeted": [
-    "TWW Algari Crushing multi-reagent discovery: test whether complete ranked allocation alternatives or an incomplete first row suppress a costable alternative for the same primary item and recipe."
+    "Determine whether ranked allocation discovery defect affects actual committed ItemDB processing rows, rather than equating synthetic fixture with a current Retail regression."
   ],
   "newly_verified_fields_cohorts": [
-    "Executed six synthetic cases against the exact extracted LL:ResearchProcessingOperations function at pinned main, using liblua5.4 with a finite-number helper and synthetic evidence index. Both valid complete contracts work individually; together only the first allocation survives, and reversing order reverses the retained reagent list. An incomplete first contract suppresses a complete later contract and leaves allocationCostUnknown=true. Confirmed isolated operation-discovery defect, not a demonstrated live data or end-to-end tooltip regression. No new numerical source admissions."
+    "Parsed both processing arrays in exact committed main ItemDBRuntime.lua: 2,087 primary rows and 137 legacy rows. Of 475 primary rows meeting static research-operation discovery conditions, grouped into 46 input/method/profession/recipe/era/batch identities, 10 carry explicit required-input contracts, all single-input; no unequal contract signatures or incomplete-versus-complete pairs within those groups. 465 rows have no explicit contract; this is not a count of failures because Mill/Prospect and specific native exceptions have separate completeness handling. Zero Crush processing rows or recipeID 434020 rows; native recipe metadata contains 434020 but is not a yield model. Thus previously reproduced defect is latent in this committed artifact, not a proven current active row loss. No new scientific numerical admission."
   ],
   "source_links": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Database.lua#L622-L676",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/ConversionEngine.lua#L750-L839",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Database.lua#L2039-L2060"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/ItemDBRuntime.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/Database.lua#L550-L676",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/LootLiquidator/ConversionEngine.lua#L748-L970",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e9b1623742b4eec0695fd0cf12dcf8d134003e7f/tools/compile_itemdb.lua"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "dc5dbeccab7669cbfa7a1116ef0f7b3eced18ca9",
-  "verified_commit_sha": "1363f325de9670db20821bc6b4a8adbf9b539efb",
-  "checked_research_branch_head_before_status_write": "1363f325de9670db20821bc6b4a8adbf9b539efb",
+  "previous_checkpoint": "fbc582d3cd28f9af033560d0d451ac12f916620f",
+  "verified_commit_sha": "553d0cd9deca9f86c8c07da8edea0ec156b31a01",
+  "checked_research_branch_head_before_status_write": "553d0cd9deca9f86c8c07da8edea0ec156b31a01",
   "main_head_checked": "e9b1623742b4eec0695fd0cf12dcf8d134003e7f",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -36,7 +37,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Refreshed exact heads; read charter, integration plan/pass-1, current research README/schema/mechanics, queue T0040, strategy/flags, roles, catalogue receipt, and main build review entry points. Observed existing main push CI success 47156989958 and research push CI success 47291981211; no claim these tests exercised the fixture. Read TWW worker checkpoint 07:19:45Z reporting no new independent cohorts. Local git DNS failed; no full repository checkout or native Lua 5.1 available. Executed extracted exact source function with liblua5.4. Source excerpt length 3915 and FNV-1a 98821de3 matched the fetched GitHub excerpt; six observed-result assertions passed. No compiled-data membership replay, full addon, valuation or tooltip test."
+    "Refreshed main/research/integration heads, charter, plan, PASS-1, research README, schema, mechanics, roles, queue/strategy/flags, receipt and main compiler/consumer. Existing push CI: main 47156989958 success; research 47300555178 success. PR22/23 closed unmerged, no action. TWW worker status at 08:19:41Z reports no independent new cohort. Parsed exact serialized Lua table text with string/brace-aware scanner, corrected initial failure to handle explicitly indexed legacy rows; checked top-level fields and normalized single-input contracts. Static committed artifact audit only; no full addon execution or new build/test. Artifact researchV3Manifest revision 858b6c1bda7994c0d29f6f3d93df30f0a9b9674f differs from live research branch; do not extrapolate to future build-time ingestion."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -74,7 +75,8 @@
     "Algari Crushing: original output rank split, at-cast build/profile and net consumption unknown; nominal mixed Bismuth rank allocation candidate only. Static-only Crush resolution and allocation-identity/cache selection need exact-main isolated synthetic fixture without personal result, with complete ranked reagent contracts, alternate allocation, stock and missing-price cases. No runtime tests performed.",
     "TWW Crushing candidate threads 1oa7vn1/1gdybin/1g6kh9g: full direct threads unavailable, authors/cohort lineage and exact source catalogue membership not confirmed; no completed operation denominators, exact rank allocation/IDs, net refunds or at-cast profiles. Reference means not admitted pending dedupe and scope. Exact-main synthetic runtime fixture still outstanding.",
     "Algari Crushing author-corrected means: exact selected item IDs, rank alternatives, complete at-cast allocation, actual net consumption, raw N, per-hit/zero/range ledger, and independence remain unknown; no blanket cut-vs-raw or amber multiplier. Generic operation contract needs exact consumed identities/allocations; no active numerical admission. Source snapshot from indexed original content, not direct page/author identity verification. Static-only runtime and allocation-cache fixture still unexecuted.",
-    "2026-12-04: Confirmed isolated ranked allocation-discovery suppression and incomplete-first shadowing with synthetic rows at main e9b16237. Actual admitted row incidence, static-only Crush full resolution, second-stage dedupe, model cache/allocation selection and gold/tooltip effect remain unverified. Separate scoped engineering required; no runtime code modified."
+    "2026-12-04: Confirmed isolated ranked allocation-discovery suppression and incomplete-first shadowing with synthetic rows at main e9b16237. Actual admitted row incidence, static-only Crush full resolution, second-stage dedupe, model cache/allocation selection and gold/tooltip effect remain unverified. Separate scoped engineering required; no runtime code modified.",
+    "2026-12-04T08:59:39.519Z: Committed main runtime has no Crush processing rows or competing ranked explicit required-input contracts under inspected static discovery grouping. Fresh exact-research build, full addon resolver/valuation and cache separation tests, personal/imported/learned paths, actual published output ranks and net consumption remain unverified. Second-stage dedupe and static-only Crush gate still require isolated runtime tests before any implementation proposal; no evidence of current affected real row."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -216,7 +218,7 @@
     "TWW 1k78h4v already indexed in migration; do not re-catalogue. Reopen candidate 1oa7vn1/1gdybin/1g6kh9g only on complete original source or catalogue identity check, not repeated snippets.",
     "2026-12-04T07:06:18.483Z: Indexed original edited 1oa7vn1 post and 1gdybin/1g6kh9g relevant comments now recovered; distinct source-reported gross/start numbers and amber exception recorded. Exact catalogue source key and tree filename lookup complete. Do not repeat unchanged thread reads; reopen only for exact selected rank IDs, attributable operation receipts, verified source alias or demonstrated scoped consumer behavior."
   ],
-  "next_concrete_step": "Check exact-pin compiled operation row incidence for duplicate method/profession/recipe/era/batch with unequal normalized ranked reagent multisets or incomplete-first contracts; then run end-to-end offline fixtures for static-only Crush, alternate allocations, missing stock/price and cache separation. Do not re-read exhausted Crushing threads or infer physical means from synthetic fixtures.",
+  "next_concrete_step": "Use a separately scoped offline runtime fixture for static-only Crush and alternate reagent allocations, including missing-price/stock, model-cache identity and downstream dedupe. If fresh build artifacts are available, compare exact research revision row incidence before claiming active impact. Continue new original scoped numerical evidence rather than repeating old threads.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -7562,5 +7564,62 @@
     "fullAddonTested": false,
     "productionChanged": false,
     "disposition": "Reproducible operation-discovery issue in isolation; no evidence of current affected real cohort. Preserve distinct normalized required-input identities through discovery, downstream selection and cache in separately reviewed engineering. Test exact consumer before claiming corrected coverage."
+  },
+  "latest_dec4_crush_committed_runtime_incidence": {
+    "checkedAt": "2026-12-04T08:59:39.519Z",
+    "mainPin": "e9b1623742b4eec0695fd0cf12dcf8d134003e7f",
+    "researchHead": "553d0cd9deca9f86c8c07da8edea0ec156b31a01",
+    "artifactBlob": "90f4ac39bfa9f843476269b1f7ddd50df89ba44d",
+    "artifactResearchRevision": "858b6c1bda7994c0d29f6f3d93df30f0a9b9674f",
+    "primaryProcessingRows": 2087,
+    "legacyProcessingRows": 137,
+    "primaryStaticDiscoveryCandidateRows": 475,
+    "legacyStaticDiscoveryCandidateRows": 0,
+    "groupKey": [
+      "inputItemID",
+      "method",
+      "profession",
+      "recipeID",
+      "expansionID",
+      "inputCount"
+    ],
+    "candidateGroups": 46,
+    "explicitSingleInputContracts": 10,
+    "explicitMultiInputContracts": 0,
+    "noExplicitContractRows": 465,
+    "unequalContractGroups": 0,
+    "crushProcessingRows": 0,
+    "recipe434020ProcessingRows": 0,
+    "nativeRecipe434020Present": true,
+    "explicitContractGroups": [
+      {
+        "inputID": 152506,
+        "recipeID": 256218,
+        "batch": 20,
+        "rows": 3
+      },
+      {
+        "inputID": 152507,
+        "recipeID": 256223,
+        "batch": 20,
+        "rows": 3
+      },
+      {
+        "inputID": 152508,
+        "recipeID": 256221,
+        "batch": 20,
+        "rows": 3
+      },
+      {
+        "inputID": 23424,
+        "recipeID": 29356,
+        "batch": 2,
+        "rows": 1
+      }
+    ],
+    "scope": "Static exact committed serialized primary and legacy processing table inspection; rank filtering not applied, candidate grouping overapproximates discovery. Missing explicit contract not necessarily incomplete (special-case rules). Does not cover dynamically learned or imported operations, freshly generated build, or actual runtime decision. No measured source or numerical promotion.",
+    "newNumericalAdmissions": 0,
+    "fullAddonTested": false,
+    "productionChanged": false
   }
 }
