@@ -1,58 +1,67 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T15:40:48.812Z",
-  "status": "active_new_mixed_dungeon_report_held",
+  "updated_at": "2026-12-04T16:45:43.177Z",
+  "status": "active_new_historical_exact_item_totals_held",
   "task_ids": [
     "T0047",
     "T0052",
     "T0042",
     "T0022",
-    "T0044",
-    "T0050"
+    "T0044"
   ],
   "exact_gaps_targeted": [
-    "Warmaul Legplates 24995 and matching TBC profiles: actual completed operations, H/Q/zero bins and current item variant",
-    "Cobalt 36909 / Fel Iron 23424 / legacy milling: independent original operation-linked data",
-    "WoD legacy DE: distinguish dungeon acquisition and per-run averages from completed DE and direct outputs"
+    "Warmaul Legplates 24995 and TBC matched gear: completed casts, per-output H/Q/zeros, exact variant/build",
+    "Cobalt 36909 and Fel Iron 23424: independent completed-operation logs",
+    "Legacy DE standing task: exact consumed item IDs, raw material totals and denominators"
   ],
   "newly_verified_fields_cohorts": [
     {
-      "task": "T0042/T0050 legacy DE standing task; T0047/T0052 context",
-      "source": [
-        "https://www.wowhead.com/item=115502/small-luminous-shard",
-        "https://www.wowhead.com/ptr-2/item=115502/small-luminous-shard",
-        "https://www.wowhead.com/item=109693/draenic-dust",
-        "https://www.wowhead.com/ptr-2/item=111245/luminous-shard"
+      "inputItemID": 4343,
+      "inputName": "Brown Linen Pants",
+      "outputs": [
+        {
+          "outputItemID": 10940,
+          "totalQuantity": 120
+        },
+        {
+          "outputItemID": 10938,
+          "totalQuantity": 40
+        }
       ],
-      "disposition": "New-to-owned-status first-person mixed dungeon-run averages; held for wrong denominator and unresolved input/receipt attribution",
-      "reason": "Indexed original Wowhead commenter 01011011010110 reports eight Shadowmoon Burial Grounds normal runs for housing decor materials, averaging 76 Draenic Dust (109693) and 2 full Luminous Shards (111245) PER DUNGEON RUN; typical acquisition is eight blue items (sometimes one purple from last boss) plus one or two green trash drops. No explicit completed DE count, exact consumed gear IDs or item links, armor/weapon split, full run-by-run counts, raw totals, zero bins, refund, skill, spec, patch/build/hotfix or confirmation that all listed materials came directly from DE rather than subsequent shard combining or dust crafting. The source is on Small Luminous Shard 115502 but reports FULL shards 111245; do not multiply by ten or infer small-shard DE quantities. Do not multiply rounded per-run means into exact totals or use assumed gear-per-run as casts. Housing context suggests modern-era Retail but no dated comment or collection build accessible; direct source returned bot challenge, indexed Retail/PTR/German/French pages carry the same comment, not independent cohorts. Author absent from default-branch code search, owned status and exact prior WoD evidence file; item 115502 absent from compact cutoff receipt, not exhaustive branch/global dedup verification. Historical Nov 25 2014 hotfix and Nov 26 Rygarius explanation independently surfaced; existing legacy-20261119-1448-004 already records hotfix, so do not reimport; forum mirror https://www.bluetracker.gg/wow/topic/us-en/15269369152-enchanting-the-draenic-dust-problem/ corroborates but adds no numeric magnitude. Target Warmaul/Cobalt/Fel Iron searches in English, German, French and Russian returned existing reference/cohort families including surrende, Strikk3r and Kaliope; no new input-linked operation data. T0053 already done. No new numerical evidence or game actions."
+      "casts": null,
+      "castsWithDrop": null,
+      "histogram": null,
+      "skillAfterBatch": 58,
+      "sourceDate": null,
+      "patch": null,
+      "disposition": "held; historical raw quantities only"
     }
   ],
   "source_urls": [
-    "https://www.wowhead.com/item=115502/small-luminous-shard",
-    "https://www.wowhead.com/ptr-2/item=115502/small-luminous-shard",
-    "https://www.wowhead.com/item=109693/draenic-dust",
-    "https://www.wowhead.com/ptr-2/item=111245/luminous-shard",
-    "https://www.bluetracker.gg/wow/topic/us-en/15269369152-enchanting-the-draenic-dust-problem/"
+    "https://www.wow-professions.com/guides/enchanting-guide-1-100-no-cost-profit",
+    "https://wowskillups.blogspot.com/p/enchanting-1-600.html",
+    "https://www.wowhead.com/item=4343/brown-linen-pants",
+    "https://www.wowhead.com/item=10940/strange-dust",
+    "https://www.wowhead.com/item=10938/lesser-magic-essence"
   ],
-  "numeric_summary": "Eight reported Shadowmoon Burial Grounds normal runs; per-run mean 109693=76, 111245=2; no verified actual DE denominator or direct-output attribution. Existing historical 2014-11-25 WoD hotfix not duplicated. No eligible new target numerical cohort.",
+  "numeric_summary": "Historical Brown Linen Pants 4343 report: Strange Dust 10940=120 and Lesser Magic Essence 10938=40; enchanting skill 58 after batch. No completed-cast denominator, H/zeros, exact collection build or modern Retail eligibility. Identical copied guide not independent.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "No new eligible measured cohort. New recorder leads explicitly target Forever 1.60.1 or TBC Anniversary 2.5.6. Historical Cobalt macro repetition count is not a prospect count.",
-  "verified_parent_sha": "8b66f0bbaf4fd1dc2221278a02f5c8ae1dab1d77",
-  "verified_commit_sha": "8b66f0bbaf4fd1dc2221278a02f5c8ae1dab1d77",
+  "preserved_prior_status_summary": "Eight reported Shadowmoon Burial Grounds normal runs; per-run mean 109693=76, 111245=2; no verified actual DE denominator or direct-output attribution. Existing historical 2014-11-25 WoD hotfix not duplicated. No eligible new target numerical cohort.",
+  "verified_parent_sha": "dfab435123afa4c6813d6f2b371418b65e2dd772",
+  "verified_commit_sha": "dfab435123afa4c6813d6f2b371418b65e2dd772",
   "commit_note": "Pre-write branch head verified; status commit verified externally after conditional contents update (cannot self-embed).",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": 0,
-    "held": "One new-to-owned-status per-dungeon-run report, not per-operation output evidence.",
-    "duplicate": "2014-11-25 hotfix already recorded in legacy-20261119-1448-004; known target source families not reimported.",
-    "cutoff": "No assigned scopes reopened; compact receipt remains CLOSED_VERIFIED_CURRENT_PIPELINE with 731 sources."
+    "held": "One exact-item historical raw-total report; no operation denominator or source build.",
+    "duplicate": "Patch-5.2 guide repeats original WoW-Professions text; target known sources not reimported.",
+    "cutoff": "No assigned scopes reopened."
   },
   "blockers": [
-    "Original target Retail operation logs remain unavailable; no new exact input profile, casts, H/Q or zero bins.",
-    "New mixed dungeon-run report lacks direct source comment date, exact consumed IDs, actual DE counts and gross direct material receipts; source direct access blocked by challenge."
+    "Original target Retail operation logs remain unavailable; no new target H/Q/zero bins or exact profile.",
+    "Brown Linen Pants report lacks collection date/build, actual completed casts and per-event output distribution."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -2550,10 +2559,22 @@
       ],
       "disposition": "New-to-owned-status first-person mixed dungeon-run averages; held for wrong denominator and unresolved input/receipt attribution",
       "reason": "Indexed original Wowhead commenter 01011011010110 reports eight Shadowmoon Burial Grounds normal runs for housing decor materials, averaging 76 Draenic Dust (109693) and 2 full Luminous Shards (111245) PER DUNGEON RUN; typical acquisition is eight blue items (sometimes one purple from last boss) plus one or two green trash drops. No explicit completed DE count, exact consumed gear IDs or item links, armor/weapon split, full run-by-run counts, raw totals, zero bins, refund, skill, spec, patch/build/hotfix or confirmation that all listed materials came directly from DE rather than subsequent shard combining or dust crafting. The source is on Small Luminous Shard 115502 but reports FULL shards 111245; do not multiply by ten or infer small-shard DE quantities. Do not multiply rounded per-run means into exact totals or use assumed gear-per-run as casts. Housing context suggests modern-era Retail but no dated comment or collection build accessible; direct source returned bot challenge, indexed Retail/PTR/German/French pages carry the same comment, not independent cohorts. Author absent from default-branch code search, owned status and exact prior WoD evidence file; item 115502 absent from compact cutoff receipt, not exhaustive branch/global dedup verification. Historical Nov 25 2014 hotfix and Nov 26 Rygarius explanation independently surfaced; existing legacy-20261119-1448-004 already records hotfix, so do not reimport; forum mirror https://www.bluetracker.gg/wow/topic/us-en/15269369152-enchanting-the-draenic-dust-problem/ corroborates but adds no numeric magnitude. Target Warmaul/Cobalt/Fel Iron searches in English, German, French and Russian returned existing reference/cohort families including surrende, Strikk3r and Kaliope; no new input-linked operation data. T0053 already done. No new numerical evidence or game actions."
+    },
+    {
+      "task": "T0042 legacy DE standing task; T0047/T0052/T0022/T0044 context",
+      "source": [
+        "https://www.wow-professions.com/guides/enchanting-guide-1-100-no-cost-profit",
+        "https://wowskillups.blogspot.com/p/enchanting-1-600.html",
+        "https://www.wowhead.com/item=4343/brown-linen-pants",
+        "https://www.wowhead.com/item=10940/strange-dust",
+        "https://www.wowhead.com/item=10938/lesser-magic-essence"
+      ],
+      "disposition": "New-to-owned-status historical exact-item report; held for missing denominator and source build",
+      "reason": "Original publisher WoW-Professions first-person guide (directly opened, lines 32–54) reports disenchanting all crafted Brown Linen Pants 4343, receiving 120 Strange Dust 10940 and 40 Lesser Magic Essence 10938, with enchanting skill 58 afterwards. Guide describes purchasing about 20 stacks of linen and leveling tailoring to 30 before crafting; not an exact cloth consumption, craft count or completed DE denominator. No actual per-event skill, output hits, stack histogram/zero bins, refunds, specialization, data date, build or hotfix. A copied section in a guide labeled patch 5.2 repeats the identical numbers and text, so count once; surrounding guide version does not prove collection patch. Current Wowhead exact item link displays ilvl5 cloth legs, required level3, BoE; historical study item level/rarity not stated and cannot be reconstructed from current profile. Distinct from the previously recorded Forever stress/beta cohorts legacy-20261116-710001..710007; no numerical transfer to modern Retail. Direct original URL absent from current owned exhausted ledger and compact cutoff receipt; default-branch exact URL slug search returned no matches, name search found separate Forever records and native identity, not this report. Not exhaustive branch-wide dedup proof. New historical raw totals only; hold without denominator, date and build. Additional target searches returned already-reviewed Warmaul Looter/reference, TSM, Strikk3r, Sharp Cookie and Fel Iron beta reports; Sorrowmoss 13466 and Ebon Pigment 43108 remain catalogue-owned; no recatalogue. T0053 done. No prices or gameplay."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published independent Retail input-linked logs; for the mixed Shadowmoon report revisit only if raw consumed-item and direct material receipts become available. Do not repeat the known hotfix or target reference families without new data.",
+  "next_concrete_step": "Seek independent current Retail item-linked processing exports, prioritizing exact Warmaul/matched TBC profile and Cobalt/Fel Iron. Revisit Brown Linen Pants only with original complete batch ledger or collection date/build; do not re-transcribe copy.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -2563,20 +2584,21 @@
   },
   "sources_reviewed_this_run": [
     {
-      "task": "T0042/T0050 legacy DE standing task; T0047/T0052 context",
+      "task": "T0042 legacy DE standing task; T0047/T0052/T0022/T0044 context",
       "source": [
-        "https://www.wowhead.com/item=115502/small-luminous-shard",
-        "https://www.wowhead.com/ptr-2/item=115502/small-luminous-shard",
-        "https://www.wowhead.com/item=109693/draenic-dust",
-        "https://www.wowhead.com/ptr-2/item=111245/luminous-shard"
+        "https://www.wow-professions.com/guides/enchanting-guide-1-100-no-cost-profit",
+        "https://wowskillups.blogspot.com/p/enchanting-1-600.html",
+        "https://www.wowhead.com/item=4343/brown-linen-pants",
+        "https://www.wowhead.com/item=10940/strange-dust",
+        "https://www.wowhead.com/item=10938/lesser-magic-essence"
       ],
-      "disposition": "New-to-owned-status first-person mixed dungeon-run averages; held for wrong denominator and unresolved input/receipt attribution",
-      "reason": "Indexed original Wowhead commenter 01011011010110 reports eight Shadowmoon Burial Grounds normal runs for housing decor materials, averaging 76 Draenic Dust (109693) and 2 full Luminous Shards (111245) PER DUNGEON RUN; typical acquisition is eight blue items (sometimes one purple from last boss) plus one or two green trash drops. No explicit completed DE count, exact consumed gear IDs or item links, armor/weapon split, full run-by-run counts, raw totals, zero bins, refund, skill, spec, patch/build/hotfix or confirmation that all listed materials came directly from DE rather than subsequent shard combining or dust crafting. The source is on Small Luminous Shard 115502 but reports FULL shards 111245; do not multiply by ten or infer small-shard DE quantities. Do not multiply rounded per-run means into exact totals or use assumed gear-per-run as casts. Housing context suggests modern-era Retail but no dated comment or collection build accessible; direct source returned bot challenge, indexed Retail/PTR/German/French pages carry the same comment, not independent cohorts. Author absent from default-branch code search, owned status and exact prior WoD evidence file; item 115502 absent from compact cutoff receipt, not exhaustive branch/global dedup verification. Historical Nov 25 2014 hotfix and Nov 26 Rygarius explanation independently surfaced; existing legacy-20261119-1448-004 already records hotfix, so do not reimport; forum mirror https://www.bluetracker.gg/wow/topic/us-en/15269369152-enchanting-the-draenic-dust-problem/ corroborates but adds no numeric magnitude. Target Warmaul/Cobalt/Fel Iron searches in English, German, French and Russian returned existing reference/cohort families including surrende, Strikk3r and Kaliope; no new input-linked operation data. T0053 already done. No new numerical evidence or game actions."
+      "disposition": "New-to-owned-status historical exact-item report; held for missing denominator and source build",
+      "reason": "Original publisher WoW-Professions first-person guide (directly opened, lines 32–54) reports disenchanting all crafted Brown Linen Pants 4343, receiving 120 Strange Dust 10940 and 40 Lesser Magic Essence 10938, with enchanting skill 58 afterwards. Guide describes purchasing about 20 stacks of linen and leveling tailoring to 30 before crafting; not an exact cloth consumption, craft count or completed DE denominator. No actual per-event skill, output hits, stack histogram/zero bins, refunds, specialization, data date, build or hotfix. A copied section in a guide labeled patch 5.2 repeats the identical numbers and text, so count once; surrounding guide version does not prove collection patch. Current Wowhead exact item link displays ilvl5 cloth legs, required level3, BoE; historical study item level/rarity not stated and cannot be reconstructed from current profile. Distinct from the previously recorded Forever stress/beta cohorts legacy-20261116-710001..710007; no numerical transfer to modern Retail. Direct original URL absent from current owned exhausted ledger and compact cutoff receipt; default-branch exact URL slug search returned no matches, name search found separate Forever records and native identity, not this report. Not exhaustive branch-wide dedup proof. New historical raw totals only; hold without denominator, date and build. Additional target searches returned already-reviewed Warmaul Looter/reference, TSM, Strikk3r, Sharp Cookie and Fel Iron beta reports; Sorrowmoss 13466 and Ebon Pigment 43108 remain catalogue-owned; no recatalogue. T0053 done. No prices or gameplay."
     }
   ],
   "latest_run_source_date": null,
-  "latest_run": "Eight reported Shadowmoon Burial Grounds normal runs; per-run mean 109693=76, 111245=2; no verified actual DE denominator or direct-output attribution. Existing historical 2014-11-25 WoD hotfix not duplicated. No eligible new target numerical cohort.",
+  "latest_run": "Historical Brown Linen Pants 4343 report: Strange Dust 10940=120 and Lesser Magic Essence 10938=40; enchanting skill 58 after batch. No completed-cast denominator, H/zeros, exact collection build or modern Retail eligibility. Identical copied guide not independent.",
   "new_evidence_file_this_run": null,
-  "next": "Seek newly published independent Retail input-linked logs; for the mixed Shadowmoon report revisit only if raw consumed-item and direct material receipts become available. Do not repeat the known hotfix or target reference families without new data.",
+  "next": "Seek independent current Retail item-linked processing exports, prioritizing exact Warmaul/matched TBC profile and Cobalt/Fel Iron. Revisit Brown Linen Pants only with original complete batch ledger or collection date/build; do not re-transcribe copy.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
