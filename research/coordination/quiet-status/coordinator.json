@@ -1,40 +1,35 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T02:57:58.967Z",
-  "status": "active_wowdb_profiler_capture_contract_review_no_numeric_admission",
+  "updated_at": "2026-12-05T04:03:52.157Z",
+  "status": "active_new_source_screen_no_admissible_numeric_delta",
   "task_ids": [
+    "T0026",
+    "T0039",
     "T0041",
     "T0045",
-    "T0049",
-    "T0026"
+    "T0049"
   ],
   "exact_gaps_targeted": [
-    "Newly published WoWDB Profiler 12.1.7-1: determine whether physical loot quantities, completed operations, exact source/rank/recipe/profile and zero-inclusive outcomes can support new independent Retail conversion cohorts."
+    "Original Retail rank/profile-specific means or operation-linked quantities with refund basis, completed denominator and zero semantics. Verify source game flavor before admitting any current calculator or report."
   ],
   "newly_verified_fields_cohorts": [
-    "Pinned 12.1.7-1 source declares Retail and Forever interfaces; release notes describe interface update, not a new measurement. Main.lua contains generic item-loot aggregation and DE/Mill/Prospect action flags in Constants.lua, but the examined event mapping lacks UNIT_SPELLCAST_SUCCEEDED and item-use hooks alone do not establish processing spell/recipe identity or completed casts.",
-    "GenericLootUpdate counts one unique source_id per accepted loot update, not independently completed operations, and appends flattened outputID:quantity strings. Input and output links are reduced to base IDs; variants, actual consumed units, refunds, skill, specialization and per-operation zero outcomes are not persisted by this path. Build number is saved globally and older build/schema data is wiped at initialization; cross-build/flavor aggregation requires explicit provenance.",
-    "Static source-integrity concerns: item verifier destructures C_Container.GetContainerItemInfo as multiple values and uses `not current_action.spell_label == \"DISENCHANT\"` (Lua parses as `(not label) == string`, always false). Consequently intended mismatch rejection is unreachable; actual modern API behavior and resulting capture reliability require runtime evidence. Loot dedupe registry is scoped to label/source GUID and survives LOOT_CLOSED; if repeated item processing reports the same player GUID, subsequent windows can be suppressed. No observed player run or packaged-byte equivalence established."
+    "MaxDPS's new search result explicitly serves WoW Forever: its claim of live-game collected disenchant data does not establish Retail provenance. Haggleworks explicitly uses Classic DE estimates until more Forever data arrives. Neither supports a Retail numerical model. The December 4 Blizzard forum post is also explicitly Forever despite its Midnight Bug Report category; it reports accidental destruction, not conversion outputs.",
+    "Targeted original-data searches across current prospecting, milling, recycling and disenchanting produced no qualifying new complete receipt. The Sep 26 mixed-rank milling forum thread is already captured in owner source archives, compiled skill-quality rule provenance and the Nov 18 worker reference; do not duplicate or encode 505/455 as fixed live thresholds. GAM main remains exactly 900d02126f915d300c1cff26d5b005bbbfff5894, unchanged since Dec 3 source delta; no new audit of unchanged files."
   ],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/wowdb-profiler/files/9960324",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/WoWDBProfiler.toc",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Constants.lua#L1226-L1240",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L101-L156",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L361-L378",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L469-L474",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L662-L719",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L893-L918",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L962-L975",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L1832-L1857",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L1948-L1956",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L2075-L2183"
+    "https://maxdps.com/forever/professions/enchanting",
+    "https://haggleworks.com/professions/enchanting?all=1&house=113",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-two-items-weapons-dalrends-pair-disenchanted-from-bag/2438538",
+    "https://github.com/crystaltech/GoldAdvisorMidnight/commit/900d02126f915d300c1cff26d5b005bbbfff5894",
+    "https://us.forums.blizzard.com/en/wow/t/is-perfect-milling-intended-to-be-a-trap/2362528",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/skill-quality-rules.json",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/midnight/2026-11-18T1320-milling-rank-selection-original-reports.jsonl"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "c4b28e28c58bd8eb6a2b2b4b65fca6779286734a",
-  "verified_commit_sha": "fa62f789cc51a4f203150dca1b59f13557fd1d61",
-  "checked_research_branch_head_before_status_write": "fa62f789cc51a4f203150dca1b59f13557fd1d61",
+  "previous_checkpoint": "0897fdc66b18c5a35f9c851326a31ecb0123c31d",
+  "verified_commit_sha": "2f8fcb432732dba9c5c19412b79cb4aa02d923c1",
+  "checked_research_branch_head_before_status_write": "2f8fcb432732dba9c5c19412b79cb4aa02d923c1",
   "main_head_checked": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -50,8 +45,8 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Refreshed exact heads and read charter, three-pass plan/PASS-1, research README/master role/schema/mechanics/queue/strategy/flags, catalogue receipt, latest available worker status and build pipeline entry points. Existing main push CI 47382492344 and research push CI 47469216671 succeeded; not rerun. #22/#23 closed by previous integration. No re-catalogue, worker or production edits.",
-    "Static pinned external source review Main.lua, Constants.lua and TOC. No populated export, exact package bytes, in-game test, or consumer runtime test. Issue97 remains held by designated community intake; no separate review/decoding attempted."
+    "Read current charter, plan/PASS-1, v3 README, master role, evidence format, mechanics, queue, strategy and flags; read build pipeline entry points and owner closed catalogue receipt. Compare 0897fdc6 to 2f8fcb43 shows four worker status changes only. Main CI 47382492344 and research CI 47475012969 succeeded at inspected pins; not rerun.",
+    "Read four worker reports at 2f8fcb43; all report no new independent numerical baseline. No separate automation execution-log query, no new runtime test, no exact source package or original operation receipt retrieved. No catalogue replay or changes to owner/worker files. No scientific admission or applied correction."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -260,9 +255,10 @@
     "2026-12-04T22:06:34.656Z: Dec 2 WoW Auction House enchanting market article screened; revisit only original input-linked physical data or explicitly documented native conversion contract, not refreshed prices/stock. Flattened Wowhead stat table headings cannot alone establish eligibility; reopen on actual marked cells or native mechanic evidence.",
     "2026-12-04T23:59:57.529Z: Panda pinned historical source contract independently checked after worker report; reopen only on original cohort lineage, new source revision or actual supported consumer gap. Anvilbook and Dec 2 JC market guide already screened; not new physical evidence. Wise source file remained unavailable (404); no numeric inference.",
     "2026-12-05T00:59:05.471Z: Do not treat legacy candidate array as an allowlist for admitted DE models or reopen Panda solely on candidate discrepancy. Reopen only on exact applicable evidence, native eligibility or actual no-model display reproduction. Recent CraftShuffle and Salvager sources explicitly Forever.",
-    "2026-12-05T02:06:10.305Z: Goldsmith static source reviewed independently; reopen on new source revision or original populated, authorized session export with independent event/recipe/profile checks. Do not use estimated milling rows, pooled latest-profile summaries or expected procs as observations. Recent market guides and known prospecting comments do not supply new independent scoped receipts."
+    "2026-12-05T02:06:10.305Z: Goldsmith static source reviewed independently; reopen on new source revision or original populated, authorized session export with independent event/recipe/profile checks. Do not use estimated milling rows, pooled latest-profile summaries or expected procs as observations. Recent market guides and known prospecting comments do not supply new independent scoped receipts.",
+    "2026-12-05T04:03:52.157Z: MaxDPS Forever and Haggleworks Classic/Forever explicitly out of Retail scope; Dec 4 Blizzard accidental-DE forum topic also explicitly Forever, despite category. Mixed-rank Sep26 milling thread already archived. GAM exact head unchanged. Reopen only if an actual new Retail receipt, exact build context, or materially changed published source is available."
   ],
-  "next_concrete_step": "Seek a new existing original profile-specific Retail completed-operation receipt with exact ranked consumed inputs and quantities, explicit zero/coverage semantics and refund basis. Do not recycle unchanged WoWDB Profiler or earlier recorder source scans; reopen only when a populated versioned export or materially changed capture contract appears. Preserve all pending corrections.",
+  "next_concrete_step": "Seek newly published original Retail rank/profile-specific quantities with complete operation/refund basis, or genuinely new native build/hotfix scope proof. Avoid unchanged provider pages and already-catalogued selector anecdotes. Maintain all pending corrections.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -8778,6 +8774,30 @@
     "newNumericalAdmissions": 0,
     "packagedBytesVerified": false,
     "populatedExportInspected": false,
+    "runtimeTested": false,
+    "productionChanged": false
+  },
+  "latest_dec5_calculator_flavor_and_original_source_delta": {
+    "checkedAt": "2026-12-05T04:03:52.157Z",
+    "mainPin": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
+    "researchPin": "2f8fcb432732dba9c5c19412b79cb4aa02d923c1",
+    "findings": [
+      "MaxDPS's new search result explicitly serves WoW Forever: its claim of live-game collected disenchant data does not establish Retail provenance. Haggleworks explicitly uses Classic DE estimates until more Forever data arrives. Neither supports a Retail numerical model. The December 4 Blizzard forum post is also explicitly Forever despite its Midnight Bug Report category; it reports accidental destruction, not conversion outputs.",
+      "Targeted original-data searches across current prospecting, milling, recycling and disenchanting produced no qualifying new complete receipt. The Sep 26 mixed-rank milling forum thread is already captured in owner source archives, compiled skill-quality rule provenance and the Nov 18 worker reference; do not duplicate or encode 505/455 as fixed live thresholds. GAM main remains exactly 900d02126f915d300c1cff26d5b005bbbfff5894, unchanged since Dec 3 source delta; no new audit of unchanged files."
+    ],
+    "sourceLinks": [
+      "https://maxdps.com/forever/professions/enchanting",
+      "https://haggleworks.com/professions/enchanting?all=1&house=113",
+      "https://us.forums.blizzard.com/en/wow/t/wow-forever-two-items-weapons-dalrends-pair-disenchanted-from-bag/2438538",
+      "https://github.com/crystaltech/GoldAdvisorMidnight/commit/900d02126f915d300c1cff26d5b005bbbfff5894",
+      "https://us.forums.blizzard.com/en/wow/t/is-perfect-milling-intended-to-be-a-trap/2362528",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/skill-quality-rules.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/midnight/2026-11-18T1320-milling-rank-selection-original-reports.jsonl"
+    ],
+    "observedOperations": null,
+    "newIndependentOperations": 0,
+    "newActiveAdmissions": 0,
+    "workerReportsReadAt": "2f8fcb432732dba9c5c19412b79cb4aa02d923c1",
     "runtimeTested": false,
     "productionChanged": false
   }
