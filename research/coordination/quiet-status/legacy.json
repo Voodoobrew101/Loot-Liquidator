@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T11:42:28.588Z",
+  "updated_at": "2026-12-05T12:44:14.952Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0047",
@@ -13,61 +13,62 @@
     "T0050"
   ],
   "exact_gaps_targeted": [
-    "Warmaul 24995 and matching 25003/30364 Retail itemLink eligibility and actual bracket; completed N, H, gross Q, zero bins, skill/spec/build/hotfix for 22445/22446/22447/22449",
-    "Cobalt 36909, Fel Iron 23424, Titanium 36910 and Felweed 22785 independent original operations and named output H/Q/zero histograms, refunds and profile",
-    "Runecloth Headband 13866 current material identity and independent Retail hit counts; no repeated Forever snapshot weighting"
+    "Warmaul Legplates 24995 and matched gear: exact live itemLink, build-specific eligibility and actual DE bracket/output routing, completed N/H/Q, zeros, positive stack histogram, skill/spec and hotfix",
+    "Cobalt Ore 36909 and Fel Iron Ore 23424: exact accepted salvage inputs, real completed operations vs nominal batch equivalents, gross outputs vs refunds",
+    "Legacy milling and Runecloth 13866: new original zero-inclusive logs or source-supported means only"
   ],
   "newly_verified_fields_cohorts": [
     {
-      "type": "spell_metadata_only",
-      "spellID": 382979,
-      "inputGroup": "Northrend ore",
-      "nominalInputs": 5,
-      "castSeconds": 2,
-      "salvageMiscValue": 10
-    },
-    {
-      "type": "spell_metadata_only",
-      "spellID": 382980,
-      "inputGroup": "Outland ore",
-      "nominalInputs": 5,
-      "castSeconds": 2,
-      "salvageMiscValue": 11
-    },
-    {
-      "type": "spell_metadata_only",
-      "spellID": 382991,
-      "inputGroup": "Outland herbs",
-      "nominalInputs": 5,
-      "castSeconds": 1,
-      "salvageMiscValue": 21
+      "type": "versioned_client_ui_metadata_only",
+      "patch": "12.1.7",
+      "build": 71319,
+      "sourceCommit": "440c243e015489ff216f2f57a92530ee10643c2d",
+      "sourceCommitUTC": "2026-12-05T02:46:17Z",
+      "salvageRecipeIDs": [
+        382979,
+        382980,
+        382991
+      ],
+      "targetInputIDs": [
+        36909,
+        23424
+      ],
+      "apiSignatures": [
+        "GetSalvagableItemIDs(recipeID) -> number[]",
+        "GetCraftingTargetItems(itemIDs) -> CraftingTargetItem[]"
+      ],
+      "targetAcceptanceVerified": false,
+      "actualCasts": null,
+      "castsWithDrop": null,
+      "totalQuantity": null,
+      "histogram": null
     }
   ],
   "source_urls": [
-    "https://www.wowhead.com/spell=382979/northrend-prospecting",
-    "https://www.wowhead.com/spell=382980/outland-prospecting",
-    "https://www.wowhead.com/spell=382991/outland-milling",
-    "https://warcraft.wiki.gg/wiki/Cobalt_Ore",
-    "https://warcraft.wiki.gg/wiki/Nether_Pigment"
+    "https://github.com/Gethe/wow-ui-source/commit/440c243e015489ff216f2f57a92530ee10643c2d",
+    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L824-L838",
+    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeFlyout.lua#L567-L604",
+    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeFlyout.lua#L533-L554",
+    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L500-L514"
   ],
-  "numeric_summary": "Direct Live spell pages corroborate exact salvage spell IDs and five-input nominal batch for Northrend Prospecting 382979, Outland Prospecting 382980 and Outland Milling 382991. Metadata only; no new independent measured target cohort, output hit, quantity, zero or refund fields. Existing historical reports and Forever views not reweighted.",
+  "numeric_summary": "Pinned Retail UI mirror 12.1.7 build 71319 exposes a read-only salvage target-ID and possessed GUID acquisition path; actual target responses, Warmaul eligibility and measured output data remain unverified. No new independent numerical cohort.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "No new independent eligible target measurements. New-to-owned-ledger DataTracker and wowdb.dev collector documentation do not establish target processing events: the former describes unit-keyed acquisition aggregates, the latter explicitly Forever acquisition. DataTracker source retrieval blocked; no code audit. Recent Cobalt/Fel Iron searches yielded no new independent reported means or operations; Warmaul results repeated known Looter/wiki/TSM source families. T0053 remains done.",
-  "verified_parent_sha": "3afe35aa46acc131c991c061c86fa68a2b379cf7",
-  "verified_commit_sha": "3afe35aa46acc131c991c061c86fa68a2b379cf7",
-  "commit_note": "Prior branch head and owned status blob verified at read; own new commit SHA cannot be embedded in itself. Conditional update followed by exact read-back.",
+  "preserved_prior_status_summary": "Direct Live spell pages corroborate exact salvage spell IDs and five-input nominal batch for Northrend Prospecting 382979, Outland Prospecting 382980 and Outland Milling 382991. Metadata only; no new independent measured target cohort, output hit, quantity, zero or refund fields. Existing historical reports and Forever views not reweighted.",
+  "verified_parent_sha": "b495900af647f1cbf006324691844d83cf1a9a4d",
+  "verified_commit_sha": "b495900af647f1cbf006324691844d83cf1a9a4d",
+  "commit_note": "Branch head and owned blob verified before update. Own new commit SHA cannot be embedded in itself; conditional content update followed by immutable commit and branch read-back.",
   "backlog_triage": {
     "admitted": 0,
-    "reviewable": "Direct spell metadata corroboration only; Master may reuse if not already represented.",
-    "held": "Target Retail eligibility, completed N/H/Q, zero bins, refunds, build and skill/spec profiles.",
-    "duplicate": "Historical Thottbot and Cobalt 180 reports, Looter snapshots, model references and Forever realm views not reweighted.",
-    "cutoff": "No assigned scopes reopened; T0053 remains done."
+    "reviewable": "Pinned client UI/API metadata; read-only acceptance diagnostics may be separately evaluated by Master.",
+    "held": "No target API response, exact held variant, verified Retail DE eligibility, completed N/H/Q, zeros, refunds, collection build or skill/spec.",
+    "duplicate": "Already-scoped Warmaul references, historical Cobalt/Fel Iron reports and Runecloth AHPrice Forever snapshots not reweighted.",
+    "cutoff": "No assigned scope reopened; T0053 done."
   },
   "blockers": [
-    "No original independent target processing log or new source-supported measured mean recovered.",
-    "Current Warmaul 24995 and matching itemLink eligibility and bracket routing remain unresolved.",
-    "Live spell pages have no exact client build or complete actual-operation receipts; indexed wiki pages could not be opened directly. Default-branch code search cannot establish global novelty."
+    "No new independent processing log or source-supported target mean recovered.",
+    "Current itemLink/GUID eligibility and bracket selection for 24995 remain unresolved; enchant API signature does not establish DE applicability.",
+    "No live client API output or complete operation receipts; mirrored UI source does not prove server behavior. No global catalogue-wide novelty claim."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -2833,10 +2834,22 @@
       ],
       "disposition": "Direct Retail spell identity and nominal-batch corroboration; informational only, not a new observed cohort",
       "reason": "Direct Live Wowhead spell pages lines 16–38: Northrend Prospecting 382979 uses 5 Northrend ore, 2 sec, profession Jewelcrafting (1), Salvage Item (10), value 5; Outland Prospecting 382980 uses 5 Outland ore, 2 sec, Jewelcrafting (1), Salvage Item (11), value 5; Outland Milling 382991 uses 5 Outland herbs, 1 sec, Inscription (1), Salvage Item (21), value 5. Indexed Cobalt Ore 36909 wiki explicitly names Northrend Prospecting, and indexed Nether Pigment 39342 wiki names Felweed 22785 among Outland Milling herbs; direct wiki opens unavailable. Fel Iron Ore 23424 belongs to the Outland ore group but exact current spell-target acceptance was not tested. Parenthesized profession value and effect misc values are raw metadata, not measured player skill or output count. Prior status already captured versioned profession recipe metadata and nominal batch rules; the three direct spell IDs/effect values are new to the owned exhausted-source ledger, not an assertion of global novelty or an independent measurement. Default-branch GitHub searches by these IDs returned no matches, but that is not exhaustive branch/catalogue deduplication. Live pages do not expose exact client build or successful operations, refunds, N/H/Q, zero bins, skill/spec profile, or output frequencies. No numerical study or recipe JSONL appended to avoid duplicating existing scope. Warmaul and matching armor/weapon searches returned known historical reference families, Cobalt 180 and Fel Iron 100/565 comments and historical Felweed reports already scoped. Token T0053 remains done."
+    },
+    {
+      "task": "T0022/T0044/T0042; T0047/T0052 context",
+      "source": [
+        "https://github.com/Gethe/wow-ui-source/commit/440c243e015489ff216f2f57a92530ee10643c2d",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L824-L838",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeFlyout.lua#L567-L604",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeFlyout.lua#L533-L554",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L500-L514"
+      ],
+      "disposition": "New versioned Retail UI/API acquisition route; metadata only, no processing observations",
+      "reason": "Gethe wow-ui-source live branch head 440c243e015489ff216f2f57a92530ee10643c2d, commit message 12.1.7 (71319), UTC 2026-12-05T02:46:17Z, newer than prior 71263 definition check. Read pinned generated TradeSkillUIDocumentation.lua blob a1a31106a1d600addccfbd27a559b69a4777f2ef: GetSalvagableItemIDs(recipeID) returns number[] (825–838); GetCraftingTargetItems(itemIDs) returns CraftingTargetItem[] (242–255); GetEnchantItems(recipeID, craftingReagents?) returns WOWGUID[] (272–285); IsEnchantTargetValid(recipeID,itemGUID,craftingReagents?) returns bool (921–935). All four marked AllowedWhenUntainted. Pinned Blizzard_ProfessionsRecipeFlyout.lua blob 761f15c2c55cf6b40ebc2c50ec32168cad48e4be, lines 570–604: standard salvage flyout obtains IDs from GetSalvagableItemIDs, intersects with owned GUID targets through GetCraftingTargetItems, separately compares actual stack count against recipeSchematic.quantityMax; when not filtered for available, it includes unowned base IDs. This provides a documented read-only acquisition route for accepted base IDs and quantity metadata for spell 382979 / Cobalt 36909 and 382980 / Fel Iron 23424, and 382991 / Outland herbs; no API actually invoked in game, no exact target returned or eligibility asserted. GetEnchantItems flyout lines 535–540 describes enchant target level filtering; this is NOT evidence the function accepts disenchant spell 13262 or returns eligibility for Warmaul 24995. ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5 documents GetItemGUID(itemLocation) at 501–514 and GetItemInfo at 626 onward; exact held item links still absent. Client UI source is a community mirror of Blizzard files, not verified live server behavior or a processing loot table. No completed N/H/Q, refunds, zero bins, histograms, skill/spec, collection build or hotfix proof. No source-family rescreen of Forever aggregates: search results for Runecloth 13866 repeated already-held AHPrice 8/28 snapshots and vikn; Cobalt Strikk3r, Fel Iron Thottbot/Kaliope, Warmaul 14/74/31/108 and old reference weights are prior scopes, not new cohorts. Token T0053 remains done. This API route was absent from the 436-entry owned exhausted ledger by API name; no global catalogue novelty claim. Master/implementation team may evaluate existing read-only diagnostics with actual client context separately; no code/schema changes or game actions authorized here."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek actual new published input-linked legacy processing logs with explicit recipe spell IDs, consumed inputs vs refunds and completed-operation receipts, or matching-build raw target item/bracket rows. Reuse existing historical decisions and do not rescreen exhausted generic collector descriptions.",
+  "next_concrete_step": "Seek independently published exact read-only salvage target responses for 382979/382980/382991 and original input-linked completed-operation logs or matching-build DB2 rows. Do not re-read the same API mirror or recatalogue existing reports; any client diagnostics, code or schema work stays with Master/implementation.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -2846,21 +2859,21 @@
   },
   "sources_reviewed_this_run": [
     {
-      "task": "T0022/T0044/T0042",
+      "task": "T0022/T0044/T0042; T0047/T0052 context",
       "source": [
-        "https://www.wowhead.com/spell=382979/northrend-prospecting",
-        "https://www.wowhead.com/spell=382980/outland-prospecting",
-        "https://www.wowhead.com/spell=382991/outland-milling",
-        "https://warcraft.wiki.gg/wiki/Cobalt_Ore",
-        "https://warcraft.wiki.gg/wiki/Nether_Pigment"
+        "https://github.com/Gethe/wow-ui-source/commit/440c243e015489ff216f2f57a92530ee10643c2d",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L824-L838",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeFlyout.lua#L567-L604",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeFlyout.lua#L533-L554",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L500-L514"
       ],
-      "disposition": "Direct Retail spell identity and nominal-batch corroboration; informational only, not a new observed cohort",
-      "reason": "Direct Live Wowhead spell pages lines 16–38: Northrend Prospecting 382979 uses 5 Northrend ore, 2 sec, profession Jewelcrafting (1), Salvage Item (10), value 5; Outland Prospecting 382980 uses 5 Outland ore, 2 sec, Jewelcrafting (1), Salvage Item (11), value 5; Outland Milling 382991 uses 5 Outland herbs, 1 sec, Inscription (1), Salvage Item (21), value 5. Indexed Cobalt Ore 36909 wiki explicitly names Northrend Prospecting, and indexed Nether Pigment 39342 wiki names Felweed 22785 among Outland Milling herbs; direct wiki opens unavailable. Fel Iron Ore 23424 belongs to the Outland ore group but exact current spell-target acceptance was not tested. Parenthesized profession value and effect misc values are raw metadata, not measured player skill or output count. Prior status already captured versioned profession recipe metadata and nominal batch rules; the three direct spell IDs/effect values are new to the owned exhausted-source ledger, not an assertion of global novelty or an independent measurement. Default-branch GitHub searches by these IDs returned no matches, but that is not exhaustive branch/catalogue deduplication. Live pages do not expose exact client build or successful operations, refunds, N/H/Q, zero bins, skill/spec profile, or output frequencies. No numerical study or recipe JSONL appended to avoid duplicating existing scope. Warmaul and matching armor/weapon searches returned known historical reference families, Cobalt 180 and Fel Iron 100/565 comments and historical Felweed reports already scoped. Token T0053 remains done."
+      "disposition": "New versioned Retail UI/API acquisition route; metadata only, no processing observations",
+      "reason": "Gethe wow-ui-source live branch head 440c243e015489ff216f2f57a92530ee10643c2d, commit message 12.1.7 (71319), UTC 2026-12-05T02:46:17Z, newer than prior 71263 definition check. Read pinned generated TradeSkillUIDocumentation.lua blob a1a31106a1d600addccfbd27a559b69a4777f2ef: GetSalvagableItemIDs(recipeID) returns number[] (825–838); GetCraftingTargetItems(itemIDs) returns CraftingTargetItem[] (242–255); GetEnchantItems(recipeID, craftingReagents?) returns WOWGUID[] (272–285); IsEnchantTargetValid(recipeID,itemGUID,craftingReagents?) returns bool (921–935). All four marked AllowedWhenUntainted. Pinned Blizzard_ProfessionsRecipeFlyout.lua blob 761f15c2c55cf6b40ebc2c50ec32168cad48e4be, lines 570–604: standard salvage flyout obtains IDs from GetSalvagableItemIDs, intersects with owned GUID targets through GetCraftingTargetItems, separately compares actual stack count against recipeSchematic.quantityMax; when not filtered for available, it includes unowned base IDs. This provides a documented read-only acquisition route for accepted base IDs and quantity metadata for spell 382979 / Cobalt 36909 and 382980 / Fel Iron 23424, and 382991 / Outland herbs; no API actually invoked in game, no exact target returned or eligibility asserted. GetEnchantItems flyout lines 535–540 describes enchant target level filtering; this is NOT evidence the function accepts disenchant spell 13262 or returns eligibility for Warmaul 24995. ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5 documents GetItemGUID(itemLocation) at 501–514 and GetItemInfo at 626 onward; exact held item links still absent. Client UI source is a community mirror of Blizzard files, not verified live server behavior or a processing loot table. No completed N/H/Q, refunds, zero bins, histograms, skill/spec, collection build or hotfix proof. No source-family rescreen of Forever aggregates: search results for Runecloth 13866 repeated already-held AHPrice 8/28 snapshots and vikn; Cobalt Strikk3r, Fel Iron Thottbot/Kaliope, Warmaul 14/74/31/108 and old reference weights are prior scopes, not new cohorts. Token T0053 remains done. This API route was absent from the 436-entry owned exhausted ledger by API name; no global catalogue novelty claim. Master/implementation team may evaluate existing read-only diagnostics with actual client context separately; no code/schema changes or game actions authorized here."
     }
   ],
   "latest_run_source_date": "2026-12-05",
-  "latest_run": "Direct Live spell pages corroborate exact salvage spell IDs and five-input nominal batch for Northrend Prospecting 382979, Outland Prospecting 382980 and Outland Milling 382991. Metadata only; no new independent measured target cohort, output hit, quantity, zero or refund fields. Existing historical reports and Forever views not reweighted.",
+  "latest_run": "Pinned Retail UI mirror 12.1.7 build 71319 exposes a read-only salvage target-ID and possessed GUID acquisition path; actual target responses, Warmaul eligibility and measured output data remain unverified. No new independent numerical cohort.",
   "new_evidence_file_this_run": null,
-  "next": "Seek actual new published input-linked legacy processing logs with explicit recipe spell IDs, consumed inputs vs refunds and completed-operation receipts, or matching-build raw target item/bracket rows. Reuse existing historical decisions and do not rescreen exhausted generic collector descriptions.",
+  "next": "Seek independently published exact read-only salvage target responses for 382979/382980/382991 and original input-linked completed-operation logs or matching-build DB2 rows. Do not re-read the same API mirror or recatalogue existing reports; any client diagnostics, code or schema work stays with Master/implementation.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
