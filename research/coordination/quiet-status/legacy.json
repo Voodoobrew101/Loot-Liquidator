@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T23:36:32.322Z",
-  "status": "active_no_new_eligible_cohort_historical_model_provenance",
+  "updated_at": "2026-12-05T00:40:39.721Z",
+  "status": "active_no_new_eligible_cohort_historical_recorder_scope",
   "task_ids": [
     "T0047",
     "T0052",
@@ -11,36 +11,32 @@
     "T0044"
   ],
   "exact_gaps_targeted": [
-    "Warmaul 24995 and TBC armor/weapon exact-profile completed N/H/Q and conditional histograms",
-    "Cobalt 36909/Fel Iron 23424 original operation logs and stage-specific results",
-    "Historical model unit semantics and independence"
+    "Warmaul 24995 / Bloodfist 25003 / matching TBC armor and weapon: exact consumed itemLink, successful N, H, Q, zeros, conditional ranges, profile/build",
+    "Cobalt 36909 / Fel Iron 23424 and legacy milling: independent actual completed operations, direct outputs, refunds, collection context"
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/externals/disenchant_probability.lua",
-    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Disenchanting.lua",
-    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Prospecting.lua",
-    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Milling.lua",
-    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/PanelFactory.lua",
-    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Panda.toc"
+    "https://github.com/abl/AddOns/blob/87ba4aeee5e4c9983785b40517e5d3d9a3f3690b/Auctionator/Auctionator.lua#L266-L290",
+    "https://github.com/abl/AddOns/blob/87ba4aeee5e4c9983785b40517e5d3d9a3f3690b/Auctionator/Auctionator.lua#L426-L456",
+    "https://github.com/abl/AddOns/blob/87ba4aeee5e4c9983785b40517e5d3d9a3f3690b/Auctionator/Auctionator.lua#L961-L1143"
   ],
-  "numeric_summary": "Pinned Panda historical author source distinguishes modeled conditional quantity from per-cast probabilities: uncommon ilvl 100–120 armor 22445 75%/2–5/3.5, 22446 22%/1–2/1.5, 22449 3%/1/1; weapon swaps dust/essence chances. Reference only; uncertain lineage, no measured casts or current Retail eligibility. Cobalt/Fel Iron UI groupings not complete outcome tables. No new eligible cohort or JSONL.",
+  "numeric_summary": "Pinned historical Auctionator mirror source audit: ilvl >271 and Cataclysm material-name filtering exclude Warmaul 24995 and TBC outputs. Conditional bag-delta log omits zero/multiple material changes, exact input IDs and complete operation denominator; dump header is not N. No original target export or qualifying new numerical evidence.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Screened new December 4 Gathering 2.89 release: author documents session collection statistics, not input-linked processing logs. No raw target exports or new measured fields. Identical Thunderstrike 208-operation vector and two archived weapon observations matched prior branch evidence and were not reimported. No new evidence JSONL or cutoff recatalogue.",
-  "verified_parent_sha": "260a4ce38ff825c27d220f0237ee4b2e59351b1d",
-  "verified_commit_sha": "260a4ce38ff825c27d220f0237ee4b2e59351b1d",
-  "commit_note": "Verified current pre-write branch commit and owned blob; resulting status commit verified separately (cannot self-embed its SHA).",
+  "preserved_prior_status_summary": "Pinned Panda historical author source distinguishes modeled conditional quantity from per-cast probabilities: uncommon ilvl 100–120 armor 22445 75%/2–5/3.5, 22446 22%/1–2/1.5, 22449 3%/1/1; weapon swaps dust/essence chances. Reference only; uncertain lineage, no measured casts or current Retail eligibility. Cobalt/Fel Iron UI groupings not complete outcome tables. No new eligible cohort or JSONL.",
+  "verified_parent_sha": "fed0c4fd2bc982d56834b45286467e5c5cff002b",
+  "verified_commit_sha": "fed0c4fd2bc982d56834b45286467e5c5cff002b",
+  "commit_note": "Verified pre-write branch head and owned blob; resulting status commit verified separately (cannot self-embed its SHA).",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": 0,
-    "held": "Panda old configured reference model, not empirical/current Retail; no original target exports.",
-    "duplicate": "Existing reference families not imported; exact model lineage not established.",
+    "held": "Historical recorder code, no actual target cohort; filtered Cataclysm scope.",
+    "duplicate": "Previously reviewed historical/reference families not reimported.",
     "cutoff": "No assigned scopes reopened."
   },
   "blockers": [
-    "No new independent actual Retail target operation ledger or supported collection profile.",
-    "Panda historical reference has no cohort denominator, observed hits/totals, zeros or hotfix provenance; model conditional quantity not measured mean."
+    "No independent new original target processing export with exact input-linked completed operations or supported collection profile.",
+    "Historical Auctionator mirror records conditional bag changes for ilvl >271 and Cataclysm materials; cannot supply TBC target denominator or item identity."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -2642,10 +2638,20 @@
       ],
       "disposition": "New-to-owned-status historical model provenance and conditional quantity semantics; derivative/reference only, no numerical admission",
       "reason": "Pinned author repository TekNoLogic/Panda revision 9e9dd553811285cf5c1bdd33d8dd477c1968a9a7 dated 2016-08-15; TOC Interface 60000 (compatibility only). externals/disenchant_probability.lua explicitly identifies Enchantrix as source of constants, but underlying table cohort lineage is unstated. Historical uncommon ilvl 100–120 armor model: Arcane Dust 22445 75%, 2–5, conditional configured quantity 3.5; Greater Planar Essence 22446 22%, 1–2, conditional configured quantity 1.5; Large Prismatic Shard 22449 3%, 1, conditional configured quantity 1. Weapon branch swaps dust/essence probabilities, preserving quantities. For ilvl 81–99, dust 22445 75%, 2–3, conditional 2.5; Lesser Planar Essence 22447 22%, 2–3, conditional 2.5; Small Prismatic Shard 22448 3%, 1, conditional 1; weapon branch swaps probabilities. For rare ilvl 100–120: 22449 99.5% x1, Void Crystal 22450 0.5% x1. These are source-coded priors, not measured counts, and cannot resolve 24995 Retail eligibility or historical Looter 2–6 dust range conflict. HasEnoughSkill in Disenchanting.lua applies old 275 threshold for uncommon ilvl 100–120; broad DEable filter and assumed eligibility for undefined levels do not establish current live eligibility. Prospecting.lua panel groups Cobalt 36909 with common gem IDs 36917/36929/36920/36932/36923/36926, Fel Iron 23424 with 23077/21929/23112/23079/23117/23107; PanelFactory renders grouped buttons, not a full drop table or measured output occurrence list. Milling.lua groups herbs/pigments/finished inks in UI rows; no raw milling outcomes, denominators or stage-attributed yields. No new empirical N/H/Q, zero bins, refunds, skill/spec, collection build or hotfix. Do not count copied reference tables as independent or use conditional configured quantity as unconditional average. No new original target export located in targeted searches; existing reference families and ProspectMate already screened. T0053 done; no assigned cutoff recatalogue, no gameplay or prices."
+    },
+    {
+      "task": "T0047/T0052/T0042",
+      "source": [
+        "https://github.com/abl/AddOns/blob/87ba4aeee5e4c9983785b40517e5d3d9a3f3690b/Auctionator/Auctionator.lua#L266-L290",
+        "https://github.com/abl/AddOns/blob/87ba4aeee5e4c9983785b40517e5d3d9a3f3690b/Auctionator/Auctionator.lua#L426-L456",
+        "https://github.com/abl/AddOns/blob/87ba4aeee5e4c9983785b40517e5d3d9a3f3690b/Auctionator/Auctionator.lua#L961-L1143"
+      ],
+      "disposition": "Previously unlisted historical recorder acquisition path: excluded for target TBC input scope; conditional positive receipt log only",
+      "reason": "Read pinned public mirror abl/AddOns commit 87ba4aeee5e4c9983785b40517e5d3d9a3f3690b, committed 2014-12-09 (not sample collection date). Auctionator.lua 266–290/601–626 gates DE logging on enchanting skill >=450, not measured skill in each row. Lines 961–1021 scan armor/weapon only at ilvl >271 and material names containing Celestial Essence, Heavenly Shard, Hypnotic Dust, Maelstrom Crystal; excludes historical Warmaul 24995 ilvl108 and its TBC materials 22445/22446/22447/22449. Lines 1025–1143 mark a spell success time, compare pre/post bag groups within five seconds, and emit only when exactly one gear-group key and one material-name key changed. It does not require a one-item consumption delta or positive material count, excludes zero/multiple-material changes, and records elapsed hours since Dec 1 2010, net material delta, material abbreviation/name, armor/weapon, subclass, rarity and level, not exact input ID/link, build, skill or a complete cast ledger. Dump header x is sum of encoded time and quantity fields, not cast count. No actual AUCTIONATOR_DE_DATA export recovered; mirrored code is not independent empirical data or author provenance. Do not reconstruct N from row counts or dump header or transfer Cata-era data to TBC. Static code review only; no runtime or dynamic client validation. Current targeted exact-name searches for Warmaul Legplates, Bloodfist Legplates, Cobalt Ore, Fel Iron Ore and legacy milling returned known source families (Strikk3r, qoothecat, 516803, 884144, historical Looter and model tables); none added or recatalogued. T0053 done per queue. No new target N/H/Q, zeros, means, range, identity, skill, spec, build or hotfix; no prices or game operations."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published input-linked Retail operation exports or original source profile/quantity corrections; avoid reusing Panda/Enchantrix derivatives without original cohort lineage.",
+  "next_concrete_step": "Seek independent newly published Retail input-linked logs or explicit profile/quantity corrections; historical AUCTIONATOR_DE_DATA recorder is not a TBC acquisition path. Avoid repeating unchanged reference tables and closed token identity.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -2655,22 +2661,19 @@
   },
   "sources_reviewed_this_run": [
     {
-      "task": "T0047/T0052/T0042/T0022/T0044",
+      "task": "T0047/T0052/T0042",
       "source": [
-        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/externals/disenchant_probability.lua",
-        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Disenchanting.lua",
-        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Prospecting.lua",
-        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Milling.lua",
-        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/PanelFactory.lua",
-        "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Panda.toc"
+        "https://github.com/abl/AddOns/blob/87ba4aeee5e4c9983785b40517e5d3d9a3f3690b/Auctionator/Auctionator.lua#L266-L290",
+        "https://github.com/abl/AddOns/blob/87ba4aeee5e4c9983785b40517e5d3d9a3f3690b/Auctionator/Auctionator.lua#L426-L456",
+        "https://github.com/abl/AddOns/blob/87ba4aeee5e4c9983785b40517e5d3d9a3f3690b/Auctionator/Auctionator.lua#L961-L1143"
       ],
-      "disposition": "New-to-owned-status historical model provenance and conditional quantity semantics; derivative/reference only, no numerical admission",
-      "reason": "Pinned author repository TekNoLogic/Panda revision 9e9dd553811285cf5c1bdd33d8dd477c1968a9a7 dated 2016-08-15; TOC Interface 60000 (compatibility only). externals/disenchant_probability.lua explicitly identifies Enchantrix as source of constants, but underlying table cohort lineage is unstated. Historical uncommon ilvl 100–120 armor model: Arcane Dust 22445 75%, 2–5, conditional configured quantity 3.5; Greater Planar Essence 22446 22%, 1–2, conditional configured quantity 1.5; Large Prismatic Shard 22449 3%, 1, conditional configured quantity 1. Weapon branch swaps dust/essence probabilities, preserving quantities. For ilvl 81–99, dust 22445 75%, 2–3, conditional 2.5; Lesser Planar Essence 22447 22%, 2–3, conditional 2.5; Small Prismatic Shard 22448 3%, 1, conditional 1; weapon branch swaps probabilities. For rare ilvl 100–120: 22449 99.5% x1, Void Crystal 22450 0.5% x1. These are source-coded priors, not measured counts, and cannot resolve 24995 Retail eligibility or historical Looter 2–6 dust range conflict. HasEnoughSkill in Disenchanting.lua applies old 275 threshold for uncommon ilvl 100–120; broad DEable filter and assumed eligibility for undefined levels do not establish current live eligibility. Prospecting.lua panel groups Cobalt 36909 with common gem IDs 36917/36929/36920/36932/36923/36926, Fel Iron 23424 with 23077/21929/23112/23079/23117/23107; PanelFactory renders grouped buttons, not a full drop table or measured output occurrence list. Milling.lua groups herbs/pigments/finished inks in UI rows; no raw milling outcomes, denominators or stage-attributed yields. No new empirical N/H/Q, zero bins, refunds, skill/spec, collection build or hotfix. Do not count copied reference tables as independent or use conditional configured quantity as unconditional average. No new original target export located in targeted searches; existing reference families and ProspectMate already screened. T0053 done; no assigned cutoff recatalogue, no gameplay or prices."
+      "disposition": "Previously unlisted historical recorder acquisition path: excluded for target TBC input scope; conditional positive receipt log only",
+      "reason": "Read pinned public mirror abl/AddOns commit 87ba4aeee5e4c9983785b40517e5d3d9a3f3690b, committed 2014-12-09 (not sample collection date). Auctionator.lua 266–290/601–626 gates DE logging on enchanting skill >=450, not measured skill in each row. Lines 961–1021 scan armor/weapon only at ilvl >271 and material names containing Celestial Essence, Heavenly Shard, Hypnotic Dust, Maelstrom Crystal; excludes historical Warmaul 24995 ilvl108 and its TBC materials 22445/22446/22447/22449. Lines 1025–1143 mark a spell success time, compare pre/post bag groups within five seconds, and emit only when exactly one gear-group key and one material-name key changed. It does not require a one-item consumption delta or positive material count, excludes zero/multiple-material changes, and records elapsed hours since Dec 1 2010, net material delta, material abbreviation/name, armor/weapon, subclass, rarity and level, not exact input ID/link, build, skill or a complete cast ledger. Dump header x is sum of encoded time and quantity fields, not cast count. No actual AUCTIONATOR_DE_DATA export recovered; mirrored code is not independent empirical data or author provenance. Do not reconstruct N from row counts or dump header or transfer Cata-era data to TBC. Static code review only; no runtime or dynamic client validation. Current targeted exact-name searches for Warmaul Legplates, Bloodfist Legplates, Cobalt Ore, Fel Iron Ore and legacy milling returned known source families (Strikk3r, qoothecat, 516803, 884144, historical Looter and model tables); none added or recatalogued. T0053 done per queue. No new target N/H/Q, zeros, means, range, identity, skill, spec, build or hotfix; no prices or game operations."
     }
   ],
-  "latest_run_source_date": "2026-12-04",
-  "latest_run": "Pinned Panda historical author source distinguishes modeled conditional quantity from per-cast probabilities: uncommon ilvl 100–120 armor 22445 75%/2–5/3.5, 22446 22%/1–2/1.5, 22449 3%/1/1; weapon swaps dust/essence chances. Reference only; uncertain lineage, no measured casts or current Retail eligibility. Cobalt/Fel Iron UI groupings not complete outcome tables. No new eligible cohort or JSONL.",
+  "latest_run_source_date": "2014-12-09",
+  "latest_run": "Pinned historical Auctionator mirror source audit: ilvl >271 and Cataclysm material-name filtering exclude Warmaul 24995 and TBC outputs. Conditional bag-delta log omits zero/multiple material changes, exact input IDs and complete operation denominator; dump header is not N. No original target export or qualifying new numerical evidence.",
   "new_evidence_file_this_run": null,
-  "next": "Seek newly published input-linked Retail operation exports or original source profile/quantity corrections; avoid reusing Panda/Enchantrix derivatives without original cohort lineage.",
+  "next": "Seek independent newly published Retail input-linked logs or explicit profile/quantity corrections; historical AUCTIONATOR_DE_DATA recorder is not a TBC acquisition path. Avoid repeating unchanged reference tables and closed token identity.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
