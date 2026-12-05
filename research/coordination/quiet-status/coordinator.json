@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T08:03:14.562Z",
-  "status": "active_tww_workbook_overlap_and_cross_rank_legacy_proxy_scope_verified",
+  "updated_at": "2026-12-05T09:07:31.732Z",
+  "status": "active_tww_legacy_alias_and_rank_scope_consumer_static_review",
   "task_ids": [
     "T0009",
     "T0007",
@@ -10,24 +10,30 @@
     "T0040"
   ],
   "exact_gaps_targeted": [
-    "Compare the five workbook models to committed per-five-input material mean fields, distinguish record presence from applicable scope and identify cross-rank fallback provenance."
+    "Trace frozen legacy proxy and duplicate R2 alias ingestion, current compiled rank coverage, and default evidence-weight formula without modifying runtime or existing source records."
   ],
   "newly_verified_fields_cohorts": [
-    "Static inspection of exact committed ItemDBRuntime.lua blob 90f4ac39bfa9f843476269b1f7ddd50df89ba44d establishes all 15 workbook input/output mean combinations (five ore IDs × Amber 212498, Pebbles 213398, Glass 213399) already have positive numerical fields at least in legacy profile records. This is record presence, not proof of correct scope, active runtime selection or current-patch coverage. Ordinary v3 byproduct records also have all 10 Pebbles/Glass combinations. No demonstrably empty unconditional mean field among these 15 at this static layer.",
-    "Workbook model (Amber/Pebbles/Glass) versus ordinary v3 Pebbles/Glass vs legacy profile Amber/Pebbles/Glass: 210933 Aqirite R1 [0.085,1.1,0.35] vs [0.5195,0.1775] vs [1.75,1.75,0.65]; 210936 Ironclaw R1 [0.08,1.1,0.367] vs [1.25,0.15] vs [1.65,2.55,0.55]; 210930 Bismuth R1 [0.072,1.1,0.355] vs [0.7857142857142857,0.32857142857142857] vs [1.75,4.25,1.1]; 210934 Aqirite R2 [0.0807,1.1,0.3574] vs [0.3625,0.1375] vs [1.75,1.75,0.65]; 210937 Ironclaw R2 [0.789,1.1,0.35] vs [2.55,0.55] vs [1.65,2.55,0.55]. All are per five recipe inputs. Ordinary v3 values labeled provisional; historical reviewed fields separate; no measured new observations.",
-    "PeaEsk original frozen rows 003–013 explicitly specify 100 rank-2 ore; all three R1 legacy profiles repeat their corresponding R2 Amber/Pebbles/Glass values exactly, source URL same Algari Prospecting spell. R1 legacy record confidence for Pebbles/Glass 32, no chance/range; explicit referenceConditions empty. This is a cross-rank proxy scope concern (9 mean fields), not proof the consumer selects these over exact-rank evidence. Preserve provisional fallback pending scoped rank/epoch selection verification. Additional reviewed Glass 0.4 derives from Adreymar's 80/1000 mixed unspecified-rank ore mean, max resourcefulness; not independent exact-rank observations. No demonstrated current post-hotfix complete cohort: Canadiatv post-hotfix ~50k mixed-ore refresh lacks public output totals/rank/batch context. Worker independently reports no workbook comments/lineage. Do not admit workbook as gap-only without showing missing compatible scope."
+    "Confirmed that frozen legacy ReferenceData.lua blob e47143ee72be8e9fd3128ebad62e364774608c4f already contains the suspect records; compile_itemdb.lua copies references.legacy.processing unchanged into the build. Current ItemDBRuntime.lua blob 90f4ac39bfa9f843476269b1f7ddd50df89ba44d contains 12 Prospect legacy records across 9 TWW ore IDs. All 13 R2 material means occur twice (compiled:Prospect:<id> and profile:Prospect:<id>); all 26 R1/R3 fields are identical copies of the R2 vectors with distinct profile study IDs. The Oct28 worker audit had already documented these 26 proxy fields and the 100-ore sample-label issue; new work is current compiled incidence and consumer path, NOT new source discovery.",
+    "R2 Bismuth 210931: 3 fields; Aqirite 210934 and Ironclaw 210937: 5 each. Each R2 compiled fallback record has samples=100, confidence 60, provisional; its identical legacy profile has no samples, confidence 55. The six R1/R3 proxy records have no samples, confidence 32. All 12 records fixedReference=true, sourceKey=legacy, empty referenceConditions, no fallbackOnly, no inputQualityRank, no patch bounds, separate studyID for compiled/profile copies; same source URL. Original PeaEsk archived records state 100 rank-2 ore per ore type, actual completed casts null. Nominal five-ore equivalents are 20, not observed casts. Neither 100 nor 20 is justified as measured N; preserve source means as historical per-gross-input references with scope/denominator metadata.",
+    "Static consumer: legacy records indexed by copied input ID, so rank check accepts absent inputQualityRank and empty referenceConditions impose no rank/epoch scope. Unlike reference fallback, fixedReference may enter fusion despite different context (except categoryReferenceOnly anchor); studySeen dedupes by studyID + material + field. The two aliases have distinct studyIDs, hence that key alone cannot dedupe them. Default legacy weight 0.1; EvidenceReliability formula gives legacy field weights .0276923076923 for confidence60/n100, .01155 for confidence55/no N, .00672 for confidence32/no N, before transforms or other gates. Combined two R2 weights .0392423076923 (not statistical counts). If the 100-ore alias used unknown N rather than n=100, its illustrative weight would be .0126; together .02415. This is a direct arithmetic evaluation of the source formula, not an executed Lua runtime, observed count, proposed confidence change, or final gold effect. The rank proxies are not covered by BorrowFromSibling's explicit lower-confidence mechanism because they are indexed as exact input records. Fixed legacy sources can blend; presence alone does not prove contribution because of later field-family/profile and projection gates.",
+    "No new numerical source or independent operations. Do not remove historical means or apply masks. Next scoped engineering must preserve historical five-ore-equivalent EV, identify same-source aliases, represent rank proxy as fallback with honest provenance, and test actual selected material contributions and gold/tooltip at all nine exact IDs, legacy on/off and measured exact-rank source present/absent. Compare existing useful support before any fix. No changes to runtime or original sources."
   ],
   "source_links": [
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/sources/ReferenceData.lua",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ItemDBRuntime.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/war-within/2026-10-30T1818-rank2-prospect-studies-hotfixes.jsonl",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/war-within/20261117T1931-posthotfix-prospect-de-milling-source-gaps.jsonl",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/593e0b68dacbb2520bdbc44ad51a0718de357e7d/research/coordination/quiet-status/war-within.json",
-    "https://docs.google.com/spreadsheets/d/1jJmDMnrEbYH2eoe91bd2n84Cxm3fX8DYLzwFSqg_QVk/edit#gid=1169785615"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/tools/compile_itemdb.lua#L29-L36",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L686-L700",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1170-L1185",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1513-L1519",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1674-L1708",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/research/coordination/submissions/loot-liquidator-war-within/2026-10-28-tww-batch001-report.md",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/research/evidence/observations/2026-10-28-1224-warwithin-batch012-source-only.md",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/war-within/2026-10-30T1818-rank2-prospect-studies-hotfixes.jsonl"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "df09a44cc6a192293db2619543138d1fccf2be0b",
-  "verified_commit_sha": "593e0b68dacbb2520bdbc44ad51a0718de357e7d",
-  "checked_research_branch_head_before_status_write": "593e0b68dacbb2520bdbc44ad51a0718de357e7d",
+  "previous_checkpoint": "249dba1f6eb087cc94f399d96261afb5dbfa2f8d",
+  "verified_commit_sha": "eb274bcc9f2742b069f7513fcfb15d13b53f7571",
+  "checked_research_branch_head_before_status_write": "eb274bcc9f2742b069f7513fcfb15d13b53f7571",
   "main_head_checked": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -43,7 +49,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read current charter, plan/PASS-1, v3 instructions/schema/mechanics/queue/strategy/flags (bounded excerpts), all four worker status reports and owner catalogue receipt. Parsed committed runtime records and frozen PeaEsk source rows. Existing main CI 47382492344 and research CI 47495684325 success at inspected pins, not rerun. PRs 22/23 already closed unmerged. Automation list confirms existing tasks enabled, independent run logs not returned. No actual build or runtime test."
+    "Fetched current charter and branch pins; read bounded sections of current plan/PASS-1, v3 README/schema/mechanics/queue/strategy/flags, build review and preparation code; inspected current frozen legacy source, runtime records, archived worker provenance and consumer gates. Existing CI push runs main 47382492344 and research eb274bcc 47500693650 completed success; no CI rerun. Automation list confirms enabled tasks; independent run result bodies were not supplied in list. No Lua runtime, fresh build or actual client test executed."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -103,7 +109,8 @@
     "2026-12-05T04:59:23.596Z: Tradewright History is positive bag-delta watch history, not all completed operations; entry-level share is not cast probability, net counts cannot give gross/refund split, and recipe/profile/variant/build are absent from log rows. Public backend payload still unverified; no new numerical admission or runtime tests.",
     "2026-12-05: Historical and committed native bracket overlap is independently confirmed; exact live/server tie-break, actual at-cast item variant/level and yield cohort context remain unresolved. Main's compiled candidate incidence and target predicate are verified statically, not final selected model, prices, tooltip or fresh generated build. Local Lua executable and Python lupa unavailable; no runtime test. Do not infer rates or apply new masks from bracket overlap.",
     "TWW Nov24 2024 workbook: per-five-ore model basis now verified, but source lineage, original measurements, exact hotfix, ranks/profile and gap-only field overlap remain unknown. Do not turn modeled coefficients into measured probabilities, correct the Amber term by guessing or double-count Bismuth input offset. Individual vs pooled guaranteed byproduct semantics not established from official wording alone.",
-    "Workbook's 15 compared mean fields are already populated at committed record layer; current applicability and active selection unknown. R1 legacy proxies repeat R2 source quantities; exact current epoch/profile and source-valid rank behavior require scoped consumer test. Do not overwrite or remove existing values; no new source admissions."
+    "Workbook's 15 compared mean fields are already populated at committed record layer; current applicability and active selection unknown. R1 legacy proxies repeat R2 source quantities; exact current epoch/profile and source-valid rank behavior require scoped consumer test. Do not overwrite or remove existing values; no new source admissions.",
+    "Current compiled R2 duplicate-source weights and copied R1/R3 scope statically confirmed; complete transform/fusion/valuation/tooltip replay not executed. Existing earlier audit already documented source unit and proxy issues; do not claim new independent evidence. Need authorized isolated consumer fixture with source aliases, explicit gross-input denominator and no inferred casts, plus scoped post-hotfix data. No mask changes."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -261,7 +268,7 @@
     "2026-12-05T04:59:23.596Z: New Tradewright History/aggregation source revisions reviewed; reopen on genuinely new populated, authorized Retail log/API response with source lineage and explicit method, batch, net/gross, profile and capture-completeness proof. Do not turn entry frequency into cast probability or p:<gem> into a verified ore-prospect recipe.",
     "Exact coefficient phrase search for newly found Noob Club-linked TWW workbook returned no original independent cohort; workbook formulas and guide read directly; revisit on original author data, scoped rank/patch context or targeted existing field comparison rather than repeating generic searches."
   ],
-  "next_concrete_step": "Trace cross-rank proxy creation and source selection for 210930/210933/210936 vs their R2 siblings, verify exact-rank/epoch eligibility and synthetic gold/tooltip tests in isolated engineering workflow before any change. Seek new post-hotfix original cohort, not repeat workbook lineage searches.",
+  "next_concrete_step": "Avoid recycling PeaEsk original searches. Route confirmed compiled alias/sample/rank concern to separate scoped engineering workflow; seek new independently scoped post-hotfix TWW original data or a different unresolved queue gap. Preserve all ten pending masks and original reference values.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -8980,6 +8987,59 @@
       "https://docs.google.com/spreadsheets/d/1jJmDMnrEbYH2eoe91bd2n84Cxm3fX8DYLzwFSqg_QVk/edit#gid=1169785615"
     ],
     "actualCasts": null,
+    "newIndependentOperations": 0,
+    "newNumericalAdmissions": 0,
+    "runtimeTested": false,
+    "productionChanged": false
+  },
+  "latest_dec5_tww_legacy_alias_consumer_static_review": {
+    "checkedAt": "2026-12-05T09:07:31.732Z",
+    "mainPin": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
+    "researchPin": "eb274bcc9f2742b069f7513fcfb15d13b53f7571",
+    "runtimeBlob": "90f4ac39bfa9f843476269b1f7ddd50df89ba44d",
+    "referenceBlob": "e47143ee72be8e9fd3128ebad62e364774608c4f",
+    "legacyRecordCount": 12,
+    "oreIDs": [
+      210930,
+      210931,
+      210932,
+      210933,
+      210934,
+      210935,
+      210936,
+      210937,
+      210938
+    ],
+    "rank2UniqueMeans": 13,
+    "rank2DuplicateAliasFields": 13,
+    "rank1And3ProxyFields": 26,
+    "sourceReportedOrePerRank2Cohort": 100,
+    "nominalFiveOreEquivalents": 20,
+    "actualCasts": null,
+    "arithmeticWeights": {
+      "compiledAlias": 0.027692307692307693,
+      "profileAlias": 0.01155,
+      "proxy": 0.006719999999999999,
+      "compiledAliasUnknownNIllustration": 0.012599999999999998
+    },
+    "findings": [
+      "Confirmed that frozen legacy ReferenceData.lua blob e47143ee72be8e9fd3128ebad62e364774608c4f already contains the suspect records; compile_itemdb.lua copies references.legacy.processing unchanged into the build. Current ItemDBRuntime.lua blob 90f4ac39bfa9f843476269b1f7ddd50df89ba44d contains 12 Prospect legacy records across 9 TWW ore IDs. All 13 R2 material means occur twice (compiled:Prospect:<id> and profile:Prospect:<id>); all 26 R1/R3 fields are identical copies of the R2 vectors with distinct profile study IDs. The Oct28 worker audit had already documented these 26 proxy fields and the 100-ore sample-label issue; new work is current compiled incidence and consumer path, NOT new source discovery.",
+      "R2 Bismuth 210931: 3 fields; Aqirite 210934 and Ironclaw 210937: 5 each. Each R2 compiled fallback record has samples=100, confidence 60, provisional; its identical legacy profile has no samples, confidence 55. The six R1/R3 proxy records have no samples, confidence 32. All 12 records fixedReference=true, sourceKey=legacy, empty referenceConditions, no fallbackOnly, no inputQualityRank, no patch bounds, separate studyID for compiled/profile copies; same source URL. Original PeaEsk archived records state 100 rank-2 ore per ore type, actual completed casts null. Nominal five-ore equivalents are 20, not observed casts. Neither 100 nor 20 is justified as measured N; preserve source means as historical per-gross-input references with scope/denominator metadata.",
+      "Static consumer: legacy records indexed by copied input ID, so rank check accepts absent inputQualityRank and empty referenceConditions impose no rank/epoch scope. Unlike reference fallback, fixedReference may enter fusion despite different context (except categoryReferenceOnly anchor); studySeen dedupes by studyID + material + field. The two aliases have distinct studyIDs, hence that key alone cannot dedupe them. Default legacy weight 0.1; EvidenceReliability formula gives legacy field weights .0276923076923 for confidence60/n100, .01155 for confidence55/no N, .00672 for confidence32/no N, before transforms or other gates. Combined two R2 weights .0392423076923 (not statistical counts). If the 100-ore alias used unknown N rather than n=100, its illustrative weight would be .0126; together .02415. This is a direct arithmetic evaluation of the source formula, not an executed Lua runtime, observed count, proposed confidence change, or final gold effect. The rank proxies are not covered by BorrowFromSibling's explicit lower-confidence mechanism because they are indexed as exact input records. Fixed legacy sources can blend; presence alone does not prove contribution because of later field-family/profile and projection gates.",
+      "No new numerical source or independent operations. Do not remove historical means or apply masks. Next scoped engineering must preserve historical five-ore-equivalent EV, identify same-source aliases, represent rank proxy as fallback with honest provenance, and test actual selected material contributions and gold/tooltip at all nine exact IDs, legacy on/off and measured exact-rank source present/absent. Compare existing useful support before any fix. No changes to runtime or original sources."
+    ],
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/sources/ReferenceData.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ItemDBRuntime.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/tools/compile_itemdb.lua#L29-L36",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L686-L700",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1170-L1185",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1513-L1519",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1674-L1708",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/research/coordination/submissions/loot-liquidator-war-within/2026-10-28-tww-batch001-report.md",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/research/evidence/observations/2026-10-28-1224-warwithin-batch012-source-only.md",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/war-within/2026-10-30T1818-rank2-prospect-studies-hotfixes.jsonl"
+    ],
     "newIndependentOperations": 0,
     "newNumericalAdmissions": 0,
     "runtimeTested": false,
