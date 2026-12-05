@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T06:59:24.648Z",
-  "status": "active_tww_prospect_workbook_modeled_batch_basis_verified_reference_held",
+  "updated_at": "2026-12-05T08:03:14.562Z",
+  "status": "active_tww_workbook_overlap_and_cross_rank_legacy_proxy_scope_verified",
   "task_ids": [
     "T0009",
     "T0007",
@@ -10,28 +10,24 @@
     "T0040"
   ],
   "exact_gaps_targeted": [
-    "Resolve newly located TWW prospecting workbook's coefficient units, material identities, profile and hotfix applicability; distinguish modeled yield vs measured observations, input offsets and hourly economics."
+    "Compare the five workbook models to committed per-five-input material mean fields, distinguish record presence from applicable scope and identify cross-rank fallback provenance."
   ],
   "newly_verified_fields_cohorts": [
-    "Independent native Sheets formula read of PROSPECTING!A1:Z40 (modified 2024-11-24T15:43:29.881Z) establishes model units: A13=D4*5, A16=D5*5, A19=D6*5, A22=D7*5, B25=D8*5; each corresponding output-price sum is compared directly to the cost of five ore before multiplying net difference by 4800. Thus price weights are implied modeled output units per five-ore operation, not per ore, occurrence rates, or measured counts; 4800 is an hourly multiplier. This resolves spreadsheet algebra only, not whether the underlying physical estimates are valid.",
-    "The Nov 25 guide links the workbook and identifies a maxed shaping-specialization context and max crafting speed, not precise character stats. Guide links corroborate material identities: Glass 213399, Pebbles 213398, Ambivalent Amber 212498; Crushed Gemstones 213220 family is plausible for 'Gemstones' but exact B8/D11 ranks and association are not independently proven. The four named gem output ranks are unspecified. Keep rank alternatives unresolved.",
-    "All five Glass price coefficients are 0.35, 0.367, 0.355, 0.3574, 0.35 per modeled operation. Blizzard's Oct 30 2024 hotfix says byproducts now drop on every prospect, but does not unambiguously state that each material individually has P=1. If interpreted as an individual Glass guarantee, these modeled means would be impossible; do not set P=1 or silently rescale the workbook on that interpretation. Pebbles 1.1 and Glass subtotal >1 is consistent with a pooled byproduct guarantee. Workbook's unnamed hotfix epoch and original sample lineage remain unknown.",
-    "Bismuth R1 B19 includes D6*0.3 (the input ore's own price), not an ordinary output; this is an explicit implied return/cost offset of 0.3 ore per five-input modeled operation, not a measured refund or proc probability, and conflicts with its Resourcefulness-removed note. Ironclaw R2 A25 Amber 0.789 is ~9.86x Ironclaw R1 0.08, but there is no authority to substitute 0.0789; both are source literals. Exclude these terms from automatic empirical use; no guessed repairs. Exact-phrase lineage search yielded no independent original study. Keep all five formula rows in worker's owned checkpoint and route only verified scoped reference fields through reviewed gap-only path after resolving rank/profile/epoch and current existing field overlap. No new evidence rows, active estimates or casts."
+    "Static inspection of exact committed ItemDBRuntime.lua blob 90f4ac39bfa9f843476269b1f7ddd50df89ba44d establishes all 15 workbook input/output mean combinations (five ore IDs × Amber 212498, Pebbles 213398, Glass 213399) already have positive numerical fields at least in legacy profile records. This is record presence, not proof of correct scope, active runtime selection or current-patch coverage. Ordinary v3 byproduct records also have all 10 Pebbles/Glass combinations. No demonstrably empty unconditional mean field among these 15 at this static layer.",
+    "Workbook model (Amber/Pebbles/Glass) versus ordinary v3 Pebbles/Glass vs legacy profile Amber/Pebbles/Glass: 210933 Aqirite R1 [0.085,1.1,0.35] vs [0.5195,0.1775] vs [1.75,1.75,0.65]; 210936 Ironclaw R1 [0.08,1.1,0.367] vs [1.25,0.15] vs [1.65,2.55,0.55]; 210930 Bismuth R1 [0.072,1.1,0.355] vs [0.7857142857142857,0.32857142857142857] vs [1.75,4.25,1.1]; 210934 Aqirite R2 [0.0807,1.1,0.3574] vs [0.3625,0.1375] vs [1.75,1.75,0.65]; 210937 Ironclaw R2 [0.789,1.1,0.35] vs [2.55,0.55] vs [1.65,2.55,0.55]. All are per five recipe inputs. Ordinary v3 values labeled provisional; historical reviewed fields separate; no measured new observations.",
+    "PeaEsk original frozen rows 003–013 explicitly specify 100 rank-2 ore; all three R1 legacy profiles repeat their corresponding R2 Amber/Pebbles/Glass values exactly, source URL same Algari Prospecting spell. R1 legacy record confidence for Pebbles/Glass 32, no chance/range; explicit referenceConditions empty. This is a cross-rank proxy scope concern (9 mean fields), not proof the consumer selects these over exact-rank evidence. Preserve provisional fallback pending scoped rank/epoch selection verification. Additional reviewed Glass 0.4 derives from Adreymar's 80/1000 mixed unspecified-rank ore mean, max resourcefulness; not independent exact-rank observations. No demonstrated current post-hotfix complete cohort: Canadiatv post-hotfix ~50k mixed-ore refresh lacks public output totals/rank/batch context. Worker independently reports no workbook comments/lineage. Do not admit workbook as gap-only without showing missing compatible scope."
   ],
   "source_links": [
-    "https://docs.google.com/spreadsheets/d/1jJmDMnrEbYH2eoe91bd2n84Cxm3fX8DYLzwFSqg_QVk/edit#gid=1169785615",
-    "https://www.noob-club.ru/index.php?topic=97931.0",
-    "https://news.blizzard.com/en-us/article/24148555/hotfixes-february-21-2025",
-    "https://www.wowhead.com/item=213399",
-    "https://www.wowhead.com/item=213398",
-    "https://www.wowhead.com/item=212498",
-    "https://www.wowhead.com/item=213220",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/7f2f6c2f5d870aba153f65cc47d27d5af4ab854e/research/coordination/quiet-status/war-within.json"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ItemDBRuntime.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/war-within/2026-10-30T1818-rank2-prospect-studies-hotfixes.jsonl",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/war-within/20261117T1931-posthotfix-prospect-de-milling-source-gaps.jsonl",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/593e0b68dacbb2520bdbc44ad51a0718de357e7d/research/coordination/quiet-status/war-within.json",
+    "https://docs.google.com/spreadsheets/d/1jJmDMnrEbYH2eoe91bd2n84Cxm3fX8DYLzwFSqg_QVk/edit#gid=1169785615"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "aa9cafca7087d07fac09c94418e3d678f7223210",
-  "verified_commit_sha": "7f2f6c2f5d870aba153f65cc47d27d5af4ab854e",
-  "checked_research_branch_head_before_status_write": "7f2f6c2f5d870aba153f65cc47d27d5af4ab854e",
+  "previous_checkpoint": "df09a44cc6a192293db2619543138d1fccf2be0b",
+  "verified_commit_sha": "593e0b68dacbb2520bdbc44ad51a0718de357e7d",
+  "checked_research_branch_head_before_status_write": "593e0b68dacbb2520bdbc44ad51a0718de357e7d",
   "main_head_checked": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -47,7 +43,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read charter excerpts, three-pass plan and PASS-1, current v3 README, role, queue/flags, mechanics, evidence schema and strategy excerpts; read worker checkpoints at pinned research; inspected main prepare/review pipeline. Independently read original native workbook formulas and linked guide/material pages; compared against official historical hotfix. Main CI 47382492344 and pinned research CI 47490512609 returned completed/success (existing runs, not rerun). No independent automation execution logs available in exposed actions; no new build, runtime tests, live WoW verification or catalogue replay."
+    "Read current charter, plan/PASS-1, v3 instructions/schema/mechanics/queue/strategy/flags (bounded excerpts), all four worker status reports and owner catalogue receipt. Parsed committed runtime records and frozen PeaEsk source rows. Existing main CI 47382492344 and research CI 47495684325 success at inspected pins, not rerun. PRs 22/23 already closed unmerged. Automation list confirms existing tasks enabled, independent run logs not returned. No actual build or runtime test."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -106,7 +102,8 @@
     "WoWDB Profiler 12.1.7-1: no populated versioned Retail export or independent operation/profile/consumed-input ledger; loot-window count not proven completed-cast N; possible verifier and GUID-dedupe defects remain static only. No numerical or eligibility admission.",
     "2026-12-05T04:59:23.596Z: Tradewright History is positive bag-delta watch history, not all completed operations; entry-level share is not cast probability, net counts cannot give gross/refund split, and recipe/profile/variant/build are absent from log rows. Public backend payload still unverified; no new numerical admission or runtime tests.",
     "2026-12-05: Historical and committed native bracket overlap is independently confirmed; exact live/server tie-break, actual at-cast item variant/level and yield cohort context remain unresolved. Main's compiled candidate incidence and target predicate are verified statically, not final selected model, prices, tooltip or fresh generated build. Local Lua executable and Python lupa unavailable; no runtime test. Do not infer rates or apply new masks from bracket overlap.",
-    "TWW Nov24 2024 workbook: per-five-ore model basis now verified, but source lineage, original measurements, exact hotfix, ranks/profile and gap-only field overlap remain unknown. Do not turn modeled coefficients into measured probabilities, correct the Amber term by guessing or double-count Bismuth input offset. Individual vs pooled guaranteed byproduct semantics not established from official wording alone."
+    "TWW Nov24 2024 workbook: per-five-ore model basis now verified, but source lineage, original measurements, exact hotfix, ranks/profile and gap-only field overlap remain unknown. Do not turn modeled coefficients into measured probabilities, correct the Amber term by guessing or double-count Bismuth input offset. Individual vs pooled guaranteed byproduct semantics not established from official wording alone.",
+    "Workbook's 15 compared mean fields are already populated at committed record layer; current applicability and active selection unknown. R1 legacy proxies repeat R2 source quantities; exact current epoch/profile and source-valid rank behavior require scoped consumer test. Do not overwrite or remove existing values; no new source admissions."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -264,7 +261,7 @@
     "2026-12-05T04:59:23.596Z: New Tradewright History/aggregation source revisions reviewed; reopen on genuinely new populated, authorized Retail log/API response with source lineage and explicit method, batch, net/gross, profile and capture-completeness proof. Do not turn entry frequency into cast probability or p:<gem> into a verified ore-prospect recipe.",
     "Exact coefficient phrase search for newly found Noob Club-linked TWW workbook returned no original independent cohort; workbook formulas and guide read directly; revisit on original author data, scoped rank/patch context or targeted existing field comparison rather than repeating generic searches."
   ],
-  "next_concrete_step": "Compare rank-agnostic Glass/Pebbles/Amber modeled fields with existing TWW post-hotfix scoped reference/observed fields before deciding gap-only admission; seek original workbook author and measured source lineage, exact rank mapping and profile. Keep current boundary and ten scoped masks pending; no runtime edits.",
+  "next_concrete_step": "Trace cross-rank proxy creation and source selection for 210930/210933/210936 vs their R2 siblings, verify exact-rank/epoch eligibility and synthetic gold/tooltip tests in isolated engineering workflow before any change. Seek new post-hotfix original cohort, not repeat workbook lineage searches.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -8954,6 +8951,33 @@
       "The Nov 25 guide links the workbook and identifies a maxed shaping-specialization context and max crafting speed, not precise character stats. Guide links corroborate material identities: Glass 213399, Pebbles 213398, Ambivalent Amber 212498; Crushed Gemstones 213220 family is plausible for 'Gemstones' but exact B8/D11 ranks and association are not independently proven. The four named gem output ranks are unspecified. Keep rank alternatives unresolved.",
       "All five Glass price coefficients are 0.35, 0.367, 0.355, 0.3574, 0.35 per modeled operation. Blizzard's Oct 30 2024 hotfix says byproducts now drop on every prospect, but does not unambiguously state that each material individually has P=1. If interpreted as an individual Glass guarantee, these modeled means would be impossible; do not set P=1 or silently rescale the workbook on that interpretation. Pebbles 1.1 and Glass subtotal >1 is consistent with a pooled byproduct guarantee. Workbook's unnamed hotfix epoch and original sample lineage remain unknown.",
       "Bismuth R1 B19 includes D6*0.3 (the input ore's own price), not an ordinary output; this is an explicit implied return/cost offset of 0.3 ore per five-input modeled operation, not a measured refund or proc probability, and conflicts with its Resourcefulness-removed note. Ironclaw R2 A25 Amber 0.789 is ~9.86x Ironclaw R1 0.08, but there is no authority to substitute 0.0789; both are source literals. Exclude these terms from automatic empirical use; no guessed repairs. Exact-phrase lineage search yielded no independent original study. Keep all five formula rows in worker's owned checkpoint and route only verified scoped reference fields through reviewed gap-only path after resolving rank/profile/epoch and current existing field overlap. No new evidence rows, active estimates or casts."
+    ],
+    "actualCasts": null,
+    "newIndependentOperations": 0,
+    "newNumericalAdmissions": 0,
+    "runtimeTested": false,
+    "productionChanged": false
+  },
+  "latest_dec5_tww_workbook_compiled_overlap_review": {
+    "checkedAt": "2026-12-05T08:03:14.562Z",
+    "mainPin": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
+    "researchPin": "593e0b68dacbb2520bdbc44ad51a0718de357e7d",
+    "runtimeBlob": "90f4ac39bfa9f843476269b1f7ddd50df89ba44d",
+    "comparedFields": 15,
+    "legacyProfilePositiveFields": 15,
+    "ordinaryV3ByproductPositiveFields": 10,
+    "crossRankProxyFields": 9,
+    "findings": [
+      "Static inspection of exact committed ItemDBRuntime.lua blob 90f4ac39bfa9f843476269b1f7ddd50df89ba44d establishes all 15 workbook input/output mean combinations (five ore IDs × Amber 212498, Pebbles 213398, Glass 213399) already have positive numerical fields at least in legacy profile records. This is record presence, not proof of correct scope, active runtime selection or current-patch coverage. Ordinary v3 byproduct records also have all 10 Pebbles/Glass combinations. No demonstrably empty unconditional mean field among these 15 at this static layer.",
+      "Workbook model (Amber/Pebbles/Glass) versus ordinary v3 Pebbles/Glass vs legacy profile Amber/Pebbles/Glass: 210933 Aqirite R1 [0.085,1.1,0.35] vs [0.5195,0.1775] vs [1.75,1.75,0.65]; 210936 Ironclaw R1 [0.08,1.1,0.367] vs [1.25,0.15] vs [1.65,2.55,0.55]; 210930 Bismuth R1 [0.072,1.1,0.355] vs [0.7857142857142857,0.32857142857142857] vs [1.75,4.25,1.1]; 210934 Aqirite R2 [0.0807,1.1,0.3574] vs [0.3625,0.1375] vs [1.75,1.75,0.65]; 210937 Ironclaw R2 [0.789,1.1,0.35] vs [2.55,0.55] vs [1.65,2.55,0.55]. All are per five recipe inputs. Ordinary v3 values labeled provisional; historical reviewed fields separate; no measured new observations.",
+      "PeaEsk original frozen rows 003–013 explicitly specify 100 rank-2 ore; all three R1 legacy profiles repeat their corresponding R2 Amber/Pebbles/Glass values exactly, source URL same Algari Prospecting spell. R1 legacy record confidence for Pebbles/Glass 32, no chance/range; explicit referenceConditions empty. This is a cross-rank proxy scope concern (9 mean fields), not proof the consumer selects these over exact-rank evidence. Preserve provisional fallback pending scoped rank/epoch selection verification. Additional reviewed Glass 0.4 derives from Adreymar's 80/1000 mixed unspecified-rank ore mean, max resourcefulness; not independent exact-rank observations. No demonstrated current post-hotfix complete cohort: Canadiatv post-hotfix ~50k mixed-ore refresh lacks public output totals/rank/batch context. Worker independently reports no workbook comments/lineage. Do not admit workbook as gap-only without showing missing compatible scope."
+    ],
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ItemDBRuntime.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/war-within/2026-10-30T1818-rank2-prospect-studies-hotfixes.jsonl",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/war-within/20261117T1931-posthotfix-prospect-de-milling-source-gaps.jsonl",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/593e0b68dacbb2520bdbc44ad51a0718de357e7d/research/coordination/quiet-status/war-within.json",
+      "https://docs.google.com/spreadsheets/d/1jJmDMnrEbYH2eoe91bd2n84Cxm3fX8DYLzwFSqg_QVk/edit#gid=1169785615"
     ],
     "actualCasts": null,
     "newIndependentOperations": 0,
