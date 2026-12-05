@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T04:38:48.646Z",
-  "status": "active_no_new_eligible_cohort_build_schema_verified",
+  "updated_at": "2026-12-05T05:40:09.908Z",
+  "status": "active_historical_retail_bracket_rows_verified_current_held",
   "task_ids": [
     "T0047",
     "T0052",
@@ -12,34 +12,129 @@
     "T0050"
   ],
   "exact_gaps_targeted": [
-    "Warmaul 24995 / Bloodfist 25003 / matching TBC armor and weapon: exact consumed itemLink, successful N, H, Q, zeros, conditional ranges, profile/build",
-    "Cobalt 36909 / Fel Iron 23424 and legacy milling: independent actual completed operations, direct outputs, refunds, collection context"
+    "Warmaul 24995 and five matched TBC gear IDs: build-matched exact base level, quality, class, expansion and bracket row values; current itemLink eligibility and N/H/Q still open",
+    "Cobalt 36909 / Fel Iron 23424 / Felweed: original completed casts and output hits/quantities, zeros and refunds"
   ],
-  "newly_verified_fields_cohorts": [],
+  "newly_verified_fields_cohorts": [
+    {
+      "kind": "historical_client_metadata_only",
+      "builds": [
+        "10.0.2.46741",
+        "10.1.7.51485"
+      ],
+      "input_metadata_build": "10.1.7.51485",
+      "input_rows": [
+        {
+          "id": 24995,
+          "name": "Warmaul Legplates",
+          "level": 31,
+          "class": 4,
+          "subclass": 4,
+          "sparseLine": 16497,
+          "itemLine": 19637
+        },
+        {
+          "id": 25003,
+          "name": "Bloodfist Legplates",
+          "level": 32,
+          "class": 4,
+          "subclass": 4,
+          "sparseLine": 16505,
+          "itemLine": 19645
+        },
+        {
+          "id": 24880,
+          "name": "Der'izu Chestpiece",
+          "level": 31,
+          "class": 4,
+          "subclass": 3,
+          "sparseLine": 16382,
+          "itemLine": 19522
+        },
+        {
+          "id": 25206,
+          "name": "Berserker Axe",
+          "level": 31,
+          "class": 2,
+          "subclass": 0,
+          "sparseLine": 16708,
+          "itemLine": 19848
+        },
+        {
+          "id": 30363,
+          "name": "Warp-Shielded Hauberk",
+          "level": 31,
+          "class": 4,
+          "subclass": 3,
+          "sparseLine": 19929,
+          "itemLine": 24926
+        },
+        {
+          "id": 30364,
+          "name": "Resonating Axe",
+          "level": 31,
+          "class": 2,
+          "subclass": 0,
+          "sparseLine": 19930,
+          "itemLine": 24927
+        }
+      ],
+      "expansionID": 1,
+      "quality": 2,
+      "flags": [
+        0,
+        8192,
+        0,
+        0
+      ],
+      "bracket_header": "ID,Subclass,Quality,MinLevel,MaxLevel,SkillRequired,ExpansionID,Class",
+      "bracket_rows": [
+        "62,-1,2,31,999,0,1,2",
+        "63,-1,2,31,999,0,1,4",
+        "64,-1,3,31,999,0,1,2",
+        "65,-1,3,31,999,0,1,4",
+        "66,-1,4,1,999,0,1,2",
+        "67,-1,4,1,999,0,1,4",
+        "68,-1,3,1,31,0,1,4",
+        "69,-1,3,1,31,0,1,2",
+        "70,-1,2,1,31,0,1,4",
+        "71,-1,2,1,31,0,1,2"
+      ],
+      "measured_cohorts": 0,
+      "source": [
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/itemdisenchantloot.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.0.2.46741/csv/itemdisenchantloot.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/itemsparse.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/item.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/add-new-version/generate-csvs.sh"
+      ]
+    }
+  ],
   "source_urls": [
-    "https://github.com/wowdev/WoWDBDefs/blob/7f300e661e8e9d7317a5558e9b1e0007359dcff9/definitions/ItemDisenchantLoot.dbd",
-    "https://github.com/wowdev/WoWDBDefs/blob/7f300e661e8e9d7317a5558e9b1e0007359dcff9/definitions/ItemSparse.dbd",
-    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=24995"
+    "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/itemdisenchantloot.csv",
+    "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.0.2.46741/csv/itemdisenchantloot.csv",
+    "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/itemsparse.csv",
+    "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/item.csv",
+    "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/add-new-version/generate-csvs.sh"
   ],
-  "numeric_summary": "No new eligible numerical cohorts or processing fields. Verified pinned ItemDisenchantLoot and ItemSparse schema definitions explicitly list Retail 12.1.7.71263; raw target rows inaccessible. Cobalt/Fel Iron/Felweed multilingual source searches returned prior study families/reference tables, not independent new measurements. T0053 remains done.",
+  "numeric_summary": "Recovered exact historical Retail DB2 metadata for six target gear inputs and ten matching expansion bracket rows (identical in two Dragonflight builds). Warmaul 24995 base level 31 lies on shared bracket endpoint; actual selection, current Retail eligibility and all yield denominators remain unresolved. No new measured cohort.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "No new measured numeric fields or eligible cohorts. ManaCode explicitly excludes modern Retail despite its Retail category; What Dropped is Forever-only. T0053 remains done. Historical Warmaul/Cobalt/Fel Iron/Felweed and Runecloth Headband search leads returned existing source families; MoarHeroisms formula is already reviewed, not a new observation.",
-  "verified_parent_sha": "3d1c1f1ae1f0679f9d7a8478f86aee34bdf8df6b",
-  "verified_commit_sha": "3d1c1f1ae1f0679f9d7a8478f86aee34bdf8df6b",
+  "preserved_prior_status_summary": "No new eligible numerical cohorts or processing fields. Verified pinned ItemDisenchantLoot and ItemSparse schema definitions explicitly list Retail 12.1.7.71263; raw target rows inaccessible. Cobalt/Fel Iron/Felweed multilingual source searches returned prior study families/reference tables, not independent new measurements. T0053 remains done.",
+  "verified_parent_sha": "45cdf9f6b60d93cc03631f659c8bca3b20c11f89",
+  "verified_commit_sha": "45cdf9f6b60d93cc03631f659c8bca3b20c11f89",
   "commit_note": "Verified pre-write branch head and unchanged owned blob; resulting commit verified separately (cannot self-embed its SHA).",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": 0,
-    "held": "Build-specific schema verified, raw data and server selection unverified; no new empirical cohort.",
-    "duplicate": "Existing 100/565 ore Thottbot and Kaliope PTR study, known guide/reference families not reimported.",
+    "held": "Historical static metadata only; server bracket selection, hotfix application, current rows and measured yields unverified.",
+    "duplicate": "Known prospecting/milling references and comments not reimported.",
     "cutoff": "No assigned scopes reopened."
   },
   "blockers": [
-    "Build 12.1.7.71263 primary DB2 data pages inaccessible; pinned schema has no record values or server algorithm.",
-    "No newly published original target operation ledger with N/H/Q, zeros, refunds, exact consumed itemLink, quality, skill/spec and collection profile.",
-    "Warmaul live eligibility and cumulative Looter provenance unresolved."
+    "Historical client rows overlap at level 31; actual server selection/priority and scaled input itemLink not established.",
+    "Current 12.1.7 matching data and live eligibility unavailable; no independent extraction replay.",
+    "No new original target processing ledger with N/H/Q, zero bins, refunds, skill/spec/build context."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -2704,10 +2799,22 @@
       ],
       "disposition": "New pinned build-specific schema provenance; actual item/bracket data still held",
       "reason": "Direct author-maintained WoWDBDefs revision 7f300e661e8e9d7317a5558e9b1e0007359dcff9 read via GitHub. Exact Retail build 12.1.7.71263 is explicitly listed in ItemDisenchantLoot layout 5845A4AA (blob 7cb2fa2db9d1068035a2c5d40139c07dfcba3f7d): noninline ID, signed Subclass, unsigned Quality, MinLevel, MaxLevel, SkillRequired, signed ExpansionID and noninline relation Class. ItemSparse layout 6FCC3191 (blob c26639f119e1e8fd8ccf2fb383c3927a85177991) explicitly has Flags[5], ExpansionID, ContentTuningID, PlayerLevelToItemLevelCurveID, ItemLevelOffsetCurveID, ItemLevelOffsetItemLevel, ItemSquishEraID, ItemLevel and OverallQualityID. The schema confirms these fields exist, NOT how the server selects a bracket, the bracket row values, exact input eligibility, or independence from item level or skill. Both build-specific Wago data-page requests inaccessible; no raw row for 24995/25003/30364 or matching bracket retrieved. Do not decode the previous secondary site 0/8192/0/0/0 flags using an unrelated WotLK emulator enum or infer a no-DE/DE eligibility verdict. No material IDs newly verified, output probabilities, completed casts, hit counts, totals, zeros, refunds, skill/spec or histogram; database build is not a collection build. New schema URLs absent from previous owned exhausted-source ledger; no exhaustive catalogue novelty claim."
+    },
+    {
+      "task": "T0047/T0052/T0042",
+      "source": [
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/itemdisenchantloot.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.0.2.46741/csv/itemdisenchantloot.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/itemsparse.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/item.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/add-new-version/generate-csvs.sh"
+      ],
+      "disposition": "New versioned historical Retail DB2 extract: exact input metadata and bracket overlap; informational only, held for current eligibility and yield",
+      "reason": "Pinned independent community extraction repository commit 472d3a30957eb702a319a73e489407489d5aa429. ItemDisenchantLoot CSV blobs b0a0213b1b90cc8cf105ea57e0551ff79fd97c55 (10.1.7.51485) and cd084741136fb164b90af5ef5ba9d1f8324b7730 (10.0.2.46741) have identical ten ExpansionID=1 rows, header ID,Subclass,Quality,MinLevel,MaxLevel,SkillRequired,ExpansionID,Class. Raw rows: 62,-1,2,31,999,0,1,2; 63,-1,2,31,999,0,1,4; 64,-1,3,31,999,0,1,2; 65,-1,3,31,999,0,1,4; 66,-1,4,1,999,0,1,2; 67,-1,4,1,999,0,1,4; 68,-1,3,1,31,0,1,4; 69,-1,3,1,31,0,1,2; 70,-1,2,1,31,0,1,4; 71,-1,2,1,31,0,1,2. ItemSparse blob 910630567db97daa225211ca711a88a94ec1a157 and Item blob 512f743403f60084293a4c1c7db11d6b929187b4 read by exact lines, six target base rows have ExpansionID=1, OverallQualityID=2, Flags[0..3]=0/8192/0/0. Selected fields ID/name/base ItemLevel/ClassID/SubclassID and source lines: [{\"id\":24995,\"name\":\"Warmaul Legplates\",\"level\":31,\"class\":4,\"subclass\":4,\"sparseLine\":16497,\"itemLine\":19637},{\"id\":25003,\"name\":\"Bloodfist Legplates\",\"level\":32,\"class\":4,\"subclass\":4,\"sparseLine\":16505,\"itemLine\":19645},{\"id\":24880,\"name\":\"Der'izu Chestpiece\",\"level\":31,\"class\":4,\"subclass\":3,\"sparseLine\":16382,\"itemLine\":19522},{\"id\":25206,\"name\":\"Berserker Axe\",\"level\":31,\"class\":2,\"subclass\":0,\"sparseLine\":16708,\"itemLine\":19848},{\"id\":30363,\"name\":\"Warp-Shielded Hauberk\",\"level\":31,\"class\":4,\"subclass\":3,\"sparseLine\":19929,\"itemLine\":24926},{\"id\":30364,\"name\":\"Resonating Axe\",\"level\":31,\"class\":2,\"subclass\":0,\"sparseLine\":19930,\"itemLine\":24927}]. Warmaul base level 31 lies at the shared endpoint of rows 63 and 70; the same ambiguity exists at level 31 for weapon rows 62 and 71. Bloodfist base level 32 is within row 63, not proof of server selection. No interpretation of inclusive/exclusive bounds, priority, scaled itemLink, or flags asserted. Extract repo includes matching archived DB2 and DBCache.bin (10.1.7.51485 blobs 32e4dabde43f64468ea0040c0e7325c8edacae7a and 9c2dcb7e3c8aa7fb7773b515e0038985dc957473); generator passes DB2 directory to converter. Actual hotfix application and extraction correctness not independently replayed; source is client metadata, not server loot table or collection build. SkillRequired=0 in rows is a raw field, not proof of no enchanting requirements. No current 12.1.7 rows, exact current itemLinks, output identities newly established, N/H/Q, zeros, refunds, histogram, observed mean, specialization or collection patch. No numerical JSONL: no processing observation and no suitable bracket schema; Master can review metadata representation. Prior owned exhausted ledger has no maxdekrieger source. Other targeted Warmaul/Cobalt/Fel Iron/Felweed searches yielded old comments/reference families, no new independent cohorts. T0053 remains done. No prices, gameplay or recatalogue."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek a genuinely new original Retail processing ledger or build-matched raw ItemSparse/ItemDisenchantLoot rows with provenance; keep static eligibility distinct from measured operations. Do not repeat exhausted data-page requests or prior source cohorts.",
+  "next_concrete_step": "Seek build-matched current Item and ItemSparse/ItemDisenchantLoot extracts via distinct public acquisition routes, especially level-31 selection semantics; keep static metadata separate from actual processing logs. Continue original Retail operation ledger search; no repeat of archived cohort catalogue.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -2717,20 +2824,21 @@
   },
   "sources_reviewed_this_run": [
     {
-      "task": "T0047/T0052",
+      "task": "T0047/T0052/T0042",
       "source": [
-        "https://github.com/wowdev/WoWDBDefs/blob/7f300e661e8e9d7317a5558e9b1e0007359dcff9/definitions/ItemDisenchantLoot.dbd",
-        "https://github.com/wowdev/WoWDBDefs/blob/7f300e661e8e9d7317a5558e9b1e0007359dcff9/definitions/ItemSparse.dbd",
-        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263",
-        "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=24995"
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/itemdisenchantloot.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.0.2.46741/csv/itemdisenchantloot.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/itemsparse.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51485/csv/item.csv",
+        "https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/add-new-version/generate-csvs.sh"
       ],
-      "disposition": "New pinned build-specific schema provenance; actual item/bracket data still held",
-      "reason": "Direct author-maintained WoWDBDefs revision 7f300e661e8e9d7317a5558e9b1e0007359dcff9 read via GitHub. Exact Retail build 12.1.7.71263 is explicitly listed in ItemDisenchantLoot layout 5845A4AA (blob 7cb2fa2db9d1068035a2c5d40139c07dfcba3f7d): noninline ID, signed Subclass, unsigned Quality, MinLevel, MaxLevel, SkillRequired, signed ExpansionID and noninline relation Class. ItemSparse layout 6FCC3191 (blob c26639f119e1e8fd8ccf2fb383c3927a85177991) explicitly has Flags[5], ExpansionID, ContentTuningID, PlayerLevelToItemLevelCurveID, ItemLevelOffsetCurveID, ItemLevelOffsetItemLevel, ItemSquishEraID, ItemLevel and OverallQualityID. The schema confirms these fields exist, NOT how the server selects a bracket, the bracket row values, exact input eligibility, or independence from item level or skill. Both build-specific Wago data-page requests inaccessible; no raw row for 24995/25003/30364 or matching bracket retrieved. Do not decode the previous secondary site 0/8192/0/0/0 flags using an unrelated WotLK emulator enum or infer a no-DE/DE eligibility verdict. No material IDs newly verified, output probabilities, completed casts, hit counts, totals, zeros, refunds, skill/spec or histogram; database build is not a collection build. New schema URLs absent from previous owned exhausted-source ledger; no exhaustive catalogue novelty claim."
+      "disposition": "New versioned historical Retail DB2 extract: exact input metadata and bracket overlap; informational only, held for current eligibility and yield",
+      "reason": "Pinned independent community extraction repository commit 472d3a30957eb702a319a73e489407489d5aa429. ItemDisenchantLoot CSV blobs b0a0213b1b90cc8cf105ea57e0551ff79fd97c55 (10.1.7.51485) and cd084741136fb164b90af5ef5ba9d1f8324b7730 (10.0.2.46741) have identical ten ExpansionID=1 rows, header ID,Subclass,Quality,MinLevel,MaxLevel,SkillRequired,ExpansionID,Class. Raw rows: 62,-1,2,31,999,0,1,2; 63,-1,2,31,999,0,1,4; 64,-1,3,31,999,0,1,2; 65,-1,3,31,999,0,1,4; 66,-1,4,1,999,0,1,2; 67,-1,4,1,999,0,1,4; 68,-1,3,1,31,0,1,4; 69,-1,3,1,31,0,1,2; 70,-1,2,1,31,0,1,4; 71,-1,2,1,31,0,1,2. ItemSparse blob 910630567db97daa225211ca711a88a94ec1a157 and Item blob 512f743403f60084293a4c1c7db11d6b929187b4 read by exact lines, six target base rows have ExpansionID=1, OverallQualityID=2, Flags[0..3]=0/8192/0/0. Selected fields ID/name/base ItemLevel/ClassID/SubclassID and source lines: [{\"id\":24995,\"name\":\"Warmaul Legplates\",\"level\":31,\"class\":4,\"subclass\":4,\"sparseLine\":16497,\"itemLine\":19637},{\"id\":25003,\"name\":\"Bloodfist Legplates\",\"level\":32,\"class\":4,\"subclass\":4,\"sparseLine\":16505,\"itemLine\":19645},{\"id\":24880,\"name\":\"Der'izu Chestpiece\",\"level\":31,\"class\":4,\"subclass\":3,\"sparseLine\":16382,\"itemLine\":19522},{\"id\":25206,\"name\":\"Berserker Axe\",\"level\":31,\"class\":2,\"subclass\":0,\"sparseLine\":16708,\"itemLine\":19848},{\"id\":30363,\"name\":\"Warp-Shielded Hauberk\",\"level\":31,\"class\":4,\"subclass\":3,\"sparseLine\":19929,\"itemLine\":24926},{\"id\":30364,\"name\":\"Resonating Axe\",\"level\":31,\"class\":2,\"subclass\":0,\"sparseLine\":19930,\"itemLine\":24927}]. Warmaul base level 31 lies at the shared endpoint of rows 63 and 70; the same ambiguity exists at level 31 for weapon rows 62 and 71. Bloodfist base level 32 is within row 63, not proof of server selection. No interpretation of inclusive/exclusive bounds, priority, scaled itemLink, or flags asserted. Extract repo includes matching archived DB2 and DBCache.bin (10.1.7.51485 blobs 32e4dabde43f64468ea0040c0e7325c8edacae7a and 9c2dcb7e3c8aa7fb7773b515e0038985dc957473); generator passes DB2 directory to converter. Actual hotfix application and extraction correctness not independently replayed; source is client metadata, not server loot table or collection build. SkillRequired=0 in rows is a raw field, not proof of no enchanting requirements. No current 12.1.7 rows, exact current itemLinks, output identities newly established, N/H/Q, zeros, refunds, histogram, observed mean, specialization or collection patch. No numerical JSONL: no processing observation and no suitable bracket schema; Master can review metadata representation. Prior owned exhausted ledger has no maxdekrieger source. Other targeted Warmaul/Cobalt/Fel Iron/Felweed searches yielded old comments/reference families, no new independent cohorts. T0053 remains done. No prices, gameplay or recatalogue."
     }
   ],
   "latest_run_source_date": "2026-12-05",
-  "latest_run": "No new eligible numerical cohorts or processing fields. Verified pinned ItemDisenchantLoot and ItemSparse schema definitions explicitly list Retail 12.1.7.71263; raw target rows inaccessible. Cobalt/Fel Iron/Felweed multilingual source searches returned prior study families/reference tables, not independent new measurements. T0053 remains done.",
+  "latest_run": "Recovered exact historical Retail DB2 metadata for six target gear inputs and ten matching expansion bracket rows (identical in two Dragonflight builds). Warmaul 24995 base level 31 lies on shared bracket endpoint; actual selection, current Retail eligibility and all yield denominators remain unresolved. No new measured cohort.",
   "new_evidence_file_this_run": null,
-  "next": "Seek a genuinely new original Retail processing ledger or build-matched raw ItemSparse/ItemDisenchantLoot rows with provenance; keep static eligibility distinct from measured operations. Do not repeat exhausted data-page requests or prior source cohorts.",
+  "next": "Seek build-matched current Item and ItemSparse/ItemDisenchantLoot extracts via distinct public acquisition routes, especially level-31 selection semantics; keep static metadata separate from actual processing logs. Continue original Retail operation ledger search; no repeat of archived cohort catalogue.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
