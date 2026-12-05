@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T03:45:34.457Z",
-  "status": "active_no_new_eligible_cohort_new_source_flavor_exclusions",
+  "updated_at": "2026-12-05T04:38:48.646Z",
+  "status": "active_no_new_eligible_cohort_build_schema_verified",
   "task_ids": [
     "T0047",
     "T0052",
@@ -17,27 +17,29 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/manacode-market-based-auction",
-    "https://www.curseforge.com/wow/addons/what-dropped"
+    "https://github.com/wowdev/WoWDBDefs/blob/7f300e661e8e9d7317a5558e9b1e0007359dcff9/definitions/ItemDisenchantLoot.dbd",
+    "https://github.com/wowdev/WoWDBDefs/blob/7f300e661e8e9d7317a5558e9b1e0007359dcff9/definitions/ItemSparse.dbd",
+    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=24995"
   ],
-  "numeric_summary": "No new measured numeric fields or eligible cohorts. ManaCode explicitly excludes modern Retail despite its Retail category; What Dropped is Forever-only. T0053 remains done. Historical Warmaul/Cobalt/Fel Iron/Felweed and Runecloth Headband search leads returned existing source families; MoarHeroisms formula is already reviewed, not a new observation.",
+  "numeric_summary": "No new eligible numerical cohorts or processing fields. Verified pinned ItemDisenchantLoot and ItemSparse schema definitions explicitly list Retail 12.1.7.71263; raw target rows inaccessible. Cobalt/Fel Iron/Felweed multilingual source searches returned prior study families/reference tables, not independent new measurements. T0053 remains done.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Direct PTR 12.1.7 quest 83499 links required Arcane Dust x10 to quest item 225662 (ilvl 1, stack 10); direct Retail API-derived reagent page confirms distinct 22445 (common enchanting trade good, ilvl 15). No new processing cohort; live quest-item retrieval blocked and introduction patch differs between indexed sources.",
-  "verified_parent_sha": "5fecdd58eb7780c3ad3b8a114602e5885150fc09",
-  "verified_commit_sha": "5fecdd58eb7780c3ad3b8a114602e5885150fc09",
+  "preserved_prior_status_summary": "No new measured numeric fields or eligible cohorts. ManaCode explicitly excludes modern Retail despite its Retail category; What Dropped is Forever-only. T0053 remains done. Historical Warmaul/Cobalt/Fel Iron/Felweed and Runecloth Headband search leads returned existing source families; MoarHeroisms formula is already reviewed, not a new observation.",
+  "verified_parent_sha": "3d1c1f1ae1f0679f9d7a8478f86aee34bdf8df6b",
+  "verified_commit_sha": "3d1c1f1ae1f0679f9d7a8478f86aee34bdf8df6b",
   "commit_note": "Verified pre-write branch head and unchanged owned blob; resulting commit verified separately (cannot self-embed its SHA).",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": 0,
-    "held": "New acquisition leads incompatible with current Retail; no original eligible observations.",
-    "duplicate": "Known reference families and Runecloth Headband formula not reimported.",
+    "held": "Build-specific schema verified, raw data and server selection unverified; no new empirical cohort.",
+    "duplicate": "Existing 100/565 ore Thottbot and Kaliope PTR study, known guide/reference families not reimported.",
     "cutoff": "No assigned scopes reopened."
   },
   "blockers": [
-    "No newly published original target processing ledger with successful N, output H/Q, zeros, refunds, exact consumed item variant and collection build.",
-    "ManaCode author explicitly excludes Retail; What Dropped targets Forever; no raw target exports recovered and neither collector code audited.",
-    "Live Warmaul eligibility and original cumulative Looter collection profile remain unresolved."
+    "Build 12.1.7.71263 primary DB2 data pages inaccessible; pinned schema has no record values or server algorithm.",
+    "No newly published original target operation ledger with N/H/Q, zeros, refunds, exact consumed itemLink, quality, skill/spec and collection profile.",
+    "Warmaul live eligibility and cumulative Looter provenance unresolved."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -2691,10 +2693,21 @@
       "source": "https://www.curseforge.com/wow/addons/what-dropped",
       "disposition": "Newly screened non-Retail receipt tracker; no numeric admission",
       "reason": "Direct sycoinc project description and file listing show WhatDropped 1.0.2, Nov 12 2026, exclusively Forever 1.60.1. Covers DE/mill/prospect loot categories, optional minimum item quality and source filters, and daily aggregation after 14 days by default. Positive receipts or mob kill denominator modes do not establish complete processing cast/input linkage or zeros, and the historical aggregation may discard event detail. No public original target export or code audit. No Retail transfer."
+    },
+    {
+      "task": "T0047/T0052",
+      "source": [
+        "https://github.com/wowdev/WoWDBDefs/blob/7f300e661e8e9d7317a5558e9b1e0007359dcff9/definitions/ItemDisenchantLoot.dbd",
+        "https://github.com/wowdev/WoWDBDefs/blob/7f300e661e8e9d7317a5558e9b1e0007359dcff9/definitions/ItemSparse.dbd",
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=24995"
+      ],
+      "disposition": "New pinned build-specific schema provenance; actual item/bracket data still held",
+      "reason": "Direct author-maintained WoWDBDefs revision 7f300e661e8e9d7317a5558e9b1e0007359dcff9 read via GitHub. Exact Retail build 12.1.7.71263 is explicitly listed in ItemDisenchantLoot layout 5845A4AA (blob 7cb2fa2db9d1068035a2c5d40139c07dfcba3f7d): noninline ID, signed Subclass, unsigned Quality, MinLevel, MaxLevel, SkillRequired, signed ExpansionID and noninline relation Class. ItemSparse layout 6FCC3191 (blob c26639f119e1e8fd8ccf2fb383c3927a85177991) explicitly has Flags[5], ExpansionID, ContentTuningID, PlayerLevelToItemLevelCurveID, ItemLevelOffsetCurveID, ItemLevelOffsetItemLevel, ItemSquishEraID, ItemLevel and OverallQualityID. The schema confirms these fields exist, NOT how the server selects a bracket, the bracket row values, exact input eligibility, or independence from item level or skill. Both build-specific Wago data-page requests inaccessible; no raw row for 24995/25003/30364 or matching bracket retrieved. Do not decode the previous secondary site 0/8192/0/0/0 flags using an unrelated WotLK emulator enum or infer a no-DE/DE eligibility verdict. No material IDs newly verified, output probabilities, completed casts, hit counts, totals, zeros, refunds, skill/spec or histogram; database build is not a collection build. New schema URLs absent from previous owned exhausted-source ledger; no exhaustive catalogue novelty claim."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek new original Retail operation-linked exports or genuine source-context corrections; avoid previously screened recorder releases and cutoff cohorts. Verify actual client flavor from author/build rather than store tag before considering ledger results.",
+  "next_concrete_step": "Seek a genuinely new original Retail processing ledger or build-matched raw ItemSparse/ItemDisenchantLoot rows with provenance; keep static eligibility distinct from measured operations. Do not repeat exhausted data-page requests or prior source cohorts.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -2704,21 +2717,20 @@
   },
   "sources_reviewed_this_run": [
     {
-      "task": "T0047/T0052/T0042/T0022/T0044",
-      "source": "https://www.curseforge.com/wow/addons/manacode-market-based-auction",
-      "disposition": "New acquisition lead screened; explicit non-Retail client despite store flavor tag",
-      "reason": "Direct author dimondru project description explicitly targets original WotLK 3.3.5a, client build 12340, interface 30300, and excludes modern Retail and Classic 3.4 despite CurseForge Retail category. Indexed current listing reports 0.13.1 dated 2026-12-04; direct page snapshot is older (Oct 29), so current version metadata is indexed only. Describes modeled processing outcomes, five-input plans, manually correctable unconfirmed ledger events, and saved AuctionScanDB processing journal. Client compatibility and nominal plan batch are not collection build or actual completed casts; server rules may differ. No publicly exposed original target N/H/Q, zero bins, profile, refunds or independent cohort; no source code inspected."
-    },
-    {
-      "task": "T0047/T0052/T0042/T0022/T0044",
-      "source": "https://www.curseforge.com/wow/addons/what-dropped",
-      "disposition": "Newly screened non-Retail receipt tracker; no numeric admission",
-      "reason": "Direct sycoinc project description and file listing show WhatDropped 1.0.2, Nov 12 2026, exclusively Forever 1.60.1. Covers DE/mill/prospect loot categories, optional minimum item quality and source filters, and daily aggregation after 14 days by default. Positive receipts or mob kill denominator modes do not establish complete processing cast/input linkage or zeros, and the historical aggregation may discard event detail. No public original target export or code audit. No Retail transfer."
+      "task": "T0047/T0052",
+      "source": [
+        "https://github.com/wowdev/WoWDBDefs/blob/7f300e661e8e9d7317a5558e9b1e0007359dcff9/definitions/ItemDisenchantLoot.dbd",
+        "https://github.com/wowdev/WoWDBDefs/blob/7f300e661e8e9d7317a5558e9b1e0007359dcff9/definitions/ItemSparse.dbd",
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=24995"
+      ],
+      "disposition": "New pinned build-specific schema provenance; actual item/bracket data still held",
+      "reason": "Direct author-maintained WoWDBDefs revision 7f300e661e8e9d7317a5558e9b1e0007359dcff9 read via GitHub. Exact Retail build 12.1.7.71263 is explicitly listed in ItemDisenchantLoot layout 5845A4AA (blob 7cb2fa2db9d1068035a2c5d40139c07dfcba3f7d): noninline ID, signed Subclass, unsigned Quality, MinLevel, MaxLevel, SkillRequired, signed ExpansionID and noninline relation Class. ItemSparse layout 6FCC3191 (blob c26639f119e1e8fd8ccf2fb383c3927a85177991) explicitly has Flags[5], ExpansionID, ContentTuningID, PlayerLevelToItemLevelCurveID, ItemLevelOffsetCurveID, ItemLevelOffsetItemLevel, ItemSquishEraID, ItemLevel and OverallQualityID. The schema confirms these fields exist, NOT how the server selects a bracket, the bracket row values, exact input eligibility, or independence from item level or skill. Both build-specific Wago data-page requests inaccessible; no raw row for 24995/25003/30364 or matching bracket retrieved. Do not decode the previous secondary site 0/8192/0/0/0 flags using an unrelated WotLK emulator enum or infer a no-DE/DE eligibility verdict. No material IDs newly verified, output probabilities, completed casts, hit counts, totals, zeros, refunds, skill/spec or histogram; database build is not a collection build. New schema URLs absent from previous owned exhausted-source ledger; no exhaustive catalogue novelty claim."
     }
   ],
-  "latest_run_source_date": "2026-12-04",
-  "latest_run": "No new measured numeric fields or eligible cohorts. ManaCode explicitly excludes modern Retail despite its Retail category; What Dropped is Forever-only. T0053 remains done. Historical Warmaul/Cobalt/Fel Iron/Felweed and Runecloth Headband search leads returned existing source families; MoarHeroisms formula is already reviewed, not a new observation.",
+  "latest_run_source_date": "2026-12-05",
+  "latest_run": "No new eligible numerical cohorts or processing fields. Verified pinned ItemDisenchantLoot and ItemSparse schema definitions explicitly list Retail 12.1.7.71263; raw target rows inaccessible. Cobalt/Fel Iron/Felweed multilingual source searches returned prior study families/reference tables, not independent new measurements. T0053 remains done.",
   "new_evidence_file_this_run": null,
-  "next": "Seek new original Retail operation-linked exports or genuine source-context corrections; avoid previously screened recorder releases and cutoff cohorts. Verify actual client flavor from author/build rather than store tag before considering ledger results.",
+  "next": "Seek a genuinely new original Retail processing ledger or build-matched raw ItemSparse/ItemDisenchantLoot rows with provenance; keep static eligibility distinct from measured operations. Do not repeat exhausted data-page requests or prior source cohorts.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
