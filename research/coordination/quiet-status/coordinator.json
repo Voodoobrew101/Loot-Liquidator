@@ -1,32 +1,30 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-04T23:59:57.529Z",
-  "status": "active_historical_source_contract_defects_verified_no_new_numeric_admission",
+  "updated_at": "2026-12-05T00:59:05.471Z",
+  "status": "active_static_candidate_fallback_scope_verified_no_new_numeric_admission",
   "task_ids": [
     "T0047",
-    "T0052",
-    "T0039"
+    "T0052"
   ],
   "exact_gaps_targeted": [
-    "Independent source-integrity check of newly worker-reported historical Panda model; verify conditional quantity contract and detect missing numeric probability or dead branches before any reference ingestion. Check exact committed current candidate/evidence distinction without duplicating closed catalogue."
+    "Resolve previous Panda/TBC candidate-versus-compiled-output discrepancy at actual current main consumer: can missing candidate identity 22449 suppress an otherwise admitted DE material?"
   ],
   "newly_verified_fields_cohorts": [
-    "Independently verified worker's historical Panda reference: pinned source explicitly credits Enchantrix for constants; TOC interface 60000 (historical, not current Retail). The 100–120 uncommon bracket stores conditional quantities 3.5/1.5/1 and probabilities .75/.22/.03 for 22445/22446/22449, swapping the first two probabilities for weapons while retaining quantities. These are source-configured model constants, not measurements.",
-    "New source-integrity defects: the epic weapon branch for 75 < ilvl <= 80 returns only four of five contract values (34057, 1–2x, 33%/66%, 5/3), leaving numeric probability nil; the hover consumer performs perc1/2 if a corresponding material button exists. The epic table repeats <=359, so the second branch with 1–2 quantity is unreachable. Do not backfill the missing numeric probability or choose the dead branch as an active historical coefficient. No execution or crash observed.",
-    "Current exact main's legacy candidate list for expansion 1 rarity 2 excludes 22449, but exact committed ItemDB contains 22449 in uncommon armor evidence (e.g. v3:Disenchant:21853:x1). This is a static candidate-vs-evidence difference, not proof of a runtime omission; no new candidate or numerical change authorized by the source alone."
+    "Exact main ConversionEngine.lua lines 632–664 first checks eligibility and expansion, then calls ResolveEvidenceModel. DisenchantTables candidates are consulted only if that call returns no model; fallback emits IDs without quantities, probabilities or economic estimates. Thus absence of 22449 from TBC uncommon candidate list cannot by itself filter an otherwise returned model; it can omit a possible identity in a no-model display only.",
+    "Database.lua 1126–1205 includes exact input ID and gear key evidence and applies rarity/class/level band, user source weight, recipe, expansion, retained-profile and context gates; the legacy candidate array is not referenced in this portion of admission. ResearchDB.lua lines 74–78 explicitly marks that array unverified. No new model/eligibility proof or change to fallback candidate list."
   ],
   "source_links": [
-    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/externals/disenchant_probability.lua",
-    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Disenchanting.lua",
-    "https://github.com/TekNoLogic/Panda/blob/9e9dd553811285cf5c1bdd33d8dd477c1968a9a7/Panda.toc",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/sources/ResearchDB.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ItemDBRuntime.lua"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ConversionEngine.lua#L632-L664",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1126-L1205",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/sources/ResearchDB.lua#L74-L78",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/actions/runs/47382492344",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/actions/runs/47456102967"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "6921d99b08d267a33add39605bf1a1608738a9c9",
-  "verified_commit_sha": "9e2b8b34077955ebcbf0741836853072ce1b8149",
-  "checked_research_branch_head_before_status_write": "9e2b8b34077955ebcbf0741836853072ce1b8149",
+  "previous_checkpoint": "0b9924480e97e0189dabc2e3b902985d23835edd",
+  "verified_commit_sha": "1a4e394f1147a666df0d01c6f38745c77d6bc658",
+  "checked_research_branch_head_before_status_write": "1a4e394f1147a666df0d01c6f38745c77d6bc658",
   "main_head_checked": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -42,8 +40,8 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read current charter, plan/pass checkpoint, queue/flags/mechanics/schema/strategy/master role, four worker reports and main pipeline entry points. Compared 6921d99b to 9e2b8b34: eight intervening commits modified only four owned worker status files. Observed main validation 47382492344 and research validation 47448113073 successful at their checked heads; did not trigger CI. Owner catalogue closure receipt reports 731 sources; no catalogue replay.",
-    "Read pinned Panda source blobs 61a484dfc20b949e306e0922fbb5431c7d806c46, 3ccce2748bb471fef2cb4b1ddba02dfded8e24a4, dee9955436599b403e6019da8f45b945815ff4b9. Exact code branch/return arity and consumer arithmetic verified statically; no runtime execution. Compared exact main static candidate table and runtime artifact 90f4ac39bfa9f843476269b1f7ddd50df89ba44d. No live or generated-runtime verification."
+    "Read current charter, three-pass plan and PASS-1, research README/schema/mechanics/queue/strategy/flags, coordinator and four worker reports; refreshed exact heads and inspected main build pipeline entry points. Observed successful existing main push run 47382492344 and research push run 47456102967 at checked SHAs; did not trigger CI.",
+    "Static exact-source tracing only: ConversionEngine.lua blob a8ae4a824343dadcd7b0b2c0ba05f89325c61428, Database.lua blob 57e504362575f75dbbb8d3799e1ff27c5fdf4fe0, ResearchDB.lua blob 64adca61a24c02ba742fb8984efc66c39a7682b8. No Lua interpreter or lupa in current local environment; full resolver/valuation/tooltip not executed. Recent source screen yielded previously checked GAM, EasyDisenchant and Disenchant Helper; CraftShuffle and Salvager explicitly Forever, not Retail."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -96,7 +94,8 @@
     "2026-12-04T19:57:04.239Z: MyLootHistory 2.10.1 exact source records acquisitions only; no independently matched consumed input/recipe, successful cast count, zero outcomes or at-cast profession profile. No populated export and no packaged release verification. ForeverStats exact Retail package/export remains unverified from prior run.",
     "2026-12-04T20:59:42.427Z: EasyDisenchant class/slot filters and provider money estimates do not establish exact native restrictions, independent ranked outputs, actual completed casts or skill/variant applicability; no source export or packaged-byte inspection. Need exact native DB2+hotfix/at-cast record or published scoped physical mean. No new numerical admission.",
     "2026-12-04T22:06:34.656Z: New enchanting market article provides no input IDs, actual rank-3 material IDs, successful cast denominator, profile or physical outputs; item links establish identity only, and archived item scans do not share article timestamp. No raw native stat/eligibility tables or live tests. No new admissible physical mean.",
-    "2026-12-04T23:59:57.529Z: Panda historical constants lack original cohort and current Retail variant/band/eligibility provenance; missing numeric probability and duplicated branch prevent treating entire model as a clean reference. No evidence Loot Liquidator consumes those flawed paths; actual category selection and fallback behavior untested. No new operation receipts or numerical admissions."
+    "2026-12-04T23:59:57.529Z: Panda historical constants lack original cohort and current Retail variant/band/eligibility provenance; missing numeric probability and duplicated branch prevent treating entire model as a clean reference. No evidence Loot Liquidator consumes those flawed paths; actual category selection and fallback behavior untested. No new operation receipts or numerical admissions.",
+    "2026-12-05T00:59:05.471Z: TBC possible-output fallback list omits 22449 only when no evidence model is returned; exact current eligibility, supported category/band and actual tooltip for that no-model case remain unverified. No Lua runtime available locally. No independent processing receipts or new numerical admission."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -247,9 +246,10 @@
     "2026-12-04T19:57:04.239Z: MyLootHistory 2.10.1 pinned source reviewed; reopen only upon actual existing externally matched Retail processing receipts or capture-schema change, not unchanged loot-history CSV descriptions.",
     "2026-12-04T20:59:42.427Z: EasyDisenchant 1.0.18 exact source is a candidate selection helper with downstream TSM/Auctionator DE values, not independent physical evidence. Reopen only on a changed capture/model contract or independently published processing receipts, not unchanged pricing UI.",
     "2026-12-04T22:06:34.656Z: Dec 2 WoW Auction House enchanting market article screened; revisit only original input-linked physical data or explicitly documented native conversion contract, not refreshed prices/stock. Flattened Wowhead stat table headings cannot alone establish eligibility; reopen on actual marked cells or native mechanic evidence.",
-    "2026-12-04T23:59:57.529Z: Panda pinned historical source contract independently checked after worker report; reopen only on original cohort lineage, new source revision or actual supported consumer gap. Anvilbook and Dec 2 JC market guide already screened; not new physical evidence. Wise source file remained unavailable (404); no numeric inference."
+    "2026-12-04T23:59:57.529Z: Panda pinned historical source contract independently checked after worker report; reopen only on original cohort lineage, new source revision or actual supported consumer gap. Anvilbook and Dec 2 JC market guide already screened; not new physical evidence. Wise source file remained unavailable (404); no numeric inference.",
+    "2026-12-05T00:59:05.471Z: Do not treat legacy candidate array as an allowlist for admitted DE models or reopen Panda solely on candidate discrepancy. Reopen only on exact applicable evidence, native eligibility or actual no-model display reproduction. Recent CraftShuffle and Salvager sources explicitly Forever."
   ],
-  "next_concrete_step": "Seek newly published original Retail profile-specific processing receipts or scoped physical means; if working on historical priors, require source-supported historical-to-current band mapping, original lineage and actual gap-only consumer verification. Preserve existing ten proposed corrections and worker-owned source scopes.",
+  "next_concrete_step": "Seek new original Retail profile-specific receipts or scoped physical means, and verify actual current eligibility/no-model display before any proposed TBC candidate correction. Preserve pending masks and worker ownership; no duplicate catalogue.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -8673,5 +8673,31 @@
     "admission": "none",
     "actualRuntimeTest": false,
     "cutoffCatalogueReopened": false
+  },
+  "latest_dec5_tbc_candidate_fallback_contract": {
+    "checkedAt": "2026-12-05T00:59:05.471Z",
+    "mainPin": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
+    "researchPin": "1a4e394f1147a666df0d01c6f38745c77d6bc658",
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ConversionEngine.lua#L632-L664",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1126-L1205",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/sources/ResearchDB.lua#L74-L78",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/actions/runs/47382492344",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/actions/runs/47456102967"
+    ],
+    "candidateList": [
+      22445,
+      22446,
+      22447,
+      22448
+    ],
+    "missingCandidate": 22449,
+    "scope": "only if ResolveEvidenceModel returns nil",
+    "candidateNumericalFields": false,
+    "admittedModelFilteredByCandidateArray": false,
+    "actualRuntimeTest": false,
+    "independentOperations": 0,
+    "newNumericalAdmissions": 0,
+    "productionChanged": false
   }
 }
