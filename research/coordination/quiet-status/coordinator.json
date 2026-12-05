@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T12:05:04.583Z",
-  "status": "active_legacy_recipe_metadata_corroboration_and_recording_route_gap",
+  "updated_at": "2026-12-05T13:02:40.753Z",
+  "status": "active_legacy_recipe_conditional_route_fixture",
   "task_ids": [
     "T0047",
     "T0052",
@@ -13,31 +13,25 @@
     "T0050"
   ],
   "exact_gaps_targeted": [
-    "Distinguish newly corroborated expansion-specific legacy recipe metadata from actual recorder recipe identity coverage, without recataloguing cutoff sources or guessing yields."
+    "Execute isolated conditional routing/batch checks for four legacy recipe IDs, distinguish learned salvage metadata from actual recorder operation identity and target verification."
   ],
   "newly_verified_fields_cohorts": [
-    "Independently corroborated the legacy worker's new recipe metadata using Live Wowhead spell pages: Northrend Prospecting 382979 (five Northrend ore, 2 sec, Salvage Item 10), Outland Prospecting 382980 (five Outland ore, 2 sec, Salvage Item 11), Outland Milling 382991 (five Outland herbs, 1 sec, Salvage Item 21). Also checked Legion Milling 382986 (five Legion herbs, 1 sec, Salvage Item 16). Recipe inputs, times and effect grouping metadata are not output counts, measured casts or rates. No proof that each individual ore/herb is currently eligible. Warcraft Wiki independently documents expansion-specific spells introduced in 10.0.0.",
-    "New coordinator cross-layer finding, not a duplicate worker study: pinned ItemDBRuntime.lua contains all four IDs as compressed profession metadata keys, but zero literal recipeID/requiredSpell/recipeSpellID fields equal to any of these four IDs (exact serialized field pattern; contrast 378 recipeID matches for Dragon Isles Prospecting 374627 and nine for Dragon Isles Milling 382981). CraftRecording.lua SPELLS names generic IDs 31252/51005 and modern expansions, not these four. Database.lua InitializeItemDB indexes primary itemdb input-linked records with recipeID; Profession.lua salvage definition table only lists Engineering Recycling and Radiant Shatter. CraftRecording.describe first consults that index, then SPELLS then Conversions, then ordinary craft schematic. Therefore these four exact expansion-specific recipe IDs lack an observed direct route in the pinned serialized recipe-operation fields and hard-coded spell table; native profession metadata presence alone does not populate the recorder's recipe-operation lookup. A possible recorder coverage gap, not proof of actual dropped live operations: dynamic conversion aliases, actual emitted spell IDs, and fallback behavior not executed.",
-    "Next scoped engineering regression: isolated fixture for each exact expansion recipe with accepted one-input batch, correct skill/recipe context and outputs; compare old generic 31252/51005, validate explicit item target/native eligibility and five-input nominal count independently of historical yield data, verify success/failure/partial-batch/refund receipts and no ordinary-Craft misclassification. Preserve mass-processing identities and current useful valuation. No new in-game tests, source evidence rows, generated output or production edits authorized or made."
+    "Executed isolated Lua 5.4 fixture using the exact describe and processingBatch function bodies transcribed from CraftRecording.lua blob 99f55d6b0b9cad111e6193ae66e168ba3e9d3bb8 (copy/call helpers copied; diagnosticSchematic stubbed; mock APIs and mappings). 34 assertions passed. For each 382979/382980/382991/382986, a mock learned native salvage recipe with matching non-recraft schematic but absent explicit operation, conversion and registered salvage definition is classified as ordinary Craft; with no schematic returns nil. Explicit matching processing operation correctly classifies method, validates five-input batch for matching synthetic item and rejects another item. A conversion alias also routes correctly; generic 31252/51005 still classify correctly. This establishes conditional helper behavior, not the actual runtime route or client payload. Fixture SHA256 a695b50af51343a690cedb1ca5837e0ae6c0ae34fd5cd187446db44469dbf7e7.",
+    "New cross-layer consequence: BeginCraftCapture consults ReadSalvageInputs only when description.salvage is present; if ordinary Craft fallback wins, it initializes craftAllocation and validateDelta uses allocatedInputs instead of the Mill/Prospect batch branch. Thus native isSalvageRecipe=true alone neither establishes target eligibility nor prevents ordinary Craft fallback. The legacy worker's latest build 71319 API metadata is explicitly not a target-response or operation receipt. No full event, bag, actual emitted spell or compiler/tooltip test; no observed quantities or chances.",
+    "Follow-up: obtain exact read-only native target list or published logs, then separate scoped engineering fixture for actual fully initialized mappings and exact emitted spell ID, native target request GUID, result/consumption/refund reconciliation and failed/partial cases. Do not register a new salvage definition until correct generic vs typed capture contracts and actual method scope are verified. No data, code or mask changes."
   ],
   "source_links": [
-    "https://www.wowhead.com/spell=382979/northrend-prospecting",
-    "https://www.wowhead.com/spell=382980/outland-prospecting",
-    "https://www.wowhead.com/spell=382991/outland-milling",
-    "https://www.wowhead.com/spell=382986/legion-milling",
-    "https://warcraft.wiki.gg/wiki/Prospecting",
-    "https://warcraft.wiki.gg/wiki/Outland_Milling",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ItemDBRuntime.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/CraftRecording.lua#L6-L7",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/CraftRecording.lua#L378-L422",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L550-L617",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Professions.lua#L101-L106",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0a63c528b0b2f12b6a273f3372cd1144936e3885/research/coordination/quiet-status/legacy.json"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/CraftRecording.lua#L379-L434",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/CraftRecording.lua#L540-L555",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/CraftRecording.lua#L584-L663",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Professions.lua#L101-L118",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/tests/test_craft_recording.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/25126be8b48c6aaf8a9610f09c45815d62a731d9/research/coordination/quiet-status/legacy.json"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "403af211fbcf1de704011b894c794ca941545ad5",
-  "verified_commit_sha": "0a63c528b0b2f12b6a273f3372cd1144936e3885",
-  "checked_research_branch_head_before_status_write": "0a63c528b0b2f12b6a273f3372cd1144936e3885",
+  "previous_checkpoint": "86877cbff7f164bd5ff1631ea88d5a83125d28fd",
+  "verified_commit_sha": "25126be8b48c6aaf8a9610f09c45815d62a731d9",
+  "checked_research_branch_head_before_status_write": "25126be8b48c6aaf8a9610f09c45815d62a731d9",
   "main_head_checked": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -53,7 +47,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read current charter, three-pass docs, v3 README/schema/mechanics/queue/strategy/flags, current build script excerpts and four worker checkpoints. Exact-pin workflow receipts: main 47382492344, research 47515841815, integration 41484262496, catalogue 44870412829/44869373725/44869373708/44869373743/44869373689 all completed success. Existing CI only, no new tests. Four automation get calls returned Action not found. Local git DNS failed. No full runtime or live verification."
+    "34 isolated Lua 5.4 assertions passed, fixture SHA256 a695b50af51343a690cedb1ca5837e0ae6c0ae34fd5cd187446db44469dbf7e7. Read charter, plan/pass1, v3 instructions/schema/mechanics/queue/strategy/flags, latest four worker checkpoints and build pipeline excerpts. Existing main push CI 47382492344 and research push CI 47521242800 completed success; no push workflow for inspected three-pass pin (not a failure). PR22/23 closed unmerged at inspected state; no action. Catalogue receipt CLOSED_VERIFIED_CURRENT_PIPELINE reused, not replayed. Automation get returned 404 Action not found; worker status files read, not independent run bodies. No full runtime or live tests."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -117,7 +111,8 @@
     "Current compiled R2 duplicate-source weights and copied R1/R3 scope statically confirmed; complete transform/fusion/valuation/tooltip replay not executed. Existing earlier audit already documented source unit and proxy issues; do not claim new independent evidence. Need authorized isolated consumer fixture with source aliases, explicit gross-input denominator and no inferred casts, plus scoped post-hotfix data. No mask changes.",
     "2026-12-05: Lua shared library available for isolated function execution but repository cannot be cloned in this environment (GitHub DNS failure). Need full pinned source/modules and existing test harness for end-to-end selected rank/source contributions, gold and tooltip; synthetic arithmetic is not an actual selected model. No current contradictory positive-N/unknown-size record established. Automation result lookup returned Action not found; no schedules modified.",
     "2026-12-05: Disenchantry 1.3.5 exact package unavailable and release has no changelog; no independently linked Retail operations. Existing TWW legacy/quality tests inspected do not establish full alias/rank valuation regression. Need pinned complete addon harness for separate authorized engineering, not new runtime edits or reference removal.",
-    "Legacy recipe IDs 382979/382980/382991/382986: no matching explicit serialized recipeID/requiredSpell/recipeSpellID or hardcoded SPELLS entry at current main pin; exact emitted cast events, dynamic aliases and ordinary-craft fallback require isolated recorder replay. No changes to eligibility or rates without that proof."
+    "Legacy recipe IDs 382979/382980/382991/382986: no matching explicit serialized recipeID/requiredSpell/recipeSpellID or hardcoded SPELLS entry at current main pin; exact emitted cast events, dynamic aliases and ordinary-craft fallback require isolated recorder replay. No changes to eligibility or rates without that proof.",
+    "2026-12-05T13:02:40.753Z: Conditional helper fixture proves possible ordinary Craft route or no description under absent mappings, not current complete runtime route. Need exact initialized conversion/index and client target-list/operation payload; no new scientific admissions. Automation run body unavailable."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -276,7 +271,7 @@
     "Exact coefficient phrase search for newly found Noob Club-linked TWW workbook returned no original independent cohort; workbook formulas and guide read directly; revisit on original author data, scoped rank/patch context or targeted existing field comparison rather than repeating generic searches.",
     "2026-12-05: TWW March 2025 600-ore Ironclaw anecdote and housing dye source boundary already archived; independent 1934709 thread corroborates interrupted Prospect All but no material totals. Reopen only on new ranked complete receipts or scoped original means."
   ],
-  "next_concrete_step": "Prioritize exact-recipe recorder coverage regression for four expansion-specific five-input spells using pinned addon harness when available; retain previous TWW alias and ten correction blockers. Seek only materially new original Retail receipts, not recycled sources.",
+  "next_concrete_step": "Verify actual initialized legacy recipe mappings and exact read-only native target responses; extend isolated authorized implementation fixture to event/request/nominal-input/refund/coverage and importer gates. Seek new independent published Retail data; preserve ten mask candidates and do not repeat catalogue.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -9193,5 +9188,37 @@
     "newNumericalAdmissions": 0,
     "actualTestsExecuted": 0,
     "productionChanged": false
+  },
+  "latest_dec5_legacy_recipe_conditional_route_fixture": {
+    "checkedAt": "2026-12-05T13:02:40.753Z",
+    "mainPin": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
+    "researchPin": "25126be8b48c6aaf8a9610f09c45815d62a731d9",
+    "recorderBlob": "99f55d6b0b9cad111e6193ae66e168ba3e9d3bb8",
+    "fixtureSHA256": "a695b50af51343a690cedb1ca5837e0ae6c0ae34fd5cd187446db44469dbf7e7",
+    "assertionsPassed": 34,
+    "fixtureScope": "exact helper bodies manually transcribed, mocked mappings and API, diagnosticSchematic stubbed; no full runtime",
+    "recipeIDs": [
+      382979,
+      382980,
+      382991,
+      382986
+    ],
+    "newIndependentOperations": 0,
+    "newNumericalAdmissions": 0,
+    "fullRuntimeTested": false,
+    "productionChanged": false,
+    "findings": [
+      "Executed isolated Lua 5.4 fixture using the exact describe and processingBatch function bodies transcribed from CraftRecording.lua blob 99f55d6b0b9cad111e6193ae66e168ba3e9d3bb8 (copy/call helpers copied; diagnosticSchematic stubbed; mock APIs and mappings). 34 assertions passed. For each 382979/382980/382991/382986, a mock learned native salvage recipe with matching non-recraft schematic but absent explicit operation, conversion and registered salvage definition is classified as ordinary Craft; with no schematic returns nil. Explicit matching processing operation correctly classifies method, validates five-input batch for matching synthetic item and rejects another item. A conversion alias also routes correctly; generic 31252/51005 still classify correctly. This establishes conditional helper behavior, not the actual runtime route or client payload. Fixture SHA256 a695b50af51343a690cedb1ca5837e0ae6c0ae34fd5cd187446db44469dbf7e7.",
+      "New cross-layer consequence: BeginCraftCapture consults ReadSalvageInputs only when description.salvage is present; if ordinary Craft fallback wins, it initializes craftAllocation and validateDelta uses allocatedInputs instead of the Mill/Prospect batch branch. Thus native isSalvageRecipe=true alone neither establishes target eligibility nor prevents ordinary Craft fallback. The legacy worker's latest build 71319 API metadata is explicitly not a target-response or operation receipt. No full event, bag, actual emitted spell or compiler/tooltip test; no observed quantities or chances.",
+      "Follow-up: obtain exact read-only native target list or published logs, then separate scoped engineering fixture for actual fully initialized mappings and exact emitted spell ID, native target request GUID, result/consumption/refund reconciliation and failed/partial cases. Do not register a new salvage definition until correct generic vs typed capture contracts and actual method scope are verified. No data, code or mask changes."
+    ],
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/CraftRecording.lua#L379-L434",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/CraftRecording.lua#L540-L555",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/CraftRecording.lua#L584-L663",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Professions.lua#L101-L118",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/tests/test_craft_recording.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/25126be8b48c6aaf8a9610f09c45815d62a731d9/research/coordination/quiet-status/legacy.json"
+    ]
   }
 }
