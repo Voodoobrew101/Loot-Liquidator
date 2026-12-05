@@ -1,30 +1,36 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T00:59:05.471Z",
-  "status": "active_static_candidate_fallback_scope_verified_no_new_numeric_admission",
+  "updated_at": "2026-12-05T02:06:10.305Z",
+  "status": "active_goldsmith_recipe_profile_denominator_scope_verified_no_new_numeric_admission",
   "task_ids": [
-    "T0047",
-    "T0052"
+    "T0041",
+    "T0045",
+    "T0039"
   ],
   "exact_gaps_targeted": [
-    "Resolve previous Panda/TBC candidate-versus-compiled-output discrepancy at actual current main consumer: can missing candidate identity 22449 suppress an otherwise admitted DE material?"
+    "Independent follow-up of Dragonflight worker's new Goldsmith salvageRuns lead: verify recipe/profile grouping, actual versus inferred Resourcefulness denominator, and estimated vs observed milling data."
   ],
   "newly_verified_fields_cohorts": [
-    "Exact main ConversionEngine.lua lines 632–664 first checks eligibility and expansion, then calls ResolveEvidenceModel. DisenchantTables candidates are consulted only if that call returns no model; fallback emits IDs without quantities, probabilities or economic estimates. Thus absence of 22449 from TBC uncommon candidate list cannot by itself filter an otherwise returned model; it can omit a possible identity in a no-model display only.",
-    "Database.lua 1126–1205 includes exact input ID and gear key evidence and applies rarity/class/level band, user source weight, recipe, expansion, retained-profile and context gates; the legacy candidate array is not referenced in this portion of admission. ResearchDB.lua lines 74–78 explicitly marks that array unverified. No new model/eligibility proof or change to fallback candidate list."
+    "Independently inspected Goldsmith pinned Milling.lua. Session restart condition compares only target itemID and concentration flag, not recipeID or changed skill/profile. A different salvage recipe on the same item while session remains open can retain first recipe/profile and batch; bag deltas accrue while success events count only the first recipe ID. This is a static possible mismatch, not an observed player run.",
+    "RunTotals aggregates by itemID and character across recipe/profile/epoch, accumulating casts, net inputs and output quantities while retaining perCast/recipe from last iterated eligible run. Do not import the aggregate as a homogeneous per-recipe/rank/profile cohort.",
+    "ProcSave divides inferred saved units by EXPECTED procs (casts × ratingPct/100 × batch), across runs, clamps to one and falls back to 0.3. This is a model, not measured proc counts or conditional histogram. GetEstimatedMilling pools net-input totals and all output units across four different herbs, imputing lowest-rank output to an unprocessed herb; never treat those synthetic rows as observed yields.",
+    "Initialization strips previously recorded enchant scroll outputs from both summary and saved runs, so producer history is not immutable raw receipt. The source has a success-event counter and per-run output totals but not matched per-operation output ledger or zero-inclusive histograms; no populated export obtained."
   ],
   "source_links": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ConversionEngine.lua#L632-L664",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1126-L1205",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/sources/ResearchDB.lua#L74-L78",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/actions/runs/47382492344",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/actions/runs/47456102967"
+    "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L84-L104",
+    "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L164-L213",
+    "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L216-L262",
+    "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L398-L410",
+    "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L469-L488",
+    "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L520-L565",
+    "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L887-L931",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e1966b62c4eaae6ac43620873ccb6d5d8cb16b01/research/coordination/quiet-status/dragonflight.json"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "0b9924480e97e0189dabc2e3b902985d23835edd",
-  "verified_commit_sha": "1a4e394f1147a666df0d01c6f38745c77d6bc658",
-  "checked_research_branch_head_before_status_write": "1a4e394f1147a666df0d01c6f38745c77d6bc658",
+  "previous_checkpoint": "de14efb19071393045e49b4e9bb0f7df7d9ccb3b",
+  "verified_commit_sha": "e1966b62c4eaae6ac43620873ccb6d5d8cb16b01",
+  "checked_research_branch_head_before_status_write": "e1966b62c4eaae6ac43620873ccb6d5d8cb16b01",
   "main_head_checked": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -40,8 +46,8 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read current charter, three-pass plan and PASS-1, research README/schema/mechanics/queue/strategy/flags, coordinator and four worker reports; refreshed exact heads and inspected main build pipeline entry points. Observed successful existing main push run 47382492344 and research push run 47456102967 at checked SHAs; did not trigger CI.",
-    "Static exact-source tracing only: ConversionEngine.lua blob a8ae4a824343dadcd7b0b2c0ba05f89325c61428, Database.lua blob 57e504362575f75dbbb8d3799e1ff27c5fdf4fe0, ResearchDB.lua blob 64adca61a24c02ba742fb8984efc66c39a7682b8. No Lua interpreter or lupa in current local environment; full resolver/valuation/tooltip not executed. Recent source screen yielded previously checked GAM, EasyDisenchant and Disenchant Helper; CraftShuffle and Salvager explicitly Forever, not Retail."
+    "Read charter, three-pass plan/PASS-1, research README/schema/mechanics/queue/strategy/flags and worker reports. Checked main, research and integration heads. Existing main push run 47382492344 and research push run 47462980506 succeeded; no CI triggered.",
+    "Independently read pinned Goldsmith Milling.lua blob c15c11eabfea7334a2d41351385296d24dd60130, including session creation, capture, aggregation, modeled fallback and save paths; inspected TOC and current main build pipeline entry points. Static review only; no actual WoW, addon runtime, packaged binary or populated export tested."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -95,7 +101,8 @@
     "2026-12-04T20:59:42.427Z: EasyDisenchant class/slot filters and provider money estimates do not establish exact native restrictions, independent ranked outputs, actual completed casts or skill/variant applicability; no source export or packaged-byte inspection. Need exact native DB2+hotfix/at-cast record or published scoped physical mean. No new numerical admission.",
     "2026-12-04T22:06:34.656Z: New enchanting market article provides no input IDs, actual rank-3 material IDs, successful cast denominator, profile or physical outputs; item links establish identity only, and archived item scans do not share article timestamp. No raw native stat/eligibility tables or live tests. No new admissible physical mean.",
     "2026-12-04T23:59:57.529Z: Panda historical constants lack original cohort and current Retail variant/band/eligibility provenance; missing numeric probability and duplicated branch prevent treating entire model as a clean reference. No evidence Loot Liquidator consumes those flawed paths; actual category selection and fallback behavior untested. No new operation receipts or numerical admissions.",
-    "2026-12-05T00:59:05.471Z: TBC possible-output fallback list omits 22449 only when no evidence model is returned; exact current eligibility, supported category/band and actual tooltip for that no-model case remain unverified. No Lua runtime available locally. No independent processing receipts or new numerical admission."
+    "2026-12-05T00:59:05.471Z: TBC possible-output fallback list omits 22449 only when no evidence model is returned; exact current eligibility, supported category/band and actual tooltip for that no-model case remain unverified. No Lua runtime available locally. No independent processing receipts or new numerical admission.",
+    "2026-12-05T02:06:10.305Z: Goldsmith saved sessions may mix recipes/profile changes and bag-delta outputs; independent complete session receipts with exact recipe/rank/build and matching casts/consumption required. No measured proc count or per-output hit/zero histogram. No new numerical admission; preserve ten existing scoped mask candidates."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -247,9 +254,10 @@
     "2026-12-04T20:59:42.427Z: EasyDisenchant 1.0.18 exact source is a candidate selection helper with downstream TSM/Auctionator DE values, not independent physical evidence. Reopen only on a changed capture/model contract or independently published processing receipts, not unchanged pricing UI.",
     "2026-12-04T22:06:34.656Z: Dec 2 WoW Auction House enchanting market article screened; revisit only original input-linked physical data or explicitly documented native conversion contract, not refreshed prices/stock. Flattened Wowhead stat table headings cannot alone establish eligibility; reopen on actual marked cells or native mechanic evidence.",
     "2026-12-04T23:59:57.529Z: Panda pinned historical source contract independently checked after worker report; reopen only on original cohort lineage, new source revision or actual supported consumer gap. Anvilbook and Dec 2 JC market guide already screened; not new physical evidence. Wise source file remained unavailable (404); no numeric inference.",
-    "2026-12-05T00:59:05.471Z: Do not treat legacy candidate array as an allowlist for admitted DE models or reopen Panda solely on candidate discrepancy. Reopen only on exact applicable evidence, native eligibility or actual no-model display reproduction. Recent CraftShuffle and Salvager sources explicitly Forever."
+    "2026-12-05T00:59:05.471Z: Do not treat legacy candidate array as an allowlist for admitted DE models or reopen Panda solely on candidate discrepancy. Reopen only on exact applicable evidence, native eligibility or actual no-model display reproduction. Recent CraftShuffle and Salvager sources explicitly Forever.",
+    "2026-12-05T02:06:10.305Z: Goldsmith static source reviewed independently; reopen on new source revision or original populated, authorized session export with independent event/recipe/profile checks. Do not use estimated milling rows, pooled latest-profile summaries or expected procs as observations. Recent market guides and known prospecting comments do not supply new independent scoped receipts."
   ],
-  "next_concrete_step": "Seek new original Retail profile-specific receipts or scoped physical means, and verify actual current eligibility/no-model display before any proposed TBC candidate correction. Preserve pending masks and worker ownership; no duplicate catalogue.",
+  "next_concrete_step": "Seek a genuine new original Retail operation export with exact recipe/profile/rank and independently reconciled input/output totals; do not import Goldsmith summary/imputed rows as empirical data. Preserve worker ownership and all pending masks.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -8698,6 +8706,34 @@
     "actualRuntimeTest": false,
     "independentOperations": 0,
     "newNumericalAdmissions": 0,
+    "productionChanged": false
+  },
+  "latest_dec5_goldsmith_recipe_profile_aggregation_review": {
+    "checkedAt": "2026-12-05T02:06:10.305Z",
+    "mainPin": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
+    "researchPin": "e1966b62c4eaae6ac43620873ccb6d5d8cb16b01",
+    "sourceRevision": "b510d331bde7e9dd093a55a9089c3ad9ea4c5000",
+    "sourceBlob": "c15c11eabfea7334a2d41351385296d24dd60130",
+    "sourceLinks": [
+      "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L84-L104",
+      "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L164-L213",
+      "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L216-L262",
+      "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L398-L410",
+      "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L469-L488",
+      "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L520-L565",
+      "https://github.com/sunseteffect/Goldsmith/blob/b510d331bde7e9dd093a55a9089c3ad9ea4c5000/Milling.lua#L887-L931",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e1966b62c4eaae6ac43620873ccb6d5d8cb16b01/research/coordination/quiet-status/dragonflight.json"
+    ],
+    "findings": [
+      "Independently inspected Goldsmith pinned Milling.lua. Session restart condition compares only target itemID and concentration flag, not recipeID or changed skill/profile. A different salvage recipe on the same item while session remains open can retain first recipe/profile and batch; bag deltas accrue while success events count only the first recipe ID. This is a static possible mismatch, not an observed player run.",
+      "RunTotals aggregates by itemID and character across recipe/profile/epoch, accumulating casts, net inputs and output quantities while retaining perCast/recipe from last iterated eligible run. Do not import the aggregate as a homogeneous per-recipe/rank/profile cohort.",
+      "ProcSave divides inferred saved units by EXPECTED procs (casts × ratingPct/100 × batch), across runs, clamps to one and falls back to 0.3. This is a model, not measured proc counts or conditional histogram. GetEstimatedMilling pools net-input totals and all output units across four different herbs, imputing lowest-rank output to an unprocessed herb; never treat those synthetic rows as observed yields.",
+      "Initialization strips previously recorded enchant scroll outputs from both summary and saved runs, so producer history is not immutable raw receipt. The source has a success-event counter and per-run output totals but not matched per-operation output ledger or zero-inclusive histograms; no populated export obtained."
+    ],
+    "actualCasts": null,
+    "newIndependentRetailOperations": 0,
+    "newNumericalAdmissions": 0,
+    "runtimeTested": false,
     "productionChanged": false
   }
 }
