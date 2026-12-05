@@ -1,39 +1,37 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T09:07:31.732Z",
-  "status": "active_tww_legacy_alias_and_rank_scope_consumer_static_review",
+  "updated_at": "2026-12-05T10:02:29.252Z",
+  "status": "active_tww_legacy_reliability_helper_execution",
   "task_ids": [
-    "T0009",
     "T0007",
     "T0008",
+    "T0009",
     "T0040"
   ],
   "exact_gaps_targeted": [
-    "Trace frozen legacy proxy and duplicate R2 alias ingestion, current compiled rank coverage, and default evidence-weight formula without modifying runtime or existing source records."
+    "Execute isolated source reliability helpers for legacy rank aliases and unknown denominators; distinguish real field metadata from synthetic conflict fixture; corroborate historical Prospect All interruption without reimporting existing studies."
   ],
   "newly_verified_fields_cohorts": [
-    "Confirmed that frozen legacy ReferenceData.lua blob e47143ee72be8e9fd3128ebad62e364774608c4f already contains the suspect records; compile_itemdb.lua copies references.legacy.processing unchanged into the build. Current ItemDBRuntime.lua blob 90f4ac39bfa9f843476269b1f7ddd50df89ba44d contains 12 Prospect legacy records across 9 TWW ore IDs. All 13 R2 material means occur twice (compiled:Prospect:<id> and profile:Prospect:<id>); all 26 R1/R3 fields are identical copies of the R2 vectors with distinct profile study IDs. The Oct28 worker audit had already documented these 26 proxy fields and the 100-ore sample-label issue; new work is current compiled incidence and consumer path, NOT new source discovery.",
-    "R2 Bismuth 210931: 3 fields; Aqirite 210934 and Ironclaw 210937: 5 each. Each R2 compiled fallback record has samples=100, confidence 60, provisional; its identical legacy profile has no samples, confidence 55. The six R1/R3 proxy records have no samples, confidence 32. All 12 records fixedReference=true, sourceKey=legacy, empty referenceConditions, no fallbackOnly, no inputQualityRank, no patch bounds, separate studyID for compiled/profile copies; same source URL. Original PeaEsk archived records state 100 rank-2 ore per ore type, actual completed casts null. Nominal five-ore equivalents are 20, not observed casts. Neither 100 nor 20 is justified as measured N; preserve source means as historical per-gross-input references with scope/denominator metadata.",
-    "Static consumer: legacy records indexed by copied input ID, so rank check accepts absent inputQualityRank and empty referenceConditions impose no rank/epoch scope. Unlike reference fallback, fixedReference may enter fusion despite different context (except categoryReferenceOnly anchor); studySeen dedupes by studyID + material + field. The two aliases have distinct studyIDs, hence that key alone cannot dedupe them. Default legacy weight 0.1; EvidenceReliability formula gives legacy field weights .0276923076923 for confidence60/n100, .01155 for confidence55/no N, .00672 for confidence32/no N, before transforms or other gates. Combined two R2 weights .0392423076923 (not statistical counts). If the 100-ore alias used unknown N rather than n=100, its illustrative weight would be .0126; together .02415. This is a direct arithmetic evaluation of the source formula, not an executed Lua runtime, observed count, proposed confidence change, or final gold effect. The rank proxies are not covered by BorrowFromSibling's explicit lower-confidence mechanism because they are indexed as exact input records. Fixed legacy sources can blend; presence alone does not prove contribution because of later field-family/profile and projection gates.",
-    "No new numerical source or independent operations. Do not remove historical means or apply masks. Next scoped engineering must preserve historical five-ore-equivalent EV, identify same-source aliases, represent rank proxy as fallback with honest provenance, and test actual selected material contributions and gold/tooltip at all nine exact IDs, legacy on/off and measured exact-rank source present/absent. Compare existing useful support before any fix. No changes to runtime or original sources."
+    "Executed the actual EvidenceReliability and EvidenceCasts function bodies copied from Database.lua blob 57e504362575f75dbbb8d3799e1ff27c5fdf4fe0, with their finite/evidenceScore helpers and constants, using installed liblua5.4.so.0 via Python ctypes. Assertions passed. Current committed Bismuth rank-2 Amber legacy mean is 1.75 per five ore; field confidence 60 and record samples=100 for compiled alias, 55 and absent samples for profile, 32 and absent samples for cross-rank proxy. Actual helper output with default legacy multiplier .1: .027692307692, .01155, .00672, and .0126 for compiled alias with N absent. This independently executes the narrow helper contract, not the full addon.",
+    "Actual helper test: unknown chance (nil value, unknown status) yields zero weight and EvidenceCasts returns 0,false despite record-level 100. Explicit zero/unknown field sample size overrides inherited n=100 and retains weak weight; explicit zero/known gives zero reliability. Hypothetical contradictory metadata samples=100 and sampleSizeKnown=false with provisional chance .5 returns 100,true from EvidenceCasts and positive reliability; the actual fusion call additionally suppresses chance casts for fieldSpecificEvidence with unknown size, so no current probability leak established. No positive-N/false same-line matches found in serialized runtime; that is not an exhaustive record-level contradiction audit.",
+    "Synthetic, deliberately isolated weighted-mean fixture (not observed data, not actual addon model selection): actual legacy Amber 1.75 with both alias weights vs a single unknown-N alias, competing with a synthetic exact-rank measured mean 3, confidence60 and n20 (weight .24). Lua arithmetic gives 2.824335771249 vs 2.937648456057, delta .113312684808 per five inputs. No price or real character used. No confidence or policy changes proposed from this fixture alone. The true runtime eligibility/projection/field-family gates were not executed.",
+    "New independent Aug29 2024 Blizzard forum report 1934709 and Apr13/May27 2025 followups describe interrupted Ironclaw/Aqirite Prospect All despite stock; no outputs or completed-operation ledger. This corroborates an already documented worker denominator caveat (March21 2025 source 2080583), not a new usable numerical cohort. March 2025 600-ore anecdote and housing dye method boundary already archived; do not duplicate. No newly admitted quantities or casts."
   ],
   "source_links": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/sources/ReferenceData.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ItemDBRuntime.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/tools/compile_itemdb.lua#L29-L36",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L686-L700",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1170-L1185",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1513-L1519",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L19",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L680-L715",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1674-L1708",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/research/coordination/submissions/loot-liquidator-war-within/2026-10-28-tww-batch001-report.md",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/research/evidence/observations/2026-10-28-1224-warwithin-batch012-source-only.md",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/database/research/v3-snapshot/research/v3/evidence/war-within/2026-10-30T1818-rank2-prospect-studies-hotfixes.jsonl"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1778-L1785",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ItemDBRuntime.lua#L84375",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/d07e99d6ecbbf82b062b9d7cb032051716ea2c43/research/v3/evidence/war-within/2026-11-16T2127-pebble-prospect-identity-and-cast-stop.jsonl",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/d07e99d6ecbbf82b062b9d7cb032051716ea2c43/research/v3/evidence/war-within/2026-11-10T0127-r2-ore-milling-posthotfix-source-gap.jsonl",
+    "https://us.forums.blizzard.com/en/wow/t/jc-prospecting-not-working-properly/1934709"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "249dba1f6eb087cc94f399d96261afb5dbfa2f8d",
-  "verified_commit_sha": "eb274bcc9f2742b069f7513fcfb15d13b53f7571",
-  "checked_research_branch_head_before_status_write": "eb274bcc9f2742b069f7513fcfb15d13b53f7571",
+  "previous_checkpoint": "d07e99d6ecbbf82b062b9d7cb032051716ea2c43",
+  "verified_commit_sha": "d07e99d6ecbbf82b062b9d7cb032051716ea2c43",
+  "checked_research_branch_head_before_status_write": "d07e99d6ecbbf82b062b9d7cb032051716ea2c43",
   "main_head_checked": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -49,7 +47,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Fetched current charter and branch pins; read bounded sections of current plan/PASS-1, v3 README/schema/mechanics/queue/strategy/flags, build review and preparation code; inspected current frozen legacy source, runtime records, archived worker provenance and consumer gates. Existing CI push runs main 47382492344 and research eb274bcc 47500693650 completed success; no CI rerun. Automation list confirms enabled tasks; independent run result bodies were not supplied in list. No Lua runtime, fresh build or actual client test executed."
+    "Read charter, prior status, three-pass documents, current v3 README/schema/mechanics/queue/strategy/flags and current main build scripts; inspected compiled legacy entries and actual source helpers. Lua 5.4 isolated helper assertions executed successfully; fixture SHA256 95cb055fc870f1525e69c893c5795d7defd8db5c691228b0348062278752e190. Existing CI main 47382492344 and research pin 47505706085 success; no CI rerun. Automation get returned Action not found for four known IDs; result bodies not independently verified. Full addon module/build unavailable locally because GitHub DNS fails; no full valuation/rendering or live client test."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -110,7 +108,8 @@
     "2026-12-05: Historical and committed native bracket overlap is independently confirmed; exact live/server tie-break, actual at-cast item variant/level and yield cohort context remain unresolved. Main's compiled candidate incidence and target predicate are verified statically, not final selected model, prices, tooltip or fresh generated build. Local Lua executable and Python lupa unavailable; no runtime test. Do not infer rates or apply new masks from bracket overlap.",
     "TWW Nov24 2024 workbook: per-five-ore model basis now verified, but source lineage, original measurements, exact hotfix, ranks/profile and gap-only field overlap remain unknown. Do not turn modeled coefficients into measured probabilities, correct the Amber term by guessing or double-count Bismuth input offset. Individual vs pooled guaranteed byproduct semantics not established from official wording alone.",
     "Workbook's 15 compared mean fields are already populated at committed record layer; current applicability and active selection unknown. R1 legacy proxies repeat R2 source quantities; exact current epoch/profile and source-valid rank behavior require scoped consumer test. Do not overwrite or remove existing values; no new source admissions.",
-    "Current compiled R2 duplicate-source weights and copied R1/R3 scope statically confirmed; complete transform/fusion/valuation/tooltip replay not executed. Existing earlier audit already documented source unit and proxy issues; do not claim new independent evidence. Need authorized isolated consumer fixture with source aliases, explicit gross-input denominator and no inferred casts, plus scoped post-hotfix data. No mask changes."
+    "Current compiled R2 duplicate-source weights and copied R1/R3 scope statically confirmed; complete transform/fusion/valuation/tooltip replay not executed. Existing earlier audit already documented source unit and proxy issues; do not claim new independent evidence. Need authorized isolated consumer fixture with source aliases, explicit gross-input denominator and no inferred casts, plus scoped post-hotfix data. No mask changes.",
+    "2026-12-05: Lua shared library available for isolated function execution but repository cannot be cloned in this environment (GitHub DNS failure). Need full pinned source/modules and existing test harness for end-to-end selected rank/source contributions, gold and tooltip; synthetic arithmetic is not an actual selected model. No current contradictory positive-N/unknown-size record established. Automation result lookup returned Action not found; no schedules modified."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -266,9 +265,10 @@
     "2026-12-05T02:06:10.305Z: Goldsmith static source reviewed independently; reopen on new source revision or original populated, authorized session export with independent event/recipe/profile checks. Do not use estimated milling rows, pooled latest-profile summaries or expected procs as observations. Recent market guides and known prospecting comments do not supply new independent scoped receipts.",
     "2026-12-05T04:03:52.157Z: MaxDPS Forever and Haggleworks Classic/Forever explicitly out of Retail scope; Dec 4 Blizzard accidental-DE forum topic also explicitly Forever, despite category. Mixed-rank Sep26 milling thread already archived. GAM exact head unchanged. Reopen only if an actual new Retail receipt, exact build context, or materially changed published source is available.",
     "2026-12-05T04:59:23.596Z: New Tradewright History/aggregation source revisions reviewed; reopen on genuinely new populated, authorized Retail log/API response with source lineage and explicit method, batch, net/gross, profile and capture-completeness proof. Do not turn entry frequency into cast probability or p:<gem> into a verified ore-prospect recipe.",
-    "Exact coefficient phrase search for newly found Noob Club-linked TWW workbook returned no original independent cohort; workbook formulas and guide read directly; revisit on original author data, scoped rank/patch context or targeted existing field comparison rather than repeating generic searches."
+    "Exact coefficient phrase search for newly found Noob Club-linked TWW workbook returned no original independent cohort; workbook formulas and guide read directly; revisit on original author data, scoped rank/patch context or targeted existing field comparison rather than repeating generic searches.",
+    "2026-12-05: TWW March 2025 600-ore Ironclaw anecdote and housing dye source boundary already archived; independent 1934709 thread corroborates interrupted Prospect All but no material totals. Reopen only on new ranked complete receipts or scoped original means."
   ],
-  "next_concrete_step": "Avoid recycling PeaEsk original searches. Route confirmed compiled alias/sample/rank concern to separate scoped engineering workflow; seek new independently scoped post-hotfix TWW original data or a different unresolved queue gap. Preserve all ten pending masks and original reference values.",
+  "next_concrete_step": "Use isolated scoped engineering workflow with pinned full-addon fixture for all nine TWW ore IDs and actual competing sources; keep original reference values and ten masks intact. Seek a different new TWW source/identity gap rather than repeat the PeaEsk or interruption searches.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -9044,5 +9044,53 @@
     "newNumericalAdmissions": 0,
     "runtimeTested": false,
     "productionChanged": false
+  },
+  "latest_dec5_tww_legacy_reliability_helper_execution": {
+    "checkedAt": "2026-12-05T10:02:29.252Z",
+    "mainPin": "07c0492e3f86729f607bb69a2116aa8bfcb35e46",
+    "researchPin": "d07e99d6ecbbf82b062b9d7cb032051716ea2c43",
+    "databaseBlob": "57e504362575f75dbbb8d3799e1ff27c5fdf4fe0",
+    "runtimeBlob": "90f4ac39bfa9f843476269b1f7ddd50df89ba44d",
+    "fixtureSHA256": "95cb055fc870f1525e69c893c5795d7defd8db5c691228b0348062278752e190",
+    "engine": "Lua 5.4 shared library via ctypes",
+    "scope": "isolated exact helper bodies and synthetic weighted arithmetic; not complete runtime",
+    "assertionsPassed": true,
+    "weights": {
+      "compiledAlias": 0.027692307692307693,
+      "profileAlias": 0.01155,
+      "rankProxy": 0.00672,
+      "compiledUnknownN": 0.0126
+    },
+    "unknownChanceCasts": 0,
+    "syntheticFalseKnownPositiveN": {
+      "casts": 100,
+      "known": true,
+      "actualRecordVerified": false
+    },
+    "syntheticMean": {
+      "both": 2.824335771249,
+      "singleUnknown": 2.937648456057,
+      "delta": 0.113312684808
+    },
+    "newIndependentOperations": 0,
+    "newNumericalAdmissions": 0,
+    "fullRuntimeTested": false,
+    "productionChanged": false,
+    "findings": [
+      "Executed the actual EvidenceReliability and EvidenceCasts function bodies copied from Database.lua blob 57e504362575f75dbbb8d3799e1ff27c5fdf4fe0, with their finite/evidenceScore helpers and constants, using installed liblua5.4.so.0 via Python ctypes. Assertions passed. Current committed Bismuth rank-2 Amber legacy mean is 1.75 per five ore; field confidence 60 and record samples=100 for compiled alias, 55 and absent samples for profile, 32 and absent samples for cross-rank proxy. Actual helper output with default legacy multiplier .1: .027692307692, .01155, .00672, and .0126 for compiled alias with N absent. This independently executes the narrow helper contract, not the full addon.",
+      "Actual helper test: unknown chance (nil value, unknown status) yields zero weight and EvidenceCasts returns 0,false despite record-level 100. Explicit zero/unknown field sample size overrides inherited n=100 and retains weak weight; explicit zero/known gives zero reliability. Hypothetical contradictory metadata samples=100 and sampleSizeKnown=false with provisional chance .5 returns 100,true from EvidenceCasts and positive reliability; the actual fusion call additionally suppresses chance casts for fieldSpecificEvidence with unknown size, so no current probability leak established. No positive-N/false same-line matches found in serialized runtime; that is not an exhaustive record-level contradiction audit.",
+      "Synthetic, deliberately isolated weighted-mean fixture (not observed data, not actual addon model selection): actual legacy Amber 1.75 with both alias weights vs a single unknown-N alias, competing with a synthetic exact-rank measured mean 3, confidence60 and n20 (weight .24). Lua arithmetic gives 2.824335771249 vs 2.937648456057, delta .113312684808 per five inputs. No price or real character used. No confidence or policy changes proposed from this fixture alone. The true runtime eligibility/projection/field-family gates were not executed.",
+      "New independent Aug29 2024 Blizzard forum report 1934709 and Apr13/May27 2025 followups describe interrupted Ironclaw/Aqirite Prospect All despite stock; no outputs or completed-operation ledger. This corroborates an already documented worker denominator caveat (March21 2025 source 2080583), not a new usable numerical cohort. March 2025 600-ore anecdote and housing dye method boundary already archived; do not duplicate. No newly admitted quantities or casts."
+    ],
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L19",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L680-L715",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1674-L1708",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/Database.lua#L1778-L1785",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/07c0492e3f86729f607bb69a2116aa8bfcb35e46/LootLiquidator/ItemDBRuntime.lua#L84375",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/d07e99d6ecbbf82b062b9d7cb032051716ea2c43/research/v3/evidence/war-within/2026-11-16T2127-pebble-prospect-identity-and-cast-stop.jsonl",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/d07e99d6ecbbf82b062b9d7cb032051716ea2c43/research/v3/evidence/war-within/2026-11-10T0127-r2-ore-milling-posthotfix-source-gap.jsonl",
+      "https://us.forums.blizzard.com/en/wow/t/jc-prospecting-not-working-properly/1934709"
+    ]
   }
 }
