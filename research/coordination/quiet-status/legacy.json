@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T12:44:14.952Z",
+  "updated_at": "2026-12-05T13:41:17Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0047",
@@ -19,25 +19,17 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "type": "versioned_client_ui_metadata_only",
-      "patch": "12.1.7",
-      "build": 71319,
-      "sourceCommit": "440c243e015489ff216f2f57a92530ee10643c2d",
-      "sourceCommitUTC": "2026-12-05T02:46:17Z",
-      "salvageRecipeIDs": [
-        382979,
-        382980,
-        382991
+      "type": "pinned_author_code_provenance_only",
+      "sourceCommit": "da18c80e0651bb91e062271cf13cbd75215a5c4b",
+      "addon": "BagPlanner",
+      "interfaces": [
+        120107,
+        120105,
+        16001
       ],
-      "targetInputIDs": [
-        36909,
-        23424
-      ],
-      "apiSignatures": [
-        "GetSalvagableItemIDs(recipeID) -> number[]",
-        "GetCraftingTargetItems(itemIDs) -> CraftingTargetItem[]"
-      ],
-      "targetAcceptanceVerified": false,
+      "modelSource": "Auctionator",
+      "observedInputItemIDs": null,
+      "observedOutputItemIDs": null,
       "actualCasts": null,
       "castsWithDrop": null,
       "totalQuantity": null,
@@ -45,30 +37,33 @@
     }
   ],
   "source_urls": [
-    "https://github.com/Gethe/wow-ui-source/commit/440c243e015489ff216f2f57a92530ee10643c2d",
-    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L824-L838",
-    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeFlyout.lua#L567-L604",
-    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeFlyout.lua#L533-L554",
-    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L500-L514"
+    "https://www.curseforge.com/wow/addons/bagplanner",
+    "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/BagPlanner.toc",
+    "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/Disenchant.lua#L64-L249",
+    "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/DisenchantList.lua#L154-L238",
+    "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/Core.lua#L12-L39",
+    "https://www.curseforge.com/wow/addons/forges-ledger",
+    "https://www.curseforge.com/wow/addons/forges-ledger/files/9585888"
   ],
-  "numeric_summary": "Pinned Retail UI mirror 12.1.7 build 71319 exposes a read-only salvage target-ID and possessed GUID acquisition path; actual target responses, Warmaul eligibility and measured output data remain unverified. No new independent numerical cohort.",
+  "numeric_summary": "New BagPlanner author code proves derivative Auctionator valuation and pending-GUID queue bookkeeping; Forge's Ledger documents planner and mob acquisition counts. No independent target processing cohort or current Retail target eligibility established.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Direct Live spell pages corroborate exact salvage spell IDs and five-input nominal batch for Northrend Prospecting 382979, Outland Prospecting 382980 and Outland Milling 382991. Metadata only; no new independent measured target cohort, output hit, quantity, zero or refund fields. Existing historical reports and Forever views not reweighted.",
-  "verified_parent_sha": "b495900af647f1cbf006324691844d83cf1a9a4d",
-  "verified_commit_sha": "b495900af647f1cbf006324691844d83cf1a9a4d",
-  "commit_note": "Branch head and owned blob verified before update. Own new commit SHA cannot be embedded in itself; conditional content update followed by immutable commit and branch read-back.",
+  "preserved_prior_status_summary": "Pinned Retail UI mirror 12.1.7 build 71319 exposes a read-only salvage target-ID and possessed GUID acquisition path; actual target responses, Warmaul eligibility and measured output data remain unverified. No new independent numerical cohort.",
+  "verified_parent_sha": "7b9641a87632be4d390bbcd1bf79c282b534c080",
+  "verified_commit_sha": "7b9641a87632be4d390bbcd1bf79c282b534c080",
+  "commit_note": "Verified current parent and prior owned status blob before conditional update; self commit SHA cannot be embedded in itself. Immutable commit/content/blob and branch read-back follow.",
   "backlog_triage": {
     "admitted": 0,
-    "reviewable": "Pinned client UI/API metadata; read-only acceptance diagnostics may be separately evaluated by Master.",
-    "held": "No target API response, exact held variant, verified Retail DE eligibility, completed N/H/Q, zeros, refunds, collection build or skill/spec.",
-    "duplicate": "Already-scoped Warmaul references, historical Cobalt/Fel Iron reports and Runecloth AHPrice Forever snapshots not reweighted.",
+    "reviewable": "Pinned BagPlanner code provenance and capture limitations only.",
+    "held": "No exact target itemLink, actual live DE or salvage eligibility, operation denominator, hit/quantity/zero/refund ledger, source skill/spec/build/hotfix.",
+    "duplicate": "Known Warmaul TSM level-74 listing, historical Cobalt/Fel Iron comments and derivative Auctionator tables not reweighted; no new original data in targeted Retail searches.",
     "cutoff": "No assigned scope reopened; T0053 done."
   },
   "blockers": [
-    "No new independent processing log or source-supported target mean recovered.",
-    "Current itemLink/GUID eligibility and bracket selection for 24995 remain unresolved; enchant API signature does not establish DE applicability.",
-    "No live client API output or complete operation receipts; mirrored UI source does not prove server behavior. No global catalogue-wide novelty claim."
+    "No independent original target processing dataset or source-supported new per-input mean recovered.",
+    "BagPlanner inspected queue does not capture material outputs; it reuses Auctionator probabilities, not independent observations. Whole package and release-tag equivalence not audited.",
+    "Forge's Ledger source code not audited; public docs identify planner and mob acquisition tracking only.",
+    "Exact 24995 live itemLink/bracket eligibility and 36909/23424 salvage responses remain unresolved. Novelty scoped to owned ledger, not full catalogue."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -2846,10 +2841,31 @@
       ],
       "disposition": "New versioned Retail UI/API acquisition route; metadata only, no processing observations",
       "reason": "Gethe wow-ui-source live branch head 440c243e015489ff216f2f57a92530ee10643c2d, commit message 12.1.7 (71319), UTC 2026-12-05T02:46:17Z, newer than prior 71263 definition check. Read pinned generated TradeSkillUIDocumentation.lua blob a1a31106a1d600addccfbd27a559b69a4777f2ef: GetSalvagableItemIDs(recipeID) returns number[] (825–838); GetCraftingTargetItems(itemIDs) returns CraftingTargetItem[] (242–255); GetEnchantItems(recipeID, craftingReagents?) returns WOWGUID[] (272–285); IsEnchantTargetValid(recipeID,itemGUID,craftingReagents?) returns bool (921–935). All four marked AllowedWhenUntainted. Pinned Blizzard_ProfessionsRecipeFlyout.lua blob 761f15c2c55cf6b40ebc2c50ec32168cad48e4be, lines 570–604: standard salvage flyout obtains IDs from GetSalvagableItemIDs, intersects with owned GUID targets through GetCraftingTargetItems, separately compares actual stack count against recipeSchematic.quantityMax; when not filtered for available, it includes unowned base IDs. This provides a documented read-only acquisition route for accepted base IDs and quantity metadata for spell 382979 / Cobalt 36909 and 382980 / Fel Iron 23424, and 382991 / Outland herbs; no API actually invoked in game, no exact target returned or eligibility asserted. GetEnchantItems flyout lines 535–540 describes enchant target level filtering; this is NOT evidence the function accepts disenchant spell 13262 or returns eligibility for Warmaul 24995. ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5 documents GetItemGUID(itemLocation) at 501–514 and GetItemInfo at 626 onward; exact held item links still absent. Client UI source is a community mirror of Blizzard files, not verified live server behavior or a processing loot table. No completed N/H/Q, refunds, zero bins, histograms, skill/spec, collection build or hotfix proof. No source-family rescreen of Forever aggregates: search results for Runecloth 13866 repeated already-held AHPrice 8/28 snapshots and vikn; Cobalt Strikk3r, Fel Iron Thottbot/Kaliope, Warmaul 14/74/31/108 and old reference weights are prior scopes, not new cohorts. Token T0053 remains done. This API route was absent from the 436-entry owned exhausted ledger by API name; no global catalogue novelty claim. Master/implementation team may evaluate existing read-only diagnostics with actual client context separately; no code/schema changes or game actions authorized here."
+    },
+    {
+      "task": "T0047/T0052",
+      "source": [
+        "https://www.curseforge.com/wow/addons/bagplanner",
+        "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/BagPlanner.toc",
+        "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/Disenchant.lua#L64-L249",
+        "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/DisenchantList.lua#L154-L238",
+        "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/Core.lua#L12-L39"
+      ],
+      "disposition": "New-to-owned-ledger pinned author code: derivative probabilities and queue bookkeeping, no independent processing observations",
+      "reason": "MiauwWare BagPlanner v1.3.0 published Dec 5 2026 (project 1844528; Retail/Forever); main revision da18c80e0651bb91e062271cf13cbd75215a5c4b, TOC blob 7bb9a48d5a171be27b18a095b28a365131d67ce3 interfaces 120107/120105/16001. Disenchant.lua blob 92496eed945a0294d720994864c1e849cf259376 lines 68–102 quick armor/weapon/rarity/equip checks and tooltip negation; skill is not checked here. Lines 107–234 estimates from Auctionator GetDisenchantPriceByItemLink and its internal Classic or Retail DE_TABLE (author comments explicitly say Retail WoD onward). Classic table is chosen when present; Retail table indexed by expansion and quality, quantities via ipairs. This is reuse of another addon model, not new measurement or proof Auctionator covers legacy Retail. DisenchantList.lua blob f6aa9cfcf2351757a224cf0c591d63c2f16d6000 lines 154–238 correlates pending GUID with bag disappearance and spell success/failure events to unmark items; no loot capture or output receipts in inspected watcher. Core.lua blob 59836c657674e7ffa51fc6421c932b3c9121da15 lines 12–39 defines settings and per-GUID marks, not a measured ledger. Do not equate unmarking or successful spell notification with complete zero-inclusive material counts. No target export, 24995 or matched gear eligibility, exact itemLink, output identities or quantities verified. Only relevant files audited, not whole package or live behavior; release tag equivalence unverified. No prices retained."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://www.curseforge.com/wow/addons/forges-ledger",
+        "https://www.curseforge.com/wow/addons/forges-ledger/files/9585888"
+      ],
+      "disposition": "New-to-owned-ledger collection lead screened; profession planner and mob loot aggregates, no target processing export",
+      "reason": "The_Forge description documents profession skill by expansion, cooldowns, next-craft/shopping plans and local desktop sync; Nov 13 2026 release 2.14 (core), professions 1.12, Kill Ledger 1.1 explicitly documents per-mob kill and loot counts, with combat-log opt-in unavailable on Forever. No published original input-linked DE/prospect/mill operation or output ledger found. No package code audit; documentation alone cannot exclude undocumented features. Mob counts are not processing denominators. Separate Retail/Forever contexts; no inferred transfers."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek independently published exact read-only salvage target responses for 382979/382980/382991 and original input-linked completed-operation logs or matching-build DB2 rows. Do not re-read the same API mirror or recatalogue existing reports; any client diagnostics, code or schema work stays with Master/implementation.",
+  "next_concrete_step": "Prioritize independently published raw zero-inclusive Retail processing receipts for exact target IDs or matching-build DB2 rows; inspect only genuinely new export-bearing sources, not already screened queue/value helpers. Keep client diagnostics and schema work with Master.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -2859,21 +2875,30 @@
   },
   "sources_reviewed_this_run": [
     {
-      "task": "T0022/T0044/T0042; T0047/T0052 context",
+      "task": "T0047/T0052",
       "source": [
-        "https://github.com/Gethe/wow-ui-source/commit/440c243e015489ff216f2f57a92530ee10643c2d",
-        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L824-L838",
-        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeFlyout.lua#L567-L604",
-        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeFlyout.lua#L533-L554",
-        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L500-L514"
+        "https://www.curseforge.com/wow/addons/bagplanner",
+        "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/BagPlanner.toc",
+        "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/Disenchant.lua#L64-L249",
+        "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/DisenchantList.lua#L154-L238",
+        "https://github.com/MiauwWare/BagPlanner/blob/da18c80e0651bb91e062271cf13cbd75215a5c4b/Core.lua#L12-L39"
       ],
-      "disposition": "New versioned Retail UI/API acquisition route; metadata only, no processing observations",
-      "reason": "Gethe wow-ui-source live branch head 440c243e015489ff216f2f57a92530ee10643c2d, commit message 12.1.7 (71319), UTC 2026-12-05T02:46:17Z, newer than prior 71263 definition check. Read pinned generated TradeSkillUIDocumentation.lua blob a1a31106a1d600addccfbd27a559b69a4777f2ef: GetSalvagableItemIDs(recipeID) returns number[] (825–838); GetCraftingTargetItems(itemIDs) returns CraftingTargetItem[] (242–255); GetEnchantItems(recipeID, craftingReagents?) returns WOWGUID[] (272–285); IsEnchantTargetValid(recipeID,itemGUID,craftingReagents?) returns bool (921–935). All four marked AllowedWhenUntainted. Pinned Blizzard_ProfessionsRecipeFlyout.lua blob 761f15c2c55cf6b40ebc2c50ec32168cad48e4be, lines 570–604: standard salvage flyout obtains IDs from GetSalvagableItemIDs, intersects with owned GUID targets through GetCraftingTargetItems, separately compares actual stack count against recipeSchematic.quantityMax; when not filtered for available, it includes unowned base IDs. This provides a documented read-only acquisition route for accepted base IDs and quantity metadata for spell 382979 / Cobalt 36909 and 382980 / Fel Iron 23424, and 382991 / Outland herbs; no API actually invoked in game, no exact target returned or eligibility asserted. GetEnchantItems flyout lines 535–540 describes enchant target level filtering; this is NOT evidence the function accepts disenchant spell 13262 or returns eligibility for Warmaul 24995. ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5 documents GetItemGUID(itemLocation) at 501–514 and GetItemInfo at 626 onward; exact held item links still absent. Client UI source is a community mirror of Blizzard files, not verified live server behavior or a processing loot table. No completed N/H/Q, refunds, zero bins, histograms, skill/spec, collection build or hotfix proof. No source-family rescreen of Forever aggregates: search results for Runecloth 13866 repeated already-held AHPrice 8/28 snapshots and vikn; Cobalt Strikk3r, Fel Iron Thottbot/Kaliope, Warmaul 14/74/31/108 and old reference weights are prior scopes, not new cohorts. Token T0053 remains done. This API route was absent from the 436-entry owned exhausted ledger by API name; no global catalogue novelty claim. Master/implementation team may evaluate existing read-only diagnostics with actual client context separately; no code/schema changes or game actions authorized here."
+      "disposition": "New-to-owned-ledger pinned author code: derivative probabilities and queue bookkeeping, no independent processing observations",
+      "reason": "MiauwWare BagPlanner v1.3.0 published Dec 5 2026 (project 1844528; Retail/Forever); main revision da18c80e0651bb91e062271cf13cbd75215a5c4b, TOC blob 7bb9a48d5a171be27b18a095b28a365131d67ce3 interfaces 120107/120105/16001. Disenchant.lua blob 92496eed945a0294d720994864c1e849cf259376 lines 68–102 quick armor/weapon/rarity/equip checks and tooltip negation; skill is not checked here. Lines 107–234 estimates from Auctionator GetDisenchantPriceByItemLink and its internal Classic or Retail DE_TABLE (author comments explicitly say Retail WoD onward). Classic table is chosen when present; Retail table indexed by expansion and quality, quantities via ipairs. This is reuse of another addon model, not new measurement or proof Auctionator covers legacy Retail. DisenchantList.lua blob f6aa9cfcf2351757a224cf0c591d63c2f16d6000 lines 154–238 correlates pending GUID with bag disappearance and spell success/failure events to unmark items; no loot capture or output receipts in inspected watcher. Core.lua blob 59836c657674e7ffa51fc6421c932b3c9121da15 lines 12–39 defines settings and per-GUID marks, not a measured ledger. Do not equate unmarking or successful spell notification with complete zero-inclusive material counts. No target export, 24995 or matched gear eligibility, exact itemLink, output identities or quantities verified. Only relevant files audited, not whole package or live behavior; release tag equivalence unverified. No prices retained."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://www.curseforge.com/wow/addons/forges-ledger",
+        "https://www.curseforge.com/wow/addons/forges-ledger/files/9585888"
+      ],
+      "disposition": "New-to-owned-ledger collection lead screened; profession planner and mob loot aggregates, no target processing export",
+      "reason": "The_Forge description documents profession skill by expansion, cooldowns, next-craft/shopping plans and local desktop sync; Nov 13 2026 release 2.14 (core), professions 1.12, Kill Ledger 1.1 explicitly documents per-mob kill and loot counts, with combat-log opt-in unavailable on Forever. No published original input-linked DE/prospect/mill operation or output ledger found. No package code audit; documentation alone cannot exclude undocumented features. Mob counts are not processing denominators. Separate Retail/Forever contexts; no inferred transfers."
     }
   ],
   "latest_run_source_date": "2026-12-05",
-  "latest_run": "Pinned Retail UI mirror 12.1.7 build 71319 exposes a read-only salvage target-ID and possessed GUID acquisition path; actual target responses, Warmaul eligibility and measured output data remain unverified. No new independent numerical cohort.",
+  "latest_run": "New BagPlanner author code proves derivative Auctionator valuation and pending-GUID queue bookkeeping; Forge's Ledger documents planner and mob acquisition counts. No independent target processing cohort or current Retail target eligibility established.",
   "new_evidence_file_this_run": null,
-  "next": "Seek independently published exact read-only salvage target responses for 382979/382980/382991 and original input-linked completed-operation logs or matching-build DB2 rows. Do not re-read the same API mirror or recatalogue existing reports; any client diagnostics, code or schema work stays with Master/implementation.",
+  "next": "Prioritize independently published raw zero-inclusive Retail processing receipts for exact target IDs or matching-build DB2 rows; inspect only genuinely new export-bearing sources, not already screened queue/value helpers. Keep client diagnostics and schema work with Master.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
