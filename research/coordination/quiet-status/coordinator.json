@@ -1,28 +1,29 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-06T15:30:56.255Z",
-  "status": "active_issue97_typed_salvage_reconciled_port_only_held",
+  "updated_at": "2026-12-06T16:16:21.207Z",
+  "status": "active_issue97_cross_export_dedupe_six_new_de_candidates_held",
   "task_ids": [
     "T0026"
   ],
   "exact_gaps_targeted": [
-    "Issue #97: validate typed salvage receipts and complete/truncated shared inventory batch arithmetic. T0026 is a possible downstream DE target; salvage review is an intake prerequisite, not a new scientific assignment."
+    "Issue #97 versus immutable archived #94: determine shared operation identities, semantic record/context equality, reused-ID conflicts and new candidate coverage without double-counting; T0026 remains a potential downstream target, not yet an admitted scope."
   ],
   "newly_verified_fields_cohorts": [
-    "528 captureVersion 3 records pass a JS port of current-main typed salvage reconciliation: 524 Recycle recipe 1229930 (nominal 5) and 4 Craft recipe 1280394 (nominal 1), each with one typed receipt, 528 distinct reported numeric receipt-operation identities; typed output vectors and verified-target fields match.",
-    "80 shared batches: 79 complete batches containing 524 retained records, 1 explicitly truncated Recycle batch with 4 of 7 declared operations; retained totals do not exceed original batch totals. Missing 3 declared members are not independently verified casts. 75 complete Recycle batches, 4 complete Craft batches; 42 refund-bearing rows (net less than nominal), none zero-net. No receipt or inventory comparison errors.",
-    "No new numerical admissions. Typed receipt uniqueness is internal to this export only, not cross-export or game verification. Preserve the prior 890 candidate / 1116 held coverage screen until canonical intake, deduplication and review."
+    "Reconstructed actual issue #97 LLG4 raw JSON (4,894,427 ASCII bytes, 5,063 reachable containers, 3,406 direct and 32 local-dictionary columns), and independently decompressed exact-main archived #94 transfer/1 (4,864,064 bytes); both zlib Adler-32 trailers and stream ends matched. Compared 2,006 vs 2,000 records by operationID and recursively sorted structural JSON equality of record excluding contextID plus complete referenced context, following the structure of observation_signature().",
+    "All 2,000 #94 operation IDs recur with semantically identical record/context: 1,433 Disenchant, 524 Recycle, 43 Craft. Zero conflicting reused IDs; zero #94-only IDs. Exactly six #97-only Disenchant records, all in coverageVersion 2 censored studies without a declared recipe gap for their method/recipe and without global/truncated flag. No new Recycle or Craft observations. This is a JS semantic comparison, not Python signature bytes or hash verification; numeric lexical/type distinctions are not preserved.",
+    "Six new reported IDs are candidates for scientific review, not independently validated complete casts or numerical admissions. Do not rerun the 2,000 archived observations as independent; do not assume these six alone form a complete cohort. Community maintainer retains intake/review ownership. No generated data, evidence originals, production, worker files or schedules changed."
   ],
   "source_links": [
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/submissions/issue-94-57b718aa0124de2b/source-page-001.json",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/validate_craft_export.py",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/daily-state.json"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/community_research.py"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "a9278389948e36d18f6e90834ff52bbb68f1aa38",
-  "verified_commit_sha": "2ff409122c9d0a110dc82e001c441d993594b032",
-  "checked_research_branch_head_before_status_write": "2ff409122c9d0a110dc82e001c441d993594b032",
+  "previous_checkpoint": "665dd033577e8caef7fe0469e2a486fb0e5a1059",
+  "verified_commit_sha": "5b5aae14b40acc505e435724aee5f0ee3260eb1c",
+  "checked_research_branch_head_before_status_write": "5b5aae14b40acc505e435724aee5f0ee3260eb1c",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -38,8 +39,9 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read main charter and current integration plan/PASS-1; v3 README, schema, mechanics, queue T0026, strategy, flags, master role and current main build preparation/review excerpts. Existing CI main 47545558326 and research 47666975162 completed success; no new CI triggered. Retrieved four actual worker completed run results with matching result/run IDs; none reports new numerical admission. Worker ownership and archive concerns preserved.",
-    "Reconstructed #97 from actual issue body in isolated JS: bounded ASCII13/zlib checksum edcd0bd5 checked, all 5063 containers reachable, exact 178329 group bytes and 4894427 inner ASCII bytes. Executed JS port of canonical validate() batch section using order-insensitive object comparisons and typed receipt/target/batch checks. JS numbers do not distinguish Python int from integral float; no canonical Python execution, independent original byte checksum, cross-export dedupe, runtime, or game test. Container direct GitHub DNS failed."
+    "Read current charter, integration plan/PASS-1, v3 README, evidence schema, mechanics, queue, strategy, flags, master role, build review/preparation and community signature/coverage code (selected sections). Main CI 47545558326 and research CI 47668874520 completed success; no new CI triggered. #22/#23 remain closed unmerged. Catalogue branches read only; no backlog recatalogue.",
+    "Executed isolated JavaScript ASCII13/zlib and LLG4 group reconstruction on actual issue #97, then zlib/base64 decompression on pinned archived #94 original. Checked exact declared lengths and zlib stream checksums/ends; all 5,063 group containers reachable, no invalid reference in successful parse. Compared record/context recursively sorted structural values, not exact Python signature bytes or SHA256; integer-vs-integral-float and JSON numeric representation distinctions are not preserved. Did not execute canonical Python, producer source, original byte checksum, initialized runtime, or game tests. Earlier exploratory parser attempts had one-based local and shape-index errors, corrected before successful full decode.",
+    "Retrieved actual four worker latest result texts. War Within 2ff40912, Dragonflight edae7af8, Legacy 5b5aae14 completed with matching last-run and result IDs. Midnight latest completed result ae9b6014; its subsequent run is in progress, not attributed to completed result. No worker reports new admitted numerical cohort. Legacy ten reported quantities held for denominator/duplicate review. Dragonflight archive concern remains."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -128,7 +130,8 @@
     "Issue #97 reconstructed full candidate JSON with exact declared length; independent original raw-page hash and exact producer revision 59425f1d4 still unavailable. Main canonical intake supports transfer/1 only; owner-authorized community maintainer must validate reconstructed raw page through canonical validator and reconcile rejected/dropped records, previous issue #94 operation IDs and study/context eligibility, at-cast build/recipe/target/skill and coverage before admission. No production decoder change, PR or competing community data write.",
     "Worker checkpoint archival is still required within authorized ownership: War Within 1,196,966 characters, Dragonflight 954,286, Midnight 863,961, Legacy 509,107; not modified. All four actual worker results now retrieved. Preserve existing native flag/effect and ten scoped mask candidates.",
     "2026-12-06T14:02:29.178Z: Issue #97 row checks passed but 528 typed salvage rows still require shared batch/receipt reconciliation; 1,116 rows have declared coverage exclusions, 890 candidate rows lack confirmed independent lineage. Need exact #94 operation signatures, legacy exception review and profession context. No new admission.",
-    "2026-12-06T15:30:56.255Z: Issue #97 typed salvage JS port passes, but canonical Python intake remains unable to directly unpack cast-transfer/4, and exact original producer/checksum, #94 operation signature comparison, censored legacy exceptions, at-cast profile and independent scientific review remain outstanding. One explicitly truncated batch contains 4 of 7 declared members; no admission of missing operations. No changes to pending masks or worker archives."
+    "2026-12-06T15:30:56.255Z: Issue #97 typed salvage JS port passes, but canonical Python intake remains unable to directly unpack cast-transfer/4, and exact original producer/checksum, #94 operation signature comparison, censored legacy exceptions, at-cast profile and independent scientific review remain outstanding. One explicitly truncated batch contains 4 of 7 declared members; no admission of missing operations. No changes to pending masks or worker archives.",
+    "2026-12-06T16:16:21.207Z: #97 vs #94 semantic comparison establishes 2,000 shared reported operation IDs and six new DE candidates, not independent measured operations; exact canonical Python signature/validation, coverage and complete-cohort review including previous accepted operations, at-cast identity/profile/eligibility, producer revision and independent raw-byte checksum still required. No duplicate or new admission."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -296,7 +299,7 @@
     "2026-12-06: Tradewright Data_Community/Data_Personal placeholders and new source selector/restore contract reviewed at 60fde85c1598898d242ba516141a018dd1705da9; reopen on populated original authorized receipt or substantive changed capture/coverage contract, not repeated empty transport or aggregate.",
     "TOGTools 0.9.0/0.6.4/0.10.2 documented capture contracts and Dec 6 0.24.3 file 10080180: no populated Retail processing receipt; revisit only upon original export or actual source/package change. LibProfessionDB documented capture consumer primarily Forever trainer/source metadata, not numerical processing yields."
   ],
-  "next_concrete_step": "Compare reconstructed #97 operation signatures (record excluding contextID plus full context per observation_signature) against exact preserved #94 original; separate exact duplicates, conflicting reused IDs and genuinely new candidates, then canonical Python validation and scientific review by community maintainer. Do not admit or publish outside that ownership. Do not repeat transport/batch checks without new payload.",
+  "next_concrete_step": "Review only the six #97-only DE records against current community accepted/held registry: exact input IDs/ranks, output quantities, build/profile and cohort membership, coverage and prior approved cohort lineage. Canonical Python validator/independent original hash and community review must precede admission; preserve unknowns. Do not reprocess the 2,000 shared rows as new evidence.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -12600,6 +12603,81 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/validate_craft_export.py",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/daily-state.json"
+    ]
+  },
+  "prior_dec6_issue97_salvage_checkpoint": {
+    "updated_at": "2026-12-06T15:30:56.255Z",
+    "status": "active_issue97_typed_salvage_reconciled_port_only_held",
+    "task_ids": [
+      "T0026"
+    ],
+    "exact_gaps_targeted": [
+      "Issue #97: validate typed salvage receipts and complete/truncated shared inventory batch arithmetic. T0026 is a possible downstream DE target; salvage review is an intake prerequisite, not a new scientific assignment."
+    ],
+    "newly_verified_fields_cohorts": [
+      "528 captureVersion 3 records pass a JS port of current-main typed salvage reconciliation: 524 Recycle recipe 1229930 (nominal 5) and 4 Craft recipe 1280394 (nominal 1), each with one typed receipt, 528 distinct reported numeric receipt-operation identities; typed output vectors and verified-target fields match.",
+      "80 shared batches: 79 complete batches containing 524 retained records, 1 explicitly truncated Recycle batch with 4 of 7 declared operations; retained totals do not exceed original batch totals. Missing 3 declared members are not independently verified casts. 75 complete Recycle batches, 4 complete Craft batches; 42 refund-bearing rows (net less than nominal), none zero-net. No receipt or inventory comparison errors.",
+      "No new numerical admissions. Typed receipt uniqueness is internal to this export only, not cross-export or game verification. Preserve the prior 890 candidate / 1116 held coverage screen until canonical intake, deduplication and review."
+    ],
+    "source_links": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/validate_craft_export.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/daily-state.json"
+    ],
+    "validation_this_run": [
+      "Read main charter and current integration plan/PASS-1; v3 README, schema, mechanics, queue T0026, strategy, flags, master role and current main build preparation/review excerpts. Existing CI main 47545558326 and research 47666975162 completed success; no new CI triggered. Retrieved four actual worker completed run results with matching result/run IDs; none reports new numerical admission. Worker ownership and archive concerns preserved.",
+      "Reconstructed #97 from actual issue body in isolated JS: bounded ASCII13/zlib checksum edcd0bd5 checked, all 5063 containers reachable, exact 178329 group bytes and 4894427 inner ASCII bytes. Executed JS port of canonical validate() batch section using order-insensitive object comparisons and typed receipt/target/batch checks. JS numbers do not distinguish Python int from integral float; no canonical Python execution, independent original byte checksum, cross-export dedupe, runtime, or game test. Container direct GitHub DNS failed."
+    ],
+    "next_concrete_step": "Compare reconstructed #97 operation signatures (record excluding contextID plus full context per observation_signature) against exact preserved #94 original; separate exact duplicates, conflicting reused IDs and genuinely new candidates, then canonical Python validation and scientific review by community maintainer. Do not admit or publish outside that ownership. Do not repeat transport/batch checks without new payload.",
+    "verified_commit_sha": "2ff409122c9d0a110dc82e001c441d993594b032"
+  },
+  "latest_dec6_issue97_cross_export_dedupe": {
+    "checkedAt": "2026-12-06T16:16:21.207Z",
+    "mainPin": "f9596b0130c043778fc336436db6f491c7bb17a3",
+    "researchPin": "5b5aae14b40acc505e435724aee5f0ee3260eb1c",
+    "source97": "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+    "source94": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/submissions/issue-94-57b718aa0124de2b/source-page-001.json",
+    "inner97Bytes": 4894427,
+    "inner94Bytes": 4864064,
+    "recordEntries97": 2006,
+    "recordEntries94": 2000,
+    "sharedIDsSemanticEqual": 2000,
+    "reusedIDConflicts": 0,
+    "issue94Only": 0,
+    "issue97Only": 6,
+    "byMethod": {
+      "Recycle": {
+        "shared": 524,
+        "new": 0
+      },
+      "Disenchant": {
+        "shared": 1433,
+        "new": 6
+      },
+      "Craft": {
+        "shared": 43,
+        "new": 0
+      }
+    },
+    "newCoverage": {
+      "coverageV2CensoredNoDeclaredRecipeGap": 6
+    },
+    "comparison": "record excluding contextID plus complete context; recursively sorted structural JS equality",
+    "zlibChecksumsVerified": true,
+    "exactLengthsVerified": true,
+    "canonicalPythonSignatureExecuted": false,
+    "independentRawByteHashVerified": false,
+    "canonicalIntakeExecuted": false,
+    "independentOperations": null,
+    "newNumericalAdmissions": 0,
+    "workerResultsRetrieved": true,
+    "midnightCurrentRunInProgress": true,
+    "productionChanged": false,
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/submissions/issue-94-57b718aa0124de2b/source-page-001.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/validate_craft_export.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/community_research.py"
     ]
   }
 }
