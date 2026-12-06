@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-05T23:40:49.444Z",
-  "status": "active_held_unidentified_output_and_failed_attempt_no_new_cohort",
+  "updated_at": "2026-12-06T00:43:47.839Z",
+  "status": "active_held_nonretail_aggregate_and_tooltip_discrepancy_no_new_cohort",
   "task_ids": [
     "T0047",
     "T0052",
@@ -19,52 +19,62 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "historical reported rare-family quantity, held",
-      "inputIDs": [
-        23424
-      ],
+      "kind": "source flavor exclusion",
+      "inputIDs": [],
       "outputIDs": [],
       "cohorts": 0,
-      "fields": "8 stacks; 1 unidentified blue gem; actual N and individual output identity unknown",
-      "source": "https://www.wowhead.com/ptr/item=23424/fel-iron-ore"
+      "fields": "Classic/Forever only documented; no Retail receipts",
+      "source": "https://github.com/osilvay/DisenchanterPlus"
     },
     {
-      "kind": "historical unsuccessful attempt, held",
+      "kind": "non-Retail pooled snapshots excluded",
       "inputIDs": [
-        3858
+        13856
       ],
-      "outputIDs": [],
+      "outputIDs": [
+        11176,
+        16202,
+        14343
+      ],
       "cohorts": 0,
-      "fields": "12 ore in targeted stack, no consumption; no completed-cast or zero count",
-      "source": "https://www.wowhead.com/wotlk/spell=31252/prospecting"
+      "fields": "105/104/90 displayed DE counts; H79/78/67, H23/23/20, H3/3/3; rounded means not exact totals; no independent weighting",
+      "source": [
+        "https://ahprice.com/item/13856?server=us-rp-alliance%7CAlliance",
+        "https://ahprice.com/item/13856?server=us-pvp-horde%7CHorde",
+        "https://ahprice.com/item/13856?server=us-pvp-alliance%7CAlliance",
+        "https://ahprice.com/faq"
+      ]
     }
   ],
   "source_urls": [
-    "https://www.wowhead.com/ptr/item=23424/fel-iron-ore",
-    "https://www.wowhead.com/wotlk/spell=31252/prospecting",
+    "https://github.com/osilvay/DisenchanterPlus",
+    "https://ahprice.com/item/13856?server=us-rp-alliance%7CAlliance",
+    "https://ahprice.com/item/13856?server=us-pvp-horde%7CHorde",
+    "https://ahprice.com/item/13856?server=us-pvp-alliance%7CAlliance",
+    "https://ahprice.com/faq",
     "https://www.wowhead.com/item=24995/warmaul-legplates",
-    "https://www.wowhead.com/item=25003/bloodfist-legplates",
-    "https://www.wowhead.com/item=30364/resonating-axe"
+    "https://www.wowhead.com/wotlk/item=24995/warmaul-legplates",
+    "https://warcraft.wiki.gg/wiki/Warmaul_Legplates"
   ],
-  "numeric_summary": "Historical Fel Iron 23424 report of eight stacks and one unidentified blue gem; separate Mithril 3858 unconsumed-input failure clarifies why unsuccessful attempts cannot be counted as zero-output casts. Both sources belong to existing catalogue families and are held, not reweighted. Current Live tooltip extracts for 24995/25003/30364 show level 14 but no Looter table or actual eligibility. No new admitted measured fields or evidence JSONL.",
+  "numeric_summary": "New DisenchanterPlus source screen explicitly supports Classic/Forever, not Retail. Newly screened ahprice Runecloth Belt cumulative snapshots are non-Retail, overlapping and rounded; no admission. Indexed Warmaul 24995 tooltip discrepancy (14/74) not reproducible in direct Live extract; no live eligibility or operation-linked yields verified. No new Retail numerical cohort or evidence JSONL.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Historical Wow Skillups and Wow Professions WordPress disenchant table copy relationship confirmed; no independent measured cohort or new prior. Historical skill 275 and ilvl100–120 ranges are reference context only. Current Retail eligibility and target N/H/Q/histograms remain unresolved. No new evidence JSONL.",
-  "verified_parent_sha": "adb481a4a5fa1044c26b938691286641d69d2015",
-  "verified_commit_sha": "adb481a4a5fa1044c26b938691286641d69d2015",
-  "commit_note": "Pinned source branch head verified by fetch_commit; status replacement uses existing blob SHA; the resulting commit cannot include its own SHA and is verified by subsequent read-back.",
+  "preserved_prior_status_summary": "Historical Fel Iron 23424 report of eight stacks and one unidentified blue gem; separate Mithril 3858 unconsumed-input failure clarifies why unsuccessful attempts cannot be counted as zero-output casts. Both sources belong to existing catalogue families and are held, not reweighted. Current Live tooltip extracts for 24995/25003/30364 show level 14 but no Looter table or actual eligibility. No new admitted measured fields or evidence JSONL.",
+  "verified_parent_sha": "3b3c1254a9a4fb44c639bc94ec02173c4907c82e",
+  "verified_commit_sha": "3b3c1254a9a4fb44c639bc94ec02173c4907c82e",
+  "commit_note": "Pinned branch head verified before status-only write; resulting commit cannot self-reference and will be checked by immutable commit and branch read-back.",
   "backlog_triage": {
     "admitted": 0,
-    "reviewable": "Only genuinely new original operation-linked data or supported independently grounded per-input means.",
-    "held": "Unidentified family output and unsuccessful attempt with no input consumption; existing target live tooltips lack Looter tables.",
-    "duplicate": "Previously scoped source families and historical cohorts not reweighted.",
+    "reviewable": "Only independent new original Retail operation-linked receipts or supported means.",
+    "held": "Non-Retail source profiles, overlapping aggregates, unresolved indexed tooltip discrepancy.",
+    "duplicate": "Existing catalogue source families and previously reviewed 45-belt report not reweighted.",
     "cutoff": "T0053 remains done."
   },
   "blockers": [
-    "No original operation-linked Retail receipts or supported independent new means for 24995, 25003, 30364, 36909 or 23424.",
-    "Exact output IDs, actual completed N, hits, units, zero bins, refunds, skill/spec and build remain missing for new historical leads.",
-    "Direct Live extracts lack underlying Looter table and held variant/eligibility; no client actions authorized.",
-    "Novelty only checked against owned ledger; existing catalogue source families not recatalogued."
+    "No new exact-input Retail operation ledger or independent supported new mean for 24995/25003/30364/36909/23424.",
+    "Current 24995 variant, eligibility, N/H/Q, zeros, skill/spec/build remain unresolved; direct Live extract lacks Looter rows.",
+    "DisenchanterPlus code not audited; ahprice raw events and collection profile unavailable; Reddit direct retrieval blocked.",
+    "Novelty checked against owned ledger only; cutoff catalogue not reprocessed."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -3041,10 +3051,37 @@
       ],
       "disposition": "Existing target source families; direct live tooltip read succeeded but data table absent",
       "reason": "Direct Live page extracts show level 14 for all three default displayed items (24995 and 25003 plate legs, 30364 one-hand axe). Related sections expose no disenchanting Looter rows, no actual held-item variant, skill, eligibility, N/H/Q or histogram; this confirms retrieval limitation, not a rate change or no-DE flag. Do not replace historical original cohort with tooltip level. Other searches returned previously catalogued Cobalt Strikk3r, Kaliope, Thottbot, guide copies and mixed-gem comments. No new independently verified current Retail processing export."
+    },
+    {
+      "task": "T0047/T0052/T0042",
+      "source": "https://github.com/osilvay/DisenchanterPlus",
+      "disposition": "New-to-owned-ledger recorder screen; non-Retail, no measured cohort",
+      "reason": "Direct author README lines 197–207 and 225–230: history archiving and expected material yields, supported Forever interface 16001, Classic TBC interfaces 20505/20506, SoD/Hardcore/Anniversary. Repository listing contains Camelot and TBC TOCs, no advertised Retail target. No public exact-input original receipts recovered; code and historical package versions not audited. Not a current Retail baseline."
+    },
+    {
+      "task": "T0042/T0050 standing legacy DE",
+      "source": [
+        "https://ahprice.com/item/13856?server=us-rp-alliance%7CAlliance",
+        "https://ahprice.com/item/13856?server=us-pvp-horde%7CHorde",
+        "https://ahprice.com/item/13856?server=us-pvp-alliance%7CAlliance",
+        "https://ahprice.com/faq"
+      ],
+      "disposition": "Excluded Forever cumulative display; newly screened item, existing provider",
+      "reason": "Indexed Dec 5 Runecloth Belt 13856 ilvl51 armor source snapshots differ: 105 DE with Dream Dust 11176 H79, Lesser Eternal Essence 16202 H23, Small Brilliant Shard 14343 H3; 104 DE H78/23/3; 90 DE H67/20/3. Ranges 2–5, 1–2, 1; displayed rounded unconditional means 2.5,0.3,0.0. Provider says all realms pooled and switches from Classic prior to observations at 5 recorded DEs. Do not sum snapshots, back-calculate totals from rounded means, interpret 0.0 as zero quantity, infer profile or transfer to Retail. Underlying event records, skill, buff state, version, full histograms and collection dates unverified; site explicitly Forever. Prior 45-belt Reddit buff report already screened, direct reopening failed; not another cohort. No prices retained. Do not repoll these snapshots."
+    },
+    {
+      "task": "T0047",
+      "source": [
+        "https://www.wowhead.com/item=24995/warmaul-legplates",
+        "https://www.wowhead.com/wotlk/item=24995/warmaul-legplates",
+        "https://warcraft.wiki.gg/wiki/Warmaul_Legplates"
+      ],
+      "disposition": "Existing source family; discrepancy in indexed vs directly retrieved tooltip, no new measured fields",
+      "reason": "Indexed Live search extract displays ilvl14 required26 and ilvl74 required5; direct Live extract lines 56–66 only shows ilvl14 required26. WotLK Classic page shows ilvl108, skill 275, wiki shows ilvl31. The second indexed tooltip cannot be independently confirmed in direct retrieval and is not proof of a variant, a new level mapping or current eligibility. No Looter table or cast-linked material records. Existing Cobalt Strikk3r, Fel Iron loler, Netherweave Bracers Scott75 and Jakebees results surfaced; already catalogued, no reweight."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Prioritize newly published original Retail operation receipts with matched consumed input and material receipt IDs or supported per-input means; skip the unidentified historical rare-family reports and archived failed-attempt anecdotes unless exact original data becomes available. Keep T0053 closed.",
+  "next_concrete_step": "Seek independently published new Retail cast-linked output receipts or source-supported means for 24995 and matched profiles, Cobalt/Fel Iron, and legacy milling. Do not repoll excluded Forever sources or existing cumulative snapshots. Keep T0053 closed.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -3054,31 +3091,36 @@
   },
   "sources_reviewed_this_run": [
     {
-      "task": "T0044",
-      "source": "https://www.wowhead.com/ptr/item=23424/fel-iron-ore",
-      "disposition": "New-to-owned-ledger historical unidentified rare-family report; held; existing catalogue source family",
-      "reason": "Direct archived comment by loler, lines 35–37, reports eight stacks of Fel Iron Ore 23424 and one blue gem. Exact gem ID/name, stack sizes, completed N, common gem totals, per-output H/Q, zeros, skill, spec and collection date/build are absent. PTR page header is not collection provenance. No assumption of 160 ore or 32 completed casts; no allocation of rare-family total to individual IDs. Owned exhausted ledger lacked this author, but underlying item source family was already catalogued; do not reopen or add duplicate model weight."
+      "task": "T0047/T0052/T0042",
+      "source": "https://github.com/osilvay/DisenchanterPlus",
+      "disposition": "New-to-owned-ledger recorder screen; non-Retail, no measured cohort",
+      "reason": "Direct author README lines 197–207 and 225–230: history archiving and expected material yields, supported Forever interface 16001, Classic TBC interfaces 20505/20506, SoD/Hardcore/Anniversary. Repository listing contains Camelot and TBC TOCs, no advertised Retail target. No public exact-input original receipts recovered; code and historical package versions not audited. Not a current Retail baseline."
     },
     {
-      "task": "T0042/T0022/T0044",
-      "source": "https://www.wowhead.com/wotlk/spell=31252/prospecting",
-      "disposition": "New-to-owned-ledger historical unsuccessful-attempt semantics; not a zero-output cohort; existing catalogue source family",
-      "reason": "Direct comment by Finko, lines 26–28, describes a failed prospecting attempt targeting a stack of 12 Mithril Ore 3858: loot window did not appear and ore was not consumed; splitting into five restored function according to author. No number of failed or successful operations or exact collection build. This is an unconsumed-input failure, not a completed zero-output cast or refund. No extrapolation to Cobalt/Fel Iron or current Retail. Existing spell source family already catalogued; no duplicate evidence."
+      "task": "T0042/T0050 standing legacy DE",
+      "source": [
+        "https://ahprice.com/item/13856?server=us-rp-alliance%7CAlliance",
+        "https://ahprice.com/item/13856?server=us-pvp-horde%7CHorde",
+        "https://ahprice.com/item/13856?server=us-pvp-alliance%7CAlliance",
+        "https://ahprice.com/faq"
+      ],
+      "disposition": "Excluded Forever cumulative display; newly screened item, existing provider",
+      "reason": "Indexed Dec 5 Runecloth Belt 13856 ilvl51 armor source snapshots differ: 105 DE with Dream Dust 11176 H79, Lesser Eternal Essence 16202 H23, Small Brilliant Shard 14343 H3; 104 DE H78/23/3; 90 DE H67/20/3. Ranges 2–5, 1–2, 1; displayed rounded unconditional means 2.5,0.3,0.0. Provider says all realms pooled and switches from Classic prior to observations at 5 recorded DEs. Do not sum snapshots, back-calculate totals from rounded means, interpret 0.0 as zero quantity, infer profile or transfer to Retail. Underlying event records, skill, buff state, version, full histograms and collection dates unverified; site explicitly Forever. Prior 45-belt Reddit buff report already screened, direct reopening failed; not another cohort. No prices retained. Do not repoll these snapshots."
     },
     {
-      "task": "T0047/T0052",
+      "task": "T0047",
       "source": [
         "https://www.wowhead.com/item=24995/warmaul-legplates",
-        "https://www.wowhead.com/item=25003/bloodfist-legplates",
-        "https://www.wowhead.com/item=30364/resonating-axe"
+        "https://www.wowhead.com/wotlk/item=24995/warmaul-legplates",
+        "https://warcraft.wiki.gg/wiki/Warmaul_Legplates"
       ],
-      "disposition": "Existing target source families; direct live tooltip read succeeded but data table absent",
-      "reason": "Direct Live page extracts show level 14 for all three default displayed items (24995 and 25003 plate legs, 30364 one-hand axe). Related sections expose no disenchanting Looter rows, no actual held-item variant, skill, eligibility, N/H/Q or histogram; this confirms retrieval limitation, not a rate change or no-DE flag. Do not replace historical original cohort with tooltip level. Other searches returned previously catalogued Cobalt Strikk3r, Kaliope, Thottbot, guide copies and mixed-gem comments. No new independently verified current Retail processing export."
+      "disposition": "Existing source family; discrepancy in indexed vs directly retrieved tooltip, no new measured fields",
+      "reason": "Indexed Live search extract displays ilvl14 required26 and ilvl74 required5; direct Live extract lines 56–66 only shows ilvl14 required26. WotLK Classic page shows ilvl108, skill 275, wiki shows ilvl31. The second indexed tooltip cannot be independently confirmed in direct retrieval and is not proof of a variant, a new level mapping or current eligibility. No Looter table or cast-linked material records. Existing Cobalt Strikk3r, Fel Iron loler, Netherweave Bracers Scott75 and Jakebees results surfaced; already catalogued, no reweight."
     }
   ],
-  "latest_run_source_date": "2026-12-05",
-  "latest_run": "Historical Fel Iron 23424 report of eight stacks and one unidentified blue gem; separate Mithril 3858 unconsumed-input failure clarifies why unsuccessful attempts cannot be counted as zero-output casts. Both sources belong to existing catalogue families and are held, not reweighted. Current Live tooltip extracts for 24995/25003/30364 show level 14 but no Looter table or actual eligibility. No new admitted measured fields or evidence JSONL.",
+  "latest_run_source_date": "2026-12-06",
+  "latest_run": "New DisenchanterPlus source screen explicitly supports Classic/Forever, not Retail. Newly screened ahprice Runecloth Belt cumulative snapshots are non-Retail, overlapping and rounded; no admission. Indexed Warmaul 24995 tooltip discrepancy (14/74) not reproducible in direct Live extract; no live eligibility or operation-linked yields verified. No new Retail numerical cohort or evidence JSONL.",
   "new_evidence_file_this_run": null,
-  "next": "Prioritize newly published original Retail operation receipts with matched consumed input and material receipt IDs or supported per-input means; skip the unidentified historical rare-family reports and archived failed-attempt anecdotes unless exact original data becomes available. Keep T0053 closed.",
+  "next": "Seek independently published new Retail cast-linked output receipts or source-supported means for 24995 and matched profiles, Cobalt/Fel Iron, and legacy milling. Do not repoll excluded Forever sources or existing cumulative snapshots. Keep T0053 closed.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
