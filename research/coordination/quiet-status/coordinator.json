@@ -1,20 +1,18 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-06T12:13:20.285Z",
-  "status": "active_issue97_token_and_shape_dictionaries_recovered_columns_held",
+  "updated_at": "2026-12-06T13:09:24.551Z",
+  "status": "active_issue97_full_group_reconstruction_exact_length_canonical_review_held",
   "task_ids": [
-    "T0003",
-    "T0039",
     "T0026"
   ],
   "exact_gaps_targeted": [
-    "Recover LLG4 internal format for issue 97 without assuming any operation count, value mapping or original byte reconstruction. Distinguish lossless transport from scientific admission; leave owner-authorized community intake ownership intact."
+    "Resolve issue #97 compact transport column dictionaries and global reference semantics; recover actual existing capture data rather than requesting duplicate studies. T0026 only a potential downstream applicability target; no prospecting/milling records in reconstructed page. Recipe/epoch/variant/skill, completed-operation eligibility, zero/refund coverage, overlap and scientific admission remain unreviewed."
   ],
   "newly_verified_fields_cohorts": [
-    "Checksum-verified grouped payload parsed beyond outer transport: unsigned base-128 varint count 7905, then prefix-length/suffix-length/suffix-byte string dictionary; all 7905 entries distinct and individually valid JSON scalars (3070 quoted, 4833 numeric, 2 boolean), end offset 82798 (zero-based). No field values attributed to records yet.",
-    "Following varint count 89; each shape is length plus signed zigzag cumulative 1-based dictionary indices, reset to zero per shape. All 89 shapes decoded and every referenced dictionary entry is a quoted JSON token; end offset 84378. Shape 41 (zero-based) lists all 15 expected top-level cast-log keys, and multiple other shapes include method, recipeID, operationID, inputs, outputs, outputCoverage and schemaVersion. This validates structural recovery, not a measurement count.",
-    "Remaining stream begins varints 5063,10937,100. Candidate layout (root reference, container count, group count) is explicitly unverified. Candidate group header kind/key/rows followed by per-column encoding fits two initial groups (empty array and length-one array) and reaches a length-two array group with 28 rows and column mode 1 at offset 85788. Mode 0 candidate uses zigzag delta values; mode 1 and reference semantics unresolved. These group counts are not cast counts. No original JSON, complete source cohort, observed operation, or new numerical admission verified."
+    "LLG4 mode 1 resolved: column-local sorted global reference dictionary is encoded as varint length plus signed zigzag cumulative deltas; the next rowCount signed zigzag cumulative values are 1-based indices into that dictionary. Mode 0 stores rowCount signed zigzag cumulative global reference IDs. Complete actual payload: 100 groups, 3,406 mode-0 columns and 32 mode-1 columns, consuming exactly all 178,329 bytes, Adler32 edcd0bd5. Header after shapes is containerCount=5063, rootRef=10937, groupCount=100. Container rows are assigned global reference IDs in group order immediately after the 7,905 scalar dictionary entries. Kind 0 is array with key=length; kind 1 is object with key=1-based shape index. No invalid references or cycles; all 5,063 containers reachable from root.",
+    "Reconstructed actual JSON from original scalar byte tokens and shape key tokens without numeric reformatting. ASCII byte length exactly equals envelope uncompressedBytes=4,894,427; JSON parse succeeded, root schema loot-liquidator.cast-log/1, page 1 of 1. No independent original raw-page hash or producer source available, so matching declared length and structural invariants is not independent byte-for-byte proof against a separate original.",
+    "Reconstructed page declares RAW_CAST_LOG and RESEARCH_ONLY_NOT_SHIPPED, retainedRecords=2006, droppedRecords=122. Exactly 2,006 record entries (1,439 Disenchant, 524 Recycle, 43 Craft), 2,006 present and distinct operationID values, 237 context entries, 31 study entries, 50 diagnostics. Every record has outputCoverage=complete and a nonempty outputs array. These are decoded source claims and row counts, NOT independently validated casts, accepted cohort denominators, drop probabilities, eligible operations or new numerical admissions. Dropped records and absence of empty outputs require explicit review; never infer zero rates or coverage completeness from label alone. No original character/operation identifiers copied into status."
   ],
   "source_links": [
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
@@ -23,9 +21,9 @@
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/daily-state.json"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "0397bdcb46fa289f7958ed5820f9de429fc36530",
-  "verified_commit_sha": "50516ee22f5335835c1167c298275b7cdc3f835f",
-  "checked_research_branch_head_before_status_write": "50516ee22f5335835c1167c298275b7cdc3f835f",
+  "previous_checkpoint": "793cacb15de28abef3599e4dd1ab3c7e93227def",
+  "verified_commit_sha": "9fdf870ae3ff4a380b4dccd492539201797a88eb",
+  "checked_research_branch_head_before_status_write": "9fdf870ae3ff4a380b4dccd492539201797a88eb",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -41,8 +39,8 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read exact main charter, integration plan/pass 1, research instructions/schema/mechanics, current queue/strategy and flags.jsonl (large files selectively inspected), and current build prepare/review/validator code. Main and research push runs 47545558326 and 47645120410 respectively reported success; not new executions. Four worker checkpoints read; direct automation result get returned action-not-found, so worker execution not independently verified. TWW status reports new fixed-stack reference fields for 212061, not independently verified here.",
-    "Re-executed outer decode for checksum and boundaries, then wrote independent bounded JS parser for prefix dictionary, signed-delta object shapes and candidate column layout. All 7905 JSON token parses and 89 quoted-key shape checks succeeded; total grouped bytes 178329 and Adler32 edcd0bd5 matched. Candidate grouping stops at unknown mode 1; no canonical validator, full runtime, client test or scientific numerical admission. Candidate producer branch fix/craft-capture-memory and fix/easy-export-upload-20261125 source checks found no LLG4 implementation in CraftRecording.lua or current validator; issue 97 has held-status request for unmodified pages and no replacement payload observed."
+    "Read current main charter, owner integration plan/PASS-1, v3 README/evidence format/mechanics and selectively inspected current queue/strategy/flags, prepare/review/validator sources. Existing push CI main 47545558326 and research head 9fdf870a run 47651028003 completed successfully; not newly executed. Four actual latest worker results retrieved via recorded runs: Midnight 749c68b4, War Within c832cbe3, Dragonflight 5abff4b4, Legacy 9fdf870a; all report no new independent numerical cohorts. Midnight reported two additional equipment variants; not independently verified in this run.",
+    "Executed bounded independent JS decoding of actual issue envelope, including ASCII13 alphabet and padding, compressed byte count, DEFLATE bounds, grouped byte count, Adler32, full stream boundary, LLG4 magic, prefix dictionary, valid JSON scalar and unique shape keys, both column modes, sorted local reference dictionaries and index bounds, complete group stream, global reference bounds, cycle rejection, root reconstruction, declared original ASCII byte count, all containers reachable and JSON parsing. An initial exploratory comparison used the nonexistent envelope field originalBytes; corrected to actual uncompressedBytes in the final successful run. Exact count and source-declared metadata inspection above completed. No canonical validator, operation arithmetic/cohort dedupe, compiled consumer or live game test was executed."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -128,8 +126,8 @@
     "2026-12-06: Tradewright watch/settle interleaving and same-input unrelated inventory movements can contaminate accepted-window records in isolated synthetic source-function execution. Need existing consented raw event/operation logs or provider-documented validation of timing, nominal input, output identities and matched denominator/zero/refund populations. Real frequency, whether the 507/480 discrepancy arose this way, and actual addon effect remain unknown. Lua 5.4 fixture not a full producer or Retail client test. No numerical admission.",
     "New Tradewright desktop transport: need consented original populated Retail personal or public community data bytes, version/hash and actual matching event/profile/build/refund/zero coverage; repository stubs contain no records. Restore identity cannot establish unique operation identity; do not infer actual collisions. Worker checkpoints war-within 1193321 characters, dragonflight 948175, midnight 846541, legacy 497820; archive coordination needed but no worker files modified. Direct automation-result access failed this run (404 action not found).",
     "2026-12-06: New TOGTools public capture contract separates schematic bounds, trainer reads, source-GUID aggregate drops, gathering actions and volatile event trace. Exact release package 10080180 inaccessible (edge.forgecdn.net DNS failure); no existing consented populated raw Retail trace or recipe capture retrieved. Unknown input consumption/refunds, completed casts, zeros, ranks, profile and epoch; no inference of rates or hard exclusions. Actual automation result lookup now succeeds; worker archival still outstanding within worker ownership.",
-    "Issue #97 outer transport recovered; LLG4 grouped serialization schema and exact producer revision 59425f1d4 unavailable (commit lookup 422). Need lossless reconstruction of declared 4,894,427-byte original, canonical validator, operation IDs, context and cohort verification before numerical admission. No new sample counts; existing owner-authorized community maintainer owns intake/review. ",
-    "2026-12-06: LLG4 dictionary and shapes are recovered; grouped column modes, global reference assignment and exact original 4,894,427-byte JSON remain unresolved. Need producer encoder or verified reconstruction with complete stream consumption, exact original length/schema and validation before intake review. Worker result action unavailable; worker reports only. Coordinator file now large; preserve history and avoid unapproved archival."
+    "Issue #97 reconstructed full candidate JSON with exact declared length; independent original raw-page hash and exact producer revision 59425f1d4 still unavailable. Main canonical intake supports transfer/1 only; owner-authorized community maintainer must validate reconstructed raw page through canonical validator and reconcile rejected/dropped records, previous issue #94 operation IDs and study/context eligibility, at-cast build/recipe/target/skill and coverage before admission. No production decoder change, PR or competing community data write.",
+    "Worker checkpoint archival is still required within authorized ownership: War Within 1,196,966 characters, Dragonflight 954,286, Midnight 863,961, Legacy 509,107; not modified. All four actual worker results now retrieved. Preserve existing native flag/effect and ten scoped mask candidates."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -297,7 +295,7 @@
     "2026-12-06: Tradewright Data_Community/Data_Personal placeholders and new source selector/restore contract reviewed at 60fde85c1598898d242ba516141a018dd1705da9; reopen on populated original authorized receipt or substantive changed capture/coverage contract, not repeated empty transport or aggregate.",
     "TOGTools 0.9.0/0.6.4/0.10.2 documented capture contracts and Dec 6 0.24.3 file 10080180: no populated Retail processing receipt; revisit only upon original export or actual source/package change. LibProfessionDB documented capture consumer primarily Forever trainer/source metadata, not numerical processing yields."
   ],
-  "next_concrete_step": "Resolve LLG4 column mode 1 and reference assignment from exact producer source or bounded reverse-format fixtures; verify complete group consumption and lossless reconstruction against declared original length and canonical validator. Hand off only reproducible validated intake to the community owner. No repeat outer transport-only scans, no invented operations, no numerical admission, no production or schedule changes.",
+  "next_concrete_step": "Community maintainer can reproduce full issue #97 page from existing pasted transfer using the exact LLG4 contract recorded here. Execute canonical validator on reconstructed JSON in isolated read-only staging, compare #94 and other original operation IDs, classify each context and complete/partial cohort; reconcile 122 dropped records and 2,006 nonempty output vectors before calculating per-output zeros or EV. Do not duplicate their ingestion ownership or modify main, worker files, schedules or original evidence. No further transport-only scans without new payload or validation.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -12393,6 +12391,66 @@
       "dragonflight": "2026-12-06T11:32:18.727Z",
       "legacy": "2026-12-06T11:41:02.375Z"
     },
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/validate_craft_export.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/daily-state.json"
+    ]
+  },
+  "latest_dec6_issue97_full_group_reconstruction": {
+    "checkedAt": "2026-12-06T13:09:24.551Z",
+    "mainPin": "f9596b0130c043778fc336436db6f491c7bb17a3",
+    "researchPin": "9fdf870ae3ff4a380b4dccd492539201797a88eb",
+    "issue": 97,
+    "encoding": "craft-groups-zlib-ascii13",
+    "compressedBytes": 52099,
+    "groupBytes": 178329,
+    "adler32": "edcd0bd5",
+    "dictionaryCount": 7905,
+    "shapeCount": 89,
+    "header": {
+      "containerCount": 5063,
+      "rootRef": 10937,
+      "groupCount": 100
+    },
+    "modes": {
+      "directDelta": 3406,
+      "localDictionaryDelta": 32
+    },
+    "globalReferenceRange": [
+      1,
+      12968
+    ],
+    "invalidReferences": 0,
+    "reachableContainers": 5063,
+    "consumedBytes": 178329,
+    "reconstructedAsciiBytes": 4894427,
+    "declaredUncompressedBytes": 4894427,
+    "exactLengthVerified": true,
+    "independentOriginalByteHashVerified": false,
+    "parsedSchema": "loot-liquidator.cast-log/1",
+    "page": 1,
+    "pages": 1,
+    "retainedRecords": 2006,
+    "droppedRecords": 122,
+    "recordEntriesByMethod": {
+      "Disenchant": 1439,
+      "Recycle": 524,
+      "Craft": 43
+    },
+    "distinctDeclaredOperationIDs": 2006,
+    "declaredCompleteCoverage": 2006,
+    "emptyOutputVectors": 0,
+    "contextEntries": 237,
+    "studyEntries": 31,
+    "diagnostics": 50,
+    "actualValidatedOperations": null,
+    "newNumericalAdmissions": 0,
+    "canonicalIntakeExecuted": false,
+    "producerSourceVerified": false,
+    "productionChanged": false,
+    "workerResultsVerified": true,
     "sourceLinks": [
       "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
       "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316",
