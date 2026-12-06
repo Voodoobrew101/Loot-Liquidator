@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-06T17:39:32.100Z",
+  "updated_at": "2026-12-06T18:47:27.508Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,69 +20,49 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "historical developer explanation, nonnumerical",
-      "patch": "7.3.5",
-      "sourceDate": "2018-01-26",
-      "sourceStatusID": "957000982184968192",
-      "materialFamily": "expansion-based",
-      "exampleOutputItemID": 22449,
-      "comparisonOutputItemID": 124441,
-      "inputItemID": null,
-      "casts": null,
-      "castsWithDrop": null,
-      "totalQuantity": null
+      "task": "T0047/T0052",
+      "disposition": "New exact-build profile/target-condition API metadata; no actual item result or cohort",
+      "detail": "Verified public live ref Gethe/wow-ui-source 440c243e015489ff216f2f57a92530ee10643c2d (12.1.7 build 71319, already known); fetched pinned ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5. Distinct previously unscreened generated functions DoesItemMatchSpellItemCondition and DoesItemMatchTargetEnchantingSpell each accept ItemLocation and return bool; actual targeting-state behavior and DE applicability not established. GetCurrentItemLevel(ItemLocation) may return nil; GetDetailedItemLevelInfo(ItemInfo) returns actualItemLevel, previewLevel boolean, sparseItemLevel and may return nothing. GetItemCreationContext(ItemInfo) returns itemID and creationContext string; GetItemInfo returns link, quality and base level etc. Wiki documents uncached nil and 12.0.0 itemDescription addition. These are metadata acquisition candidates for resolving 24995/25003/30364 profile conflicts, not static or live eligibility results, no cast or probability. Pinned Mainline ContainerFrame.lua and both ItemButtonTemplate.lua files did not show calls to those two exact match functions; no inference about other UI paths, server gates or DE spell activation. No game actions; implementation review through Master only. Previously reviewed salvage/enchant recipe APIs are not repeated as new evidence."
     },
     {
-      "kind": "historical tooltip skill gate observation, not completed disenchant",
-      "author": "Feranda",
-      "inputItemID": null,
-      "requiredCharacterLevel": 64,
-      "observations": [
-        {
-          "itemLevel": 102,
-          "attemptedSkill": 270,
-          "requiredSkill": 275,
-          "success": false
-        },
-        {
-          "itemLevel": 97,
-          "requiredSkill": 225,
-          "success": null
-        }
-      ],
-      "casts": null,
-      "outputItemID": null,
-      "castsWithDrop": null,
-      "totalQuantity": null
+      "task": "T0042",
+      "disposition": "Historical indexed comment, positive-stack observation only; held and source family already catalogued",
+      "detail": "Commenter sponge reports one 3-unit Ebon Pigment 43108 event, many single-unit events, approximately 1–3 units per 20-herb stack and an expressly conjectural 1–2 average; says posted two days after patch 3.0.2. No specific herb ID, actual stack count, event log, skill/spec/build or exact date. Indexed text only; source family previously reviewed for funknut and rollocola cohorts; author not found in owned exhausted ledger, catalogue novelty not verified. Do not convert the single positive event into a histogram or universal max, the approximate ratios into measured unconditional EV or infer zeros. Previously reviewed Kaliope five-herb PTR table, Strikk3r Cobalt, and Fel Iron wiki/Thottbot reference rows not reweighted."
+    },
+    {
+      "task": "T0047/T0052",
+      "disposition": "December 6 indexed Arcane Salvager question; excluded from Retail numeric inference",
+      "detail": "Indexed Dec 6 2026 r/classicwow question gives assumed Double-Stitched Woolen Shoulders ranges/chances and replies speculate about bonus materials; no input-linked observed cast, item version, N/H/Q, actual skill, zero outcome or verified proc coefficient. Direct original retrieval unavailable; no measured bonus or sample to transfer. Do not promote assumed distribution or bonus explanation into Retail model. Exact thread absent from owned exhausted ledger."
     }
   ],
   "source_urls": [
-    "https://www.bluetracker.gg/wow/topic/gb-en/17616702842-updates-from-warcraftdevs-patch-735-bfa-beta/",
-    "https://twitter.com/WarcraftDevs/status/957000982184968192",
-    "https://warcraft.wiki.gg/wiki/Patch_7.3.5_%28undocumented_changes%29",
-    "https://us.forums.blizzard.com/en/wow/t/stop-giving-me-illusion-dust/1567522",
-    "https://worldofwarcraft.blizzard.com/en-us/news/21365423",
-    "https://www.wowhead.com/ptr/spell=13262/disenchant-items",
-    "https://www.wowhead.com/spell=13262/disenchanted-items"
+    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L175-L204",
+    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L291-L305",
+    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L353-L370",
+    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L469-L484",
+    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L625-L650",
+    "https://warcraft.wiki.gg/wiki/API:C_Item.GetItemInfo",
+    "https://www.wowhead.com/cata/item=43108/ebon-pigment",
+    "https://www.reddit.com/r/classicwow/comments/1yec7qe/does_anybody_know_how_the_arcane_salvager_works/"
   ],
-  "numeric_summary": "Recovered archived Jan 26 2018 WarcraftDevs explanation (Blue Tracker Jan 29) of patch 7.3.5 expansion-based DE material routing; no exact target item or rates, current eligibility not established. Feranda original comment supplies historical unnamed ilvl102/97 skill-gate observations (270 blocked; required 275/225); failure is not a completed cast or zero. No new independent measured cohort. Repeated indexed Warmaul/Bloodfist level14/74 and Resonating Axe PTR 14/80 profiles, old Fel Iron Thottbot and guide rows remain existing evidence, not new weights. T0053 done.",
+  "numeric_summary": "Pinned current Retail 12.1.7.71319 generated API documents distinguish actual/sparse/preview item levels and creation context, plus two location-based spell-condition predicates; no evidence they establish Warmaul DE eligibility. Historical Ebon Pigment 43108 commenter sponge reports one three-unit positive event but no exact herb or denominator; held, indexed only. Dec 6 Arcane Salvager discussion is conjectural, not measured Retail evidence. Target searches yielded known source families; no new independent measured cohort, no JSONL. T0053 done.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Confirmed exact duplicate historical Deadnettle 37921 -> Icy Pigment 43109 cohort across two existing worker files: author 85618, 120 herbs, 24 mills, 3 units, Inscription 420; not 48 mills or a measured 12.5% hit rate. New author-specific contextual comments 177933 and Heimdallen held: uncontrolled skill comparison and ink-derived nominal estimates, no independent measured sample. No new Warmaul/Cobalt/Fel Iron or zero-inclusive target receipts; eligibility and collection profile remain unresolved. Previously exhausted reference families resurfaced; no re-transcription. T0053 remains done.",
-  "verified_parent_sha": "3fb02f7c7413a60d64c167d078b7214fe757ca0e",
-  "verified_commit_sha": "3fb02f7c7413a60d64c167d078b7214fe757ca0e",
+  "preserved_prior_status_summary": "Recovered archived Jan 26 2018 WarcraftDevs explanation (Blue Tracker Jan 29) of patch 7.3.5 expansion-based DE material routing; no exact target item or rates, current eligibility not established. Feranda original comment supplies historical unnamed ilvl102/97 skill-gate observations (270 blocked; required 275/225); failure is not a completed cast or zero. No new independent measured cohort. Repeated indexed Warmaul/Bloodfist level14/74 and Resonating Axe PTR 14/80 profiles, old Fel Iron Thottbot and guide rows remain existing evidence, not new weights. T0053 done.",
+  "verified_parent_sha": "06054423916b6fd828a412cbd49c24d17c6c99e5",
+  "verified_commit_sha": "06054423916b6fd828a412cbd49c24d17c6c99e5",
   "commit_note": "Pinned branch source revision verified; resulting status commit verified externally because a commit cannot embed its own SHA.",
   "backlog_triage": {
     "admitted": 0,
-    "reviewable": "Archived developer explanation for historical routing; Master to reconcile canonical scoped rule",
-    "held": "Unnamed historical skill gate report; missing exact IDs/quality/build; prior Thorium raw vectors and current target eligibility and operations unresolved",
-    "duplicate": "Existing Looter and old ore reference/Thottbot cohorts not reweighted; prior 85618 duplicate remains",
+    "reviewable": "Current-build API signatures for held-item profile acquisition, implementation review only",
+    "held": "Historical Ebon positive-only observation and prior target receipts/profile gaps; exact herb/denominator and scoped novelty unknown",
+    "duplicate": "Previously covered ore tables and milling cohorts not reweighted",
     "cutoff": "Reuse owner catalogue scoped decisions; no recatalogue."
   },
   "blockers": [
-    "No new completed input-linked operations, output hits, total quantities, known zeros, refunds or histograms for 24995/25003/30364, 36909/23424 or other queued targets.",
-    "Exact current held-item links, eligibility, skill/specialization and build-specific routing remain unverified; historical developer statement does not settle current behavior.",
-    "Original 2018 tweet and full official notes not directly retrieved; archival copy and secondary references only. Catalogue-wide novelty and prior duplicate compiler treatment not audited."
+    "No new independent completed input-linked N/H/Q, zeros, refunds, histograms or supported unconditional mean for target items 24995/25003/30364, 36909/23424 or other queued inputs.",
+    "Exact held-item link/bonus, eligibility, skill/spec and source-build reconciliation remain unresolved; generated API signatures are not client validation.",
+    "Ebon comment and Dec 6 discussion only indexed; no exact herb ID or original event ledger; catalogue-wide novelty not verified."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -3409,10 +3389,35 @@
       ],
       "disposition": "Historical original comment on skill gates, held as contextual observation",
       "reason": "Direct original comment by Feranda, PTR mirror lines 41–45, describes an unnamed required-character-level 64 item at ilvl102 blocked at Enchanting 270 with tooltip requirement 275; another required-level64 item at ilvl97 required 225. Exact item IDs, rarity, class, date, build, specialization, successful casts, material receipt and quantities not given. Do not generalize the commenter's rule to all items, infer an exact threshold at ilvl100, or transfer to modern Retail. The reported failed attempt is not a completed cast or measured zero. Same author across mirrors, no independent cohorts. Author absent from prior owned ledger; source family known, scoped novelty not asserted."
+    },
+    {
+      "task": "T0047/T0052",
+      "source": [
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L175-L204",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L291-L305",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L353-L370",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L469-L484",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L625-L650",
+        "https://warcraft.wiki.gg/wiki/API:C_Item.GetItemInfo"
+      ],
+      "disposition": "New exact-build profile/target-condition API metadata; no actual item result or cohort",
+      "reason": "Verified public live ref Gethe/wow-ui-source 440c243e015489ff216f2f57a92530ee10643c2d (12.1.7 build 71319, already known); fetched pinned ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5. Distinct previously unscreened generated functions DoesItemMatchSpellItemCondition and DoesItemMatchTargetEnchantingSpell each accept ItemLocation and return bool; actual targeting-state behavior and DE applicability not established. GetCurrentItemLevel(ItemLocation) may return nil; GetDetailedItemLevelInfo(ItemInfo) returns actualItemLevel, previewLevel boolean, sparseItemLevel and may return nothing. GetItemCreationContext(ItemInfo) returns itemID and creationContext string; GetItemInfo returns link, quality and base level etc. Wiki documents uncached nil and 12.0.0 itemDescription addition. These are metadata acquisition candidates for resolving 24995/25003/30364 profile conflicts, not static or live eligibility results, no cast or probability. Pinned Mainline ContainerFrame.lua and both ItemButtonTemplate.lua files did not show calls to those two exact match functions; no inference about other UI paths, server gates or DE spell activation. No game actions; implementation review through Master only. Previously reviewed salvage/enchant recipe APIs are not repeated as new evidence."
+    },
+    {
+      "task": "T0042",
+      "source": "https://www.wowhead.com/cata/item=43108/ebon-pigment",
+      "disposition": "Historical indexed comment, positive-stack observation only; held and source family already catalogued",
+      "reason": "Commenter sponge reports one 3-unit Ebon Pigment 43108 event, many single-unit events, approximately 1–3 units per 20-herb stack and an expressly conjectural 1–2 average; says posted two days after patch 3.0.2. No specific herb ID, actual stack count, event log, skill/spec/build or exact date. Indexed text only; source family previously reviewed for funknut and rollocola cohorts; author not found in owned exhausted ledger, catalogue novelty not verified. Do not convert the single positive event into a histogram or universal max, the approximate ratios into measured unconditional EV or infer zeros. Previously reviewed Kaliope five-herb PTR table, Strikk3r Cobalt, and Fel Iron wiki/Thottbot reference rows not reweighted."
+    },
+    {
+      "task": "T0047/T0052",
+      "source": "https://www.reddit.com/r/classicwow/comments/1yec7qe/does_anybody_know_how_the_arcane_salvager_works/",
+      "disposition": "December 6 indexed Arcane Salvager question; excluded from Retail numeric inference",
+      "reason": "Indexed Dec 6 2026 r/classicwow question gives assumed Double-Stitched Woolen Shoulders ranges/chances and replies speculate about bonus materials; no input-linked observed cast, item version, N/H/Q, actual skill, zero outcome or verified proc coefficient. Direct original retrieval unavailable; no measured bonus or sample to transfer. Do not promote assumed distribution or bonus explanation into Retail model. Exact thread absent from owned exhausted ledger."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published original input-linked operation export or exact held-item profile; Master may reconcile historical 7.3.5 source with existing scoped decision. Do not repeat exhausted mirrors or claim live eligibility from historical rules. T0053 done.",
+  "next_concrete_step": "Seek an independent published input-linked receipt or a verified changed exact item profile; Master may evaluate read-only profile metadata and spell-condition semantics, without conducting unauthorized processing. Do not repeat exhausted source families. T0053 done.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -3424,28 +3429,32 @@
     {
       "task": "T0047/T0052",
       "source": [
-        "https://www.bluetracker.gg/wow/topic/gb-en/17616702842-updates-from-warcraftdevs-patch-735-bfa-beta/",
-        "https://twitter.com/WarcraftDevs/status/957000982184968192",
-        "https://warcraft.wiki.gg/wiki/Patch_7.3.5_%28undocumented_changes%29",
-        "https://us.forums.blizzard.com/en/wow/t/stop-giving-me-illusion-dust/1567522",
-        "https://worldofwarcraft.blizzard.com/en-us/news/21365423"
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L175-L204",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L291-L305",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L353-L370",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L469-L484",
+        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L625-L650",
+        "https://warcraft.wiki.gg/wiki/API:C_Item.GetItemInfo"
       ],
-      "disposition": "New-to-owned-ledger primary-author archival provenance for historical expansion routing; not a numerical cohort",
-      "reason": "Blue Tracker #109 (archive timestamp 2018-01-29) reproduces WarcraftDevs status 957000982184968192, dated Jan 26 2018 by the wiki citation and the quoted Apr 2023 forum thread (already screened). Developer explicitly attributes routing to expansion rather than item level after 7.3.5, specifically TBC gear to TBC materials. The question reports ilvl 880+ TBC Timewalking gear giving Large Prismatic Shard 22449 instead of Leylight Shard 124441; no exact item IDs, operation count, material quantity or skill. This is provenance for historical material-family selection, not proof of any specific 24995/25003/30364 held variant, distribution, modern skill gate, eligibility or exact current server algorithm. Wiki classifies change as undocumented; direct original tweet and full official patch-note page not independently retrieved. Pinned research/v3/rate-changes.jsonl has no 7.3.5 entry; Master may reconcile existing scoped decisions and this archival clarification, without assuming absence from compiled pipeline or re-cataloguing. Neither tweet ID nor tracker topic appears in previous owned ledger; catalogue-wide novelty unverified."
+      "disposition": "New exact-build profile/target-condition API metadata; no actual item result or cohort",
+      "reason": "Verified public live ref Gethe/wow-ui-source 440c243e015489ff216f2f57a92530ee10643c2d (12.1.7 build 71319, already known); fetched pinned ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5. Distinct previously unscreened generated functions DoesItemMatchSpellItemCondition and DoesItemMatchTargetEnchantingSpell each accept ItemLocation and return bool; actual targeting-state behavior and DE applicability not established. GetCurrentItemLevel(ItemLocation) may return nil; GetDetailedItemLevelInfo(ItemInfo) returns actualItemLevel, previewLevel boolean, sparseItemLevel and may return nothing. GetItemCreationContext(ItemInfo) returns itemID and creationContext string; GetItemInfo returns link, quality and base level etc. Wiki documents uncached nil and 12.0.0 itemDescription addition. These are metadata acquisition candidates for resolving 24995/25003/30364 profile conflicts, not static or live eligibility results, no cast or probability. Pinned Mainline ContainerFrame.lua and both ItemButtonTemplate.lua files did not show calls to those two exact match functions; no inference about other UI paths, server gates or DE spell activation. No game actions; implementation review through Master only. Previously reviewed salvage/enchant recipe APIs are not repeated as new evidence."
+    },
+    {
+      "task": "T0042",
+      "source": "https://www.wowhead.com/cata/item=43108/ebon-pigment",
+      "disposition": "Historical indexed comment, positive-stack observation only; held and source family already catalogued",
+      "reason": "Commenter sponge reports one 3-unit Ebon Pigment 43108 event, many single-unit events, approximately 1–3 units per 20-herb stack and an expressly conjectural 1–2 average; says posted two days after patch 3.0.2. No specific herb ID, actual stack count, event log, skill/spec/build or exact date. Indexed text only; source family previously reviewed for funknut and rollocola cohorts; author not found in owned exhausted ledger, catalogue novelty not verified. Do not convert the single positive event into a histogram or universal max, the approximate ratios into measured unconditional EV or infer zeros. Previously reviewed Kaliope five-herb PTR table, Strikk3r Cobalt, and Fel Iron wiki/Thottbot reference rows not reweighted."
     },
     {
       "task": "T0047/T0052",
-      "source": [
-        "https://www.wowhead.com/ptr/spell=13262/disenchant-items",
-        "https://www.wowhead.com/spell=13262/disenchanted-items"
-      ],
-      "disposition": "Historical original comment on skill gates, held as contextual observation",
-      "reason": "Direct original comment by Feranda, PTR mirror lines 41–45, describes an unnamed required-character-level 64 item at ilvl102 blocked at Enchanting 270 with tooltip requirement 275; another required-level64 item at ilvl97 required 225. Exact item IDs, rarity, class, date, build, specialization, successful casts, material receipt and quantities not given. Do not generalize the commenter's rule to all items, infer an exact threshold at ilvl100, or transfer to modern Retail. The reported failed attempt is not a completed cast or measured zero. Same author across mirrors, no independent cohorts. Author absent from prior owned ledger; source family known, scoped novelty not asserted."
+      "source": "https://www.reddit.com/r/classicwow/comments/1yec7qe/does_anybody_know_how_the_arcane_salvager_works/",
+      "disposition": "December 6 indexed Arcane Salvager question; excluded from Retail numeric inference",
+      "reason": "Indexed Dec 6 2026 r/classicwow question gives assumed Double-Stitched Woolen Shoulders ranges/chances and replies speculate about bonus materials; no input-linked observed cast, item version, N/H/Q, actual skill, zero outcome or verified proc coefficient. Direct original retrieval unavailable; no measured bonus or sample to transfer. Do not promote assumed distribution or bonus explanation into Retail model. Exact thread absent from owned exhausted ledger."
     }
   ],
   "latest_run_source_date": "2026-12-06",
-  "latest_run": "Recovered archived Jan 26 2018 WarcraftDevs explanation (Blue Tracker Jan 29) of patch 7.3.5 expansion-based DE material routing; no exact target item or rates, current eligibility not established. Feranda original comment supplies historical unnamed ilvl102/97 skill-gate observations (270 blocked; required 275/225); failure is not a completed cast or zero. No new independent measured cohort. Repeated indexed Warmaul/Bloodfist level14/74 and Resonating Axe PTR 14/80 profiles, old Fel Iron Thottbot and guide rows remain existing evidence, not new weights. T0053 done.",
+  "latest_run": "Pinned current Retail 12.1.7.71319 generated API documents distinguish actual/sparse/preview item levels and creation context, plus two location-based spell-condition predicates; no evidence they establish Warmaul DE eligibility. Historical Ebon Pigment 43108 commenter sponge reports one three-unit positive event but no exact herb or denominator; held, indexed only. Dec 6 Arcane Salvager discussion is conjectural, not measured Retail evidence. Target searches yielded known source families; no new independent measured cohort, no JSONL. T0053 done.",
   "new_evidence_file_this_run": null,
-  "next": "Seek newly published original input-linked operation export or exact held-item profile; Master may reconcile historical 7.3.5 source with existing scoped decision. Do not repeat exhausted mirrors or claim live eligibility from historical rules. T0053 done.",
+  "next": "Seek an independent published input-linked receipt or a verified changed exact item profile; Master may evaluate read-only profile metadata and spell-condition semantics, without conducting unauthorized processing. Do not repeat exhausted source families. T0053 done.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
