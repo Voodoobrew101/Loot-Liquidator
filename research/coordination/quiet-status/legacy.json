@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-06T00:43:47.839Z",
-  "status": "active_held_nonretail_aggregate_and_tooltip_discrepancy_no_new_cohort",
+  "updated_at": "2026-12-06T01:40:25.160Z",
+  "status": "active_held_historical_model_definition_counts_and_nonretail_sources",
   "task_ids": [
     "T0047",
     "T0052",
@@ -19,62 +19,51 @@
   ],
   "newly_verified_fields_cohorts": [
     {
+      "kind": "historical model count semantics",
+      "inputIDs": [],
+      "outputIDs": [
+        22445,
+        22446,
+        22449,
+        22450
+      ],
+      "cohorts": 0,
+      "fields": "555 armor / 205 weapon-shield-offhand item definitions at ilvl102–120; 876 rare definitions ilvl100–117; epic 45/1464 definitions. Not casts; reference-only.",
+      "source": "https://legacyofwarcraft.com/db/tbc/professions/disenchanting.html"
+    },
+    {
       "kind": "source flavor exclusion",
       "inputIDs": [],
       "outputIDs": [],
       "cohorts": 0,
-      "fields": "Classic/Forever only documented; no Retail receipts",
-      "source": "https://github.com/osilvay/DisenchanterPlus"
-    },
-    {
-      "kind": "non-Retail pooled snapshots excluded",
-      "inputIDs": [
-        13856
-      ],
-      "outputIDs": [
-        11176,
-        16202,
-        14343
-      ],
-      "cohorts": 0,
-      "fields": "105/104/90 displayed DE counts; H79/78/67, H23/23/20, H3/3/3; rounded means not exact totals; no independent weighting",
-      "source": [
-        "https://ahprice.com/item/13856?server=us-rp-alliance%7CAlliance",
-        "https://ahprice.com/item/13856?server=us-pvp-horde%7CHorde",
-        "https://ahprice.com/item/13856?server=us-pvp-alliance%7CAlliance",
-        "https://ahprice.com/faq"
-      ]
+      "fields": "Two Forever-only addon pages, no public original receipts",
+      "source": "https://www.curseforge.com/wow/addons/professionsforever/files/9680289/additional-files"
     }
   ],
   "source_urls": [
-    "https://github.com/osilvay/DisenchanterPlus",
-    "https://ahprice.com/item/13856?server=us-rp-alliance%7CAlliance",
-    "https://ahprice.com/item/13856?server=us-pvp-horde%7CHorde",
-    "https://ahprice.com/item/13856?server=us-pvp-alliance%7CAlliance",
-    "https://ahprice.com/faq",
-    "https://www.wowhead.com/item=24995/warmaul-legplates",
-    "https://www.wowhead.com/wotlk/item=24995/warmaul-legplates",
-    "https://warcraft.wiki.gg/wiki/Warmaul_Legplates"
+    "https://legacyofwarcraft.com/db/tbc/professions/disenchanting.html",
+    "https://www.curseforge.com/wow/addons/professionsforever/files/9680289/additional-files",
+    "https://www.curseforge.com/wow/addons/profession-profit-forever"
   ],
-  "numeric_summary": "New DisenchanterPlus source screen explicitly supports Classic/Forever, not Retail. Newly screened ahprice Runecloth Belt cumulative snapshots are non-Retail, overlapping and rounded; no admission. Indexed Warmaul 24995 tooltip discrepancy (14/74) not reproducible in direct Live extract; no live eligibility or operation-linked yields verified. No new Retail numerical cohort or evidence JSONL.",
+  "numeric_summary": "Historical TBC 2.4.3 group model explicitly distinguishes item-definition counts from operations; no independent new measurement or current Retail transfer. Two newly screened Forever addon sources excluded. No new Retail cohort, numerical admission or evidence JSONL.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Historical Fel Iron 23424 report of eight stacks and one unidentified blue gem; separate Mithril 3858 unconsumed-input failure clarifies why unsuccessful attempts cannot be counted as zero-output casts. Both sources belong to existing catalogue families and are held, not reweighted. Current Live tooltip extracts for 24995/25003/30364 show level 14 but no Looter table or actual eligibility. No new admitted measured fields or evidence JSONL.",
-  "verified_parent_sha": "3b3c1254a9a4fb44c639bc94ec02173c4907c82e",
-  "verified_commit_sha": "3b3c1254a9a4fb44c639bc94ec02173c4907c82e",
-  "commit_note": "Pinned branch head verified before status-only write; resulting commit cannot self-reference and will be checked by immutable commit and branch read-back.",
+  "preserved_prior_status_summary": "New DisenchanterPlus source screen explicitly supports Classic/Forever, not Retail. Newly screened ahprice Runecloth Belt cumulative snapshots are non-Retail, overlapping and rounded; no admission. Indexed Warmaul 24995 tooltip discrepancy (14/74) not reproducible in direct Live extract; no live eligibility or operation-linked yields verified. No new Retail numerical cohort or evidence JSONL.",
+  "verified_parent_sha": "92f1d035ee44f079d203309b01f6b62430f91995",
+  "verified_commit_sha": "92f1d035ee44f079d203309b01f6b62430f91995",
+  "commit_note": "Verified pinned pre-write branch SHA; status commit cannot reference itself; resulting SHA verified by immutable and current branch read-back after write.",
   "backlog_triage": {
     "admitted": 0,
-    "reviewable": "Only independent new original Retail operation-linked receipts or supported means.",
-    "held": "Non-Retail source profiles, overlapping aggregates, unresolved indexed tooltip discrepancy.",
-    "duplicate": "Existing catalogue source families and previously reviewed 45-belt report not reweighted.",
-    "cutoff": "T0053 remains done."
+    "reviewable": "New independent source-supported Retail means or exact cast receipts",
+    "held": "Historical group model counts are item definitions, not operations; non-Retail sources; unresolved exact Retail profile.",
+    "duplicate": "Existing historical model family and repeated target searches not reweighted.",
+    "cutoff": "T0053 remains done; owner catalogue not repeated."
   },
   "blockers": [
-    "No new exact-input Retail operation ledger or independent supported new mean for 24995/25003/30364/36909/23424.",
-    "Current 24995 variant, eligibility, N/H/Q, zeros, skill/spec/build remain unresolved; direct Live extract lacks Looter rows.",
-    "DisenchanterPlus code not audited; ahprice raw events and collection profile unavailable; Reddit direct retrieval blocked.",
-    "Novelty checked against owned ledger only; cutoff catalogue not reprocessed."
+    "Current 24995/25003/30364 eligibility, actual variant, skill/spec/build, N/H/Q, zeros and histograms unresolved.",
+    "No independent new operation-linked or supported mean for Cobalt 36909, Fel Iron 23424 or queued legacy milling in fresh searches.",
+    "New addon source code and packages not audited; no public raw event files on inspected pages.",
+    "Novelty checked against owned ledger; full scoped catalogue not reprocessed."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -3078,10 +3067,28 @@
       ],
       "disposition": "Existing source family; discrepancy in indexed vs directly retrieved tooltip, no new measured fields",
       "reason": "Indexed Live search extract displays ilvl14 required26 and ilvl74 required5; direct Live extract lines 56–66 only shows ilvl14 required26. WotLK Classic page shows ilvl108, skill 275, wiki shows ilvl31. The second indexed tooltip cannot be independently confirmed in direct retrieval and is not proof of a variant, a new level mapping or current eligibility. No Looter table or cast-linked material records. Existing Cobalt Strikk3r, Fel Iron loler, Netherweave Bracers Scott75 and Jakebees results surfaced; already catalogued, no reweight."
+    },
+    {
+      "task": "T0047/T0052",
+      "source": "https://legacyofwarcraft.com/db/tbc/professions/disenchanting.html",
+      "disposition": "New-to-owned-ledger group table path, existing historical model family; held, no independent empirical weight",
+      "reason": "Direct lines 43–46 and 116–159 explicitly define patch 2.4.3 game-data model, 11,018 item definitions (not casts). Uncommon ilvl102–120: 555 armor definitions with Arcane Dust 22445 75% modeled range 2–5, Greater Planar Essence 22446 22% range 1–2, Large Prismatic Shard 22449 3% range unstated; 205 weapon/shield/off-hand definitions with 22% dust, 75% essence, 3% shard and same stated ranges. Rare ilvl100–117: 876 armor/weapon definitions, 99.5% Large Prismatic Shard 22449 and 0.50% Void Crystal 22450, quantities unstated. Epic ilvl95–100 and 105–164: 45 and 1464 definitions respectively, modeled Void Crystal 22450 100%, range 1–2. Do not treat definition counts as N/H or assume unspecified shard stack is 1. Same historical provider/model family previously examined; no original observation ledger, source file provenance, exact held itemLink, skill/spec or live eligibility. Do not transfer to Retail or reweight existing model."
+    },
+    {
+      "task": "T0047/T0052/T0042",
+      "source": "https://www.curseforge.com/wow/addons/professionsforever/files/9680289/additional-files",
+      "disposition": "New exact release capture-method screen, excluded non-Retail",
+      "reason": "Direct ThreeLights v0.10.3 release (Nov 18 2026; Forever 1.60.1 only), lines 295–297 documents account-wide observed results keyed by quality/type/level and build, with displayed occurrence and averages; threshold 100 is UI reliability policy, not a sample size. No public original event file, actual item IDs, N/H/Q or zero-inclusive histograms exposed. Underlying source and package not audited. Do not import example percentages, mean, or Forever observations as Retail."
+    },
+    {
+      "task": "T0047/T0052",
+      "source": "https://www.curseforge.com/wow/addons/profession-profit-forever",
+      "disposition": "New-to-owned-ledger valuation helper screen; excluded non-Retail",
+      "reason": "Sagnew project 1811570, v0.4.5 Dec 4 2026, direct listing lines 105–139 and 179–181: Forever 1.60.1 only, crafting and disenchant valuation based on auction/vendor comparisons. No original processing cohort or capture schema published on inspected page. Code/package not audited."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek independently published new Retail cast-linked output receipts or source-supported means for 24995 and matched profiles, Cobalt/Fel Iron, and legacy milling. Do not repoll excluded Forever sources or existing cumulative snapshots. Keep T0053 closed.",
+  "next_concrete_step": "Seek independently published new Retail cast-linked output receipts or supported means for 24995 and matched profiles, Cobalt/Fel Iron, and legacy milling; do not repeat historical model tables or excluded Forever listings without new original data. Keep T0053 closed.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -3091,36 +3098,27 @@
   },
   "sources_reviewed_this_run": [
     {
+      "task": "T0047/T0052",
+      "source": "https://legacyofwarcraft.com/db/tbc/professions/disenchanting.html",
+      "disposition": "New-to-owned-ledger group table path, existing historical model family; held, no independent empirical weight",
+      "reason": "Direct lines 43–46 and 116–159 explicitly define patch 2.4.3 game-data model, 11,018 item definitions (not casts). Uncommon ilvl102–120: 555 armor definitions with Arcane Dust 22445 75% modeled range 2–5, Greater Planar Essence 22446 22% range 1–2, Large Prismatic Shard 22449 3% range unstated; 205 weapon/shield/off-hand definitions with 22% dust, 75% essence, 3% shard and same stated ranges. Rare ilvl100–117: 876 armor/weapon definitions, 99.5% Large Prismatic Shard 22449 and 0.50% Void Crystal 22450, quantities unstated. Epic ilvl95–100 and 105–164: 45 and 1464 definitions respectively, modeled Void Crystal 22450 100%, range 1–2. Do not treat definition counts as N/H or assume unspecified shard stack is 1. Same historical provider/model family previously examined; no original observation ledger, source file provenance, exact held itemLink, skill/spec or live eligibility. Do not transfer to Retail or reweight existing model."
+    },
+    {
       "task": "T0047/T0052/T0042",
-      "source": "https://github.com/osilvay/DisenchanterPlus",
-      "disposition": "New-to-owned-ledger recorder screen; non-Retail, no measured cohort",
-      "reason": "Direct author README lines 197–207 and 225–230: history archiving and expected material yields, supported Forever interface 16001, Classic TBC interfaces 20505/20506, SoD/Hardcore/Anniversary. Repository listing contains Camelot and TBC TOCs, no advertised Retail target. No public exact-input original receipts recovered; code and historical package versions not audited. Not a current Retail baseline."
+      "source": "https://www.curseforge.com/wow/addons/professionsforever/files/9680289/additional-files",
+      "disposition": "New exact release capture-method screen, excluded non-Retail",
+      "reason": "Direct ThreeLights v0.10.3 release (Nov 18 2026; Forever 1.60.1 only), lines 295–297 documents account-wide observed results keyed by quality/type/level and build, with displayed occurrence and averages; threshold 100 is UI reliability policy, not a sample size. No public original event file, actual item IDs, N/H/Q or zero-inclusive histograms exposed. Underlying source and package not audited. Do not import example percentages, mean, or Forever observations as Retail."
     },
     {
-      "task": "T0042/T0050 standing legacy DE",
-      "source": [
-        "https://ahprice.com/item/13856?server=us-rp-alliance%7CAlliance",
-        "https://ahprice.com/item/13856?server=us-pvp-horde%7CHorde",
-        "https://ahprice.com/item/13856?server=us-pvp-alliance%7CAlliance",
-        "https://ahprice.com/faq"
-      ],
-      "disposition": "Excluded Forever cumulative display; newly screened item, existing provider",
-      "reason": "Indexed Dec 5 Runecloth Belt 13856 ilvl51 armor source snapshots differ: 105 DE with Dream Dust 11176 H79, Lesser Eternal Essence 16202 H23, Small Brilliant Shard 14343 H3; 104 DE H78/23/3; 90 DE H67/20/3. Ranges 2–5, 1–2, 1; displayed rounded unconditional means 2.5,0.3,0.0. Provider says all realms pooled and switches from Classic prior to observations at 5 recorded DEs. Do not sum snapshots, back-calculate totals from rounded means, interpret 0.0 as zero quantity, infer profile or transfer to Retail. Underlying event records, skill, buff state, version, full histograms and collection dates unverified; site explicitly Forever. Prior 45-belt Reddit buff report already screened, direct reopening failed; not another cohort. No prices retained. Do not repoll these snapshots."
-    },
-    {
-      "task": "T0047",
-      "source": [
-        "https://www.wowhead.com/item=24995/warmaul-legplates",
-        "https://www.wowhead.com/wotlk/item=24995/warmaul-legplates",
-        "https://warcraft.wiki.gg/wiki/Warmaul_Legplates"
-      ],
-      "disposition": "Existing source family; discrepancy in indexed vs directly retrieved tooltip, no new measured fields",
-      "reason": "Indexed Live search extract displays ilvl14 required26 and ilvl74 required5; direct Live extract lines 56–66 only shows ilvl14 required26. WotLK Classic page shows ilvl108, skill 275, wiki shows ilvl31. The second indexed tooltip cannot be independently confirmed in direct retrieval and is not proof of a variant, a new level mapping or current eligibility. No Looter table or cast-linked material records. Existing Cobalt Strikk3r, Fel Iron loler, Netherweave Bracers Scott75 and Jakebees results surfaced; already catalogued, no reweight."
+      "task": "T0047/T0052",
+      "source": "https://www.curseforge.com/wow/addons/profession-profit-forever",
+      "disposition": "New-to-owned-ledger valuation helper screen; excluded non-Retail",
+      "reason": "Sagnew project 1811570, v0.4.5 Dec 4 2026, direct listing lines 105–139 and 179–181: Forever 1.60.1 only, crafting and disenchant valuation based on auction/vendor comparisons. No original processing cohort or capture schema published on inspected page. Code/package not audited."
     }
   ],
   "latest_run_source_date": "2026-12-06",
-  "latest_run": "New DisenchanterPlus source screen explicitly supports Classic/Forever, not Retail. Newly screened ahprice Runecloth Belt cumulative snapshots are non-Retail, overlapping and rounded; no admission. Indexed Warmaul 24995 tooltip discrepancy (14/74) not reproducible in direct Live extract; no live eligibility or operation-linked yields verified. No new Retail numerical cohort or evidence JSONL.",
+  "latest_run": "Historical TBC 2.4.3 group model explicitly distinguishes item-definition counts from operations; no independent new measurement or current Retail transfer. Two newly screened Forever addon sources excluded. No new Retail cohort, numerical admission or evidence JSONL.",
   "new_evidence_file_this_run": null,
-  "next": "Seek independently published new Retail cast-linked output receipts or source-supported means for 24995 and matched profiles, Cobalt/Fel Iron, and legacy milling. Do not repoll excluded Forever sources or existing cumulative snapshots. Keep T0053 closed.",
+  "next": "Seek independently published new Retail cast-linked output receipts or supported means for 24995 and matched profiles, Cobalt/Fel Iron, and legacy milling; do not repeat historical model tables or excluded Forever listings without new original data. Keep T0053 closed.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
