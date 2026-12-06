@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-06T11:10:40.527Z",
-  "status": "active_new_source_screen_no_independent_numeric_cohort",
+  "updated_at": "2026-12-06T12:13:20.684Z",
+  "status": "active_new_equipment_identity_context_no_independent_numeric_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -7248,21 +7248,160 @@
       "finding": "December 4 upstream commit introduces nightly static Retail community Lua export, distinct from the Dec 3 public destroy API. Source code directly groups by game_version_id and yield_key across collectors/epochs; sums casts, inputs, single, and per-output amount/hits into epoch 0, without per-epoch build, contributor lineage, profile or histograms. SQL SUM of nullable inputs/single/hits may represent only non-null contributors; cannot use mixed-coverage sums as matching denominators. No current-patch eligibility, item-level band or zero completeness established by export. The API's plausibility filters and patch selection are not applied by this raw community export query. A real export may offer source-reported exact numerators or partial per-input context for rank-specific ores/herbs, pending scoped deduplication and denominator review; do not use source examples or synthetic tests as observations.",
       "access": "EU and US documented public URLs inaccessible via web tool; EU download also failed (URL not successfully opened). No gzip payload or response body obtained. Dec 5 backend lock/pool repairs justify one bounded recheck of documented public destroy API for 237362/236761/272246; all three inaccessible, no HTTP response or status established. No authentication or private data attempted.",
       "disposition": "new source contract held pending public payload and lineage/coverage review; no independent cohort, no numerical field advanced."
+    },
+    {
+      "category": "new_official_equipped_variant_context_not_processing",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "screened_on": "2026-12-06T12:13:20.684Z",
+      "findings": [
+        {
+          "inputItemID": 272246,
+          "inputName": "Miststalker's Wristbands",
+          "quality": "EPIC",
+          "item_class": 4,
+          "item_subclass": 2,
+          "slot": "WRIST",
+          "actual_at_cast_ilvl": null,
+          "actual_at_cast_bonus": null,
+          "actual_build": null,
+          "skill": null,
+          "specialization": null,
+          "completed_casts": null,
+          "castsWithDrop": null,
+          "totalQuantity": null,
+          "zero_outcomes": null,
+          "histogram": null,
+          "source": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/timepioneer/",
+          "equipped_item_level": 308,
+          "bonus_list": [
+            6652,
+            13696,
+            13662,
+            12842
+          ],
+          "context": 110,
+          "indexed_item_level": 308
+        },
+        {
+          "inputItemID": 272246,
+          "inputName": "Miststalker's Wristbands",
+          "quality": "EPIC",
+          "item_class": 4,
+          "item_subclass": 2,
+          "slot": "WRIST",
+          "actual_at_cast_ilvl": null,
+          "actual_at_cast_bonus": null,
+          "actual_build": null,
+          "skill": null,
+          "specialization": null,
+          "completed_casts": null,
+          "castsWithDrop": null,
+          "totalQuantity": null,
+          "zero_outcomes": null,
+          "histogram": null,
+          "source": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/destromath/pacifisting/",
+          "equipped_item_level": 321,
+          "bonus_list": [
+            6652,
+            13695,
+            13662,
+            12846
+          ],
+          "context": 110,
+          "indexed_item_level": 321
+        }
+      ],
+      "stale_index_leads": [
+        {
+          "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/sargeras/toestub/",
+          "indexed_target_name": "Miststalker's Wristbands",
+          "indexed_target_ilvl": 295,
+          "direct_wrist_itemID": 251135,
+          "direct_wrist_ilvl": 334,
+          "direct_wrist_name": "Fury-fletched Armlets"
+        },
+        {
+          "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/moochach%C3%B8/",
+          "indexed_target_name": "Miststalker's Wristbands",
+          "indexed_target_ilvl": 295,
+          "direct_wrist_itemID": 244576,
+          "direct_wrist_ilvl": 331,
+          "direct_wrist_name": "Silvermoon Agent's Deflectors"
+        }
+      ],
+      "disposition": "Direct public Blizzard Armory raw HTML HTTP 200 wrist objects verify exact item ID, epic leather armor, context 110 and two new bonus/context combinations: ilvl308 with [6652,13696,13662,12842] (previous verified same bonus list context 55), and ilvl321 with [6652,13695,13662,12846] (different from previous context110 bonus list with 13696). Two new 295 search snippets instead have different items in fresh raw HTML, so 295 target identity is not verified. Equipped identities do not prove at-cast eligibility, profile, quantities or historical bonus list; no numerical drop admission."
     }
   ],
-  "newly_verified_fields_or_cohorts": [],
+  "newly_verified_fields_or_cohorts": [
+    {
+      "inputItemID": 272246,
+      "inputName": "Miststalker's Wristbands",
+      "quality": "EPIC",
+      "item_class": 4,
+      "item_subclass": 2,
+      "slot": "WRIST",
+      "actual_at_cast_ilvl": null,
+      "actual_at_cast_bonus": null,
+      "actual_build": null,
+      "skill": null,
+      "specialization": null,
+      "completed_casts": null,
+      "castsWithDrop": null,
+      "totalQuantity": null,
+      "zero_outcomes": null,
+      "histogram": null,
+      "source": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/timepioneer/",
+      "equipped_item_level": 308,
+      "bonus_list": [
+        6652,
+        13696,
+        13662,
+        12842
+      ],
+      "context": 110,
+      "indexed_item_level": 308
+    },
+    {
+      "inputItemID": 272246,
+      "inputName": "Miststalker's Wristbands",
+      "quality": "EPIC",
+      "item_class": 4,
+      "item_subclass": 2,
+      "slot": "WRIST",
+      "actual_at_cast_ilvl": null,
+      "actual_at_cast_bonus": null,
+      "actual_build": null,
+      "skill": null,
+      "specialization": null,
+      "completed_casts": null,
+      "castsWithDrop": null,
+      "totalQuantity": null,
+      "zero_outcomes": null,
+      "histogram": null,
+      "source": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/destromath/pacifisting/",
+      "equipped_item_level": 321,
+      "bonus_list": [
+        6652,
+        13695,
+        13662,
+        12846
+      ],
+      "context": 110,
+      "indexed_item_level": 321
+    }
+  ],
   "newly_verified_cohorts": [],
   "numeric_fields_advanced": [],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.wowhead.com/ptr/item=275217/nexus-captains-phaseblade?bonus=6652:13334:12793&ilvl=259&spec=577",
-    "https://github.com/sahammer/SimpleWowExporters/commit/03e374307c13fbac97087996c760bad24d3780a4",
-    "https://github.com/Dude2207/EnchantHelper/blob/HEAD/README.md",
-    "https://github.com/Nafancheg/VendorFloor/blob/HEAD/README.md",
-    "https://github.com/Teozard/bagsmith/blob/HEAD/README.md",
-    "https://github.com/ZariasKobold/auctionator-profit-guide/blob/HEAD/README.md",
-    "https://github.com/koydas/koydas-ah/blob/HEAD/README.md"
+    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/timepioneer/",
+    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/destromath/pacifisting/",
+    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/sargeras/toestub/",
+    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/moochach%C3%B8/"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -17250,137 +17389,138 @@
         "skill": null,
         "specialization": null
       }
+    },
+    {
+      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/sargeras/toestub/",
+      "indexed_target_name": "Miststalker's Wristbands",
+      "indexed_target_ilvl": 295,
+      "direct_wrist_itemID": 251135,
+      "direct_wrist_ilvl": 334,
+      "direct_wrist_name": "Fury-fletched Armlets",
+      "task_ids": [
+        "T0049"
+      ],
+      "screened_on": "2026-12-06T12:13:20.684Z",
+      "disposition": "held_stale_index_equipment_changed",
+      "reason": "Fresh official wrist object does not contain target 272246; indexed item name/level alone insufficient. Do not reuse snapshot as a completed operation."
+    },
+    {
+      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/moochach%C3%B8/",
+      "indexed_target_name": "Miststalker's Wristbands",
+      "indexed_target_ilvl": 295,
+      "direct_wrist_itemID": 244576,
+      "direct_wrist_ilvl": 331,
+      "direct_wrist_name": "Silvermoon Agent's Deflectors",
+      "task_ids": [
+        "T0049"
+      ],
+      "screened_on": "2026-12-06T12:13:20.684Z",
+      "disposition": "held_stale_index_equipment_changed",
+      "reason": "Fresh official wrist object does not contain target 272246; indexed item name/level alone insufficient. Do not reuse snapshot as a completed operation."
     }
   ],
-  "next_concrete_step": "Seek new original published Retail operation receipts or a genuinely accessible community export payload for 272246, 237362/237363, 237359/237361, 237364/237365, 236761 and linked ranked outputs; require at-cast profile, lineage, actual completed operation coverage and refund basis. Do not recycle unchanged guide, collector, or Looter snapshots.",
+  "next_concrete_step": "Seek genuinely new original Retail completed-operation receipts or accessible community export with denominator, rank IDs, actual at-cast variant/profile, build and lineage for 272246, 237362/237363, 237359/237361, 237364/237365, 236761 and ranked outputs. Do not repeat unchanged Looter/guide/collector sources or collect more equipped instances without a processing link.",
   "commit_sha": null,
-  "verified_commit_sha": "6988b450c52391557b109ed5d4b6aa3d2706ee5c",
-  "commit_note": "Prior immutable 6988b450c52391557b109ed5d4b6aa3d2706ee5c matched current owned blob 728a09b32af498c595aba950fc336b7dbdac294a; current commit will be verified separately by immutable and branch read-back. No forced ref changes.",
+  "verified_commit_sha": "d590333da928043e09c5e4ad18abc33de598abfa",
+  "commit_note": "Previous immutable d590333da928043e09c5e4ad18abc33de598abfa matched owned blob ffa492e9e2c4da42e7a025fbf812acc6aca3f965. This status write uses that blob SHA as a conflict check; current immutable commit and branch read-back verified separately. Self SHA intentionally null.",
   "new_leads_screened": [
     {
-      "url": "https://github.com/Dude2207/EnchantHelper/blob/HEAD/README.md",
-      "blob_sha": "d63c5337bd992941effc447bd2ca5db8b81a9d21",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/timepioneer/",
       "task_ids": [
-        "T0026",
-        "T0049",
-        "T0039",
-        "T0045"
+        "T0049"
       ],
-      "screened_on": "2026-12-06T11:10:40.527Z",
-      "disposition": "excluded_wrong_flavor_or_duplicate_project_lineage",
-      "reason": "Explicit WoW Forever; material amounts/chances are Classic reference values, local SavedVariables track personal results. No public Retail processing ledger. README directly inspected; full archives and player saves not inspected.",
+      "screened_on": "2026-12-06T12:13:20.684Z",
+      "disposition": "verified_equipped_variant_context_only",
       "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
+        "inputItemID": 272246,
+        "inputName": "Miststalker's Wristbands",
+        "quality": "EPIC",
+        "item_class": 4,
+        "item_subclass": 2,
+        "slot": "WRIST",
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonus": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null
+        "source": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/timepioneer/",
+        "equipped_item_level": 308,
+        "bonus_list": [
+          6652,
+          13696,
+          13662,
+          12842
+        ],
+        "context": 110,
+        "indexed_item_level": 308
       }
     },
     {
-      "url": "https://github.com/Nafancheg/VendorFloor/blob/HEAD/README.md",
-      "blob_sha": "169817b089d7b620f29656ace3f89380e6aef27a",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/destromath/pacifisting/",
       "task_ids": [
-        "T0026",
-        "T0049",
-        "T0039",
-        "T0045"
+        "T0049"
       ],
-      "screened_on": "2026-12-06T11:10:40.527Z",
-      "disposition": "excluded_wrong_flavor_or_duplicate_project_lineage",
-      "reason": "README identifies upstream Bencepo project and Forever tables/local results. Same upstream lineage, not independent study; website sharing concerns prices/profit. README directly inspected; full archives and player saves not inspected.",
+      "screened_on": "2026-12-06T12:13:20.684Z",
+      "disposition": "verified_equipped_variant_context_only",
       "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
+        "inputItemID": 272246,
+        "inputName": "Miststalker's Wristbands",
+        "quality": "EPIC",
+        "item_class": 4,
+        "item_subclass": 2,
+        "slot": "WRIST",
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonus": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null
+        "source": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/destromath/pacifisting/",
+        "equipped_item_level": 321,
+        "bonus_list": [
+          6652,
+          13695,
+          13662,
+          12846
+        ],
+        "context": 110,
+        "indexed_item_level": 321
       }
     },
     {
-      "url": "https://github.com/Teozard/bagsmith/blob/HEAD/README.md",
-      "blob_sha": "452c9718b56db76264f76a1899a21fe317976905",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/sargeras/toestub/",
+      "indexed_target_name": "Miststalker's Wristbands",
+      "indexed_target_ilvl": 295,
+      "direct_wrist_itemID": 251135,
+      "direct_wrist_ilvl": 334,
+      "direct_wrist_name": "Fury-fletched Armlets",
       "task_ids": [
-        "T0026",
-        "T0049",
-        "T0039",
-        "T0045"
+        "T0049"
       ],
-      "screened_on": "2026-12-06T11:10:40.527Z",
-      "disposition": "excluded_wrong_flavor_or_duplicate_project_lineage",
-      "reason": "README identifies Shweep8 BagSmith lineage and Forever-only client. Local disenchant result UI and mock tests are not published Retail operation receipts. README directly inspected; full archives and player saves not inspected.",
-      "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null
-      }
+      "screened_on": "2026-12-06T12:13:20.684Z",
+      "disposition": "held_stale_index_equipment_changed"
     },
     {
-      "url": "https://github.com/ZariasKobold/auctionator-profit-guide/blob/HEAD/README.md",
-      "blob_sha": "e2f30303dc09e927189846229f6ec02220bbe31e",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/moochach%C3%B8/",
+      "indexed_target_name": "Miststalker's Wristbands",
+      "indexed_target_ilvl": 295,
+      "direct_wrist_itemID": 244576,
+      "direct_wrist_ilvl": 331,
+      "direct_wrist_name": "Silvermoon Agent's Deflectors",
       "task_ids": [
-        "T0026",
-        "T0049",
-        "T0039",
-        "T0045"
+        "T0049"
       ],
-      "screened_on": "2026-12-06T11:10:40.527Z",
-      "disposition": "excluded_wrong_flavor_or_duplicate_project_lineage",
-      "reason": "v0.1.1 explicitly Forever; ledger matches purchase/sale mail and price confidence, not empirical disenchant outcomes. README directly inspected; full archives and player saves not inspected.",
-      "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null
-      }
-    },
-    {
-      "url": "https://github.com/koydas/koydas-ah/blob/HEAD/README.md",
-      "blob_sha": "360f597457b0e8a73a8e468ce950ae24af96c9b8",
-      "task_ids": [
-        "T0026",
-        "T0049",
-        "T0039",
-        "T0045"
-      ],
-      "screened_on": "2026-12-06T11:10:40.527Z",
-      "disposition": "excluded_wrong_flavor_or_duplicate_project_lineage",
-      "reason": "v0.15.0 explicitly Forever 1.60.1 interface 16001; recipe/AH sales ledger, not processing observations. README directly inspected; full archives and player saves not inspected.",
-      "source_reported": {
-        "inputItemID": null,
-        "outputItemID": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null
-      }
+      "screened_on": "2026-12-06T12:13:20.684Z",
+      "disposition": "held_stale_index_equipment_changed"
     }
   ],
   "catalogue_checkpoint": {
@@ -17396,14 +17536,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "6988b450c52391557b109ed5d4b6aa3d2706ee5c",
+  "previous_verified_status_commit_sha": "d590333da928043e09c5e4ad18abc33de598abfa",
   "current_search_delta": {
-    "date_window": "2026-12-06T11:10:40.527Z",
+    "date_window": "2026-12-06T12:13:20.684Z",
     "channels": [
-      "Refreshed branch reads of README, evidence-format, mechanics, role and current queue; preserved prior catalogue ownership.",
-      "Recent cross-domain searches on disenchant, Tin/Copper/Silver, Diamond, and milling returned existing source families or non-processing market/guide content; no repeated transcription.",
-      "GitHub repository searches for newly pushed disenchant, crafting, salvage and profession collectors; five previously unlisted README blobs inspected, all Forever or derivative Forever projects."
+      "Refreshed branch and read all five required instruction/queue files; verified previous immutable status matches current blob.",
+      "New recent Reddit/Blizzard forum/item and guide searches across DE, Tin/Copper/Silver/Diamond and milling returned existing source families and no original new cohorts. No repeated transcription of Cardinalai, Runecloth Belt or derivative leveling budgets.",
+      "Four new official Armory equipment leads checked using direct raw HTML; two exact 272246 variant contexts verified, two stale 295 snippets rejected."
     ],
-    "result": "Zero independent numerical or at-cast identity admissions. Five new source screens retained; no new evidence JSONL, no shared edits. Full collector archives and private player saves not inspected."
+    "result": "Two new equipped variant identity contexts, zero new at-cast identity or numerical processing admissions. No new evidence JSONL; no shared changes."
   }
 }
