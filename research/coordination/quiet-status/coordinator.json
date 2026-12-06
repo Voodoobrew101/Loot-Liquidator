@@ -1,30 +1,31 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-06T11:07:52.120Z",
-  "status": "active_issue97_transport_recovered_group_schema_still_held",
+  "updated_at": "2026-12-06T12:13:20.285Z",
+  "status": "active_issue97_token_and_shape_dictionaries_recovered_columns_held",
   "task_ids": [
     "T0003",
     "T0039",
     "T0026"
   ],
   "exact_gaps_targeted": [
-    "Recover existing consented issue #97 export transport without asking for duplicate studies; identify exact remaining canonical intake incompatibility while respecting community-review ownership. Method/expansion/cohort composition not yet decoded; task IDs are possible downstream gaps only."
+    "Recover LLG4 internal format for issue 97 without assuming any operation count, value mapping or original byte reconstruction. Distinguish lossless transport from scientific admission; leave owner-authorized community intake ownership intact."
   ],
   "newly_verified_fields_cohorts": [
-    "Actual issue #97 pasted complete JSON (64,297 ASCII bytes, matching daily-state recorded size) recovered with a bounded independently implemented ASCII13 decoder and DEFLATE reader. Ascending ASCII 33..126 except double quote, backslash and vertical bar; pairs high digit first, base 91, value <8192, emit 13 bits MSB-first. 64,122 symbols yield exactly 52,099 compressed bytes and one zero pad bit. Zlib header 78da, valid FCHECK, no preset dictionary.",
-    "Two DEFLATE blocks expand to exactly declared 178,329 groupBytes; Adler-32 edcd0bd5 matches stream trailer and exact stream end. Binary magic LLG4, not raw JSON. Embedded build label 1.0.1-craft-export-test.59425f1d4; GitHub commit lookup of abbreviation returned HTTP 422. Declared original JSON size 4,894,427 remains unverified; no grouped-record parser, no reconstructed operations or validated source fields. No raw character identifiers copied into this status.",
-    "Current main validator only unpacks transfer/1 zlib-base64. Seven inspected branch CraftRecording.lua versions also lack ascii13 / craft-groups producer. Need exact LLG4 packer/unpacker schema rather than invent group dictionary, operation IDs, profiles, zero outcomes or recipe data. Keep #97 held under community maintainer; this transport receipt is not admission or a request to duplicate their work."
+    "Checksum-verified grouped payload parsed beyond outer transport: unsigned base-128 varint count 7905, then prefix-length/suffix-length/suffix-byte string dictionary; all 7905 entries distinct and individually valid JSON scalars (3070 quoted, 4833 numeric, 2 boolean), end offset 82798 (zero-based). No field values attributed to records yet.",
+    "Following varint count 89; each shape is length plus signed zigzag cumulative 1-based dictionary indices, reset to zero per shape. All 89 shapes decoded and every referenced dictionary entry is a quoted JSON token; end offset 84378. Shape 41 (zero-based) lists all 15 expected top-level cast-log keys, and multiple other shapes include method, recipeID, operationID, inputs, outputs, outputCoverage and schemaVersion. This validates structural recovery, not a measurement count.",
+    "Remaining stream begins varints 5063,10937,100. Candidate layout (root reference, container count, group count) is explicitly unverified. Candidate group header kind/key/rows followed by per-column encoding fits two initial groups (empty array and length-one array) and reaches a length-two array group with 28 rows and column mode 1 at offset 85788. Mode 0 candidate uses zigzag delta values; mode 1 and reference semantics unresolved. These group counts are not cast counts. No original JSON, complete source cohort, observed operation, or new numerical admission verified."
   ],
   "source_links": [
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/validate_craft_export.py",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/daily-state.json"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "2e0f13878fee742f60365e3730cad77ae6abb0ea",
-  "verified_commit_sha": "50bee03acb1771e60e4f1d13ea71df18c762e5f6",
-  "checked_research_branch_head_before_status_write": "50bee03acb1771e60e4f1d13ea71df18c762e5f6",
+  "previous_checkpoint": "0397bdcb46fa289f7958ed5820f9de429fc36530",
+  "verified_commit_sha": "50516ee22f5335835c1167c298275b7cdc3f835f",
+  "checked_research_branch_head_before_status_write": "50516ee22f5335835c1167c298275b7cdc3f835f",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -40,8 +41,8 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read current charter, owner plan/pass1, v3 README/role/schema/mechanics/queue/strategy/flags (selected sections), build prepare/review and existing canonical validator. Existing main CI 47545558326 and research 50bee03a CI 47639750068 passed; #22/#23 closed unmerged. Actual four worker completed results retrieved: Midnight 6988b450, War Within 1c7c0863, Dragonflight 9cae98bb, Legacy 50bee03a. No new admitted cohorts reported.",
-    "Executed actual issue payload outer decode twice in isolated JS, with second run enforcing size bound, valid alphabet/pairs/padding/header, DEFLATE distance and length, exact stream end, group length, Adler-32 and magic. No native codec, exact producer, full inner JSON, canonical intake, build/runtime or game test executed. No new CI triggered deliberately."
+    "Read exact main charter, integration plan/pass 1, research instructions/schema/mechanics, current queue/strategy and flags.jsonl (large files selectively inspected), and current build prepare/review/validator code. Main and research push runs 47545558326 and 47645120410 respectively reported success; not new executions. Four worker checkpoints read; direct automation result get returned action-not-found, so worker execution not independently verified. TWW status reports new fixed-stack reference fields for 212061, not independently verified here.",
+    "Re-executed outer decode for checksum and boundaries, then wrote independent bounded JS parser for prefix dictionary, signed-delta object shapes and candidate column layout. All 7905 JSON token parses and 89 quoted-key shape checks succeeded; total grouped bytes 178329 and Adler32 edcd0bd5 matched. Candidate grouping stops at unknown mode 1; no canonical validator, full runtime, client test or scientific numerical admission. Candidate producer branch fix/craft-capture-memory and fix/easy-export-upload-20261125 source checks found no LLG4 implementation in CraftRecording.lua or current validator; issue 97 has held-status request for unmodified pages and no replacement payload observed."
   ],
   "blockers": [
     "Need exact Retail ItemSparse/DB2 bytes plus hotfix provenance for 71240 (US/EU) and 70961 where still distributed; no changed flag or false denial verified. Preserve earlier historical applicability corrections and ten scoped mask candidates without applying or clearing them.",
@@ -127,7 +128,8 @@
     "2026-12-06: Tradewright watch/settle interleaving and same-input unrelated inventory movements can contaminate accepted-window records in isolated synthetic source-function execution. Need existing consented raw event/operation logs or provider-documented validation of timing, nominal input, output identities and matched denominator/zero/refund populations. Real frequency, whether the 507/480 discrepancy arose this way, and actual addon effect remain unknown. Lua 5.4 fixture not a full producer or Retail client test. No numerical admission.",
     "New Tradewright desktop transport: need consented original populated Retail personal or public community data bytes, version/hash and actual matching event/profile/build/refund/zero coverage; repository stubs contain no records. Restore identity cannot establish unique operation identity; do not infer actual collisions. Worker checkpoints war-within 1193321 characters, dragonflight 948175, midnight 846541, legacy 497820; archive coordination needed but no worker files modified. Direct automation-result access failed this run (404 action not found).",
     "2026-12-06: New TOGTools public capture contract separates schematic bounds, trainer reads, source-GUID aggregate drops, gathering actions and volatile event trace. Exact release package 10080180 inaccessible (edge.forgecdn.net DNS failure); no existing consented populated raw Retail trace or recipe capture retrieved. Unknown input consumption/refunds, completed casts, zeros, ranks, profile and epoch; no inference of rates or hard exclusions. Actual automation result lookup now succeeds; worker archival still outstanding within worker ownership.",
-    "Issue #97 outer transport recovered; LLG4 grouped serialization schema and exact producer revision 59425f1d4 unavailable (commit lookup 422). Need lossless reconstruction of declared 4,894,427-byte original, canonical validator, operation IDs, context and cohort verification before numerical admission. No new sample counts; existing owner-authorized community maintainer owns intake/review. "
+    "Issue #97 outer transport recovered; LLG4 grouped serialization schema and exact producer revision 59425f1d4 unavailable (commit lookup 422). Need lossless reconstruction of declared 4,894,427-byte original, canonical validator, operation IDs, context and cohort verification before numerical admission. No new sample counts; existing owner-authorized community maintainer owns intake/review. ",
+    "2026-12-06: LLG4 dictionary and shapes are recovered; grouped column modes, global reference assignment and exact original 4,894,427-byte JSON remain unresolved. Need producer encoder or verified reconstruction with complete stream consumption, exact original length/schema and validation before intake review. Worker result action unavailable; worker reports only. Coordinator file now large; preserve history and avoid unapproved archival."
   ],
   "exhausted_sources": [
     "2026-11-27T16:58:26.057Z: Easy Disenchant Retail 1.4.1 preview is material-only; session totals not item-scoped receipts. Disenchant Forever 1.44 uses explicitly non-Retail bracket and emulator sources. Harandar guide no measured yields. Disenchantrix and Profession Assistance already screened. Reopen only actual original Retail ledger, changed source schema or scoped applicability proof.",
@@ -295,7 +297,7 @@
     "2026-12-06: Tradewright Data_Community/Data_Personal placeholders and new source selector/restore contract reviewed at 60fde85c1598898d242ba516141a018dd1705da9; reopen on populated original authorized receipt or substantive changed capture/coverage contract, not repeated empty transport or aggregate.",
     "TOGTools 0.9.0/0.6.4/0.10.2 documented capture contracts and Dec 6 0.24.3 file 10080180: no populated Retail processing receipt; revisit only upon original export or actual source/package change. LibProfessionDB documented capture consumer primarily Forever trainer/source metadata, not numerical processing yields."
   ],
-  "next_concrete_step": "Locate exact test-build LLG4 encoder/decoder source or existing complete unmodified export pages; give community maintainer reproducible verified outer transport receipt via this status, then validate lossless original bytes and complete operation cohorts before any admission. No further repeated identical transport tests unless new schema or payload. Preserve ten pending correction candidates and all worker ownership; no direct PR, release, schedule or production change.",
+  "next_concrete_step": "Resolve LLG4 column mode 1 and reference assignment from exact producer source or bounded reverse-format fixtures; verify complete group consumption and lossless reconstruction against declared original length and canonical validator. Hand off only reproducible validated intake to the community owner. No repeat outer transport-only scans, no invented operations, no numerical admission, no production or schedule changes.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -12302,6 +12304,100 @@
       "1c7c0863033b6cffdbb2a02b5d6b84878b01a6db",
       "9cae98bb0c0e38ab3321b31fdb6d5bdc67fa699c",
       "50bee03acb1771e60e4f1d13ea71df18c762e5f6"
+    ]
+  },
+  "prior_dec6_issue97_outer_checkpoint": {
+    "updated_at": "2026-12-06T11:07:52.120Z",
+    "status": "active_issue97_transport_recovered_group_schema_still_held",
+    "task_ids": [
+      "T0003",
+      "T0039",
+      "T0026"
+    ],
+    "exact_gaps_targeted": [
+      "Recover existing consented issue #97 export transport without asking for duplicate studies; identify exact remaining canonical intake incompatibility while respecting community-review ownership. Method/expansion/cohort composition not yet decoded; task IDs are possible downstream gaps only."
+    ],
+    "newly_verified_fields_cohorts": [
+      "Actual issue #97 pasted complete JSON (64,297 ASCII bytes, matching daily-state recorded size) recovered with a bounded independently implemented ASCII13 decoder and DEFLATE reader. Ascending ASCII 33..126 except double quote, backslash and vertical bar; pairs high digit first, base 91, value <8192, emit 13 bits MSB-first. 64,122 symbols yield exactly 52,099 compressed bytes and one zero pad bit. Zlib header 78da, valid FCHECK, no preset dictionary.",
+      "Two DEFLATE blocks expand to exactly declared 178,329 groupBytes; Adler-32 edcd0bd5 matches stream trailer and exact stream end. Binary magic LLG4, not raw JSON. Embedded build label 1.0.1-craft-export-test.59425f1d4; GitHub commit lookup of abbreviation returned HTTP 422. Declared original JSON size 4,894,427 remains unverified; no grouped-record parser, no reconstructed operations or validated source fields. No raw character identifiers copied into this status.",
+      "Current main validator only unpacks transfer/1 zlib-base64. Seven inspected branch CraftRecording.lua versions also lack ascii13 / craft-groups producer. Need exact LLG4 packer/unpacker schema rather than invent group dictionary, operation IDs, profiles, zero outcomes or recipe data. Keep #97 held under community maintainer; this transport receipt is not admission or a request to duplicate their work."
+    ],
+    "source_links": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/validate_craft_export.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/daily-state.json"
+    ],
+    "validation_this_run": [
+      "Read current charter, owner plan/pass1, v3 README/role/schema/mechanics/queue/strategy/flags (selected sections), build prepare/review and existing canonical validator. Existing main CI 47545558326 and research 50bee03a CI 47639750068 passed; #22/#23 closed unmerged. Actual four worker completed results retrieved: Midnight 6988b450, War Within 1c7c0863, Dragonflight 9cae98bb, Legacy 50bee03a. No new admitted cohorts reported.",
+      "Executed actual issue payload outer decode twice in isolated JS, with second run enforcing size bound, valid alphabet/pairs/padding/header, DEFLATE distance and length, exact stream end, group length, Adler-32 and magic. No native codec, exact producer, full inner JSON, canonical intake, build/runtime or game test executed. No new CI triggered deliberately."
+    ],
+    "next_concrete_step": "Locate exact test-build LLG4 encoder/decoder source or existing complete unmodified export pages; give community maintainer reproducible verified outer transport receipt via this status, then validate lossless original bytes and complete operation cohorts before any admission. No further repeated identical transport tests unless new schema or payload. Preserve ten pending correction candidates and all worker ownership; no direct PR, release, schedule or production change.",
+    "verified_commit_sha": "50bee03acb1771e60e4f1d13ea71df18c762e5f6"
+  },
+  "latest_dec6_issue97_dictionary_shape_recovery": {
+    "checkedAt": "2026-12-06T12:13:20.285Z",
+    "mainPin": "f9596b0130c043778fc336436db6f491c7bb17a3",
+    "researchPin": "50516ee22f5335835c1167c298275b7cdc3f835f",
+    "issue": 97,
+    "groupBytes": 178329,
+    "checksum": "edcd0bd5",
+    "dictionary": {
+      "count": 7905,
+      "unique": 7905,
+      "validJSON": 7905,
+      "quoted": 3070,
+      "numeric": 4833,
+      "boolean": 2,
+      "endOffset": 82798,
+      "encoding": "varint count; byte prefix-length, suffix-length and suffix bytes; previous token initially empty"
+    },
+    "shapes": {
+      "count": 89,
+      "validQuotedKeyShapes": 89,
+      "endOffset": 84378,
+      "encoding": "varint count; shape length; signed zigzag deltas to 1-based dictionary indices, cumulative base zero per shape",
+      "rootShapeZeroBased": 41,
+      "rootKeyCount": 15
+    },
+    "candidateRemainingLayout": {
+      "remainingBytes": 93951,
+      "remainingVarints": 84032,
+      "header": [
+        5063,
+        10937,
+        100
+      ],
+      "interpretation": "unverified root/container/group header",
+      "parsedCandidateGroups": 2,
+      "candidateRows": 1178,
+      "unknownColumnMode": 1,
+      "stoppedOffset": 85788,
+      "mode0Interpretation": "candidate zigzag cumulative reference codes",
+      "mode1Group": {
+        "kind": 0,
+        "key": 2,
+        "rows": 28,
+        "column": 0
+      }
+    },
+    "declaredOriginalBytes": 4894427,
+    "originalBytesVerified": false,
+    "canonicalIntakeExecuted": false,
+    "actualOperations": null,
+    "newNumericalAdmissions": 0,
+    "productionChanged": false,
+    "workerResultsVerified": false,
+    "workerCheckpoints": {
+      "midnight": "2026-12-06T11:10:40.527Z",
+      "warWithin": "2026-12-06T11:26:45.820Z",
+      "dragonflight": "2026-12-06T11:32:18.727Z",
+      "legacy": "2026-12-06T11:41:02.375Z"
+    },
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/validate_craft_export.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/research/community/daily-state.json"
     ]
   }
 }
