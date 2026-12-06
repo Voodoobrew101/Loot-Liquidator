@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-06T09:15:20.961Z",
+  "updated_at": "2026-12-06T10:09:17.299Z",
   "status": "active_new_source_screen_no_independent_numeric_cohort",
   "task_ids": [
     "T0026",
@@ -7256,8 +7256,8 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/kw-disenchant-value",
-    "https://www.curseforge.com/wow/addons/wowdb-profiler/files/all"
+    "https://www.wowhead.com/ptr/item=275217/nexus-captains-phaseblade?bonus=6652:13334:12793&ilvl=259&spec=577",
+    "https://github.com/sahammer/SimpleWowExporters/commit/03e374307c13fbac97087996c760bad24d3780a4"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -17050,26 +17050,62 @@
         "skill": null,
         "specialization": null
       }
-    }
-  ],
-  "next_concrete_step": "Prioritize verified new public Retail processing receipts for 272246, rank-specific 237362/237363 and 236761; re-open collectors only on actual new public cast-linked data or verified publication change. For WoWDB Profiler require exact December release and actual accessible receipt payload, not a catalogue listing. Keep existing conditional and overlapping source decisions.",
-  "commit_sha": null,
-  "verified_commit_sha": "d42c2f5fe06104fb9b276509fe83baf2c7fe431c",
-  "commit_note": "Previous owned status blob matched immutable d42c2f5fe06104fb9b276509fe83baf2c7fe431c; update uses current blob SHA and current branch, no forced ref changes. Current commit verified externally by immutable and branch read-back, not self-reference.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://www.curseforge.com/wow/addons/kw-disenchant-value",
-      "related_source": "https://www.curseforge.com/wow/addons/kw-disenchant-value/files/9965486",
-      "publisher": "KroolWorld",
-      "published": "2026-12-06",
-      "version": "0.34.1",
+      "url": "https://www.wowhead.com/ptr/item=275217/nexus-captains-phaseblade?bonus=6652:13334:12793&ilvl=259&spec=577",
+      "related_source": "https://www.wowhead.com/item=275217/nexus-captains-phaseblade",
+      "task_ids": [
+        "T0026"
+      ],
+      "screened_on": "2026-12-06T10:09:17.299Z",
+      "disposition": "held_variant_specific_ptr_preview_overlapping_source_family",
+      "reason": "New indexed selected-variant PTR 12.1.7 excerpt reports 113 item-side disenchants and two unnamed-rank Dawn Crystal rows, 57 and 55 occurrences. Direct page confirms displayed ilvl 259, one-hand sword and selected bonus parameters but omits the Looter table and output links. Current research branch already contains Nov 8 live 116/57/57 rows midnight-20261108-1017-001/002 (blob aff1eacf4bfbd60e7e13da35c22d659adfedf97c). Neither identical nor independent counts are established; do not subtract, sum, rank-map, infer missing zeros, or identify preview ilvl/spec as at-cast profile. No new admitted numeric record.",
+      "source_reported": {
+        "inputItemID": 275217,
+        "preview_item_level": 259,
+        "preview_bonus_ids": [
+          6652,
+          13334,
+          12793
+        ],
+        "preview_spec_parameter": 577,
+        "table_denominator": 113,
+        "rows": [
+          {
+            "outputName": "Dawn Crystal",
+            "outputItemID": null,
+            "outputRank": null,
+            "occurrences": 57
+          },
+          {
+            "outputName": "Dawn Crystal",
+            "outputItemID": null,
+            "outputRank": null,
+            "occurrences": 55
+          }
+        ],
+        "actual_at_cast_ilvl": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://github.com/sahammer/SimpleWowExporters/commit/03e374307c13fbac97087996c760bad24d3780a4",
+      "related_source": "https://github.com/sahammer/SimpleWowExporters/blob/03e374307c13fbac97087996c760bad24d3780a4/SimpleTradeSkillExporter-CHANGELOG.md",
       "task_ids": [
         "T0026",
-        "T0049"
+        "T0039",
+        "T0045"
       ],
-      "disposition": "excluded_new_wrong_flavor_disentangling_tooltip_tracker",
-      "screened_on": "2026-12-06T09:15:20.961Z",
-      "reason": "Direct publisher lines 106–169 confirm Dec 6 release and Forever 1.60.1 only. Personal seen command compares own DE with tables; no published Retail event receipts. Dec 2 file 9965486 likewise Forever only. No transfer of rates, prices or sample counts; archives and participant saves not inspected.",
+      "screened_on": "2026-12-06T10:09:17.299Z",
+      "disposition": "excluded_recipe_export_not_operation_receipts",
+      "reason": "New lead screened using pinned upstream README change and changelog v1.5.0. Exports learned recipes in text/CSV/Markdown; adds Forever support, expansion grouping and stale-window fix. Does not document cast-linked output receipts, player processing cohorts or empirical denominators. Publication date not verified; source package and participant exports not inspected. Not a new original processing study.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -17084,20 +17120,68 @@
         "skill": null,
         "specialization": null
       }
+    }
+  ],
+  "next_concrete_step": "Seek newly published original Retail receipt payloads for 272246, rank-specific 237362/237363, copper/silver and 236761, with cast-level rank, build and profile. Reopen Looter source family only for actual lineage, rank links or at-cast evidence; no repeated snapshot-only searches. Reopen collectors only when actual public receipt data or a substantive new acquisition path appears.",
+  "commit_sha": null,
+  "verified_commit_sha": "3da05aceec9fd9bf5058f1f4dcf2f0dfcf5acf7a",
+  "commit_note": "Prior immutable 3da05aceec9fd9bf5058f1f4dcf2f0dfcf5acf7a matched owned blob; current update uses checked blob SHA and no forced ref changes. Current commit is verified externally by immutable and branch read-back, not self-reference.",
+  "new_leads_screened": [
+    {
+      "url": "https://www.wowhead.com/ptr/item=275217/nexus-captains-phaseblade?bonus=6652:13334:12793&ilvl=259&spec=577",
+      "related_source": "https://www.wowhead.com/item=275217/nexus-captains-phaseblade",
+      "task_ids": [
+        "T0026"
+      ],
+      "screened_on": "2026-12-06T10:09:17.299Z",
+      "disposition": "held_variant_specific_ptr_preview_overlapping_source_family",
+      "reason": "New indexed selected-variant PTR 12.1.7 excerpt reports 113 item-side disenchants and two unnamed-rank Dawn Crystal rows, 57 and 55 occurrences. Direct page confirms displayed ilvl 259, one-hand sword and selected bonus parameters but omits the Looter table and output links. Current research branch already contains Nov 8 live 116/57/57 rows midnight-20261108-1017-001/002 (blob aff1eacf4bfbd60e7e13da35c22d659adfedf97c). Neither identical nor independent counts are established; do not subtract, sum, rank-map, infer missing zeros, or identify preview ilvl/spec as at-cast profile. No new admitted numeric record.",
+      "source_reported": {
+        "inputItemID": 275217,
+        "preview_item_level": 259,
+        "preview_bonus_ids": [
+          6652,
+          13334,
+          12793
+        ],
+        "preview_spec_parameter": 577,
+        "table_denominator": 113,
+        "rows": [
+          {
+            "outputName": "Dawn Crystal",
+            "outputItemID": null,
+            "outputRank": null,
+            "occurrences": 57
+          },
+          {
+            "outputName": "Dawn Crystal",
+            "outputItemID": null,
+            "outputRank": null,
+            "occurrences": 55
+          }
+        ],
+        "actual_at_cast_ilvl": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
     },
     {
-      "url": "https://www.curseforge.com/wow/addons/wowdb-profiler/files/all",
-      "related_source": "https://www.curseforge.com/wow/addons/wowdb-profiler",
-      "publisher": "chaud",
+      "url": "https://github.com/sahammer/SimpleWowExporters/commit/03e374307c13fbac97087996c760bad24d3780a4",
+      "related_source": "https://github.com/sahammer/SimpleWowExporters/blob/03e374307c13fbac97087996c760bad24d3780a4/SimpleTradeSkillExporter-CHANGELOG.md",
       "task_ids": [
         "T0026",
-        "T0049",
         "T0039",
         "T0045"
       ],
-      "disposition": "held_fresh_listing_stale_direct_release_no_receipts",
-      "screened_on": "2026-12-06T09:15:20.961Z",
-      "reason": "Recent category listing claims Dec 2 update and Retail 12.1.7; direct file list lines 135–146 and 232–244 is stale at Oct 17 v12.1.5-2, and direct description is older still. Exact December release, raw public processing data and source package not verified. General datamining does not establish individual cast or output receipt data; no claim of current eligibility for 272246.",
+      "screened_on": "2026-12-06T10:09:17.299Z",
+      "disposition": "excluded_recipe_export_not_operation_receipts",
+      "reason": "New lead screened using pinned upstream README change and changelog v1.5.0. Exports learned recipes in text/CSV/Markdown; adds Forever support, expansion grouping and stale-window fix. Does not document cast-linked output receipts, player processing cohorts or empirical denominators. Publication date not verified; source package and participant exports not inspected. Not a new original processing study.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -17127,14 +17211,15 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "d42c2f5fe06104fb9b276509fe83baf2c7fe431c",
+  "previous_verified_status_commit_sha": "3da05aceec9fd9bf5058f1f4dcf2f0dfcf5acf7a",
   "current_search_delta": {
-    "date_window": "2026-12-06T09:15:20.961Z",
+    "date_window": "2026-12-06T10:09:17.299Z",
     "channels": [
-      "Read current README, evidence-format, mechanics, worker role and queue; branch head observed be673d5d03da3469f912b350b020ba8638dfa6d8. Owned blob matches prior immutable checkpoint.",
-      "Fresh cross-domain DE/prospecting/milling searches found no independent current Retail receipt. Original 267653 Glimmering Powder comment 145 items/45 units is already recorded as midnight-20261031-13002; Grimmella's 244752 shard range 1–2 is already represented by the 2026-11-08T0818 Evercore source family. Confirmed via repository search; no new counts, no duplication, no cutoff recatalogue.",
-      "Screened new KW Disenchant Value and recent WoWDB Profiler listing; wrong game flavor or stale direct file list with no new accessible cohort."
+      "Read README, evidence-format, mechanics, role and queue at branch 2e0f13878fee742f60365e3730cad77ae6abb0ea; retained cutoff ownership and existing scoped decisions.",
+      "Cross-domain searches on disenchanting, Umbral Tin, copper, silver, diamond and Midnight milling after Nov 20 yielded market/guide data or previously screened leads, not independent new original operation receipts. Existing 251260 PTR table already held; not re-recorded.",
+      "Confirmed 275217 selected PTR variant source-family overlap against exact branch evidence. Screened SimpleTradeSkillExporter pinned revision and changelog; recipe export is not processing ledger.",
+      "Repository issue search updated since Nov 25 returned two older processing export submissions updated Nov 26/28; left to community review ownership, not independently decoded or recatalogued."
     ],
-    "result": "Zero independent numerical or at-cast identity additions. No new JSONL; no shared changes."
+    "result": "Zero independent numerical or at-cast identity admissions; two new source leads recorded in status only. No evidence JSONL or shared modifications."
   }
 }
