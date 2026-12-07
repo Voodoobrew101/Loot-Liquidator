@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-07T03:09:58.819Z",
-  "status": "active_new_collector_source_schema_screened_no_new_independent_numeric_cohort",
+  "updated_at": "2026-12-07T04:07:53.450Z",
+  "status": "active_new_source_screened_no_new_independent_numeric_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -7419,7 +7419,8 @@
     "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/SessionHistory.lua",
     "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/LootProcessing.lua",
     "https://www.wowinterface.com/downloads/info26962-3.5.0.html",
-    "https://github.com/berickus/LootAppraiserReloaded/tree/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc"
+    "https://github.com/berickus/LootAppraiserReloaded/tree/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc",
+    "https://playfulls.com/market/disenchant/"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -18355,30 +18356,45 @@
         "specialization": null,
         "build": null
       }
-    }
-  ],
-  "next_concrete_step": "Seek genuinely new participant operation exports with exact input itemLink/profile, ranked outputs and zero-inclusive completed cast/refund ledger; generic session loot exports need an independent documented input/cast ledger. Avoid repeating already screened sources. Preserve status history; request Master-approved compaction before contents API size ceiling. Do not duplicate cutoff catalogue.",
-  "commit_sha": null,
-  "verified_commit_sha": "f2baea34aa0af7ed783ce3ca5adacfaa5ce27d4a",
-  "commit_note": "Previous immutable checkpoint f2baea34aa0af7ed783ce3ca5adacfaa5ce27d4a matches owned blob fee58ebb5608be92b09122a2c830a2d636886a1b. Optimistic concurrency uses that blob SHA. New commit SHA cannot be self-embedded; verify immutable and branch read-back.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/SessionHistory.lua",
-      "supporting_urls": [
-        "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/LootProcessing.lua",
-        "https://www.wowinterface.com/downloads/info26962-3.5.0.html",
-        "https://github.com/berickus/LootAppraiserReloaded/tree/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc"
-      ],
-      "screened_on": "2026-12-07T03:09:58.819Z",
+      "url": "https://playfulls.com/market/disenchant/",
+      "screened_on": "2026-12-07T04:07:53.450Z",
       "task_ids": [
         "T0026",
-        "T0049",
-        "T0005",
-        "T0039",
-        "T0045"
+        "T0049"
       ],
-      "disposition": "held_collector_export_lacks_processing_operation_linkage",
-      "reason": "Newly inspected actual LootAppraiserReloaded public source at cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc (71 tree entries, no JSON/CSV/XLSX/TSV receipts or sample/fixture/SavedVariables filenames). Release history documents tradeskill loot tracking and JSON sessions. SessionHistory.lua AddLootItem stores looted item ID/link/quantity/value/time and parsed bonus IDs/modifiers; GenerateJSON groups by output item ID + sorted bonus IDs/modifiers, sums quantities, omits per-loot time/link and provides session metadata, not input item/cast/profile/refund or zeros. LootProcessing.lua calls AddLootItem without source or cast identity; its Destroy-price boolean is a valuation flag, not a completed DE. Cannot use generic session loot totals as operation counts, histograms or source-linked processing yields. A separately documented controlled session with actual input/operation ledger could be reviewed; no participant export supplied. Code inspected; private logs and release archives not inspected.",
+      "disposition": "excluded_wrong_game_flavor",
+      "reason": "Newly screened market table explicitly labels World of Warcraft: Forever, Horde PvP EU, game data dated Nov 10 2026. Named examples use Strange Dust and Lesser Astral Essence rather than Midnight materials. Not independent Retail measurements. No prices, rates, quantities or sample sizes imported.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "skill": null,
+        "specialization": null,
+        "build": null
+      }
+    }
+  ],
+  "next_concrete_step": "Prioritize genuinely new public participant receipts or inspect a newly published original collector dataset, not further repetitions of guide/price searches. Retain unknown denominators and profiles. Request Master-approved status compaction before contents API size ceiling (~903 KB before this run); do not remove history or recatalogue cutoff.",
+  "commit_sha": null,
+  "verified_commit_sha": "bba9556747a675444081ac2499a502bf54c8ea9e",
+  "commit_note": "Prior immutable checkpoint bba9556747a675444081ac2499a502bf54c8ea9e read back and matches current owned blob d88c699ac03169b5b0be748f98cdf87c5e6f7aba. New SHA cannot be self-embedded; verify commit and file after write.",
+  "new_leads_screened": [
+    {
+      "url": "https://playfulls.com/market/disenchant/",
+      "screened_on": "2026-12-07T04:07:53.450Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_wrong_game_flavor",
+      "reason": "Newly screened market table explicitly labels World of Warcraft: Forever, Horde PvP EU, game data dated Nov 10 2026. Named examples use Strange Dust and Lesser Astral Essence rather than Midnight materials. Not independent Retail measurements. No prices, rates, quantities or sample sizes imported.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -18407,14 +18423,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "f2baea34aa0af7ed783ce3ca5adacfaa5ce27d4a",
+  "previous_verified_status_commit_sha": "bba9556747a675444081ac2499a502bf54c8ea9e",
   "current_search_delta": {
     "date_window": "2026-11-20/2026-12-06",
     "channels": [
-      "Refreshed branch ae19e52f1f99730fd830c1a27fc4aae6ac981abf; read README, evidence format, mechanics, worker and queue; prior immutable checkpoint matches owned blob.",
-      "Fresh named DE, ore and pigment and public collector searches; already logged Forever-only Runecloth test and Disenchantrix, market guides and Cardinalai/JD3K mirrors not re-transcribed.",
-      "Inspected new public LootAppraiserReloaded source tree and actual session aggregation/loot-processing source, rather than relying on addon description."
+      "Read branch 82f5702e735f84a3d0dc6383be1f432cd1c740fe and required README, evidence format, mechanics, role and entire queue; previous status checked against immutable checkpoint.",
+      "Fresh named DE, Tin, Copper, Silver, milling and collector searches plus localized Chinese terms; existing Disenchantry, Sintezza, Arcane Salvager, WoW-God and market guide results already screened; no duplicate catalogue transcription.",
+      "New Playfulls market table explicitly Forever; excluded. Chinese recipe shopping lists not observations; previously screened sites unchanged."
     ],
-    "result": "No independent Midnight numeric or identity admission. Confirmed generic export loses processing event linkage; original receipt unavailable. No new evidence JSONL, PR, code, schedule or other-worker changes."
+    "result": "No independent new numeric or profile admission. No public participant operation receipt with exact input/output rank and cast/profile context recovered; private saves and archives not inspected. No evidence JSONL, PR, schedule or other worker changes."
   }
 }
