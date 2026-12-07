@@ -1,35 +1,38 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-07T14:08:23.924Z",
-  "status": "active_new_retail_native_restriction_candidate_held_for_primary_receipt",
+  "updated_at": "2026-12-07T15:03:25.068Z",
+  "status": "active_native_flag_candidate_scoped_consumer_fixture_passed_held",
   "task_ids": [
     "T0026",
     "T0049"
   ],
   "exact_gaps_targeted": [
-    "New Retail gear identity/restriction candidate from the 12.1.7 build delta; distinguish client flags, cosmetic use, availability and actual variant-wide eligibility from processing evidence."
+    "Determine whether missing native 287419 restriction can affect eligibility independently of cosmetic API, quality, binding and native tooltip guards; verify primary source proof before global admission."
   ],
   "newly_verified_fields_cohorts": [
-    "New candidate: Lavaborn Great Blade 287419, item level 1, two-handed sword, Cosmetic, appearance collection use. TheWoWDB identifies Retail build 71319 and publishes ItemSparse flag vector [134250496,139264,8388608,65536,0]. First word 0x08008000 contains the project's documented 0x8000 NO_DISENCHANT bit; fourth word 0x00010000 agrees with cosmetic interpretation. Independent Wowhead item page confirms name/ID/cosmetic/warband appearance, but provider binding labels conflict (BOP vs Warband). No completed operations, means or probabilities. Main's 70493 native restriction snapshot does not contain 287419; its admission adapter requires verified all-variant ItemSparse source SHA256, not a secondary HTML report. Keep candidate held for primary build-specific extract; do not claim a live or global restriction or that the omission is a demonstrated runtime bug.",
-    "The 71240 change report labels 398 profession entries as new, including ordinary long-existing skills/languages; those counts and the visible examples are not verified new profession rules or processing yield evidence. No new numerical admission."
+    "Isolated actual main DisenchantEligibility function (Core.lua lines 283–334, blob de95d247b43bddc912aac3fc4b0fde68aa191685) was copied into Lua 5.4 with mocked dependencies. Six assertions passed: quality 2 with cosmetic API true blocks for both binding types 1 and 8; quality 1 blocks without needing a flag; missing or throwing cosmetic API with synthetic quality 2 and no other restriction returns a candidate; positive native tooltip restriction blocks even when cosmetic API throws. Thus missing 287419 native ID does not by itself prove a wrong gold recommendation, and conflicting binding label alone does not control DE eligibility. Actual item numeric quality/API response, at-cast availability and exact item variant remain unverified; synthetic quality and bind values are counterfactuals only.",
+    "A public build tracker independently lists Retail 12.1.7.71319 and separately PTR 12.2.0.71269. The filtered build-specific Wago CSV endpoint and Wowhead tooltip JSON could not be accessed; GitHub alternate mirror contents/out returned 404. No primary native proof hash or all-variant receipt, no new observed operations and no new numerical admissions."
   ],
   "source_links": [
-    "https://thewowdb.com/news/retail-12-1-7-26126/",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/LootLiquidator/Core.lua#L283-L334",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_v3_no_disenchant.py",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/AFTER_PATCH.md",
+    "https://cludes.github.io/blizzard-api-tracker/",
+    "https://wago.tools/db2/ItemSparse/csv?build=12.1.7.71319&locale=enUS&filter%5BID%5D=287419",
+    "https://nether.wowhead.com/tooltip/item/287419",
     "https://thewowdb.com/item/lavaborn-great-blade-287419/",
-    "https://www.wowhead.com/item=287419/lavaborn-great-blade",
-    "https://www.wowhead.com/news/lunar-new-year-2027-mount-and-pets-datamined-384053",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/sources/DB2Restrictions.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_v3_no_disenchant.py"
+    "https://www.wowhead.com/item=287419/lavaborn-great-blade"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "commit": "c5c007ff7da487799068ff7a915854d578adb0f8",
+    "commit": "1cfa0e68ff8a6d1f49c46132e83bc60a77e588f3",
     "path": "research/coordination/quiet-status/coordinator.json",
-    "updated_at": "2026-12-07T13:00:57.246Z"
+    "updated_at": "2026-12-07T14:08:23.924Z",
+    "blob": "f48c3f598a020ef2f7e4afb0d0bdd6a9790b1d26"
   },
-  "verified_commit_sha": "c5c007ff7da487799068ff7a915854d578adb0f8",
-  "checked_research_branch_head_before_status_write": "c5c007ff7da487799068ff7a915854d578adb0f8",
+  "verified_commit_sha": "1cfa0e68ff8a6d1f49c46132e83bc60a77e588f3",
+  "checked_research_branch_head_before_status_write": "1cfa0e68ff8a6d1f49c46132e83bc60a77e588f3",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -45,9 +48,9 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read owner charter, pass plan/pass1, v3 README/schema/mechanics/master role, queue/strategy/flags (strategy and flags excerpts), current catalogue manifest and current main build adapter/restriction source. Default branch code search returned no exact 287419 matches; all five role status files at c5c007ff7 contained no item name/ID. No exhaustive branch evidence search claimed.",
-    "Three JavaScript flag/arithmetic assertions passed; main DB2Restrictions source blob e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03 has no 287419. Source adapter blob e9814164b9692a95d39c9099f4c5ae6fdd462708 requires verified native source hash/build/all-item-variants, not satisfied. Direct Wago ItemSparse filtered page inaccessible; no native primary extract fetched.",
-    "Four actual completed worker results retrieved: Midnight 592209ce-dce0-8330-a3d5-49c178f8d620, TWW a035bafd-b7d4-832f-82ad-219d606f9225, DF bacdcb89-35dc-832e-9762-73a92979867c, legacy 248246c7-8d4c-832b-aba3-b831c001909e. Main CI 47545558326 and research CI 47830970148 success; integration CI 41484262496 success. Existing EzDisenchant 9964680, Disenchantry 1.3.5 and CraftShuffle were already screened by workers, no re-admission. Canonical compiler/runtime and live client not executed."
+    "Read main charter and pass plan/pass1, v3 README/schema/mechanics/master, queue T0026/T0049, strategy/flags recent entries, build review/preparation and native proof adapter; confirmed catalogue receipt CLOSED_VERIFIED_CURRENT_PIPELINE (731 sources), no replay.",
+    "Six isolated Lua 5.4 eligibility assertions passed on copied pinned function with mocked API, ignore and native tooltip conditions. Not full addon test, not native Lua 5.1 suite, not live client.",
+    "Four actual completed worker results obtained by alternate read after direct get HTTP 404: Midnight 8185d8b0-ac30-8322-ac2e-11131142d3b8, TWW c3af9588-bcbc-8326-bcdd-4b63ed63dc6f, Dragonflight 00f7560d-73c0-8325-8b62-8e28019398b0, legacy 63c88953-a37c-8322-bedb-d6822303654b. Pinned role checkpoints reviewed; none admitted new numeric cohorts. Existing main CI 47545558326, research 47845951639, integration 41484262496 success at checked heads; no fresh canonical build performed."
   ],
   "blockers": [
     "2026-12-06T18:58:42.371Z: Original 85618 report confirmed on WotLK and Russian mirror; exact Cata Chinese URL not accessible. Two committed rows represent same reported observation, but exact-pin full active contributor receipt and current runtime selection not executed. Proposed narrowly scoped cohort alias remains unapplied; existing 406-mill mean retains separate author and overlapping 100-mill earlier table, unknown current applicability. No new numerical admission. Community issue #97 remains with intake owner.",
@@ -68,7 +71,8 @@
     "2026-12-07T11:06:49.329Z: Original Reddit thread could not be opened directly; excerpts omit exact itemLink/build/skill, authors and independence; named item corroborated as Forever-exclusive. No numerical Retail admission. Direct automation retrieval HTTP 404; no canonical compiler/runtime validation.",
     "2026-12-07T12:02:21.407Z: GoldCap newly public aggregate acquisition statistics are explicitly Forever; no public Retail processing receipt in release documentation, source internals and exact release package not inspected. Pending worker status compaction; actual runtime and canonical compiler not executed.",
     "2026-12-07: No new Retail operation receipt in targeted search. Easy Disenchant December 6 listing found but exact release files page inaccessible; no code/package inspection. Dragonflight formatting compaction verified but lossless archival handoff not yet completed; Midnight/War Within files remain large. Canonical build/runtime tests not executed.",
-    "2026-12-07T14:08:23.924Z: 287419 primary ItemSparse exact-build row/export hash and current all-variant scope unavailable; secondary site binding conflicts with Wowhead. No globally admitted restriction, observed casts or numerical model; no full canonical/runtime tests. Original completed-operation receipts and worker archive compaction still outstanding."
+    "2026-12-07T14:08:23.924Z: 287419 primary ItemSparse exact-build row/export hash and current all-variant scope unavailable; secondary site binding conflicts with Wowhead. No globally admitted restriction, observed casts or numerical model; no full canonical/runtime tests. Original completed-operation receipts and worker archive compaction still outstanding.",
+    "2026-12-07T15:03:25.068Z: Primary 71319 ItemSparse export/verified hash, exact numeric quality, actual C_Item.IsCosmeticItem return and availability remain unresolved; cannot globally admit restriction or claim actual decision impact. Full compiler/native Lua 5.1 suite/live runtime not run. Worker archival compaction and original operation receipts pending."
   ],
   "exhausted_sources": [
     "2026-12-06: Static Tradewright export query and separate filtered API comparison independently checked at 7480a449, including synthetic NULL-coverage non-identifiability. Do not repeat unchanged SQL audit or promote raw totals without new payload/producer coverage contract.",
@@ -82,9 +86,10 @@
     "13856 and 25003 static market/item-catalogue pages: already corroborated profile discrepancies and tested native-band consequences. Reopen only on authenticated itemLink/bonus/profile, original dated operation ledger or demonstrated consumer change. No catalogue re-transcription.",
     "2026-12-07T11:06:49.329Z: December 7 Nexus Crystal thread 1yeueca, Ironfeather Leggings 252486 Forever catalogues, and conflicting Forever 1 vs 1.5 calculator estimates screened; reopen only for a distinct explicitly Retail original receipt, not another copied table.",
     "2026-12-07T12:02:21.407Z: GoldCap 0.49.0 / companion 1.29.0 / web 1.111.0 Dec 7 release changelog screened; do not re-screen same publication or treat 50-loot public threshold as processing N. Reopen only for distinct public Retail exact-input/output processing receipt or changed export contract.",
-    "2026-12-07T14:08:23.924Z: TheWoWDB 71138/71240 diff and 287419 page, Wowhead cosmetic item and news checked. No new operation receipt. Reopen this specific candidate only on primary build-pinned ItemSparse row/hash, demonstrated current consumer issue, or distinct original Retail data. Do not infer yield changes from aggregate client row counts."
+    "2026-12-07T14:08:23.924Z: TheWoWDB 71138/71240 diff and 287419 page, Wowhead cosmetic item and news checked. No new operation receipt. Reopen this specific candidate only on primary build-pinned ItemSparse row/hash, demonstrated current consumer issue, or distinct original Retail data. Do not infer yield changes from aggregate client row counts.",
+    "2026-12-07T15:03:25.068Z: Build 71319 Wago CSV filtered endpoint and Wowhead tooltip JSON inaccessible; alternate mirror GitHub out unavailable. Cosmetic guard checked by isolated function fixture. Reopen 287419 only on authenticated exact-build source row/hash or actual current consumer evidence; no repeated secondary catalog checks."
   ],
-  "next_concrete_step": "Seek primary build-71319 or newer authenticated ItemSparse extract for 287419 and resolve source binding/variant scope before proposing native restriction; seek genuinely new Retail operation receipts, not additional mirrored cosmetics or unchanged recorder release descriptions. No production edits, no duplicate cutoff catalogue, no issue97 intake changes.",
+  "next_concrete_step": "Deprioritize 287419 pending primary DB2/real consumer receipt; seek new original Retail operation/output/refund ledgers resolving existing held numeric contexts. Keep intake #97 and owner catalogue separate.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -13894,5 +13899,40 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/sources/DB2Restrictions.lua",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_v3_no_disenchant.py"
     ]
+  },
+  "latest_dec7_lavaborn_consumer_eligibility_fixture": {
+    "checked_research": "1cfa0e68ff8a6d1f49c46132e83bc60a77e588f3",
+    "prewrite_head": "1cfa0e68ff8a6d1f49c46132e83bc60a77e588f3",
+    "main": "f9596b0130c043778fc336436db6f491c7bb17a3",
+    "source_blob": "de95d247b43bddc912aac3fc4b0fde68aa191685",
+    "fixture_assertions": 6,
+    "interpreter": "Lua 5.4 shared library; copied pinned function, mocked APIs",
+    "findings": [
+      "Isolated actual main DisenchantEligibility function (Core.lua lines 283–334, blob de95d247b43bddc912aac3fc4b0fde68aa191685) was copied into Lua 5.4 with mocked dependencies. Six assertions passed: quality 2 with cosmetic API true blocks for both binding types 1 and 8; quality 1 blocks without needing a flag; missing or throwing cosmetic API with synthetic quality 2 and no other restriction returns a candidate; positive native tooltip restriction blocks even when cosmetic API throws. Thus missing 287419 native ID does not by itself prove a wrong gold recommendation, and conflicting binding label alone does not control DE eligibility. Actual item numeric quality/API response, at-cast availability and exact item variant remain unverified; synthetic quality and bind values are counterfactuals only.",
+      "A public build tracker independently lists Retail 12.1.7.71319 and separately PTR 12.2.0.71269. The filtered build-specific Wago CSV endpoint and Wowhead tooltip JSON could not be accessed; GitHub alternate mirror contents/out returned 404. No primary native proof hash or all-variant receipt, no new observed operations and no new numerical admissions."
+    ],
+    "source_links": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/LootLiquidator/Core.lua#L283-L334",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_v3_no_disenchant.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/AFTER_PATCH.md",
+      "https://cludes.github.io/blizzard-api-tracker/",
+      "https://wago.tools/db2/ItemSparse/csv?build=12.1.7.71319&locale=enUS&filter%5BID%5D=287419",
+      "https://nether.wowhead.com/tooltip/item/287419",
+      "https://thewowdb.com/item/lavaborn-great-blade-287419/",
+      "https://www.wowhead.com/item=287419/lavaborn-great-blade"
+    ],
+    "previous_checkpoint": {
+      "commit": "1cfa0e68ff8a6d1f49c46132e83bc60a77e588f3",
+      "path": "research/coordination/quiet-status/coordinator.json",
+      "updated_at": "2026-12-07T14:08:23.924Z",
+      "blob": "f48c3f598a020ef2f7e4afb0d0bdd6a9790b1d26"
+    },
+    "worker_checkpoints": {
+      "midnight": "30ac7db8bb8e5c4fa7f8d9faf25c846f15d88867",
+      "war_within": "2d255070118d7032110dbd179ff95fe2a566957f",
+      "dragonflight": "b7ad562358b4a897975185bcab4936f04be008d5",
+      "legacy": "1cfa0e68ff8a6d1f49c46132e83bc60a77e588f3"
+    },
+    "new_numeric_admissions": 0
   }
 }
