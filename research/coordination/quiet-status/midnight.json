@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-07T16:10:16.315Z",
+  "updated_at": "2026-12-07T17:13:53.077Z",
   "status": "active_no_new_qualifying_processing_receipts",
   "task_ids": [
     "T0026",
@@ -7411,9 +7411,9 @@
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "release_metadata_only",
-      "source": "https://www.curseforge.com/wow/addons/auto-loot-assist",
-      "detail": "Previously held Dec 5 version now verified on direct publisher page lines 56–68, 105–159, 178–192: Retail 12.1.7 release 1.2.7, automatic looting of disenchant windows; summary explicitly restricts milling/prospecting to WotLK. No published source-linked item quantities, cast counts, or event profile in inspected description. Release ZIP and participant saves not inspected; no claim about package internals."
+      "kind": "upstream_code_semantics_only",
+      "source": "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua",
+      "detail": "New upstream code inspection at immutable b2002ffe97c109f75f01ff40d5e5d603eef57791, core/Core.lua blob ddcd694550d4a601f8f28951bbb9783a44f2d17b. Lines 148–196 obtain disenchant price from TSM/Auctionator or return nil, not a measured yield. Lines 390–446 parse own generic positive loot item links/quantities, skip matched craft messages, attach price/action and insert LootedItemNew; lines 485–497 handle loot, money, quest, system and interaction events, not completed processing casts. Neither destroyed input variant nor per-operation zero outcomes is captured by this handler. This is code semantics, not an original cohort. Participant saves, other modules and release archives not exhaustively inspected."
     }
   ],
   "newly_verified_cohorts": [],
@@ -7421,10 +7421,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/auto-loot-assist",
-    "https://www.curseforge.com/wow/addons/prospect-helper",
-    "https://www.curseforge.com/wow/addons/mill-helper",
-    "https://www.reddit.com/r/woweconomy/comments/1yeueca/possible_to_get_2_nexus_crystals_from_epic/"
+    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua",
+    "https://github.com/Good-day-WoW/FarmLedger/blob/main/README.md",
+    "https://github.com/bnetworking/MMT/blob/main/README.md",
+    "https://github.com/emsw0rth/scraptracker/blob/main/README.md"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -18954,26 +18954,17 @@
         "skill": null,
         "specialization": null
       }
-    }
-  ],
-  "next_concrete_step": "Seek new original Retail operation receipts for 272246 at-cast variant/build/skill, 237362/237363 prospecting including 242608 unlock, then 237359/237361 and 237364/237365 and Midnight milling. Do not reopen unchanged release metadata or wrong-flavor leads. Original logs and Master-approved status compaction remain necessary.",
-  "commit_sha": null,
-  "verified_commit_sha": "c90d800ec94d53cc3112db52edf18af01667502f",
-  "commit_note": "Prior immutable status c90d800ec94d53cc3112db52edf18af01667502f matched current blob ad597d01924da714d96e3a417cbc53375e8c0242 before update. Current commit cannot contain its own SHA; immutable read-back follows write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://www.curseforge.com/wow/addons/auto-loot-assist",
-      "published": "2026-12-05",
-      "version": "1.2.7",
-      "screened_on": "2026-12-07T16:10:16.315Z",
+      "url": "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua",
+      "published": null,
+      "screened_on": "2026-12-07T17:13:53.077Z",
       "task_ids": [
         "T0026",
-        "T0049",
-        "T0039",
-        "T0045"
+        "T0049"
       ],
-      "disposition": "new_release_metadata_verified_no_published_processing_cohort",
-      "reason": "Previously held Dec 5 version now verified on direct publisher page lines 56–68, 105–159, 178–192: Retail 12.1.7 release 1.2.7, automatic looting of disenchant windows; summary explicitly restricts milling/prospecting to WotLK. No published source-linked item quantities, cast counts, or event profile in inspected description. Release ZIP and participant saves not inspected; no claim about package internals.",
+      "disposition": "excluded_generic_loot_price_handler",
+      "reason": "New upstream code inspection at immutable b2002ffe97c109f75f01ff40d5e5d603eef57791, core/Core.lua blob ddcd694550d4a601f8f28951bbb9783a44f2d17b. Lines 148–196 obtain disenchant price from TSM/Auctionator or return nil, not a measured yield. Lines 390–446 parse own generic positive loot item links/quantities, skip matched craft messages, attach price/action and insert LootedItemNew; lines 485–497 handle loot, money, quest, system and interaction events, not completed processing casts. Neither destroyed input variant nor per-operation zero outcomes is captured by this handler. This is code semantics, not an original cohort. Participant saves, other modules and release archives not exhaustively inspected.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -18990,20 +18981,15 @@
       }
     },
     {
-      "url": "https://www.curseforge.com/wow/addons/prospect-helper",
-      "published": "2026-12-06",
-      "screened_on": "2026-12-07T16:10:16.315Z",
+      "url": "https://github.com/Good-day-WoW/FarmLedger/blob/main/README.md",
+      "published": null,
+      "screened_on": "2026-12-07T17:13:53.077Z",
       "task_ids": [
-        "T0005",
-        "T0001",
-        "T0039",
-        "T0003",
-        "T0004",
-        "T0002",
-        "T0006"
+        "T0026",
+        "T0049"
       ],
       "disposition": "excluded_wrong_flavor",
-      "reason": "Dec 6 current catalogue lists Classic TBC / MoP and game version 2.5.6; direct project page is stale Aug 17 version 1.07, lines 103–148 confirms Classic TBC and MoP, lines 163–171 describes one-click prospecting. No evidence of current Retail support or published operation receipts. Exact Dec 6 package not inspected.",
+      "reason": "Original README explicitly targets World of Warcraft Forever 1.60.1 and tracks auction prices, bag loot value, farm sessions, gathered nodes and mob kills. Not Midnight processing observations; no private saves inspected.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -19020,15 +19006,15 @@
       }
     },
     {
-      "url": "https://www.curseforge.com/wow/addons/mill-helper",
-      "published": "2026-12-06",
-      "screened_on": "2026-12-07T16:10:16.315Z",
+      "url": "https://github.com/bnetworking/MMT/blob/main/README.md",
+      "published": null,
+      "screened_on": "2026-12-07T17:13:53.077Z",
       "task_ids": [
-        "T0045",
-        "T0039"
+        "T0026",
+        "T0049"
       ],
       "disposition": "excluded_wrong_flavor",
-      "reason": "Dec 6 current catalogue lists MoP Classic 5.5.4; direct older Nov 23 v1.11 page lines 106–152, 168–189 explicitly identifies Classic-only herb list and five-unit minimum. Not Midnight ten-herb milling evidence. Exact Dec 6 archive not inspected.",
+      "reason": "Original README explicitly targets World of Warcraft Forever interface 16001, describing team loot distribution and statistics. Not Retail Midnight; no participant logs or archive inspected.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -19045,14 +19031,121 @@
       }
     },
     {
-      "url": "https://www.reddit.com/r/woweconomy/comments/1yeueca/possible_to_get_2_nexus_crystals_from_epic/",
-      "published": "2026-12-07",
-      "screened_on": "2026-12-07T16:10:16.315Z",
+      "url": "https://github.com/emsw0rth/scraptracker/blob/main/README.md",
+      "published": null,
+      "screened_on": "2026-12-07T17:13:53.077Z",
       "task_ids": [
-        "T0026"
+        "T0026",
+        "T0049"
       ],
-      "disposition": "excluded_from_midnight_scope_index_only",
-      "reason": "New indexed Dec 7 player thread reports Nexus Crystal and Ironfeather Leggings outcomes, including 30 leggings/30 crystals; this is not Midnight gear/material evidence. Direct thread open failed. No cross-expansion transfer, no independent catalogue work, no admission of the reported values.",
+      "disposition": "excluded_wrong_flavor",
+      "reason": "Original README explicitly targets Forever and grey junk loot. Its bundled vendor table and test command are not gear-destruction receipts; no cross-flavor transfer.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    }
+  ],
+  "next_concrete_step": "Seek newly published original receipts or complete exports for 272246 at-cast variant/build/skill, 237362/237363 prospecting including 242608 unlock, then 237359/237361, 237364/237365 and Midnight milling. Avoid unchanged guide, addon metadata and generic loot tracker searches already exhausted; prioritize actual participant-linked operation datasets and post-cutoff sources. Master-approved status compaction remains needed.",
+  "commit_sha": null,
+  "verified_commit_sha": "9fea7a783ab5f9a74c44162e4135e5197ca11369",
+  "commit_note": "Prior immutable status 9fea7a783ab5f9a74c44162e4135e5197ca11369 matched current blob b01c82b238c853e42f8509ab077d585edc345f22 before update; current commit SHA cannot self-reference, immutable read-back follows write.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua",
+      "published": null,
+      "screened_on": "2026-12-07T17:13:53.077Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_generic_loot_price_handler",
+      "reason": "New upstream code inspection at immutable b2002ffe97c109f75f01ff40d5e5d603eef57791, core/Core.lua blob ddcd694550d4a601f8f28951bbb9783a44f2d17b. Lines 148–196 obtain disenchant price from TSM/Auctionator or return nil, not a measured yield. Lines 390–446 parse own generic positive loot item links/quantities, skip matched craft messages, attach price/action and insert LootedItemNew; lines 485–497 handle loot, money, quest, system and interaction events, not completed processing casts. Neither destroyed input variant nor per-operation zero outcomes is captured by this handler. This is code semantics, not an original cohort. Participant saves, other modules and release archives not exhaustively inspected.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://github.com/Good-day-WoW/FarmLedger/blob/main/README.md",
+      "published": null,
+      "screened_on": "2026-12-07T17:13:53.077Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_wrong_flavor",
+      "reason": "Original README explicitly targets World of Warcraft Forever 1.60.1 and tracks auction prices, bag loot value, farm sessions, gathered nodes and mob kills. Not Midnight processing observations; no private saves inspected.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://github.com/bnetworking/MMT/blob/main/README.md",
+      "published": null,
+      "screened_on": "2026-12-07T17:13:53.077Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_wrong_flavor",
+      "reason": "Original README explicitly targets World of Warcraft Forever interface 16001, describing team loot distribution and statistics. Not Retail Midnight; no participant logs or archive inspected.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://github.com/emsw0rth/scraptracker/blob/main/README.md",
+      "published": null,
+      "screened_on": "2026-12-07T17:13:53.077Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_wrong_flavor",
+      "reason": "Original README explicitly targets Forever and grey junk loot. Its bundled vendor table and test command are not gear-destruction receipts; no cross-flavor transfer.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -19082,14 +19175,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "c90d800ec94d53cc3112db52edf18af01667502f",
+  "previous_verified_status_commit_sha": "9fea7a783ab5f9a74c44162e4135e5197ca11369",
   "current_search_delta": {
-    "date_window": "2026-11-24/2026-12-07",
+    "date_window": "2026-11-21/2026-12-07",
     "channels": [
-      "web search by item and processing names",
-      "publisher direct pages and recent catalogue",
-      "recent Reddit thread index"
+      "recent English/German/French source searches by processing and material name",
+      "GitHub recent repository search matched against exhausted-source log",
+      "new upstream source inspection"
     ],
-    "result": "No qualifying new Retail Midnight operation cohorts. Market guide and previously exhausted links not re-admitted. Two Classic-only utilities and one out-of-scope player thread excluded; one release metadata gap resolved."
+    "result": "Recent public result searches surfaced known JD3K/Cardinalai copies, market/leveling guides and already-screened Classic leads; no independent new Midnight measurements. New MoneyLooter code inspection excludes generic positive loot and third-party disenchant pricing as an operation cohort; three README-confirmed Forever leads excluded. No assigned cutoff re-catalogue."
   }
 }
