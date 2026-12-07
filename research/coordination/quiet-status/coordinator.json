@@ -1,37 +1,34 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-07T01:02:57.682Z",
-  "status": "active_worthit_de_reference_scope_screen_no_new_admission",
+  "updated_at": "2026-12-07T02:04:14.077Z",
+  "status": "active_new_bagplanner_reference_dependency_screen_no_admission",
   "task_ids": [
+    "T0026",
     "T0047",
-    "T0050"
+    "T0052"
   ],
   "exact_gaps_targeted": [
-    "Legacy crafted-item DE model unit basis and whether newly reported WorthIt fixed outputs add an expected-quantity gap; prioritize T0050 overlapping Runecloth output family and avoid substituting for T0047 exact item evidence."
+    "New December 6 BagPlanner release: determine whether apparent detailed DE rates are independent original Retail measurements or reused reference data; avoid duplicate weighting and distinguish pending queue from completed-operation receipts."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "source": "WorthIt pinned v4.0.10 code",
-      "disposition": "reference model candidate only",
-      "detail": "11 configured nominal 100-craft budgets, 22 exact enum-linked material quantities and per-nominal-craft ratios; eight already have object-valued expected quantity matches under exact source-input keys. Runecloth Belt's three additional outputs have level-band candidates; remaining 11 pairs require eligibility/context and alternate consumer checks. Zero measured operations or new admissions."
+      "source": "BagPlanner v1.4.0 pinned source",
+      "disposition": "dependent reference consumer; no independent numeric admission",
+      "detail": "New release, two flavors; third-party valuation consumer, not independent evidence producer. Retail breakdown uses Auctionator.Enchant.DE_TABLE expansion/rarity quantity-indexed probabilities; sums positive-bin probability and probability-weighted units once; Classic/Forever branch uses class/quality/item-level table, not proof of Retail applicability. Total comes from Auctionator public price API, not a measured yield or a separate independent source. Pinned DisenchantList tracks pending GUID/link/bag/slot and removes mark when item disappears; spell success triggers pending check; no loot-event handler in this file. Core saved per-character deMarks are pending item marks. No independent output or completed-operation ledger demonstrated in inspected files. No populated saved variables or release ZIP byte equivalence inspected."
     }
   ],
   "source_links": [
-    "https://github.com/CallanWIT/WorthIt/blob/c2151f04385991d43fc496b33aa63a95ac96cfcf/Data/Results/Flips/Disenchanting.lua",
-    "https://github.com/CallanWIT/WorthIt/blob/c2151f04385991d43fc496b33aa63a95ac96cfcf/Enums/Items/Profession/Tailoring.lua",
-    "https://github.com/CallanWIT/WorthIt/blob/c2151f04385991d43fc496b33aa63a95ac96cfcf/Enums/Items/Profession/Enchanting.lua",
-    "https://github.com/CallanWIT/WorthIt/blob/c2151f04385991d43fc496b33aa63a95ac96cfcf/Modules/Destroying/DisenchantingModule.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/LootLiquidator/ItemDBRuntime.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-item-categories.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_build_review.py",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/af9115144867e967fc889bb74a5379086d8b5cb4/research/coordination/quiet-status/legacy.json",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/actions/runs/47545558326"
+    "https://www.curseforge.com/wow/addons/bagplanner/files/10089705",
+    "https://github.com/MiauwWare/BagPlanner/blob/324b8601dab8f3663ffe9163bf24491178f70a0c/Disenchant.lua",
+    "https://github.com/MiauwWare/BagPlanner/blob/324b8601dab8f3663ffe9163bf24491178f70a0c/DisenchantList.lua",
+    "https://github.com/MiauwWare/BagPlanner/blob/324b8601dab8f3663ffe9163bf24491178f70a0c/Core.lua",
+    "https://github.com/MiauwWare/BagPlanner/blob/324b8601dab8f3663ffe9163bf24491178f70a0c/BagPlanner.toc"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "86d39b83fe547774bb348c797b0dd44e6b0264a5",
-  "verified_commit_sha": "af9115144867e967fc889bb74a5379086d8b5cb4",
-  "checked_research_branch_head_before_status_write": "af9115144867e967fc889bb74a5379086d8b5cb4",
+  "previous_checkpoint": "93746e15d501a9fb0c55534be19291749a82312e",
+  "verified_commit_sha": "7e7892619e2c13b5f63c2cfbbbc08b655d1c0ecd",
+  "checked_research_branch_head_before_status_write": "7e7892619e2c13b5f63c2cfbbbc08b655d1c0ecd",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -47,9 +44,9 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Main CI 47545558326 success at exact current main; not validation of this reference model or current research head. #22/#23 closed unmerged; no operations on PRs.",
-    "Four worker checkpoints read at af9115144867e967fc889bb74a5379086d8b5cb4: Midnight 2026-12-07T00:13:58.205Z, War Within 00:17:00.330Z, Dragonflight 00:27:49.553Z, Legacy 00:40:12.149Z; no new independent numerical cohort reported. Direct automation result retrieval returned action-not-found errors; do not equate checkpoints with run results.",
-    "Static source and compiled candidate inspection only; no Python canonical build, offline consumer or actual game test. Current catalogue receipt read and closed/verified; no duplicate catalogue work."
+    "11 static source assertions passed across four pinned BagPlanner files; no third-party addon executed. Main push CI 47545558326 success; not a test of this audit.",
+    "Four worker checkpoints read at 7e7892619e2c13b5f63c2cfbbbc08b655d1c0ecd: Midnight 01:10:22Z, War Within 01:24:25Z, Dragonflight 01:30:06Z, Legacy 01:46:42Z. No new independent numerical cohort reported. Direct automation get attempts returned 404 action not found; peek listed current tasks but no run result. No schedule changes.",
+    "Read charter, pass plan/checkpoint, research instructions and current queue/flags/strategy; inspected current review/build files and compiled item-specific 272246 observations. Worker new equipped 292/311 variants do not resolve historical 305 cast context; no new numerical admission. No canonical build or offline/live client execution."
   ],
   "blockers": [
     "2026-12-06T18:58:42.371Z: Original 85618 report confirmed on WotLK and Russian mirror; exact Cata Chinese URL not accessible. Two committed rows represent same reported observation, but exact-pin full active contributor receipt and current runtime selection not executed. Proposed narrowly scoped cohort alias remains unapplied; existing 406-mill mean retains separate author and overlapping 100-mill earlier table, unknown current applicability. No new numerical admission. Community issue #97 remains with intake owner.",
@@ -58,15 +55,17 @@
     "Additional seven TWW informational facts share mixed-class lexical issue; original Reddit page inaccessible in this run, pinned transcription available; correction and end-to-end verification belong to owner catalogue team. No live/EV impact demonstrated.",
     "Canonical exact-pin build for Deadnettle remains unavailable locally because GitHub DNS fails. All four direct automation results accessible this run.",
     "New source code confirms no exact event receipt in audited SalvageSniper DE paths; no public populated SavedVariables, observed cohort, independently verified Retail applicability or release byte identity. GitHub local clone still fails DNS; full canonical correction/runtime validation unavailable.",
-    "WorthIt model's original measurement lineage, current collection build, actual disenchant count and item/profile applicability unknown; six unmatched source input IDs not found in pinned native map, 11 remaining pairs not established as actual missing fields. Direct automation-result retrieval failed this run. Canonical build and runtime verification not performed."
+    "WorthIt model's original measurement lineage, current collection build, actual disenchant count and item/profile applicability unknown; six unmatched source input IDs not found in pinned native map, 11 remaining pairs not established as actual missing fields. Direct automation-result retrieval failed this run. Canonical build and runtime verification not performed.",
+    "2026-12-07: BagPlanner uses upstream Auctionator reference tables and prices; no public original processing receipt or release package equivalence verified. Do not treat mark removal as measured output coverage. Direct worker automation result access returned 404; checkpoints readable. Canonical build not run."
   ],
   "exhausted_sources": [
     "2026-12-06: Static Tradewright export query and separate filtered API comparison independently checked at 7480a449, including synthetic NULL-coverage non-identifiability. Do not repeat unchanged SQL audit or promote raw totals without new payload/producer coverage contract.",
     "2026-12-06: Tradewright Data_Community/Data_Personal placeholders and new source selector/restore contract reviewed at 60fde85c1598898d242ba516141a018dd1705da9; reopen on populated original authorized receipt or substantive changed capture/coverage contract, not repeated empty transport or aggregate.",
     "TOGTools 0.9.0/0.6.4/0.10.2 documented capture contracts and Dec 6 0.24.3 file 10080180: no populated Retail processing receipt; revisit only upon original export or actual source/package change. LibProfessionDB documented capture consumer primarily Forever trainer/source metadata, not numerical processing yields.",
-    "Glimmering Powder 267653 45/145 and anomalous 5/8+3/8 source page were already documented November 13; do not re-transcribe or use as Retail tradable EV. Reopen only on genuinely new scoped original receipts."
+    "Glimmering Powder 267653 45/145 and anomalous 5/8+3/8 source page were already documented November 13; do not re-transcribe or use as Retail tradable EV. Reopen only on genuinely new scoped original receipts.",
+    "BagPlanner v1.4.0 release 10089705, source 324b8601dab8f3663ffe9163bf24491178f70a0c: dependency/mark-capture screen complete. Reopen only on genuinely new original receipt or changed data capture/table contract; do not count an Auctionator-derived display as new study."
   ],
-  "next_concrete_step": "Seek new attributable original Retail operation receipts. Reopen WorthIt candidate means only after proving a supported exact-item/category gap and current applicable identity/profile or finding original measurement lineage; preserve existing means, no empirical cast fabrication. On new validation evidence reconcile exact-pin Deadnettle and mixed-scope fact receipts; #97 remains intake-owned.",
+  "next_concrete_step": "Seek new public or owner-provided complete Retail operation receipts with exact at-cast item/profile, successful operation denominator and output units. If BagPlanner changes its data path, check upstream identity and observed denominators before admitting; do not duplicate Auctionator reference. Reconcile exact-pin correction/mixed-scope validation only on new receipts; #97 intake-owned.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -13213,6 +13212,36 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_build_review.py",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/af9115144867e967fc889bb74a5379086d8b5cb4/research/coordination/quiet-status/legacy.json",
       "https://github.com/Voodoobrew101/Loot-Liquidator/actions/runs/47545558326"
+    ]
+  },
+  "latest_dec6_bagplanner_reference_dependency_scope": {
+    "checkedAt": "2026-12-07T02:04:14.077Z",
+    "mainPin": "f9596b0130c043778fc336436db6f491c7bb17a3",
+    "researchPin": "7e7892619e2c13b5f63c2cfbbbc08b655d1c0ecd",
+    "sourceCommit": "324b8601dab8f3663ffe9163bf24491178f70a0c",
+    "sourceBlobs": {
+      "Disenchant.lua": "92496eed945a0294d720994864c1e849cf259376",
+      "DisenchantList.lua": "f6aa9cfcf2351757a224cf0c591d63c2f16d6000",
+      "Core.lua": "d0a46f08f736366f186efa4f5532e2d179ffc924",
+      "BagPlanner.toc": "7bb9a48d5a171be27b18a095b28a365131d67ce3"
+    },
+    "release": "v1.4.0",
+    "releaseDate": "2026-12-06",
+    "fileID": 10089705,
+    "sourceScope": "New release, two flavors; third-party valuation consumer, not independent evidence producer. Retail breakdown uses Auctionator.Enchant.DE_TABLE expansion/rarity quantity-indexed probabilities; sums positive-bin probability and probability-weighted units once; Classic/Forever branch uses class/quality/item-level table, not proof of Retail applicability. Total comes from Auctionator public price API, not a measured yield or a separate independent source.",
+    "captureScope": "Pinned DisenchantList tracks pending GUID/link/bag/slot and removes mark when item disappears; spell success triggers pending check; no loot-event handler in this file. Core saved per-character deMarks are pending item marks. No independent output or completed-operation ledger demonstrated in inspected files. No populated saved variables or release ZIP byte equivalence inspected.",
+    "observedOperations": null,
+    "newNumericalAdmissions": 0,
+    "newIndependentCohorts": 0,
+    "staticSourceAssertionsPassed": 11,
+    "fullCanonicalBuildExecuted": false,
+    "runtimeExecuted": false,
+    "sourceLinks": [
+      "https://www.curseforge.com/wow/addons/bagplanner/files/10089705",
+      "https://github.com/MiauwWare/BagPlanner/blob/324b8601dab8f3663ffe9163bf24491178f70a0c/Disenchant.lua",
+      "https://github.com/MiauwWare/BagPlanner/blob/324b8601dab8f3663ffe9163bf24491178f70a0c/DisenchantList.lua",
+      "https://github.com/MiauwWare/BagPlanner/blob/324b8601dab8f3663ffe9163bf24491178f70a0c/Core.lua",
+      "https://github.com/MiauwWare/BagPlanner/blob/324b8601dab8f3663ffe9163bf24491178f70a0c/BagPlanner.toc"
     ]
   }
 }
