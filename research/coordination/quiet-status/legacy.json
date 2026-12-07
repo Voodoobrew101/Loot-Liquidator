@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-07T00:40:12.149Z",
+  "updated_at": "2026-12-07T01:46:42.737Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -12,48 +12,48 @@
     "T0053"
   ],
   "exact_gaps_targeted": [
-    "24995/25003/30364 current Retail item-specific eligibility and complete 22445/22446/22447/22449 N/H/Q/zero-inclusive outcomes; actual itemLink, level/quality, skill/spec/build/hotfix",
-    "36909/23424/36910 completed operations, exact outputs, hits, totals, histograms and refunded inputs; legacy milling event ledgers",
-    "Distinguish derivative model/queue limitations and reagent consumption from independently observed processing yields"
+    "T0047/T0052: current Retail exact target item profile and independent zero-inclusive completed DE receipts",
+    "T0042/T0022/T0044: original Cobalt/Fel Iron operations and output H/Q, exact input linkage and refunds",
+    "Differentiate source recorder telemetry, reference model, nominal craft batches and measured results"
   ],
   "newly_verified_fields_cohorts": [
     {
       "task": "T0047/T0052",
-      "disposition": "Cross-language aggregate duplicate confirmed against existing immutable evidence; no numerical admission",
-      "detail": "German Live and English 12.1.7 PTR indexed Looter tables both display Wisdom Blade 25145: 221 reported DE, Lesser Planar Essence 22447 167 hits (2–3), Arcane Dust 22445 44 hits (2–3), Small Prismatic Shard 22448 3 hits (range unstated). Exact vector matches existing legacy-20261119-205001..205003 read from current research branch. German direct page exposes item level 14, required level 25, one-handed sword and historical salvage comments but not the Looter table. No independently audited operation ledger, quantities, zero bins, skill, build or current eligibility; do not count locale/PTR mirrors as independent cohorts or infer zeros from incomplete counts. Not original TBC gear: source comments describe 4.0.1 database addition and Warlords salvage availability, already preserved in existing records."
+      "disposition": "New pinned source-code audit of previously screened collector; input attribution and denominator limitations verified, no sample admitted",
+      "detail": "Author-linked Gold Forever public source main commit 14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0; Loot.lua blob 095a61a46d1ab576456e75a89954e1f325de90ab, Disenchant.lua blob 77d498c01bd66b4750ddadc67106dec737d3cacb. Loot collector recognizes spell 13262, caches last clicked/used bag item ID for two seconds before cast start; success stores item ID/time, and matching or unidentified item loot source within five seconds can receive d<itemID> tag. It ignores castGUID in handlers. Attribution is heuristic, not guaranteed exact itemLink; no input bonus/level/quality/skill fields in saved loot row. Records per source per loot window and items actually taken on window closure; absent source or absent loot window can yield no saved row, uncollected loot can understate Q. Empty recorded items are not verified zero production. No independent completed-operation ledger, matching castGUID, or proof of all casts in this path. Output keys are captured, but no public original export for 24995/25003/30364 recovered. Separate Disenchant.lua explicitly uses Classic Era bracket model; source comments report two unspecified beta DEs, one green consistent with table and one blue yielding 3 Strange Dust (10940). No exact input ID, skill, collection build, independent N/H/zeros or Retail applicability; do not infer blue cohort chance from this anecdote. The 0.25.2 release file 10046814 uploaded Dec 4, changelog heading Dec 5, documents kill-count fix only; no published change to DE capture. Source audit is pinned main code, not attested package equivalence or server-side aggregation audit. No new game actions, prices or models admitted."
     },
     {
-      "task": "T0047/T0052",
-      "disposition": "Existing source family; indexed tab cardinality cannot establish build-specific yield changes",
-      "detail": "Indexed pages show four DE output rows on Live and cached 12.1.5 PTR, three on cached 12.1.0 PTR. Visible Count columns are under Dropped by (NPC loot), not Disenchanting. Neither tab cardinality nor mob kill count is a cast, output hit, quantity, zero or proof of a patch/hotfix. No new independent item-linked event data. German/French targeted searches did not expose the target DE ledger. Prior historical ore and herb reports surfaced in alternate languages but their original thread keys and cohorts (LEO 892866, Buffed 4924, Strikk3r, Kaliope, 947919) are already preserved; no re-transcription or independent reweighting."
+      "task": "T0042/T0050",
+      "disposition": "Post-cutoff original Forever-only activity report, excluded from Retail",
+      "detail": "Dec 3 2026 Reddit post by PlentyEasy2640 explicitly tagged Forever; lines 22–24, 35–92 describe named rare leatherworking gear shard destinations and 225 enchanting buff test, plus illustrative craft batches of 70 per account/140 total. These are crafting capacity, not logged completed DEs. No exact item-linked cast denominator, actual shard quantity/hits/zero bins, exact source build or matched buff control. Indexed Dec 4 commenter reports over 100 blue items with no extra buff proc, not zero disenchant outputs; inputs and denominator not exact. Not a Retail cohort and no need to identify Forever-exclusive gear for current queue. No prices retained; do not infer coefficient or game change."
     }
   ],
   "source_urls": [
-    "https://www.wowhead.com/de/item=25145/weisheitsklinge",
-    "https://www.wowhead.com/ptr/item=25145/wisdom-blade",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f1cfb639e1ab6c0e7e4d86d4d2598c8e975c4837/research/v3/evidence/legacy/2026-11-19T2051-wisdom-classic-looter-counts.jsonl",
-    "https://www.wowhead.com/item=24995/warmaul-legplates",
-    "https://www.wowhead.com/ptr/item=24995/warmaul-legplates",
-    "https://www.wowhead.com/ptr-2/item=24995/warmaul-legplates"
+    "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Loot.lua#L14-L104",
+    "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Loot.lua#L114-L166",
+    "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Loot.lua#L383-L489",
+    "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Disenchant.lua",
+    "https://www.curseforge.com/wow/addons/gold-forever/files/10046814",
+    "https://www.reddit.com/r/classicwow/comments/1ybwy70/how_i_made_4500g_with_leatherworking_enchanting/"
   ],
-  "numeric_summary": "Cross-language Live/PTR Wisdom Blade 25145 Looter snapshot exactly duplicates existing 221-operation vector (22447=167,22445=44,22448=3 hits); no new cohort. Warmaul tab cardinality differs among cached client pages, but visible counts are NPC drops, not DE. No new qualifying current Retail numerical or identity fields for 24995/25003/30364, 36909 or 23424; historical German sources already screened. T0053 remains done.",
+  "numeric_summary": "Pinned public Gold Forever source audit verified that input tagging uses a 2-second click-to-start and 5-second success-to-loot heuristic, not a castGUID-linked completed-operation ledger; records taken loot per source/window, not zero-inclusive production. The Classic model's unnamed blue beta observation is 3 Strange Dust 10940, not an identified Retail cohort. New Forever-only shard activity report does not establish exact casts or yields. No new qualifying numerical/identity fields for 24995/25003/30364, 36909 or 23424. T0053 remains done.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Newly released Gobble 1.9.7 is Forever-only and blends personal observations with a model after a five-operation threshold; no public raw export. Gold Forever Dec 4 release repeats the Nov 9 historical input-linked capture/expansion-pooling changelog, not a new feature or cohort; public aggregation remains inaccessible. Recent Warmaul and Fel Iron/Cobalt searches returned already-scoped tables, nominal spell metadata and historical cohorts. No new target numerical or identity fields admitted. T0053 remains done.",
-  "verified_parent_sha": "f1cfb639e1ab6c0e7e4d86d4d2598c8e975c4837",
-  "verified_commit_sha": "d89f7c3d5770cb4267f1d457370273c3a364063c",
-  "commit_note": "verified_commit_sha refers to the preceding owned status commit, whose blob was independently matched; current status commit is verified by read-back externally, not self-referenced.",
+  "preserved_prior_status_summary": "Cross-language Live/PTR Wisdom Blade 25145 Looter snapshot exactly duplicates existing 221-operation vector (22447=167,22445=44,22448=3 hits); no new cohort. Warmaul tab cardinality differs among cached client pages, but visible counts are NPC drops, not DE. No new qualifying current Retail numerical or identity fields for 24995/25003/30364, 36909 or 23424; historical German sources already screened. T0053 remains done.",
+  "verified_parent_sha": "2dd13f0ec098fb75b5ed8ab2d9e84a10bdfaf695",
+  "verified_commit_sha": "af9115144867e967fc889bb74a5379086d8b5cb4",
+  "commit_note": "verified_commit_sha identifies the previous owned status commit whose exact blob was matched against current branch; current commit is independently read back after write, not self-referenced.",
   "backlog_triage": {
     "admitted": 0,
-    "reviewable": "Locale mirror confirms existing Looter cohort only; tab row counts are not quantitative outcomes",
-    "held": "Exact current Retail target profile, eligibility and original receipts",
-    "duplicate": "25145 221-operation vector and historical ore/herb sources",
-    "cutoff": "Reuse owner scoped decisions; no assigned catalogue work"
+    "reviewable": "Pinned Gold Forever capture implementation is relevant to Master receipt validation only",
+    "held": "No complete original target cohort or unconditional mean with Retail profile; Forever observations excluded",
+    "duplicate": "Prior historical source families and unchanged locale Looter snapshots not reweighted",
+    "cutoff": "Reuse existing scoped decisions, no assigned catalogue work"
   },
   "blockers": [
-    "24995/25003/30364 current Retail itemLink eligibility, N/H/Q, zeros, skill/spec/build/hotfix remain unresolved.",
-    "36909/23424 actual completed casts, independently linked totals/hits, zeros, refunds unresolved.",
-    "Indexed Looter tables are cumulative snapshots without raw event provenance; direct target tabs not exposed."
+    "No public complete target input-linked Retail receipt with exact profile and successful cast denominator.",
+    "Gold Forever loot capture is heuristic and incomplete for true zeros; public aggregate endpoint and server-side profile/denominator handling remain unverified.",
+    "No new source-supported target H/Q/histograms or refunds. Historical/Forever reference data cannot establish current Retail eligibility."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -3527,10 +3527,30 @@
       ],
       "disposition": "Existing source family; indexed tab cardinality cannot establish build-specific yield changes",
       "reason": "Indexed pages show four DE output rows on Live and cached 12.1.5 PTR, three on cached 12.1.0 PTR. Visible Count columns are under Dropped by (NPC loot), not Disenchanting. Neither tab cardinality nor mob kill count is a cast, output hit, quantity, zero or proof of a patch/hotfix. No new independent item-linked event data. German/French targeted searches did not expose the target DE ledger. Prior historical ore and herb reports surfaced in alternate languages but their original thread keys and cohorts (LEO 892866, Buffed 4924, Strikk3r, Kaliope, 947919) are already preserved; no re-transcription or independent reweighting."
+    },
+    {
+      "task": "T0047/T0052",
+      "source": [
+        "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Loot.lua#L14-L104",
+        "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Loot.lua#L114-L166",
+        "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Loot.lua#L383-L489",
+        "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Disenchant.lua",
+        "https://www.curseforge.com/wow/addons/gold-forever/files/10046814"
+      ],
+      "disposition": "New pinned source-code audit of previously screened collector; input attribution and denominator limitations verified, no sample admitted",
+      "reason": "Author-linked Gold Forever public source main commit 14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0; Loot.lua blob 095a61a46d1ab576456e75a89954e1f325de90ab, Disenchant.lua blob 77d498c01bd66b4750ddadc67106dec737d3cacb. Loot collector recognizes spell 13262, caches last clicked/used bag item ID for two seconds before cast start; success stores item ID/time, and matching or unidentified item loot source within five seconds can receive d<itemID> tag. It ignores castGUID in handlers. Attribution is heuristic, not guaranteed exact itemLink; no input bonus/level/quality/skill fields in saved loot row. Records per source per loot window and items actually taken on window closure; absent source or absent loot window can yield no saved row, uncollected loot can understate Q. Empty recorded items are not verified zero production. No independent completed-operation ledger, matching castGUID, or proof of all casts in this path. Output keys are captured, but no public original export for 24995/25003/30364 recovered. Separate Disenchant.lua explicitly uses Classic Era bracket model; source comments report two unspecified beta DEs, one green consistent with table and one blue yielding 3 Strange Dust (10940). No exact input ID, skill, collection build, independent N/H/zeros or Retail applicability; do not infer blue cohort chance from this anecdote. The 0.25.2 release file 10046814 uploaded Dec 4, changelog heading Dec 5, documents kill-count fix only; no published change to DE capture. Source audit is pinned main code, not attested package equivalence or server-side aggregation audit. No new game actions, prices or models admitted."
+    },
+    {
+      "task": "T0042/T0050",
+      "source": [
+        "https://www.reddit.com/r/classicwow/comments/1ybwy70/how_i_made_4500g_with_leatherworking_enchanting/"
+      ],
+      "disposition": "Post-cutoff original Forever-only activity report, excluded from Retail",
+      "reason": "Dec 3 2026 Reddit post by PlentyEasy2640 explicitly tagged Forever; lines 22–24, 35–92 describe named rare leatherworking gear shard destinations and 225 enchanting buff test, plus illustrative craft batches of 70 per account/140 total. These are crafting capacity, not logged completed DEs. No exact item-linked cast denominator, actual shard quantity/hits/zero bins, exact source build or matched buff control. Indexed Dec 4 commenter reports over 100 blue items with no extra buff proc, not zero disenchant outputs; inputs and denominator not exact. Not a Retail cohort and no need to identify Forever-exclusive gear for current queue. No prices retained; do not infer coefficient or game change."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published Retail raw input-linked receipts or source-reported unconditional means with exact profile. Prioritize actual 24995/25003/30364 or 36909/23424 operation ledgers; do not re-query unchanged locale mirrors, historical cohort threads or addon listings absent a new original export. T0053 complete.",
+  "next_concrete_step": "Seek newly published original Retail receipts with exact consumed input, successful-operation IDs, output units and zeros; if a Gold Forever raw export appears, audit cast/loot coverage and input profile before any weighting. Do not reopen unchanged collector listings or prior historical cohorts. T0053 complete.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -3542,27 +3562,27 @@
     {
       "task": "T0047/T0052",
       "source": [
-        "https://www.wowhead.com/de/item=25145/weisheitsklinge",
-        "https://www.wowhead.com/ptr/item=25145/wisdom-blade",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f1cfb639e1ab6c0e7e4d86d4d2598c8e975c4837/research/v3/evidence/legacy/2026-11-19T2051-wisdom-classic-looter-counts.jsonl"
+        "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Loot.lua#L14-L104",
+        "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Loot.lua#L114-L166",
+        "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Loot.lua#L383-L489",
+        "https://github.com/gold-forever/addon/blob/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0/GoldForever/Recording/Disenchant.lua",
+        "https://www.curseforge.com/wow/addons/gold-forever/files/10046814"
       ],
-      "disposition": "Cross-language aggregate duplicate confirmed against existing immutable evidence; no numerical admission",
-      "reason": "German Live and English 12.1.7 PTR indexed Looter tables both display Wisdom Blade 25145: 221 reported DE, Lesser Planar Essence 22447 167 hits (2–3), Arcane Dust 22445 44 hits (2–3), Small Prismatic Shard 22448 3 hits (range unstated). Exact vector matches existing legacy-20261119-205001..205003 read from current research branch. German direct page exposes item level 14, required level 25, one-handed sword and historical salvage comments but not the Looter table. No independently audited operation ledger, quantities, zero bins, skill, build or current eligibility; do not count locale/PTR mirrors as independent cohorts or infer zeros from incomplete counts. Not original TBC gear: source comments describe 4.0.1 database addition and Warlords salvage availability, already preserved in existing records."
+      "disposition": "New pinned source-code audit of previously screened collector; input attribution and denominator limitations verified, no sample admitted",
+      "reason": "Author-linked Gold Forever public source main commit 14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0; Loot.lua blob 095a61a46d1ab576456e75a89954e1f325de90ab, Disenchant.lua blob 77d498c01bd66b4750ddadc67106dec737d3cacb. Loot collector recognizes spell 13262, caches last clicked/used bag item ID for two seconds before cast start; success stores item ID/time, and matching or unidentified item loot source within five seconds can receive d<itemID> tag. It ignores castGUID in handlers. Attribution is heuristic, not guaranteed exact itemLink; no input bonus/level/quality/skill fields in saved loot row. Records per source per loot window and items actually taken on window closure; absent source or absent loot window can yield no saved row, uncollected loot can understate Q. Empty recorded items are not verified zero production. No independent completed-operation ledger, matching castGUID, or proof of all casts in this path. Output keys are captured, but no public original export for 24995/25003/30364 recovered. Separate Disenchant.lua explicitly uses Classic Era bracket model; source comments report two unspecified beta DEs, one green consistent with table and one blue yielding 3 Strange Dust (10940). No exact input ID, skill, collection build, independent N/H/zeros or Retail applicability; do not infer blue cohort chance from this anecdote. The 0.25.2 release file 10046814 uploaded Dec 4, changelog heading Dec 5, documents kill-count fix only; no published change to DE capture. Source audit is pinned main code, not attested package equivalence or server-side aggregation audit. No new game actions, prices or models admitted."
     },
     {
-      "task": "T0047/T0052",
+      "task": "T0042/T0050",
       "source": [
-        "https://www.wowhead.com/item=24995/warmaul-legplates",
-        "https://www.wowhead.com/ptr/item=24995/warmaul-legplates",
-        "https://www.wowhead.com/ptr-2/item=24995/warmaul-legplates"
+        "https://www.reddit.com/r/classicwow/comments/1ybwy70/how_i_made_4500g_with_leatherworking_enchanting/"
       ],
-      "disposition": "Existing source family; indexed tab cardinality cannot establish build-specific yield changes",
-      "reason": "Indexed pages show four DE output rows on Live and cached 12.1.5 PTR, three on cached 12.1.0 PTR. Visible Count columns are under Dropped by (NPC loot), not Disenchanting. Neither tab cardinality nor mob kill count is a cast, output hit, quantity, zero or proof of a patch/hotfix. No new independent item-linked event data. German/French targeted searches did not expose the target DE ledger. Prior historical ore and herb reports surfaced in alternate languages but their original thread keys and cohorts (LEO 892866, Buffed 4924, Strikk3r, Kaliope, 947919) are already preserved; no re-transcription or independent reweighting."
+      "disposition": "Post-cutoff original Forever-only activity report, excluded from Retail",
+      "reason": "Dec 3 2026 Reddit post by PlentyEasy2640 explicitly tagged Forever; lines 22–24, 35–92 describe named rare leatherworking gear shard destinations and 225 enchanting buff test, plus illustrative craft batches of 70 per account/140 total. These are crafting capacity, not logged completed DEs. No exact item-linked cast denominator, actual shard quantity/hits/zero bins, exact source build or matched buff control. Indexed Dec 4 commenter reports over 100 blue items with no extra buff proc, not zero disenchant outputs; inputs and denominator not exact. Not a Retail cohort and no need to identify Forever-exclusive gear for current queue. No prices retained; do not infer coefficient or game change."
     }
   ],
   "latest_run_source_date": "2026-12-06",
-  "latest_run": "Cross-language Live/PTR Wisdom Blade 25145 Looter snapshot exactly duplicates existing 221-operation vector (22447=167,22445=44,22448=3 hits); no new cohort. Warmaul tab cardinality differs among cached client pages, but visible counts are NPC drops, not DE. No new qualifying current Retail numerical or identity fields for 24995/25003/30364, 36909 or 23424; historical German sources already screened. T0053 remains done.",
+  "latest_run": "Pinned public Gold Forever source audit verified that input tagging uses a 2-second click-to-start and 5-second success-to-loot heuristic, not a castGUID-linked completed-operation ledger; records taken loot per source/window, not zero-inclusive production. The Classic model's unnamed blue beta observation is 3 Strange Dust 10940, not an identified Retail cohort. New Forever-only shard activity report does not establish exact casts or yields. No new qualifying numerical/identity fields for 24995/25003/30364, 36909 or 23424. T0053 remains done.",
   "new_evidence_file_this_run": null,
-  "next": "Seek newly published Retail raw input-linked receipts or source-reported unconditional means with exact profile. Prioritize actual 24995/25003/30364 or 36909/23424 operation ledgers; do not re-query unchanged locale mirrors, historical cohort threads or addon listings absent a new original export. T0053 complete.",
+  "next": "Seek newly published original Retail receipts with exact consumed input, successful-operation IDs, output units and zeros; if a Gold Forever raw export appears, audit cast/loot coverage and input profile before any weighting. Do not reopen unchanged collector listings or prior historical cohorts. T0053 complete.",
   "previous_run_model_summary": "Newly recovered public author-associated WorthIt v4.0.10 fixed flip model (commit c2151f04385991d43fc496b33aa63a95ac96cfcf, committed 2022-05-07, TOC Interface 90200, author DALAGG). Raw configured Fel Iron Ore 23424 material quantity 200, results 23112 Golden Draenite=7, 23107 Shadow Draenite=10, 21929 Flame Spessarite=11, 23077 Blood Garnet=7, 23117 Azure Moonstone=6, 23079 Deep Peridot=3, 23438 Star of Elune=1, 23440 Dawnstone=1, 23441 Nightseye=1, 23439 Noble Topaz=1. Cobalt 36909 is present in ore enum but absent from that prospect model/module. Netherweave Bracers 21849 configured Quantity=100 and results Arcane Dust 22445=60, Small Prismatic Shard 22448=10, Lesser Planar Essence 22447=140; it is a separate craft-and-DE flip, not the Warmaul profile. README describes average-based valuations, DestroyingResultModule consumes fixed model data; no actual operations, input consumption, event hits, zero counts, histograms, refunds, skill/spec or collection build documented. TOC interface is addon compatibility, not collection version. Milling model uses final ink quantities (e.g. Felweed 200 -> Ethereal Ink 50, Darkflame Ink 13); these are not raw pigment drops. Retain raw model quantities in status as reference-only, not measured totals or independent cast cohorts. Schema has no explicit nominal modeled batch/result quantity field separate from observed totalQuantity; Master to review a source-preserving model representation before build admission. Do not silently set casts=40 or 100, unlisted outputs=0, or current Retail eligibility. Author's public sitemap separately lists 1,000 Cobalt and Fel Iron WorthIt export titles, but no accessible output rows; website export index classified them under Patreon and direct retrieval failed (404); no purchases or access bypass. No new empirical cohort. Prior Warmaul and matched Reaver source searches repeated already-catalogued historical observations; token T0053 remains done. No evidence JSONL because only model quantities with undocumented collection lineage and no safe measured-field mapping."
 }
