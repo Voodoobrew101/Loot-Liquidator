@@ -1,33 +1,38 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-07T19:07:45.421Z",
-  "status": "active_laundered_native_default_and_mixed_variant_scope_no_numeric_admission",
+  "updated_at": "2026-12-07T20:00:18.272Z",
+  "status": "active_warrior_tier_variant_scope_no_numeric_admission",
   "task_ids": [
-    "T0048"
+    "T0026",
+    "retained-271457-eligibility-flag"
   ],
   "exact_gaps_targeted": [
-    "233262/237126 current Retail variant eligibility and rarity assignment versus existing mixed-version disenchant cohorts."
+    "271457 exact Retail tier variant levels, source provenance and effect of level on native category; distinguish token acquisition from actual disenchant eligibility."
   ],
   "newly_verified_fields_cohorts": [
-    "Pinned native default rows for both Laundered items are rare cloth armor, expansion 10, item level 400, band 321, noDisenchant=false. This is distinct from conflicting external metadata and does not establish at-cast rarity. Existing eight histogram rows passed 24 arithmetic checks; zero new observations or admissions."
+    "New independent publisher variant context for retained 271457 eligibility flag: two Blizzard API-derived catalogs identify base epic plate hands at preview ilvl 219; Warcraft Wiki names four season-2 raid versions ilvl 282/295/308/321 and three acquisition routes (class token Venomforged Idol, one Slumbering Coil Curio, Catalyst). Wiki does not establish actual bonus IDs or at-cast legality. Live and PTR WoWDB repeat the same provider's no-DE claim, not independent restriction corroboration. All five item levels fall in the single native epic Midnight armor band 331 (1–999), conditional on expansion/quality/armor; membership check confirms 271457 absent from pinned 70493 restriction table. Thus variation in listed ilvl alone cannot explain a difference in category selection, but does not resolve actual eligibility or guarantee the category consumer. No new observed operations or rates, no global restriction, no new token mapping admission."
   ],
   "source_links": [
-    "https://www.wowhead.com/item=233262/laundered-handwraps",
-    "https://www.wowdb.com/items/233262-laundered-handwraps",
+    "https://legacyofwarcraft.com/db/retail/item/271457.html",
+    "https://gamgem.com/world-of-warcraft/items/jeweled-gauntlets-of-the-jade-warlord",
+    "https://warcraft.wiki.gg/wiki/Jeweled_Gauntlets_of_the_Jade_Warlord",
+    "https://warcraft.wiki.gg/wiki/Venomforged_Idol",
+    "https://www.wowdb.com/items/271457-jeweled-gauntlets-of-the-jade-warlord",
+    "https://ptr.wowdb.com/items/271457-jeweled-gauntlets-of-the-jade-warlord",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-item-categories.lua",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/sources/DB2Restrictions.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1f22a34fc6adcc26a9a3f7a0faab167832e48f31/research/v3/evidence/war-within/2026-11-01T1216-wowhead-disenchant-stack-histograms.jsonl"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f6bfb69cac9ff088406a84c1c9bbe9d92129bb27/research/v3/evidence/master/20261120T-pr77-supersession-and-warrior-catalog-followup.md"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "commit": "1f22a34fc6adcc26a9a3f7a0faab167832e48f31",
+    "commit": "f6bfb69cac9ff088406a84c1c9bbe9d92129bb27",
     "path": "research/coordination/quiet-status/coordinator.json",
-    "updated_at": "2026-12-07T18:00:36.316Z",
-    "blob": "9484d4e4316b8264e7e21e3aab183560e62a2ae5"
+    "updated_at": "2026-12-07T19:07:45.421Z",
+    "blob": "42dcd4232e7ccecfafd4e7972c0b5f1b0533513e"
   },
-  "verified_commit_sha": "1f22a34fc6adcc26a9a3f7a0faab167832e48f31",
-  "checked_research_branch_head_before_status_write": "1f22a34fc6adcc26a9a3f7a0faab167832e48f31",
+  "verified_commit_sha": "f6bfb69cac9ff088406a84c1c9bbe9d92129bb27",
+  "checked_research_branch_head_before_status_write": "f6bfb69cac9ff088406a84c1c9bbe9d92129bb27",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -43,8 +48,10 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read current charter, plan/pass-1, v3 README, evidence format, mechanics, queue, strategy, flags, master role and relevant portions of current build review/prepare code. Four worker checkpoints and four actual latest completed automation results retrieved; no new worker numerical admission. Main push CI 47545558326 and research push CI 47893221011 reported successful at exact checked revisions.",
-    "24 arithmetic assertions on existing two cohorts executed; native category and restrictions source inspected, not canonical runtime or live-client verification. No evidence/production/worker file edits."
+    "Read charter, owner integration plan/pass1, current v3 README, role and relevant evidence-format/mechanics/queue/strategy/flags and build pipeline excerpts. Current README confirms owner cutoff catalogue closed at 731 sources; no replay.",
+    "Compared 21b63e5c8753a0146a57f70bf4291fcd5f5e85f3 to f6bfb69cac9ff088406a84c1c9bbe9d92129bb27: four role-owned status paths only. All four actual completed worker results retrieved using their exact task IDs: Midnight bf54ab0c-a510-8322-998b-276d8485b303; TWW 82dfc00c-5974-8321-b00d-8fb6d4efeae1; Dragonflight dccb7015-9500-8320-8411-0fb080bb5801; Legacy 7d70f252-684c-8331-90d1-2fc05633fd34. Legacy resolved original discussion edition as Forever, not new Retail data.",
+    "Existing CI main 47545558326, research 47903912697, integration 41484262496 successful at checked revisions. No canonical build or actual runtime executed by coordinator.",
+    "Checked source URLs not already present in coordinator/Midnight status for new Wiki and API-derived publisher pages; older no-DE flag and native absence not counted as new. Executed five level-in-band checks, band ID match and exact ID absence in native flag source. No exact itemLink or primary ItemSparse verification."
   ],
   "blockers": [
     "2026-12-06T18:58:42.371Z: Original 85618 report confirmed on WotLK and Russian mirror; exact Cata Chinese URL not accessible. Two committed rows represent same reported observation, but exact-pin full active contributor receipt and current runtime selection not executed. Proposed narrowly scoped cohort alias remains unapplied; existing 406-mill mean retains separate author and overlapping 100-mill earlier table, unknown current applicability. No new numerical admission. Community issue #97 remains with intake owner.",
@@ -70,7 +77,8 @@
     "2026-12-07T16:01:47.901Z: Publisher refinement list omits precise output item links, amounts and spell IDs; incomplete quality-choice reagent metadata explicitly disclosed, no new original operation receipts. No primary client data or current eligibility proof. Worker archival compaction remains pending.",
     "2026-12-07: Boreal 232444 indexed dynamic table not present in direct live/PTR page; exact ranked materials, raw stack histogram, at-cast variant/build, skill and independent source lineage unknown. No canonical compiler/runtime verification.",
     "2026-12-07T18:00:36.316Z: Retail calculator dynamic recipe rows and direct Retail disenchant route inaccessible; no original processing receipts or exact recipe source lineage recovered. Three direct automation get calls returned 404, fourth not identified. No canonical runtime tests. Worker archival compaction remains pending.",
-    "2026-12-07T19:07:45.421Z: WoWDB external restriction contradicts pinned native default noDisenchant=false; current raw ItemSparse and exact item bonus/quality at collection, skill/build and actual current eligibility unknown. Direct Wowhead render omits dynamic table. No canonical runtime test; role-owned archival compaction remains pending."
+    "2026-12-07T19:07:45.421Z: WoWDB external restriction contradicts pinned native default noDisenchant=false; current raw ItemSparse and exact item bonus/quality at collection, skill/build and actual current eligibility unknown. Direct Wowhead render omits dynamic table. No canonical runtime test; role-owned archival compaction remains pending.",
+    "2026-12-07T20:00:18.272Z: 271457 still lacks primary native current-build restriction and exact bonus/itemLink at-cast operation proof; second provider TheWoWDB item page inaccessible. No numerical admission or actual runtime test. Worker status archival compaction remains outstanding."
   ],
   "exhausted_sources": [
     "2026-12-06: Static Tradewright export query and separate filtered API comparison independently checked at 7480a449, including synthetic NULL-coverage non-identifiability. Do not repeat unchanged SQL audit or promote raw totals without new payload/producer coverage contract.",
@@ -91,7 +99,7 @@
     "2026-12-07T18:00:36.316Z: BootyBayBroker Retail professions index, three profession calculator shells, methodology and Retail disenchant route plus WoWCensus Dec 4 profession census screened. Reopen only for new actual recipe-level processing data or a distinct original completed-operation receipt, not market scans or Armory counts.",
     "2026-12-07T19:07:45.421Z: Laundered Handwraps 233262 index repeats the existing 137-operation snapshot; do not re-transcribe or reweight. Reopen on original variant-linked receipt, changed native source build or current legality evidence. Broad December search returned already screened worker sources (WoW-God, Boosterra, Arcane Salvager); no duplicate extraction."
   ],
-  "next_concrete_step": "Seek post-cutoff original variant-linked operation receipts and exact native restriction/bonus provenance; keep existing mixed rare/epic cohorts separate from default rare category. Do not re-scrape unchanged Looter snapshots or replay the owner catalogue. Await role-owned status compaction; no schedule changes.",
+  "next_concrete_step": "Seek newly published exact itemLink/bonus and current Retail successful/failed operation or primary flag provenance for 271457/272246; prioritize original post-cutoff receipts over duplicated catalog flags or static usage statistics. Keep issue97 intake and owner catalogue separate.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -14203,5 +14211,79 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/sources/DB2Restrictions.lua",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1f22a34fc6adcc26a9a3f7a0faab167832e48f31/research/v3/evidence/war-within/2026-11-01T1216-wowhead-disenchant-stack-histograms.jsonl"
     ]
+  },
+  "prior_dec7_laundered_checkpoint": {
+    "updated_at": "2026-12-07T19:07:45.421Z",
+    "status": "active_laundered_native_default_and_mixed_variant_scope_no_numeric_admission",
+    "task_ids": [
+      "T0048"
+    ],
+    "exact_gaps_targeted": [
+      "233262/237126 current Retail variant eligibility and rarity assignment versus existing mixed-version disenchant cohorts."
+    ],
+    "newly_verified_fields_cohorts": [
+      "Pinned native default rows for both Laundered items are rare cloth armor, expansion 10, item level 400, band 321, noDisenchant=false. This is distinct from conflicting external metadata and does not establish at-cast rarity. Existing eight histogram rows passed 24 arithmetic checks; zero new observations or admissions."
+    ],
+    "source_links": [
+      "https://www.wowhead.com/item=233262/laundered-handwraps",
+      "https://www.wowdb.com/items/233262-laundered-handwraps",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-item-categories.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/sources/DB2Restrictions.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/1f22a34fc6adcc26a9a3f7a0faab167832e48f31/research/v3/evidence/war-within/2026-11-01T1216-wowhead-disenchant-stack-histograms.jsonl"
+    ],
+    "validation_this_run": [
+      "Read current charter, plan/pass-1, v3 README, evidence format, mechanics, queue, strategy, flags, master role and relevant portions of current build review/prepare code. Four worker checkpoints and four actual latest completed automation results retrieved; no new worker numerical admission. Main push CI 47545558326 and research push CI 47893221011 reported successful at exact checked revisions.",
+      "24 arithmetic assertions on existing two cohorts executed; native category and restrictions source inspected, not canonical runtime or live-client verification. No evidence/production/worker file edits."
+    ],
+    "next_concrete_step": "Seek post-cutoff original variant-linked operation receipts and exact native restriction/bonus provenance; keep existing mixed rare/epic cohorts separate from default rare category. Do not re-scrape unchanged Looter snapshots or replay the owner catalogue. Await role-owned status compaction; no schedule changes.",
+    "verified_commit_sha": "1f22a34fc6adcc26a9a3f7a0faab167832e48f31"
+  },
+  "latest_dec7_warrior_tier_variant_scope": {
+    "checked_at": "2026-12-07T20:00:18.272Z",
+    "research": "f6bfb69cac9ff088406a84c1c9bbe9d92129bb27",
+    "main": "f9596b0130c043778fc336436db6f491c7bb17a3",
+    "itemID": 271457,
+    "basePreviewLevel": 219,
+    "raidVersions": [
+      {
+        "difficulty": "Raid Finder",
+        "ilvl": 282
+      },
+      {
+        "difficulty": "Normal (main wiki entry)",
+        "ilvl": 295
+      },
+      {
+        "difficulty": "Heroic",
+        "ilvl": 308
+      },
+      {
+        "difficulty": "Mythic",
+        "ilvl": 321
+      }
+    ],
+    "conditionalNativeBandID": 331,
+    "bandScope": "gear:11:4:armor, ilvl 1–999",
+    "mapBlob": "cd1ee4d8c4c4d1fc0a9ee345a81ac2725b86744e",
+    "nativeRestrictionBlob": "e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03",
+    "nativeFlagPresent": false,
+    "variantBonusIDs": null,
+    "observedBuild": null,
+    "completedOperations": null,
+    "outputUnits": null,
+    "sourceLinks": [
+      "https://legacyofwarcraft.com/db/retail/item/271457.html",
+      "https://gamgem.com/world-of-warcraft/items/jeweled-gauntlets-of-the-jade-warlord",
+      "https://warcraft.wiki.gg/wiki/Jeweled_Gauntlets_of_the_Jade_Warlord",
+      "https://warcraft.wiki.gg/wiki/Venomforged_Idol",
+      "https://www.wowdb.com/items/271457-jeweled-gauntlets-of-the-jade-warlord",
+      "https://ptr.wowdb.com/items/271457-jeweled-gauntlets-of-the-jade-warlord",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-item-categories.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/sources/DB2Restrictions.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f6bfb69cac9ff088406a84c1c9bbe9d92129bb27/research/v3/evidence/master/20261120T-pr77-supersession-and-warrior-catalog-followup.md"
+    ],
+    "staticChecks": 7,
+    "newNumericalAdmissions": 0,
+    "actualRuntimeTested": false
   }
 }
