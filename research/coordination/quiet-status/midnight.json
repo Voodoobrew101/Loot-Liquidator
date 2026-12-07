@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-07T02:11:58.224Z",
-  "status": "active_new_source_lineage_screening_no_new_independent_numeric_cohort",
+  "updated_at": "2026-12-07T03:09:58.819Z",
+  "status": "active_new_collector_source_schema_screened_no_new_independent_numeric_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -7416,11 +7416,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://ahprice.com/disenchants",
-    "https://ahprice.com/faq",
-    "https://www.curseforge.com/wow/addons/profession-assistance",
-    "https://www.curseforge.com/wow/addons/profession-assistance/files/9741002/dependencies",
-    "https://www.curseforge.com/wow/addons/profession-assistance/files/9639016/additional-files"
+    "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/SessionHistory.lua",
+    "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/LootProcessing.lua",
+    "https://www.wowinterface.com/downloads/info26962-3.5.0.html",
+    "https://github.com/berickus/LootAppraiserReloaded/tree/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -18325,23 +18324,24 @@
         "specialization": null,
         "build": null
       }
-    }
-  ],
-  "next_concrete_step": "Seek original participant operation exports with exact itemLink/profile, rank-linked receipt rows and zero-inclusive completed-cast ledger; pursue new public collector data rather than further generic guides or static downstream tables. Preserve existing status history; request Master-approved compaction before contents API size ceiling. Do not duplicate cutoff catalogue.",
-  "commit_sha": null,
-  "verified_commit_sha": "a013336c3c1fa3d80663e7387a6dcacf926dad56",
-  "commit_note": "Previous immutable checkpoint a013336c3c1fa3d80663e7387a6dcacf926dad56 matches current owned blob 1c8842a3d285eb57d64997efd3474ed9bb826728. This update uses that blob SHA for optimistic concurrency; own new commit SHA cannot be embedded in itself. Verify immutable and branch read-back.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://ahprice.com/disenchants",
-      "supporting_url": "https://ahprice.com/faq",
-      "screened_on": "2026-12-07T02:11:58.224Z",
+      "url": "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/SessionHistory.lua",
+      "supporting_urls": [
+        "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/LootProcessing.lua",
+        "https://www.wowinterface.com/downloads/info26962-3.5.0.html",
+        "https://github.com/berickus/LootAppraiserReloaded/tree/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc"
+      ],
+      "screened_on": "2026-12-07T03:09:58.819Z",
       "task_ids": [
         "T0026",
-        "T0049"
+        "T0049",
+        "T0005",
+        "T0039",
+        "T0045"
       ],
-      "disposition": "excluded_wrong_game_flavor",
-      "reason": "New public community disenchant table; publisher FAQ explicitly identifies WoW Forever and states Classic item-level bands are used below five community disenchants. Not Retail Midnight. No use of its counts, yields or prices.",
+      "disposition": "held_collector_export_lacks_processing_operation_linkage",
+      "reason": "Newly inspected actual LootAppraiserReloaded public source at cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc (71 tree entries, no JSON/CSV/XLSX/TSV receipts or sample/fixture/SavedVariables filenames). Release history documents tradeskill loot tracking and JSON sessions. SessionHistory.lua AddLootItem stores looted item ID/link/quantity/value/time and parsed bonus IDs/modifiers; GenerateJSON groups by output item ID + sorted bonus IDs/modifiers, sums quantities, omits per-loot time/link and provides session metadata, not input item/cast/profile/refund or zeros. LootProcessing.lua calls AddLootItem without source or cast identity; its Destroy-price boolean is a valuation flag, not a completed DE. Cannot use generic session loot totals as operation counts, histograms or source-linked processing yields. A separately documented controlled session with actual input/operation ledger could be reviewed; no participant export supplied. Code inspected; private logs and release archives not inspected.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -18355,14 +18355,21 @@
         "specialization": null,
         "build": null
       }
-    },
+    }
+  ],
+  "next_concrete_step": "Seek genuinely new participant operation exports with exact input itemLink/profile, ranked outputs and zero-inclusive completed cast/refund ledger; generic session loot exports need an independent documented input/cast ledger. Avoid repeating already screened sources. Preserve status history; request Master-approved compaction before contents API size ceiling. Do not duplicate cutoff catalogue.",
+  "commit_sha": null,
+  "verified_commit_sha": "f2baea34aa0af7ed783ce3ca5adacfaa5ce27d4a",
+  "commit_note": "Previous immutable checkpoint f2baea34aa0af7ed783ce3ca5adacfaa5ce27d4a matches owned blob fee58ebb5608be92b09122a2c830a2d636886a1b. Optimistic concurrency uses that blob SHA. New commit SHA cannot be self-embedded; verify immutable and branch read-back.",
+  "new_leads_screened": [
     {
-      "url": "https://www.curseforge.com/wow/addons/profession-assistance",
+      "url": "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/SessionHistory.lua",
       "supporting_urls": [
-        "https://www.curseforge.com/wow/addons/profession-assistance/files/9741002/dependencies",
-        "https://www.curseforge.com/wow/addons/profession-assistance/files/9639016/additional-files"
+        "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/LootProcessing.lua",
+        "https://www.wowinterface.com/downloads/info26962-3.5.0.html",
+        "https://github.com/berickus/LootAppraiserReloaded/tree/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc"
       ],
-      "screened_on": "2026-12-07T02:11:58.224Z",
+      "screened_on": "2026-12-07T03:09:58.819Z",
       "task_ids": [
         "T0026",
         "T0049",
@@ -18370,8 +18377,8 @@
         "T0039",
         "T0045"
       ],
-      "disposition": "held_downstream_reference_not_independent_cohort",
-      "reason": "Dragonfreaky PA v6.4.3 Nov 21, 2026 supports Retail 12.1.7 among multiple flavors; change log concerns Forever. Author description identifies Wowhead as usual data source and warns that estimates for recent expansions are difficult to verify. Nov 15 v6.4.2 notes prospective Forever-focused dataset. No original independent Midnight receipts in publisher documentation. Archive not inspected; no claims about its actual internal tables.",
+      "disposition": "held_collector_export_lacks_processing_operation_linkage",
+      "reason": "Newly inspected actual LootAppraiserReloaded public source at cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc (71 tree entries, no JSON/CSV/XLSX/TSV receipts or sample/fixture/SavedVariables filenames). Release history documents tradeskill loot tracking and JSON sessions. SessionHistory.lua AddLootItem stores looted item ID/link/quantity/value/time and parsed bonus IDs/modifiers; GenerateJSON groups by output item ID + sorted bonus IDs/modifiers, sums quantities, omits per-loot time/link and provides session metadata, not input item/cast/profile/refund or zeros. LootProcessing.lua calls AddLootItem without source or cast identity; its Destroy-price boolean is a valuation flag, not a completed DE. Cannot use generic session loot totals as operation counts, histograms or source-linked processing yields. A separately documented controlled session with actual input/operation ledger could be reviewed; no participant export supplied. Code inspected; private logs and release archives not inspected.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -18400,14 +18407,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "a013336c3c1fa3d80663e7387a6dcacf926dad56",
+  "previous_verified_status_commit_sha": "f2baea34aa0af7ed783ce3ca5adacfaa5ce27d4a",
   "current_search_delta": {
     "date_window": "2026-11-20/2026-12-06",
     "channels": [
-      "Read current branch README, evidence-format, mechanics, worker, full queue and status; prior immutable checkpoint matches current blob.",
-      "Fresh named post-cutoff DE, tin/diamond, copper/silver, milling searches and addon discovery; known Cardinalai, WoW-Professions and market guides were not re-transcribed.",
-      "Two newly screened publisher sources: ahprice community table is Forever-only; Profession Assistance uses primarily downstream Wowhead information and has no documented independent Midnight receipts."
+      "Refreshed branch ae19e52f1f99730fd830c1a27fc4aae6ac981abf; read README, evidence format, mechanics, worker and queue; prior immutable checkpoint matches owned blob.",
+      "Fresh named DE, ore and pigment and public collector searches; already logged Forever-only Runecloth test and Disenchantrix, market guides and Cardinalai/JD3K mirrors not re-transcribed.",
+      "Inspected new public LootAppraiserReloaded source tree and actual session aggregation/loot-processing source, rather than relying on addon description."
     ],
-    "result": "Zero new numerical or item identity admissions; no original public Retail processing receipt located. Private logs and addon archives not inspected. No evidence JSONL, PR, code or schedule changes."
+    "result": "No independent Midnight numeric or identity admission. Confirmed generic export loses processing event linkage; original receipt unavailable. No new evidence JSONL, PR, code, schedule or other-worker changes."
   }
 }
