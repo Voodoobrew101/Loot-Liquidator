@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-07T09:11:37.472Z",
-  "status": "active_no_new_independent_numeric_cohort_snapshot_source_screened",
+  "updated_at": "2026-12-07T10:16:50.501Z",
+  "status": "active_no_new_independent_numeric_cohort_release_deltas_screened",
   "task_ids": [
     "T0049",
     "T0026",
@@ -7415,13 +7415,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/Loot.lua",
-    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/EventLog.lua",
-    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/Professions.lua",
-    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/docs/SHARING_DUMPS.md",
-    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-hunter-22-20261115-224301.json",
-    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-hunter-23-enUS-20261116-144942.json",
-    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-rogue-11-esES-20261128-232634.json"
+    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10082441",
+    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/all",
+    "https://www.curseforge.com/wow/addons/koda-ezde/files/9840181",
+    "https://www.curseforge.com/wow/addons/koda-ezde"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -18563,37 +18560,24 @@
         "skill": null,
         "specialization": null
       }
-    }
-  ],
-  "next_concrete_step": "Seek newly published participant processing exports with exact input instance/rank, operation success, outputs and skill/build. Do not repeat exhausted descriptions or use WowMcp snapshot deltas as casts. Archive access remains unverified. Master-approved lossless status compaction needed before API ceiling.",
-  "commit_sha": null,
-  "verified_commit_sha": "a463d1e2a3e4d8e7e491e4f90af5c8410e151501",
-  "commit_note": "Prior immutable status a463d1e2a3e4d8e7e491e4f90af5c8410e151501 matched current blob c2ca21a32e697e2e98076056050113204628b8c3. Current commit cannot embed its own SHA; verify immutable read-back after write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/Loot.lua",
-      "supporting_urls": [
-        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/EventLog.lua",
-        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/Professions.lua",
-        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/docs/SHARING_DUMPS.md",
-        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-hunter-22-20261115-224301.json",
-        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-hunter-23-enUS-20261116-144942.json",
-        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-rogue-11-esES-20261128-232634.json"
-      ],
-      "screened_on": "2026-12-07T09:11:37.472Z",
+      "url": "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10082441",
+      "related_source": "https://www.curseforge.com/wow/addons/what-to-disenchant/files/all",
+      "publisher": "Foofi",
+      "version": "1.3.0",
+      "published": "2026-12-06",
+      "screened_on": "2026-12-07T10:16:50.501Z",
       "task_ids": [
-        "T0049",
         "T0026",
-        "T0005",
-        "T0039",
-        "T0045"
+        "T0049"
       ],
-      "disposition": "held_new_pinned_snapshot_aggregate_not_operation_receipts",
-      "reason": "Upstream main f122b0671bd540b43d5412282f11d116093d468b, pushed Dec 3. Loot.lua blob e572c55bfc904a553e065098ab9a920e4d6ffe9c records only parsed CHAT_MSG_LOOT outputs, increments quantity by item ID within save periods, caps at 100 distinct entries and drops oldest, and only carries closed periods with loot. EventLog.lua blob 2b3c37e10990f2c631e3069a2875480c52ef31b1 registers login, level, money, quest, zone and equipment events but no processing completion event. Professions.lua records snapshot skill, not at-cast linkage. Public sharing docs identify maintained anonymous fixtures; read all three shared fixture JSON files pinned to this commit (blobs c20e32817b20e175e916710cfd6bd1538573cb5c, b147e4b9d042f71e09e7634e13e7232ea1637708, 7cd6f838c1881ebb1fc59fde75a3492ba20a1e0f). None contains targeted IDs 272246,237362,237363,243599,243600,243602,243603,243605,243606,242608,236761,245807 by exact numeric token scan. No new source cohort, input-output pairing, successful operation denominator, per-cast zero or rank-specific yield. Public fixture check only, not private dumps or external gists. Do not use message counters or empty snapshot periods as completed casts/zero outputs.",
+      "disposition": "held_new_release_delta_no_original_retail_observations",
+      "reason": "Previously only Dec 4 v1.1.7 was directly verified. Dec 6 release file 10082441 lines 175–210, 264–281 now directly confirms v1.3.0, tooltip/settings changes and PriceTag mats-versus-vendor comparison limited to Forever, Classic Era and TBC Anniversary. No published original Midnight cohort or measured yields; preview price example is not a measurement. No additional files listed; archive and participant saves not inspected.",
       "source_reported": {
         "inputItemID": null,
-        "inputRank": null,
         "outputItemID": null,
+        "inputRank": null,
         "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
@@ -18602,7 +18586,101 @@
         "histogram": null,
         "actual_build": null,
         "skill": null,
-        "specialization": null
+        "specialization": null,
+        "supported_version": "12.1.7"
+      }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/koda-ezde/files/9840181",
+      "related_source": "https://www.curseforge.com/wow/addons/koda-ezde",
+      "publisher": "Lord_Mikoda",
+      "version": "1.2.0",
+      "published": "2026-11-27",
+      "screened_on": "2026-12-07T10:16:50.501Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "held_new_post_cutoff_multi_flavor_queue_not_processing_cohort",
+      "reason": "Publisher release directly specifies combined Retail 12.1.5 and Forever 1.60.1 package, with new lockpick queue. Project describes selection and processing controls but publishes no input-linked actual outcome or operation log. Item-level-independent queue selection is not successful DE eligibility evidence for 272246 or any actual at-cast level. No archive or participant saves inspected. Do not interpret clicks or downloads as completed casts.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "supported_version": "12.1.5"
+      }
+    }
+  ],
+  "next_concrete_step": "Seek newly published actual participant exports or post-cutoff operation receipts, not further queue/price UI descriptions. At-cast level/bonus/build and skill for 272246, ranked ore and milling denominators, refunds and per-material zeros remain open. Master-approved lossless status compaction remains necessary; preserve all entries.",
+  "commit_sha": null,
+  "verified_commit_sha": "5a02e7633029a1ef1b4c68f3c44d8f94eb0d6a4f",
+  "commit_note": "Previous immutable status 5a02e7633029a1ef1b4c68f3c44d8f94eb0d6a4f exact content and blob matched current status. Current commit cannot contain its own SHA; immutable read-back after write.",
+  "new_leads_screened": [
+    {
+      "url": "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10082441",
+      "related_source": "https://www.curseforge.com/wow/addons/what-to-disenchant/files/all",
+      "publisher": "Foofi",
+      "version": "1.3.0",
+      "published": "2026-12-06",
+      "screened_on": "2026-12-07T10:16:50.501Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "held_new_release_delta_no_original_retail_observations",
+      "reason": "Previously only Dec 4 v1.1.7 was directly verified. Dec 6 release file 10082441 lines 175–210, 264–281 now directly confirms v1.3.0, tooltip/settings changes and PriceTag mats-versus-vendor comparison limited to Forever, Classic Era and TBC Anniversary. No published original Midnight cohort or measured yields; preview price example is not a measurement. No additional files listed; archive and participant saves not inspected.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "supported_version": "12.1.7"
+      }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/koda-ezde/files/9840181",
+      "related_source": "https://www.curseforge.com/wow/addons/koda-ezde",
+      "publisher": "Lord_Mikoda",
+      "version": "1.2.0",
+      "published": "2026-11-27",
+      "screened_on": "2026-12-07T10:16:50.501Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "held_new_post_cutoff_multi_flavor_queue_not_processing_cohort",
+      "reason": "Publisher release directly specifies combined Retail 12.1.5 and Forever 1.60.1 package, with new lockpick queue. Project describes selection and processing controls but publishes no input-linked actual outcome or operation log. Item-level-independent queue selection is not successful DE eligibility evidence for 272246 or any actual at-cast level. No archive or participant saves inspected. Do not interpret clicks or downloads as completed casts.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "supported_version": "12.1.5"
       }
     }
   ],
@@ -18619,14 +18697,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "a463d1e2a3e4d8e7e491e4f90af5c8410e151501",
+  "previous_verified_status_commit_sha": "5a02e7633029a1ef1b4c68f3c44d8f94eb0d6a4f",
   "current_search_delta": {
     "date_window": "2026-11-20/2026-12-07 UTC",
     "channels": [
-      "Refreshed branch 069c0bbcc1b7845e874a68b014b6c41ee550fc08 and read required README, evidence-format, mechanics, worker role and current queue; prior immutable status verified.",
-      "Named DE, Umbral Tin, Eversong Diamond, Refulgent Copper, Brilliant Silver and milling searches across Reddit, Blizzard forums, Wowhead, addon and GitHub sources. Existing Cardinalai/JD3K, guide, auction listing and generic Looter sources not re-admitted.",
-      "Newly inspected WowMcp pinned source and all three public shared fixtures; no qualifying operation records."
+      "Refreshed branch 25f1e89bdcf31f4d330ec42baf5bde94e0a2b42a; read required README, evidence-format, mechanics, worker role, queue.",
+      "Recent named DE, Umbral Tin/Eversong Diamond, Brilliant Silver, copper and milling web searches yielded no new original cohorts; previously screened collector and market sources not re-admitted.",
+      "Checked fresh GitHub repository search against exhausted register; screened two new post-cutoff publisher releases directly."
     ],
-    "result": "No new independent numeric or identity cohort. Snapshot aggregation does not establish processing operation denominators or zero outcomes."
+    "result": "No new independent numeric or item-instance cohort; queue/tooltip releases do not establish actual processing outcomes."
   }
 }
