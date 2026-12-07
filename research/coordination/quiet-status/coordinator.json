@@ -1,33 +1,35 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-07T13:00:57.246Z",
-  "status": "active_no_new_retail_cohort_verified_worker_dedup_and_checkpoint_preservation",
+  "updated_at": "2026-12-07T14:08:23.924Z",
+  "status": "active_new_retail_native_restriction_candidate_held_for_primary_receipt",
   "task_ids": [
     "T0026",
     "T0049"
   ],
   "exact_gaps_targeted": [
-    "New exact-item Retail disenchanting operation receipts and profile/bonus eligibility; distinguish source-supported yields from derivative recommendations, and preserve worker exhausted-source identities during status compaction."
+    "New Retail gear identity/restriction candidate from the 12.1.7 build delta; distinguish client flags, cosmetic use, availability and actual variant-wide eligibility from processing evidence."
   ],
   "newly_verified_fields_cohorts": [
-    "No new qualifying independent Retail numerical cohort or identity correction found. Exact What to Disenchant 1.3.0 release 10082441 (December 6) adds a PriceTag materials/vendor comparison for Forever, Classic Era and TBC Anniversary only; all four worker checkpoints already screened that release. GamGem 272246 base item and equipped census are also already in Midnight's exhausted-source register, not DE eligibility evidence. No repeat admission.",
-    "New actual worker-checkpoint preservation result: parsed Dragonflight JSON before and after its formatting compaction, at 6f42e699fd4897bb29ed5ddb46f238d49d4dfcd7 and 138a751dde511a51456fc597b4b6e80aa23ff5e3. Text length 995339→901562 characters, no top-level keys removed/added; exactly seven changed keys (updated_at, source_links, verified_parent_sha, verified_commit_sha, exhausted_sources, current_run_context_checks, last_search_review). All 352 prior exhausted-source entries retained verbatim, plus one. This is formatting compaction and ordinary status delta, not completed archival compaction or an evidence admission."
+    "New candidate: Lavaborn Great Blade 287419, item level 1, two-handed sword, Cosmetic, appearance collection use. TheWoWDB identifies Retail build 71319 and publishes ItemSparse flag vector [134250496,139264,8388608,65536,0]. First word 0x08008000 contains the project's documented 0x8000 NO_DISENCHANT bit; fourth word 0x00010000 agrees with cosmetic interpretation. Independent Wowhead item page confirms name/ID/cosmetic/warband appearance, but provider binding labels conflict (BOP vs Warband). No completed operations, means or probabilities. Main's 70493 native restriction snapshot does not contain 287419; its admission adapter requires verified all-variant ItemSparse source SHA256, not a secondary HTML report. Keep candidate held for primary build-specific extract; do not claim a live or global restriction or that the omission is a demonstrated runtime bug.",
+    "The 71240 change report labels 398 profession entries as new, including ordinary long-existing skills/languages; those counts and the visible examples are not verified new profession rules or processing yield evidence. No new numerical admission."
   ],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10082441",
-    "https://gamgem.com/world-of-warcraft/items/miststalkers-wristbands",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/compare/6f42e699fd4897bb29ed5ddb46f238d49d4dfcd7...138a751dde511a51456fc597b4b6e80aa23ff5e3",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/138a751dde511a51456fc597b4b6e80aa23ff5e3/research/coordination/quiet-status/dragonflight.json"
+    "https://thewowdb.com/news/retail-12-1-7-26126/",
+    "https://thewowdb.com/item/lavaborn-great-blade-287419/",
+    "https://www.wowhead.com/item=287419/lavaborn-great-blade",
+    "https://www.wowhead.com/news/lunar-new-year-2027-mount-and-pets-datamined-384053",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/sources/DB2Restrictions.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_v3_no_disenchant.py"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "commit": "6f42e699fd4897bb29ed5ddb46f238d49d4dfcd7",
+    "commit": "c5c007ff7da487799068ff7a915854d578adb0f8",
     "path": "research/coordination/quiet-status/coordinator.json",
-    "updated_at": "2026-12-07T12:02:21.407Z"
+    "updated_at": "2026-12-07T13:00:57.246Z"
   },
-  "verified_commit_sha": "138a751dde511a51456fc597b4b6e80aa23ff5e3",
-  "checked_research_branch_head_before_status_write": "138a751dde511a51456fc597b4b6e80aa23ff5e3",
+  "verified_commit_sha": "c5c007ff7da487799068ff7a915854d578adb0f8",
+  "checked_research_branch_head_before_status_write": "c5c007ff7da487799068ff7a915854d578adb0f8",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -43,9 +45,9 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read charter, integration plan/pass-1, research README/evidence format/mechanics/master role/queue/strategy/flags, and current main build-review/preparation files (long content selectively). Main f9596b0130c043778fc336436db6f491c7bb17a3 and integration 3d667d053db587c91401cfed7ecc56862b8340c9 unchanged; catalogue branch heads unchanged, previous closure receipt not re-audited.",
-    "Compared prior checkpoint to 138a751dde511a51456fc597b4b6e80aa23ff5e3: four worker status paths only. Read all four; direct get returned 404 but alternate automation peek returned all four actual completed results. Main push CI 47545558326, research push CI 47823400346, integration PR CI 41484262496 completed successfully. PR22/23 closed unmerged; issue97 open, designated intake owner unchanged.",
-    "Checked newly indexed candidate against worker exhausted sources; no duplicate transcriptions. Compared parsed Dragonflight before/after status compaction: all prior exhausted records retained verbatim. No canonical build, actual runtime or live WoW tests executed."
+    "Read owner charter, pass plan/pass1, v3 README/schema/mechanics/master role, queue/strategy/flags (strategy and flags excerpts), current catalogue manifest and current main build adapter/restriction source. Default branch code search returned no exact 287419 matches; all five role status files at c5c007ff7 contained no item name/ID. No exhaustive branch evidence search claimed.",
+    "Three JavaScript flag/arithmetic assertions passed; main DB2Restrictions source blob e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03 has no 287419. Source adapter blob e9814164b9692a95d39c9099f4c5ae6fdd462708 requires verified native source hash/build/all-item-variants, not satisfied. Direct Wago ItemSparse filtered page inaccessible; no native primary extract fetched.",
+    "Four actual completed worker results retrieved: Midnight 592209ce-dce0-8330-a3d5-49c178f8d620, TWW a035bafd-b7d4-832f-82ad-219d606f9225, DF bacdcb89-35dc-832e-9762-73a92979867c, legacy 248246c7-8d4c-832b-aba3-b831c001909e. Main CI 47545558326 and research CI 47830970148 success; integration CI 41484262496 success. Existing EzDisenchant 9964680, Disenchantry 1.3.5 and CraftShuffle were already screened by workers, no re-admission. Canonical compiler/runtime and live client not executed."
   ],
   "blockers": [
     "2026-12-06T18:58:42.371Z: Original 85618 report confirmed on WotLK and Russian mirror; exact Cata Chinese URL not accessible. Two committed rows represent same reported observation, but exact-pin full active contributor receipt and current runtime selection not executed. Proposed narrowly scoped cohort alias remains unapplied; existing 406-mill mean retains separate author and overlapping 100-mill earlier table, unknown current applicability. No new numerical admission. Community issue #97 remains with intake owner.",
@@ -65,7 +67,8 @@
     "2026-12-07T10:06:38.173Z: 13856 source page contains conflicting static ilvls; exact held variant, collection epoch and actual runtime category/EV remain unverified. 25003's alternative levels do not distinguish native band under tested map; actual Retail eligibility and operation outputs still unknown. No canonical build/runtime executed. Status compaction pending.",
     "2026-12-07T11:06:49.329Z: Original Reddit thread could not be opened directly; excerpts omit exact itemLink/build/skill, authors and independence; named item corroborated as Forever-exclusive. No numerical Retail admission. Direct automation retrieval HTTP 404; no canonical compiler/runtime validation.",
     "2026-12-07T12:02:21.407Z: GoldCap newly public aggregate acquisition statistics are explicitly Forever; no public Retail processing receipt in release documentation, source internals and exact release package not inspected. Pending worker status compaction; actual runtime and canonical compiler not executed.",
-    "2026-12-07: No new Retail operation receipt in targeted search. Easy Disenchant December 6 listing found but exact release files page inaccessible; no code/package inspection. Dragonflight formatting compaction verified but lossless archival handoff not yet completed; Midnight/War Within files remain large. Canonical build/runtime tests not executed."
+    "2026-12-07: No new Retail operation receipt in targeted search. Easy Disenchant December 6 listing found but exact release files page inaccessible; no code/package inspection. Dragonflight formatting compaction verified but lossless archival handoff not yet completed; Midnight/War Within files remain large. Canonical build/runtime tests not executed.",
+    "2026-12-07T14:08:23.924Z: 287419 primary ItemSparse exact-build row/export hash and current all-variant scope unavailable; secondary site binding conflicts with Wowhead. No globally admitted restriction, observed casts or numerical model; no full canonical/runtime tests. Original completed-operation receipts and worker archive compaction still outstanding."
   ],
   "exhausted_sources": [
     "2026-12-06: Static Tradewright export query and separate filtered API comparison independently checked at 7480a449, including synthetic NULL-coverage non-identifiability. Do not repeat unchanged SQL audit or promote raw totals without new payload/producer coverage contract.",
@@ -78,9 +81,10 @@
     "212061 PTR bonus 10294/10284/10295/10293 displayed aggregate and rarity scope confirmed; reopen only on distinct original bonus/rarity-linked operation payload or actual scoped consumer defect.",
     "13856 and 25003 static market/item-catalogue pages: already corroborated profile discrepancies and tested native-band consequences. Reopen only on authenticated itemLink/bonus/profile, original dated operation ledger or demonstrated consumer change. No catalogue re-transcription.",
     "2026-12-07T11:06:49.329Z: December 7 Nexus Crystal thread 1yeueca, Ironfeather Leggings 252486 Forever catalogues, and conflicting Forever 1 vs 1.5 calculator estimates screened; reopen only for a distinct explicitly Retail original receipt, not another copied table.",
-    "2026-12-07T12:02:21.407Z: GoldCap 0.49.0 / companion 1.29.0 / web 1.111.0 Dec 7 release changelog screened; do not re-screen same publication or treat 50-loot public threshold as processing N. Reopen only for distinct public Retail exact-input/output processing receipt or changed export contract."
+    "2026-12-07T12:02:21.407Z: GoldCap 0.49.0 / companion 1.29.0 / web 1.111.0 Dec 7 release changelog screened; do not re-screen same publication or treat 50-loot public threshold as processing N. Reopen only for distinct public Retail exact-input/output processing receipt or changed export contract.",
+    "2026-12-07T14:08:23.924Z: TheWoWDB 71138/71240 diff and 287419 page, Wowhead cosmetic item and news checked. No new operation receipt. Reopen this specific candidate only on primary build-pinned ItemSparse row/hash, demonstrated current consumer issue, or distinct original Retail data. Do not infer yield changes from aggregate client row counts."
   ],
-  "next_concrete_step": "Prioritize original newly published Retail processing exports or scoped source means, not repeated helper release descriptions or already screened static 272246 pages. Preserve exact exhausted-source identities in role-owned archival work; no changes to worker files or intake issue 97.",
+  "next_concrete_step": "Seek primary build-71319 or newer authenticated ItemSparse extract for 287419 and resolve source binding/variant scope before proposing native restriction; seek genuinely new Retail operation receipts, not additional mirrored cosmetics or unchanged recorder release descriptions. No production edits, no duplicate cutoff catalogue, no issue97 intake changes.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -13814,5 +13818,81 @@
     "packageInspected": false,
     "workerResultsRetrieved": 4,
     "workerCheckpointPin": "4c729bb64acef304da14d0ef150b297586cbf7f0"
+  },
+  "prior_dec7_checkpoint_source_screen": {
+    "updated_at": "2026-12-07T13:00:57.246Z",
+    "status": "active_no_new_retail_cohort_verified_worker_dedup_and_checkpoint_preservation",
+    "task_ids": [
+      "T0026",
+      "T0049"
+    ],
+    "exact_gaps_targeted": [
+      "New exact-item Retail disenchanting operation receipts and profile/bonus eligibility; distinguish source-supported yields from derivative recommendations, and preserve worker exhausted-source identities during status compaction."
+    ],
+    "newly_verified_fields_cohorts": [
+      "No new qualifying independent Retail numerical cohort or identity correction found. Exact What to Disenchant 1.3.0 release 10082441 (December 6) adds a PriceTag materials/vendor comparison for Forever, Classic Era and TBC Anniversary only; all four worker checkpoints already screened that release. GamGem 272246 base item and equipped census are also already in Midnight's exhausted-source register, not DE eligibility evidence. No repeat admission.",
+      "New actual worker-checkpoint preservation result: parsed Dragonflight JSON before and after its formatting compaction, at 6f42e699fd4897bb29ed5ddb46f238d49d4dfcd7 and 138a751dde511a51456fc597b4b6e80aa23ff5e3. Text length 995339→901562 characters, no top-level keys removed/added; exactly seven changed keys (updated_at, source_links, verified_parent_sha, verified_commit_sha, exhausted_sources, current_run_context_checks, last_search_review). All 352 prior exhausted-source entries retained verbatim, plus one. This is formatting compaction and ordinary status delta, not completed archival compaction or an evidence admission."
+    ],
+    "source_links": [
+      "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10082441",
+      "https://gamgem.com/world-of-warcraft/items/miststalkers-wristbands",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/compare/6f42e699fd4897bb29ed5ddb46f238d49d4dfcd7...138a751dde511a51456fc597b4b6e80aa23ff5e3",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/138a751dde511a51456fc597b4b6e80aa23ff5e3/research/coordination/quiet-status/dragonflight.json"
+    ],
+    "validation_this_run": [
+      "Read charter, integration plan/pass-1, research README/evidence format/mechanics/master role/queue/strategy/flags, and current main build-review/preparation files (long content selectively). Main f9596b0130c043778fc336436db6f491c7bb17a3 and integration 3d667d053db587c91401cfed7ecc56862b8340c9 unchanged; catalogue branch heads unchanged, previous closure receipt not re-audited.",
+      "Compared prior checkpoint to 138a751dde511a51456fc597b4b6e80aa23ff5e3: four worker status paths only. Read all four; direct get returned 404 but alternate automation peek returned all four actual completed results. Main push CI 47545558326, research push CI 47823400346, integration PR CI 41484262496 completed successfully. PR22/23 closed unmerged; issue97 open, designated intake owner unchanged.",
+      "Checked newly indexed candidate against worker exhausted sources; no duplicate transcriptions. Compared parsed Dragonflight before/after status compaction: all prior exhausted records retained verbatim. No canonical build, actual runtime or live WoW tests executed."
+    ],
+    "next_concrete_step": "Prioritize original newly published Retail processing exports or scoped source means, not repeated helper release descriptions or already screened static 272246 pages. Preserve exact exhausted-source identities in role-owned archival work; no changes to worker files or intake issue 97.",
+    "verified_commit_sha": "138a751dde511a51456fc597b4b6e80aa23ff5e3"
+  },
+  "latest_dec7_lavaborn_native_flag_candidate": {
+    "checkedAt": "2026-12-07T14:08:23.924Z",
+    "mainPin": "f9596b0130c043778fc336436db6f491c7bb17a3",
+    "researchPin": "c5c007ff7da487799068ff7a915854d578adb0f8",
+    "inputItemID": 287419,
+    "sourceBuildLabel": "12.1.7.71319",
+    "firstSeenBuild": 71240,
+    "sourceFlags": [
+      134250496,
+      139264,
+      8388608,
+      65536,
+      0
+    ],
+    "flagHex": [
+      "0x08008000",
+      "0x00022000",
+      "0x00800000",
+      "0x00010000",
+      "0x00000000"
+    ],
+    "sourceFlag0NoDisenchant": true,
+    "sourceFlag3Cosmetic": true,
+    "mainNativeRestrictionBuild": "12.1.7.70493",
+    "mainNativeRestrictionBlob": "e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03",
+    "mainNativeRestrictionContainsItem": false,
+    "mainAdapterBlob": "e9814164b9692a95d39c9099f4c5ae6fdd462708",
+    "primarySourceSHA256": null,
+    "allVariantsVerified": false,
+    "sourceBindingConflict": true,
+    "actualAcquisitionVerified": false,
+    "actualCompletedOperations": null,
+    "observedOutputUnits": null,
+    "assertionsPassed": 3,
+    "newIdentityCandidates": 1,
+    "newGlobalRestrictions": 0,
+    "newNumericalAdmissions": 0,
+    "canonicalBuildExecuted": false,
+    "actualRuntimeTested": false,
+    "sourceLinks": [
+      "https://thewowdb.com/news/retail-12-1-7-26126/",
+      "https://thewowdb.com/item/lavaborn-great-blade-287419/",
+      "https://www.wowhead.com/item=287419/lavaborn-great-blade",
+      "https://www.wowhead.com/news/lunar-new-year-2027-mount-and-pets-datamined-384053",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/sources/DB2Restrictions.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_v3_no_disenchant.py"
+    ]
   }
 }
