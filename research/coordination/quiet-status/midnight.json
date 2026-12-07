@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-07T04:07:53.450Z",
-  "status": "active_new_source_screened_no_new_independent_numeric_cohort",
+  "updated_at": "2026-12-07T05:16:41.902Z",
+  "status": "active_new_api_context_no_new_independent_numeric_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -7410,17 +7410,24 @@
       "disposition": "Raw public Blizzard Armory embedded wrist objects, HTTP 200. Two previously unlisted exact equipped bonus/context combinations at item levels 292 and 311. Neither proves historical 305 cast bonus/eligibility, current DE behavior, or any numerical processing baseline. The third indexed lead was stale."
     }
   ],
-  "newly_verified_fields_or_cohorts": [],
+  "newly_verified_fields_or_cohorts": [
+    {
+      "task_id": "T0049",
+      "inputItemID": 272246,
+      "field": "documented_actual_vs_sparse_item_level_API",
+      "source": "https://github.com/reckhou/WoWBlzCode/blob/9daef7f44bae89271505e2f294a166da296f3c8f/Retail/BlizzardInterfaceCode/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L368",
+      "scope": "API contract only; not measured item data or eligibility"
+    }
+  ],
   "newly_verified_cohorts": [],
   "numeric_fields_advanced": [],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/SessionHistory.lua",
-    "https://github.com/berickus/LootAppraiserReloaded/blob/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc/Core/LootProcessing.lua",
-    "https://www.wowinterface.com/downloads/info26962-3.5.0.html",
-    "https://github.com/berickus/LootAppraiserReloaded/tree/cbe7c21ddfd555df2b9ec5c1ac18c64e9e3398fc",
-    "https://playfulls.com/market/disenchant/"
+    "https://github.com/reckhou/WoWBlzCode/blob/9daef7f44bae89271505e2f294a166da296f3c8f/Retail/BlizzardInterfaceCode/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L368",
+    "https://github.com/reckhou/WoWBlzCode/blob/9daef7f44bae89271505e2f294a166da296f3c8f/README.md",
+    "https://github.com/reckhou/WoWBlzCode/blob/9daef7f44bae89271505e2f294a166da296f3c8f/Retail/BlizzardInterfaceCode/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L91-L104",
+    "https://www.curseforge.com/wow/addons/gatherslave"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -18379,22 +18386,48 @@
         "specialization": null,
         "build": null
       }
-    }
-  ],
-  "next_concrete_step": "Prioritize genuinely new public participant receipts or inspect a newly published original collector dataset, not further repetitions of guide/price searches. Retain unknown denominators and profiles. Request Master-approved status compaction before contents API size ceiling (~903 KB before this run); do not remove history or recatalogue cutoff.",
-  "commit_sha": null,
-  "verified_commit_sha": "bba9556747a675444081ac2499a502bf54c8ea9e",
-  "commit_note": "Prior immutable checkpoint bba9556747a675444081ac2499a502bf54c8ea9e read back and matches current owned blob d88c699ac03169b5b0be748f98cdf87c5e6f7aba. New SHA cannot be self-embedded; verify commit and file after write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://playfulls.com/market/disenchant/",
-      "screened_on": "2026-12-07T04:07:53.450Z",
+      "url": "https://github.com/reckhou/WoWBlzCode/blob/9daef7f44bae89271505e2f294a166da296f3c8f/Retail/BlizzardInterfaceCode/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L368",
+      "supporting_urls": [
+        "https://github.com/reckhou/WoWBlzCode/blob/9daef7f44bae89271505e2f294a166da296f3c8f/README.md",
+        "https://github.com/reckhou/WoWBlzCode/blob/9daef7f44bae89271505e2f294a166da296f3c8f/Retail/BlizzardInterfaceCode/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L91-L104"
+      ],
+      "screened_on": "2026-12-07T05:16:41.902Z",
+      "task_ids": [
+        "T0049",
+        "T0026",
+        "T0005"
+      ],
+      "disposition": "verified_new_api_context_not_observed_processing",
+      "reason": "Dec 6 Retail export at immutable commit 9daef7f44bae89271505e2f294a166da296f3c8f; README reports client build 12.1.7.71319 (not independently verified in game). Item documentation blob 2ca379d4976dc3254c1bf24c4754a60f684740e5 distinguishes actualItemLevel, previewLevel and sparseItemLevel in GetDetailedItemLevelInfo(itemInfo). TradeSkillUI blob a1a31106a1d600addccfbd27a559b69a4777f2ef documents CraftSalvage numCasts as an argument, not an observed completed-cast ledger. For 272246 retain full item link and actual-level result separately from sparse value; no proof of eligibility, historical 305 vs 206, or yield. No implementation change or live test.",
+      "source_reported": {
+        "inputItemID": 272246,
+        "outputItemID": null,
+        "documented_client_build": "12.1.7.71319",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/gatherslave",
+      "screened_on": "2026-12-07T05:16:41.902Z",
       "task_ids": [
         "T0026",
-        "T0049"
+        "T0049",
+        "T0005",
+        "T0039",
+        "T0045"
       ],
-      "disposition": "excluded_wrong_game_flavor",
-      "reason": "Newly screened market table explicitly labels World of Warcraft: Forever, Horde PvP EU, game data dated Nov 10 2026. Named examples use Strange Dust and Lesser Astral Essence rather than Midnight materials. Not independent Retail measurements. No prices, rates, quantities or sample sizes imported.",
+      "disposition": "held_selective_farming_session_export_not_processing_receipt",
+      "reason": "Publisher v3.0.2 Nov 7 Retail/Forever description documents exportable farming sessions, configurable item recording, discovery-value threshold and exclusions for automatic discovery. No published input-linked processing cohort or complete zero/refund ledger on inspected page; cannot treat selected loot totals as complete processing observations. Archive and private exports not inspected.",
       "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
@@ -18404,9 +18437,70 @@
         "zero_outcomes": null,
         "histogram": null,
         "actual_at_cast_ilvl": null,
+        "actual_build": null,
         "skill": null,
-        "specialization": null,
-        "build": null
+        "specialization": null
+      }
+    }
+  ],
+  "next_concrete_step": "Seek new public participant operation receipts; for 272246 obtain exact at-cast item link, actual/sparse item level, build, eligibility and linked output event. Do not treat API argument numCasts as observed operations. Request Master-approved status compaction before size ceiling; preserve history.",
+  "commit_sha": null,
+  "verified_commit_sha": "a1cca8d6d1b832da7770327c691fd977f35dff7a",
+  "commit_note": "Prior immutable status a1cca8d6d1b832da7770327c691fd977f35dff7a matched current blob 9fde2df4dfbd5acba592801efef6352e0923fe61. New commit cannot self-identify; read back after write.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/reckhou/WoWBlzCode/blob/9daef7f44bae89271505e2f294a166da296f3c8f/Retail/BlizzardInterfaceCode/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L368",
+      "supporting_urls": [
+        "https://github.com/reckhou/WoWBlzCode/blob/9daef7f44bae89271505e2f294a166da296f3c8f/README.md",
+        "https://github.com/reckhou/WoWBlzCode/blob/9daef7f44bae89271505e2f294a166da296f3c8f/Retail/BlizzardInterfaceCode/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L91-L104"
+      ],
+      "screened_on": "2026-12-07T05:16:41.902Z",
+      "task_ids": [
+        "T0049",
+        "T0026",
+        "T0005"
+      ],
+      "disposition": "verified_new_api_context_not_observed_processing",
+      "reason": "Dec 6 Retail export at immutable commit 9daef7f44bae89271505e2f294a166da296f3c8f; README reports client build 12.1.7.71319 (not independently verified in game). Item documentation blob 2ca379d4976dc3254c1bf24c4754a60f684740e5 distinguishes actualItemLevel, previewLevel and sparseItemLevel in GetDetailedItemLevelInfo(itemInfo). TradeSkillUI blob a1a31106a1d600addccfbd27a559b69a4777f2ef documents CraftSalvage numCasts as an argument, not an observed completed-cast ledger. For 272246 retain full item link and actual-level result separately from sparse value; no proof of eligibility, historical 305 vs 206, or yield. No implementation change or live test.",
+      "source_reported": {
+        "inputItemID": 272246,
+        "outputItemID": null,
+        "documented_client_build": "12.1.7.71319",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/gatherslave",
+      "screened_on": "2026-12-07T05:16:41.902Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "held_selective_farming_session_export_not_processing_receipt",
+      "reason": "Publisher v3.0.2 Nov 7 Retail/Forever description documents exportable farming sessions, configurable item recording, discovery-value threshold and exclusions for automatic discovery. No published input-linked processing cohort or complete zero/refund ledger on inspected page; cannot treat selected loot totals as complete processing observations. Archive and private exports not inspected.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
       }
     }
   ],
@@ -18423,14 +18517,13 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "bba9556747a675444081ac2499a502bf54c8ea9e",
+  "previous_verified_status_commit_sha": "a1cca8d6d1b832da7770327c691fd977f35dff7a",
   "current_search_delta": {
     "date_window": "2026-11-20/2026-12-06",
     "channels": [
-      "Read branch 82f5702e735f84a3d0dc6383be1f432cd1c740fe and required README, evidence format, mechanics, role and entire queue; previous status checked against immutable checkpoint.",
-      "Fresh named DE, Tin, Copper, Silver, milling and collector searches plus localized Chinese terms; existing Disenchantry, Sintezza, Arcane Salvager, WoW-God and market guide results already screened; no duplicate catalogue transcription.",
-      "New Playfulls market table explicitly Forever; excluded. Chinese recipe shopping lists not observations; previously screened sites unchanged."
+      "Refreshed branch fb85eaa6a3fcd4d81e5a50c81ab9f61af808fd1a; read required README, format, mechanics, worker and queue; prior status verified.",
+      "Fresh named DE, tin, milling and collector searches; previously screened Looter snapshots 249958/249956/249963 and existing April prospecting thread not re-admitted. Inspected new pinned Retail API documentation and GatherSlave publisher description."
     ],
-    "result": "No independent new numeric or profile admission. No public participant operation receipt with exact input/output rank and cast/profile context recovered; private saves and archives not inspected. No evidence JSONL, PR, schedule or other worker changes."
+    "result": "One new API-context finding, no independent numerical admissions. No original participant receipts, private logs or addon archives accessed. No evidence JSONL or other worker changes."
   }
 }
