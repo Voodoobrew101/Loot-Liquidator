@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-07T15:09:43.483Z",
+  "updated_at": "2026-12-07T16:10:16.315Z",
   "status": "active_no_new_qualifying_processing_receipts",
   "task_ids": [
     "T0026",
@@ -7411,9 +7411,9 @@
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "source_delta_only",
-      "source": "https://www.curseforge.com/wow/addons/tradewright/files/10098424",
-      "detail": "December 6 publisher changelog addresses farming loot double-counting, mob-loot sample display thresholds (10 and 100), and gathering attribution. Those are mob loot rules, not processing cohorts. Direct default-branch reads of upstream SourceData.lua and SalvageData.lua returned the identical previously screened blob SHAs; empty collected map and empty Retail salvage table. Release archive, participant SavedVariables and static community gzip not inspected. No assumption that release zip equals upstream source. No new original measured casts, output quantities, rates or identities; do not reopen until public payload/new data blobs or original receipts appear."
+      "kind": "release_metadata_only",
+      "source": "https://www.curseforge.com/wow/addons/auto-loot-assist",
+      "detail": "Previously held Dec 5 version now verified on direct publisher page lines 56–68, 105–159, 178–192: Retail 12.1.7 release 1.2.7, automatic looting of disenchant windows; summary explicitly restricts milling/prospecting to WotLK. No published source-linked item quantities, cast counts, or event profile in inspected description. Release ZIP and participant saves not inspected; no claim about package internals."
     }
   ],
   "newly_verified_cohorts": [],
@@ -7421,9 +7421,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/tradewright/files/10098424",
-    "https://github.com/ukon1990/Tradewright/blob/HEAD/src/Tradewright/src/data/Tradewright_SourceData.lua",
-    "https://github.com/ukon1990/Tradewright/blob/HEAD/src/Tradewright/src/data/Tradewright_SalvageData.lua"
+    "https://www.curseforge.com/wow/addons/auto-loot-assist",
+    "https://www.curseforge.com/wow/addons/prospect-helper",
+    "https://www.curseforge.com/wow/addons/mill-helper",
+    "https://www.reddit.com/r/woweconomy/comments/1yeueca/possible_to_get_2_nexus_crystals_from_epic/"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -18846,39 +18847,213 @@
         "skill": null,
         "specialization": null
       }
-    }
-  ],
-  "next_concrete_step": "Seek genuinely new published Retail operation receipts or reviewed community intake changes for 272246 at-cast ilvl/build/bonus/profile; 237362/237363 rank-specific yields and 242608 unlock, then copper/silver and milling. Do not repeat unchanged Tradewright data checks until new payload or blobs. Master-approved status compaction remains necessary; preserve history.",
-  "commit_sha": null,
-  "verified_commit_sha": "30ac7db8bb8e5c4fa7f8d9faf25c846f15d88867",
-  "commit_note": "Prior immutable status 30ac7db8bb8e5c4fa7f8d9faf25c846f15d88867 matched current blob 9d16da37816ef4aaf62deb39dff81a194422e9d8 before update. Current commit cannot contain its own SHA; immutable read-back follows write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://www.curseforge.com/wow/addons/tradewright/files/10098424",
-      "published": "2026-12-06",
-      "version": "1.4.3",
-      "screened_on": "2026-12-07T15:09:43.483Z",
+      "url": "https://www.curseforge.com/wow/addons/auto-loot-assist",
+      "published": "2026-12-05",
+      "version": "1.2.7",
+      "screened_on": "2026-12-07T16:10:16.315Z",
       "task_ids": [
         "T0026",
         "T0049",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "new_release_metadata_verified_no_published_processing_cohort",
+      "reason": "Previously held Dec 5 version now verified on direct publisher page lines 56–68, 105–159, 178–192: Retail 12.1.7 release 1.2.7, automatic looting of disenchant windows; summary explicitly restricts milling/prospecting to WotLK. No published source-linked item quantities, cast counts, or event profile in inspected description. Release ZIP and participant saves not inspected; no claim about package internals.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/prospect-helper",
+      "published": "2026-12-06",
+      "screened_on": "2026-12-07T16:10:16.315Z",
+      "task_ids": [
         "T0005",
         "T0001",
         "T0039",
         "T0003",
         "T0004",
         "T0002",
-        "T0006",
+        "T0006"
+      ],
+      "disposition": "excluded_wrong_flavor",
+      "reason": "Dec 6 current catalogue lists Classic TBC / MoP and game version 2.5.6; direct project page is stale Aug 17 version 1.07, lines 103–148 confirms Classic TBC and MoP, lines 163–171 describes one-click prospecting. No evidence of current Retail support or published operation receipts. Exact Dec 6 package not inspected.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/mill-helper",
+      "published": "2026-12-06",
+      "screened_on": "2026-12-07T16:10:16.315Z",
+      "task_ids": [
+        "T0045",
+        "T0039"
+      ],
+      "disposition": "excluded_wrong_flavor",
+      "reason": "Dec 6 current catalogue lists MoP Classic 5.5.4; direct older Nov 23 v1.11 page lines 106–152, 168–189 explicitly identifies Classic-only herb list and five-unit minimum. Not Midnight ten-herb milling evidence. Exact Dec 6 archive not inspected.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://www.reddit.com/r/woweconomy/comments/1yeueca/possible_to_get_2_nexus_crystals_from_epic/",
+      "published": "2026-12-07",
+      "screened_on": "2026-12-07T16:10:16.315Z",
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "excluded_from_midnight_scope_index_only",
+      "reason": "New indexed Dec 7 player thread reports Nexus Crystal and Ironfeather Leggings outcomes, including 30 leggings/30 crystals; this is not Midnight gear/material evidence. Direct thread open failed. No cross-expansion transfer, no independent catalogue work, no admission of the reported values.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    }
+  ],
+  "next_concrete_step": "Seek new original Retail operation receipts for 272246 at-cast variant/build/skill, 237362/237363 prospecting including 242608 unlock, then 237359/237361 and 237364/237365 and Midnight milling. Do not reopen unchanged release metadata or wrong-flavor leads. Original logs and Master-approved status compaction remain necessary.",
+  "commit_sha": null,
+  "verified_commit_sha": "c90d800ec94d53cc3112db52edf18af01667502f",
+  "commit_note": "Prior immutable status c90d800ec94d53cc3112db52edf18af01667502f matched current blob ad597d01924da714d96e3a417cbc53375e8c0242 before update. Current commit cannot contain its own SHA; immutable read-back follows write.",
+  "new_leads_screened": [
+    {
+      "url": "https://www.curseforge.com/wow/addons/auto-loot-assist",
+      "published": "2026-12-05",
+      "version": "1.2.7",
+      "screened_on": "2026-12-07T16:10:16.315Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0039",
         "T0045"
       ],
-      "disposition": "new_release_delta_no_new_published_retail_processing_data",
-      "reason": "December 6 publisher changelog addresses farming loot double-counting, mob-loot sample display thresholds (10 and 100), and gathering attribution. Those are mob loot rules, not processing cohorts. Direct default-branch reads of upstream SourceData.lua and SalvageData.lua returned the identical previously screened blob SHAs; empty collected map and empty Retail salvage table. Release archive, participant SavedVariables and static community gzip not inspected. No assumption that release zip equals upstream source. No new original measured casts, output quantities, rates or identities; do not reopen until public payload/new data blobs or original receipts appear.",
-      "related_sources": [
-        "https://github.com/ukon1990/Tradewright/blob/HEAD/src/Tradewright/src/data/Tradewright_SourceData.lua",
-        "https://github.com/ukon1990/Tradewright/blob/HEAD/src/Tradewright/src/data/Tradewright_SalvageData.lua"
-      ],
+      "disposition": "new_release_metadata_verified_no_published_processing_cohort",
+      "reason": "Previously held Dec 5 version now verified on direct publisher page lines 56–68, 105–159, 178–192: Retail 12.1.7 release 1.2.7, automatic looting of disenchant windows; summary explicitly restricts milling/prospecting to WotLK. No published source-linked item quantities, cast counts, or event profile in inspected description. Release ZIP and participant saves not inspected; no claim about package internals.",
       "source_reported": {
-        "source_data_blob": "ec07b48784d647672a006f02b90c551a2c936d93",
-        "salvage_data_blob": "37a5990e1c6e42cfc47f87c38ee37d827b461da1",
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/prospect-helper",
+      "published": "2026-12-06",
+      "screened_on": "2026-12-07T16:10:16.315Z",
+      "task_ids": [
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006"
+      ],
+      "disposition": "excluded_wrong_flavor",
+      "reason": "Dec 6 current catalogue lists Classic TBC / MoP and game version 2.5.6; direct project page is stale Aug 17 version 1.07, lines 103–148 confirms Classic TBC and MoP, lines 163–171 describes one-click prospecting. No evidence of current Retail support or published operation receipts. Exact Dec 6 package not inspected.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/mill-helper",
+      "published": "2026-12-06",
+      "screened_on": "2026-12-07T16:10:16.315Z",
+      "task_ids": [
+        "T0045",
+        "T0039"
+      ],
+      "disposition": "excluded_wrong_flavor",
+      "reason": "Dec 6 current catalogue lists MoP Classic 5.5.4; direct older Nov 23 v1.11 page lines 106–152, 168–189 explicitly identifies Classic-only herb list and five-unit minimum. Not Midnight ten-herb milling evidence. Exact Dec 6 archive not inspected.",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://www.reddit.com/r/woweconomy/comments/1yeueca/possible_to_get_2_nexus_crystals_from_epic/",
+      "published": "2026-12-07",
+      "screened_on": "2026-12-07T16:10:16.315Z",
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "excluded_from_midnight_scope_index_only",
+      "reason": "New indexed Dec 7 player thread reports Nexus Crystal and Ironfeather Leggings outcomes, including 30 leggings/30 crystals; this is not Midnight gear/material evidence. Direct thread open failed. No cross-expansion transfer, no independent catalogue work, no admission of the reported values.",
+      "source_reported": {
         "inputItemID": null,
         "outputItemID": null,
         "inputRank": null,
@@ -18907,15 +19082,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "30ac7db8bb8e5c4fa7f8d9faf25c846f15d88867",
+  "previous_verified_status_commit_sha": "c90d800ec94d53cc3112db52edf18af01667502f",
   "current_search_delta": {
-    "date_window": "2026-11-20/2026-12-07 UTC",
+    "date_window": "2026-11-24/2026-12-07",
     "channels": [
-      "Refreshed branch and read README, evidence-format, mechanics, worker role and queue; verified prior immutable status blob against live branch.",
-      "Searched recent DE, Umbral Tin, Copper/Silver, milling and processing tracker publications across web, Reddit, Blizzard forums; returned previously screened market data and overlapping JD3K/Cardinalai PTR mirrors, not additional receipts.",
-      "Repo issue search updated since Dec 4 returned no results; not proof of absence of all intake changes.",
-      "New Tradewright 1.4.3 publisher changelog screened; source blob IDs unchanged."
+      "web search by item and processing names",
+      "publisher direct pages and recent catalogue",
+      "recent Reddit thread index"
     ],
-    "result": "No new numerical admissions; original participant operation receipts remain unavailable. No archives/private data inspected; public search not exhaustive."
+    "result": "No qualifying new Retail Midnight operation cohorts. Market guide and previously exhausted links not re-admitted. Two Classic-only utilities and one out-of-scope player thread excluded; one release metadata gap resolved."
   }
 }
