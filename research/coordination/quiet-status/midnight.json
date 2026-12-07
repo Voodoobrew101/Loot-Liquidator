@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-07T08:10:46.698Z",
-  "status": "active_no_new_independent_numeric_cohort_archive_access_blocked",
+  "updated_at": "2026-12-07T09:11:37.472Z",
+  "status": "active_no_new_independent_numeric_cohort_snapshot_source_screened",
   "task_ids": [
     "T0049",
     "T0026",
@@ -7415,8 +7415,13 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/disenchantry/files/10036929",
-    "https://www.curseforge.com/wow/addons/disenchantry/files/all"
+    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/Loot.lua",
+    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/EventLog.lua",
+    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/Professions.lua",
+    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/docs/SHARING_DUMPS.md",
+    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-hunter-22-20261115-224301.json",
+    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-hunter-23-enUS-20261116-144942.json",
+    "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-rogue-11-esES-20261128-232634.json"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -18523,30 +18528,72 @@
         "skill": null,
         "specialization": null
       }
-    }
-  ],
-  "next_concrete_step": "Seek genuinely new public participant operation receipts or accessible processing-data payloads with exact item instance, skill/spec/build, successful casts and zeros. Do not repeat exhausted descriptions. Master-approved lossless status compaction needed before API ceiling. No cutoff recataloguing.",
-  "commit_sha": null,
-  "verified_commit_sha": "87b888ce314d128f760a2922e7f84ece3cd47a09",
-  "commit_note": "Prior immutable status 87b888ce314d128f760a2922e7f84ece3cd47a09 matched current blob baabdda84be13fbdcbf7f1eed0ee5ef0da0361e3. Current commit cannot embed its own SHA; verify immutable read-back after write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://mediafilez.forgecdn.net/files/10036/929/Disenchantry-1.3.5.zip",
+      "url": "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/Loot.lua",
       "supporting_urls": [
-        "https://www.curseforge.com/wow/addons/disenchantry/files/10036929",
-        "https://www.curseforge.com/wow/addons/disenchantry/files/all"
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/EventLog.lua",
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/Professions.lua",
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/docs/SHARING_DUMPS.md",
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-hunter-22-20261115-224301.json",
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-hunter-23-enUS-20261116-144942.json",
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-rogue-11-esES-20261128-232634.json"
       ],
-      "screened_on": "2026-12-07T08:10:46.698Z",
+      "screened_on": "2026-12-07T09:11:37.472Z",
       "task_ids": [
+        "T0049",
         "T0026",
-        "T0049"
+        "T0005",
+        "T0039",
+        "T0045"
       ],
-      "disposition": "archive_access_attempt_failed_not_exhausted",
-      "reason": "Attempted inferred standard CurseForge CDN URL from previously verified publisher file ID/name, seeking new source provenance/receipts not another description. DNS resolution failed before HTTP; archive URL and contents unverified. No data admitted. Revisit only through accessible public payload or new participant receipt, not repeated metadata screening.",
+      "disposition": "held_new_pinned_snapshot_aggregate_not_operation_receipts",
+      "reason": "Upstream main f122b0671bd540b43d5412282f11d116093d468b, pushed Dec 3. Loot.lua blob e572c55bfc904a553e065098ab9a920e4d6ffe9c records only parsed CHAT_MSG_LOOT outputs, increments quantity by item ID within save periods, caps at 100 distinct entries and drops oldest, and only carries closed periods with loot. EventLog.lua blob 2b3c37e10990f2c631e3069a2875480c52ef31b1 registers login, level, money, quest, zone and equipment events but no processing completion event. Professions.lua records snapshot skill, not at-cast linkage. Public sharing docs identify maintained anonymous fixtures; read all three shared fixture JSON files pinned to this commit (blobs c20e32817b20e175e916710cfd6bd1538573cb5c, b147e4b9d042f71e09e7634e13e7232ea1637708, 7cd6f838c1881ebb1fc59fde75a3492ba20a1e0f). None contains targeted IDs 272246,237362,237363,243599,243600,243602,243603,243605,243606,242608,236761,245807 by exact numeric token scan. No new source cohort, input-output pairing, successful operation denominator, per-cast zero or rank-specific yield. Public fixture check only, not private dumps or external gists. Do not use message counters or empty snapshot periods as completed casts/zero outputs.",
       "source_reported": {
         "inputItemID": null,
-        "outputItemID": null,
         "inputRank": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    }
+  ],
+  "next_concrete_step": "Seek newly published participant processing exports with exact input instance/rank, operation success, outputs and skill/build. Do not repeat exhausted descriptions or use WowMcp snapshot deltas as casts. Archive access remains unverified. Master-approved lossless status compaction needed before API ceiling.",
+  "commit_sha": null,
+  "verified_commit_sha": "a463d1e2a3e4d8e7e491e4f90af5c8410e151501",
+  "commit_note": "Prior immutable status a463d1e2a3e4d8e7e491e4f90af5c8410e151501 matched current blob c2ca21a32e697e2e98076056050113204628b8c3. Current commit cannot embed its own SHA; verify immutable read-back after write.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/Loot.lua",
+      "supporting_urls": [
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/EventLog.lua",
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/addon/WowMcp/Sections/Professions.lua",
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/docs/SHARING_DUMPS.md",
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-hunter-22-20261115-224301.json",
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-hunter-23-enUS-20261116-144942.json",
+        "https://github.com/Piekario/wow-mcp/blob/f122b0671bd540b43d5412282f11d116093d468b/server/testdata/shared/wow-mcp-dump-rogue-11-esES-20261128-232634.json"
+      ],
+      "screened_on": "2026-12-07T09:11:37.472Z",
+      "task_ids": [
+        "T0049",
+        "T0026",
+        "T0005",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "held_new_pinned_snapshot_aggregate_not_operation_receipts",
+      "reason": "Upstream main f122b0671bd540b43d5412282f11d116093d468b, pushed Dec 3. Loot.lua blob e572c55bfc904a553e065098ab9a920e4d6ffe9c records only parsed CHAT_MSG_LOOT outputs, increments quantity by item ID within save periods, caps at 100 distinct entries and drops oldest, and only carries closed periods with loot. EventLog.lua blob 2b3c37e10990f2c631e3069a2875480c52ef31b1 registers login, level, money, quest, zone and equipment events but no processing completion event. Professions.lua records snapshot skill, not at-cast linkage. Public sharing docs identify maintained anonymous fixtures; read all three shared fixture JSON files pinned to this commit (blobs c20e32817b20e175e916710cfd6bd1538573cb5c, b147e4b9d042f71e09e7634e13e7232ea1637708, 7cd6f838c1881ebb1fc59fde75a3492ba20a1e0f). None contains targeted IDs 272246,237362,237363,243599,243600,243602,243603,243605,243606,242608,236761,245807 by exact numeric token scan. No new source cohort, input-output pairing, successful operation denominator, per-cast zero or rank-specific yield. Public fixture check only, not private dumps or external gists. Do not use message counters or empty snapshot periods as completed casts/zero outputs.",
+      "source_reported": {
+        "inputItemID": null,
+        "inputRank": null,
+        "outputItemID": null,
         "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
@@ -18572,14 +18619,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "87b888ce314d128f760a2922e7f84ece3cd47a09",
+  "previous_verified_status_commit_sha": "a463d1e2a3e4d8e7e491e4f90af5c8410e151501",
   "current_search_delta": {
     "date_window": "2026-11-20/2026-12-07 UTC",
     "channels": [
-      "Refreshed branch 133050ef1dc83fa96b50a6c39bf159a8bacf1188; read current README, evidence-format, mechanics, worker role and queue; verified prior immutable status blob.",
-      "Named DE, ore prospecting, Eversong Diamond and pigment milling searches across Reddit, Blizzard forums, Wowhead and addon directories; existing Cardinalai, trait guide, Classic/Forever and prior release leads identified and not re-admitted. No newly grounded material measurements.",
-      "Attempted previously uninspected Disenchantry 1.3.5 release archive using inferred CDN URL; DNS resolution failed before HTTP. No source package or private logs inspected."
+      "Refreshed branch 069c0bbcc1b7845e874a68b014b6c41ee550fc08 and read required README, evidence-format, mechanics, worker role and current queue; prior immutable status verified.",
+      "Named DE, Umbral Tin, Eversong Diamond, Refulgent Copper, Brilliant Silver and milling searches across Reddit, Blizzard forums, Wowhead, addon and GitHub sources. Existing Cardinalai/JD3K, guide, auction listing and generic Looter sources not re-admitted.",
+      "Newly inspected WowMcp pinned source and all three public shared fixtures; no qualifying operation records."
     ],
-    "result": "No new independent numeric or identity cohort. Previously screened Auto Loot Assist and other publisher listings are not new evidence. Original processing receipts remain unavailable; archive access is unverified, not ruled out."
+    "result": "No new independent numeric or identity cohort. Snapshot aggregation does not establish processing operation denominators or zero outcomes."
   }
 }
