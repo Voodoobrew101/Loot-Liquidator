@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-08T19:45:53.606Z",
+  "updated_at": "2026-12-08T20:39:09.756Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,38 +20,24 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "task": "T0047/T0052/T0042/T0022/T0044",
-      "finding": "MoneyLooter pinned acquisition/valuation code is positive output chat logging without input or cast linkage; DE recommendation uses heuristic and external valuation, not verified eligibility or measured yield.",
+      "task": "T0047/T0052/T0042",
+      "finding": "Two additional acquisition-source author descriptions verified non-Retail scope; Companion explicitly describes incomplete bag-gain tracking with ten-type display limit; Paradise describes group allocation aggregates. No target numeric evidence.",
       "sources": [
-        "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/MoneyLooter.toc",
-        "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L145-L162",
-        "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L302-L338",
-        "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L390-L444",
-        "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L483-L496",
-        "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/data/Data.lua#L414-L435",
-        "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/data/LootedItem.lua#L15-L24",
-        "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/data/Summary.lua#L23-L41",
-        "https://www.curseforge.com/wow/addons/moneylooter/files/8982415"
+        "https://www.curseforge.com/wow/addons/disenchanting-companion",
+        "https://www.curseforge.com/wow/addons/gold-makers-paradise"
       ]
     }
   ],
   "source_urls": [
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/MoneyLooter.toc",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L145-L162",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L302-L338",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L390-L444",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L483-L496",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/data/Data.lua#L414-L435",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/data/LootedItem.lua#L15-L24",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/data/Summary.lua#L23-L41",
-    "https://www.curseforge.com/wow/addons/moneylooter/files/8982415"
+    "https://www.curseforge.com/wow/addons/disenchanting-companion",
+    "https://www.curseforge.com/wow/addons/gold-makers-paradise"
   ],
-  "numeric_summary": "No new independently grounded numeric cohort, exact target IDs or measurements. Alternative recorder source excluded as stand-alone processing denominator/eligibility evidence.",
+  "numeric_summary": "No new input/output identities or independent numerical cohorts admitted. Two non-Retail acquisition leads screened; actual target operation-level exports remain unavailable.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "c97bd0db4509ae86ed6201fedb40a1a7a18c3bd4",
-  "verified_commit_sha": "c97bd0db4509ae86ed6201fedb40a1a7a18c3bd4",
+  "verified_parent_sha": "828e73bf7a7b09743467ba130a1eb64120ceb755",
+  "verified_commit_sha": "828e73bf7a7b09743467ba130a1eb64120ceb755",
   "commit_note": "verified_commit_sha pins observed pre-write branch head; status commit cannot self-reference. Verify exact content and commit/branch externally after write.",
   "backlog_triage": {
     "admitted": 0,
@@ -4090,10 +4076,19 @@
       ],
       "disposition": "Pinned acquisition-source audit: output chat log and derivative pricing; no independent target cohort",
       "reason": "New-to-owned-ledger alternative acquisition source audited: MoneyLooter pinned public source b2002ffe97c109f75f01ff40d5e5d603eef57791 (TOC includes Retail interface 120107 and older versions; CurseForge 2.0.0 released 2026-09-26, not asserted identical to pinned HEAD). Core.lua lines 390–444 parses own positive loot chat messages into itemLink and quantity, rejects paused interactions, crafted messages, other players, pets and invalid valuation actions; event dispatcher 483–496 has no processing spell completion hook. LootedItem.lua 15–24 persists output ID/link/quantity, entry ID, value and recommended action, not consumed input, operation ID, zero-output cast, refund or skill/profile. Summary.lua 23–41 sums output quantity by itemLink. Core.lua 145–162 and 302–338 use TSM/Auctionator disenchant valuations rather than independently observed DE yields; Data.lua 414–435 uses quality/class/equip-location heuristic (including Retail profession class), not actual target item eligibility. A MoneyLooter summary alone cannot authenticate N/H/Q for Warmaul 24995, Bloodfist 25003, Resonating Axe 30364, Cobalt 36909 or Fel Iron 23424; output quantities lack input attribution. No public target receipt recovered, no installed-game verification. New source-code scope finding, not numerical cohort or catalogue-wide novelty. Recent named target searches returned previously documented Cobalt 180-ore report, market pages and publisher aggregation articles already in ledger. T0053 identity remains complete. Prior cumulative corrections and held Northrend vectors unchanged. No prices retained, gameplay, evidence JSONL or code changes."
+    },
+    {
+      "task": "T0047/T0052/T0042",
+      "source": [
+        "https://www.curseforge.com/wow/addons/disenchanting-companion",
+        "https://www.curseforge.com/wow/addons/gold-makers-paradise"
+      ],
+      "disposition": "New-to-owned-ledger non-Retail acquisition-source scope screen; no original numerical cohort",
+      "reason": "New-to-owned-ledger acquisition-source screening: Disenchanting Companion project 1741452 v1.7.0, Oct 24 2026, explicitly MoP Classic 5.5.4 (author page lines 105–140, 233–245). Author distinguishes successful casts from detected bag increases and explicitly states the material tracker is incomplete and displays at most ten material types (lines 214–223, 266–275). Gold Maker's Paradise project 1447783 v1.3.2 Feb 19 2026, explicitly Classic/TBC Classic (lines 105–145); group DE helper aggregates disenchanted items and materials for allocation (199–204), author states TBC Anniversary interface 20505 and SavedVariables (242–246). Neither author page publishes a target input-linked operation ledger; no code audit, observed target outputs, actual N/H/Q, zero bins, per-hit range/histogram, skill/spec or collection build. Do not assume omitted materials are zeros or transfer these game flavors to Retail. No independent target cohort. Named Warmaul, Cobalt, Fel Iron and recorder searches returned already documented reference families and Cobalt 180-ore report; no reweighting. T0053 remains done; existing catalogue decisions and held aggregate vectors unchanged."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek publicly shared original input-linked Retail saved-variable processing receipts (not generic loot/profit trackers), or newer Looter collector/server denominator documentation. Preserve existing 24995/24880 same-lineage corrections and held milling vectors; do not re-audit MoneyLooter or the pinned 2023 Looter mirror.",
+  "next_concrete_step": "Seek newly published exact-item Retail processing receipts or original dated cohort exports with consumed input and completed cast linkage; prioritize explicit missing profile/denominator triggers rather than re-screening generic trackers. Preserve same-lineage 24995/24880 corrections and held milling vectors. Do not re-catalogue cutoff or repeat screened Companion/Paradise sources.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4102,19 +4097,12 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/MoneyLooter.toc",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L145-L162",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L302-L338",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L390-L444",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/core/Core.lua#L483-L496",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/data/Data.lua#L414-L435",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/data/LootedItem.lua#L15-L24",
-    "https://github.com/will0w7/MoneyLooter/blob/b2002ffe97c109f75f01ff40d5e5d603eef57791/data/Summary.lua#L23-L41",
-    "https://www.curseforge.com/wow/addons/moneylooter/files/8982415"
+    "https://www.curseforge.com/wow/addons/disenchanting-companion",
+    "https://www.curseforge.com/wow/addons/gold-makers-paradise"
   ],
-  "latest_run_source_date": "2026-09-26",
-  "latest_run": "New-to-owned-ledger alternative acquisition source audited: MoneyLooter pinned public source b2002ffe97c109f75f01ff40d5e5d603eef57791 (TOC includes Retail interface 120107 and older versions; CurseForge 2.0.0 released 2026-09-26, not asserted identical to pinned HEAD). Core.lua lines 390–444 parses own positive loot chat messages into itemLink and quantity, rejects paused interactions, crafted messages, other players, pets and invalid valuation actions; event dispatcher 483–496 has no processing spell completion hook. LootedItem.lua 15–24 persists output ID/link/quantity, entry ID, value and recommended action, not consumed input, operation ID, zero-output cast, refund or skill/profile. Summary.lua 23–41 sums output quantity by itemLink. Core.lua 145–162 and 302–338 use TSM/Auctionator disenchant valuations rather than independently observed DE yields; Data.lua 414–435 uses quality/class/equip-location heuristic (including Retail profession class), not actual target item eligibility. A MoneyLooter summary alone cannot authenticate N/H/Q for Warmaul 24995, Bloodfist 25003, Resonating Axe 30364, Cobalt 36909 or Fel Iron 23424; output quantities lack input attribution. No public target receipt recovered, no installed-game verification. New source-code scope finding, not numerical cohort or catalogue-wide novelty. Recent named target searches returned previously documented Cobalt 180-ore report, market pages and publisher aggregation articles already in ledger. T0053 identity remains complete. Prior cumulative corrections and held Northrend vectors unchanged. No prices retained, gameplay, evidence JSONL or code changes.",
+  "latest_run_source_date": "2026-10-24",
+  "latest_run": "New-to-owned-ledger acquisition-source screening: Disenchanting Companion project 1741452 v1.7.0, Oct 24 2026, explicitly MoP Classic 5.5.4 (author page lines 105–140, 233–245). Author distinguishes successful casts from detected bag increases and explicitly states the material tracker is incomplete and displays at most ten material types (lines 214–223, 266–275). Gold Maker's Paradise project 1447783 v1.3.2 Feb 19 2026, explicitly Classic/TBC Classic (lines 105–145); group DE helper aggregates disenchanted items and materials for allocation (199–204), author states TBC Anniversary interface 20505 and SavedVariables (242–246). Neither author page publishes a target input-linked operation ledger; no code audit, observed target outputs, actual N/H/Q, zero bins, per-hit range/histogram, skill/spec or collection build. Do not assume omitted materials are zeros or transfer these game flavors to Retail. No independent target cohort. Named Warmaul, Cobalt, Fel Iron and recorder searches returned already documented reference families and Cobalt 180-ore report; no reweighting. T0053 remains done; existing catalogue decisions and held aggregate vectors unchanged.",
   "new_evidence_file_this_run": [],
-  "next": "Seek publicly shared original input-linked Retail saved-variable processing receipts (not generic loot/profit trackers), or newer Looter collector/server denominator documentation. Preserve existing 24995/24880 same-lineage corrections and held milling vectors; do not re-audit MoneyLooter or the pinned 2023 Looter mirror.",
+  "next": "Seek newly published exact-item Retail processing receipts or original dated cohort exports with consumed input and completed cast linkage; prioritize explicit missing profile/denominator triggers rather than re-screening generic trackers. Preserve same-lineage 24995/24880 corrections and held milling vectors. Do not re-catalogue cutoff or repeat screened Companion/Paradise sources.",
   "previous_run_model_summary": "No new model or correction admitted; existing evidence unchanged."
 }
