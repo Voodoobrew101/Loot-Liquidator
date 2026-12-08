@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-08T21:08:46.017Z",
-  "status": "active_no_new_numeric_cohort_official_hotfix_source_recovered",
+  "updated_at": "2026-12-08T22:13:48.486Z",
+  "status": "active_no_new_numeric_cohort_catalogue_preview_only",
   "task_ids": [
     "T0026",
     "T0049",
@@ -9347,13 +9347,24 @@
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "official_hotfix_scope_direct_source_recovery",
-      "source": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-7/2437078/19",
-      "verified": "New direct official forum retrieval: Linxy's post 19, posted December 8, 2026, lines 219–256 of the thread, reproduces the December 7 hotfix list. No changes to material yield, disenchant eligibility, ore/gem unlocks, milling, or processing refunds are announced there. Vantus Rune reapplication and Omnium Folio combat proc adjustments are not profession-processing rates. The Blizzard article alternate slug confirms patch 12.1.7 in its indexed excerpt but direct open still failed. This resolves the earlier direct-source retrieval gap only; silence does not prove unchanged mechanics or provide at-cast builds. No new original cohort.",
-      "hotfix_date": "2026-12-07",
-      "published": "2026-12-08",
-      "patch": "12.1.7",
-      "at_cast_build": null
+      "kind": "named_catalogue_preview_crosscheck",
+      "source": "https://legacyofwarcraft.com/db/retail/items/armor-leather-wrist.html",
+      "verified": "Direct API-derived category list line 287 gives Miststalker's Wristbands item level 206, requires level 78, leather wrist. Row lacks a visible item-ID link, and the direct expected 272246 URL failed. This corroborates the named generic preview only, not exact ID verification from this source, eligibility, the known ilvl305 variant, or observed at-cast ilvl. No new operation data.",
+      "source_reported": {
+        "inputName": "Miststalker's Wristbands",
+        "inputItemID": null,
+        "catalogueItemLevel": 206,
+        "requiredLevel": 78,
+        "actual_at_cast_ilvl": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
     }
   ],
   "newly_verified_cohorts": [],
@@ -9361,9 +9372,9 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-7/2437078/19",
-    "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfix-4-dicembre-2026",
-    "https://www.wowhead.com/news/omnium-folio-fixed-and-talebound-gamepad-support-midnight-patch-12-1-7-hotfixes-384136"
+    "https://legacyofwarcraft.com/db/retail/items/armor-leather-wrist.html",
+    "https://legacyofwarcraft.com/db/retail/item/272246.html",
+    "https://www.curseforge.com/wow/addons/rat-pack"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -21932,14 +21943,55 @@
         "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfix-4-dicembre-2026",
         "https://www.wowhead.com/news/omnium-folio-fixed-and-talebound-gamepad-support-midnight-patch-12-1-7-hotfixes-384136"
       ]
+    },
+    {
+      "url": "https://legacyofwarcraft.com/db/retail/items/armor-leather-wrist.html",
+      "related_sources": [
+        "https://legacyofwarcraft.com/db/retail/item/272246.html"
+      ],
+      "screened_on": "2026-12-08T22:13:48.486Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "catalogue_base_preview_corroboration_not_at_cast_identity",
+      "reason": "Direct API-derived category list line 287 gives Miststalker's Wristbands item level 206, requires level 78, leather wrist. Row lacks a visible item-ID link, and the direct expected 272246 URL failed. This corroborates the named generic preview only, not exact ID verification from this source, eligibility, the known ilvl305 variant, or observed at-cast ilvl. No new operation data.",
+      "source_reported": {
+        "inputName": "Miststalker's Wristbands",
+        "inputItemID": null,
+        "catalogueItemLevel": 206,
+        "requiredLevel": 78,
+        "actual_at_cast_ilvl": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/rat-pack",
+      "screened_on": "2026-12-08T22:13:48.486Z",
+      "version": "1.4.3",
+      "published": "2026-12-04",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "new_release_still_non_retail",
+      "reason": "Direct publisher lines 107–140 and 159–168 confirm newer RatPack 1.4.3 remains Forever 1.60.1 and requires guild membership. Prior status screened 1.3.5; no new Retail cohort, private saves or archive inspected. Do not transfer Forever data."
     }
   ],
-  "next_concrete_step": "Seek newly published original Retail participant receipts or a genuinely new publicly accessible dataset with complete operations, exact gear bonus IDs or ore/herb ranks, output IDs, quantities, zeros, actual build/skill/spec and refunds. Do not revisit unchanged hotfixes, previously exhausted guides, cutoff catalogue or non-Retail recorders. Reopen on new accessible source data only.",
+  "next_concrete_step": "Seek genuinely new accessible Retail participant receipts or an original public dataset, not repeated catalogue previews, current prices, old comments or non-Retail recorder updates. Require actual completed operations, output/rank IDs, at-cast ilvl and profile, independent lineage, zeros and refund accounting. Reopen previously held sources only upon a new original source or scoped identity/profile improvement.",
   "commit_sha": null,
-  "verified_commit_sha": "a15e90e3a05796951d36a417a4abed07a07ed0ee",
-  "commit_note": "Previous immutable checkpoint a15e90e3a05796951d36a417a4abed07a07ed0ee exact content matched current owned blob 77791547672097afad09c52f5626ac4cc62cd3ba; new checkpoint cannot self-reference; immutable read-back follows write.",
+  "verified_commit_sha": "c139e57e7bd11b6e8180545e9948e9148c5c7d9d",
+  "commit_note": "Previous immutable checkpoint c139e57e7bd11b6e8180545e9948e9148c5c7d9d exact content matched current owned blob 525126757e1ce59f9bd3ea5ab61fc2fb99bc75b6; new checkpoint cannot self-reference; immutable read-back follows write.",
   "new_leads_screened": [
-    "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-7/2437078/19"
+    "https://legacyofwarcraft.com/db/retail/items/armor-leather-wrist.html",
+    "https://www.curseforge.com/wow/addons/rat-pack"
   ],
   "catalogue_checkpoint": {
     "source_count": 731,
@@ -21954,14 +22006,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "a15e90e3a05796951d36a417a4abed07a07ed0ee",
+  "previous_verified_status_commit_sha": "c139e57e7bd11b6e8180545e9948e9148c5c7d9d",
   "current_search_delta": {
     "channels": [
-      "pinned current queue and role instructions",
-      "post-cutoff named gear/ore/herb and participant-export web searches",
-      "official forum direct post 19 after earlier news URL failure"
+      "pinned current repository instructions and queue",
+      "post-cutoff English and multilingual searches for independent disenchant/prospect/mill data, participant exports and spreadsheets",
+      "direct API-derived wrist catalogue and newer recorder release"
     ],
-    "result": "No new independent numerical cohort. December 7 official hotfix scope now directly verified through Linxy's Dec 8 post. Repeated indexed guide/recorder results already screened were not recatalogued; EasyMill publisher is MoP Classic 5.5.0 (July 2025), outside scope and cutoff. Raw participant receipts and private saves remain unavailable; archive contents not inspected.",
-    "new_unique_leads": 1
+    "result": "No independent measured cohort or new numeric admission. Generic named wrist catalogue confirms 206 preview and required level 78, but direct item URL failed and no at-cast ilvl resolved. RatPack update remains Forever-only. Other returned guides, market data, Cardinalai/JD3K studies and Diamond catalogue identities were previously screened or already-known; not duplicated. Actual receipts, private saves and archive contents remain uninspected.",
+    "new_unique_leads": 2
   }
 }
