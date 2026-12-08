@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-08T22:45:23.210Z",
+  "updated_at": "2026-12-08T23:38:47.896Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,31 +20,27 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "task": "T0047/T0052/T0042/T0022/T0044",
-      "finding": "Pinned Gold Advisor Midnight transaction-capture and operation-stat snapshot modules do not establish completed processing operations or observed target yields. No new numerical fields or cohort.",
+      "task": "T0047/T0052/T0042",
+      "finding": "New author changelog documents attempted disenchant interaction could equip an item when spell was unavailable; no observed target eligibility or numerical cohort.",
       "sources": [
-        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/GoldAdvisorMidnight.toc#L1-L9",
-        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/HistoryCapture.lua#L527-L575",
-        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/CraftHistory.lua#L1-L28",
-        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/CraftingStatsCapture.lua#L552-L565",
-        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/Data/RecipeCapabilities.lua#L4-L8"
+        "https://www.curseforge.com/wow/addons/easy-disenchant/files/10125536",
+        "https://www.curseforge.com/wow/addons/easy-disenchant",
+        "https://www.curseforge.com/wow/addons/price-genie-an-actually-accurate-ah-vendor-tool"
       ]
     }
   ],
   "source_urls": [
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/GoldAdvisorMidnight.toc#L1-L9",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/HistoryCapture.lua#L527-L575",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/CraftHistory.lua#L1-L28",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/CraftingStatsCapture.lua#L552-L565",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/Data/RecipeCapabilities.lua#L4-L8"
+    "https://www.curseforge.com/wow/addons/easy-disenchant/files/10125536",
+    "https://www.curseforge.com/wow/addons/easy-disenchant",
+    "https://www.curseforge.com/wow/addons/price-genie-an-actually-accurate-ah-vendor-tool"
   ],
-  "numeric_summary": "No new qualifying numerical cohort or exact current eligibility; scoped source audit distinguishes operation-stat predictions from transaction history and actual processing receipts.",
+  "numeric_summary": "No new qualifying Retail numerical cohort; December 8 author release delta distinguishes attempted interactions from actual casts.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "196d6a0e0fa74d0fe2467de4c686976fbac4227c",
-  "verified_commit_sha": "196d6a0e0fa74d0fe2467de4c686976fbac4227c",
-  "commit_note": "verified_commit_sha pins the observed pre-write branch head; status commit cannot self-reference; external read-back verifies commit and blob.",
+  "verified_parent_sha": "cfe0588c5fb885f1713971376fdff03bf1a16e93",
+  "verified_commit_sha": "cfe0588c5fb885f1713971376fdff03bf1a16e93",
+  "commit_note": "verified_commit_sha pins observed pre-write branch head; status commit cannot self-reference; external read-back verifies new commit and blob.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -4113,10 +4109,20 @@
       ],
       "disposition": "New-to-owned-ledger pinned acquisition-source module audit; no original target measurements",
       "reason": "New-to-owned-ledger pinned original author source audit: Gold Advisor Midnight v2.3.9, Retail interfaces 120100/120105/120107 (TOC), commit 900d02126f915d300c1cff26d5b005bbbfff5894. HistoryCapture.lua 527–575 registers AH purchase/post/cancel, merchant and mail transaction hooks/events, not processing success or loot events. CraftHistory.lua 1–28 defines per-character financial history with generic craft events; that event kind alone is not completed-cast evidence. CraftingStatsCapture.lua 552–565 uses C_TradeSkillUI.GetCraftingOperationInfo on a selected target to read projected stat snapshots, not observed output receipts. RecipeCapabilities.lua 4–8 explicitly describes build 69933 stat-capability dumps, not measured yield cohorts. No target legacy receipt, exact eligible itemLink, observed N/H/Q, zero bins, stack histogram, consumed-input/refund accounting or collection skill/spec/build recovered. This is a scoped audit of those modules, not proof that no other module/version can record processing; no complete repo audit or game tests. Do not treat projected operation stats or transaction history as measured DE/prospecting results. Fresh named searches for Warmaul Legplates, Cobalt Ore and Fel Iron Ore surfaced previously screened historical source families and unrelated listings; Arcane Dust Jakebees and Fel Iron loler/143282 already catalogued. The December 6 Forever Salvager comparison already excluded; no additive weight. T0053 remains done. No new qualifying independent Retail data, evidence JSONL or prices. Prior cumulative corrections and held Northrend vectors preserved."
+    },
+    {
+      "task": "T0047/T0052/T0042",
+      "source": [
+        "https://www.curseforge.com/wow/addons/easy-disenchant/files/10125536",
+        "https://www.curseforge.com/wow/addons/easy-disenchant",
+        "https://www.curseforge.com/wow/addons/price-genie-an-actually-accurate-ah-vendor-tool"
+      ],
+      "disposition": "New release-specific provenance clarification, no numerical admission",
+      "reason": "December 8 2026 release-specific screen: JamesLahey Easy Disenchant Retail 1.5.1 file 10125536 (supported versions 12.2.0/12.1.7/12.1.5/12.1.0, not collection builds), changelog lines 215–217 reports a fix for button/key presses that could equip rather than disenchant a Bind-on-Equip item when the spell could not be cast. Author documentation distinguishes session materials from Retail expansion-based possible-material previews without rates/amounts. The fix reinforces that attempted actions or keypresses are not successful casts; no actual target failure frequency, itemLink eligibility or operation receipt was published. Forever-specific exclusions in the same changelog do not establish Retail noDisenchant facts. Same author's Price Genie 0.4.7 December 8 release remains Forever 1.60.1 only and explicitly uses Classic chance estimates (description line 214), not independent observations. Neither package audited or executed. New release delta only; earlier author descriptions and Price Genie model scope already recorded. Recent named searches for Warmaul Legplates, Cobalt Ore, Fel Iron Ore, Runecloth Headband and Titanium Ore returned known historical studies/reference families; ahprice Headband N=28 and globalmenace Titanium 1000-ore report already preserved, no new weight. No qualifying independent Retail N/H/Q, zero bins, histogram, refund or exact held-item/skill/spec/build data recovered; token T0053 remains identity complete. No evidence JSONL, prices or gameplay."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Pursue only newly published original target Retail receipts with exact itemLink or consumed-input/completed-cast-linked output observations; do not recycle unchanged transaction/valuation helpers, excluded Forever studies or cumulative snapshots. Preserve prior correction candidates and held Northrend vectors.",
+  "next_concrete_step": "Only inspect genuinely new original target Retail receipts or source releases with changed capture semantics; require completed-cast/consumed-input-linked output and profile provenance. Do not repeat unchanged model helpers, market snapshots, excluded Forever cohorts or token identities.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4125,15 +4131,13 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/GoldAdvisorMidnight.toc#L1-L9",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/HistoryCapture.lua#L527-L575",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/CraftHistory.lua#L1-L28",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/CraftingStatsCapture.lua#L552-L565",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/900d02126f915d300c1cff26d5b005bbbfff5894/GoldAdvisorMidnight/Data/RecipeCapabilities.lua#L4-L8"
+    "https://www.curseforge.com/wow/addons/easy-disenchant/files/10125536",
+    "https://www.curseforge.com/wow/addons/easy-disenchant",
+    "https://www.curseforge.com/wow/addons/price-genie-an-actually-accurate-ah-vendor-tool"
   ],
-  "latest_run_source_date": null,
-  "latest_run": "New-to-owned-ledger pinned original author source audit: Gold Advisor Midnight v2.3.9, Retail interfaces 120100/120105/120107 (TOC), commit 900d02126f915d300c1cff26d5b005bbbfff5894. HistoryCapture.lua 527–575 registers AH purchase/post/cancel, merchant and mail transaction hooks/events, not processing success or loot events. CraftHistory.lua 1–28 defines per-character financial history with generic craft events; that event kind alone is not completed-cast evidence. CraftingStatsCapture.lua 552–565 uses C_TradeSkillUI.GetCraftingOperationInfo on a selected target to read projected stat snapshots, not observed output receipts. RecipeCapabilities.lua 4–8 explicitly describes build 69933 stat-capability dumps, not measured yield cohorts. No target legacy receipt, exact eligible itemLink, observed N/H/Q, zero bins, stack histogram, consumed-input/refund accounting or collection skill/spec/build recovered. This is a scoped audit of those modules, not proof that no other module/version can record processing; no complete repo audit or game tests. Do not treat projected operation stats or transaction history as measured DE/prospecting results. Fresh named searches for Warmaul Legplates, Cobalt Ore and Fel Iron Ore surfaced previously screened historical source families and unrelated listings; Arcane Dust Jakebees and Fel Iron loler/143282 already catalogued. The December 6 Forever Salvager comparison already excluded; no additive weight. T0053 remains done. No new qualifying independent Retail data, evidence JSONL or prices. Prior cumulative corrections and held Northrend vectors preserved.",
+  "latest_run_source_date": "2026-12-08",
+  "latest_run": "December 8 2026 release-specific screen: JamesLahey Easy Disenchant Retail 1.5.1 file 10125536 (supported versions 12.2.0/12.1.7/12.1.5/12.1.0, not collection builds), changelog lines 215–217 reports a fix for button/key presses that could equip rather than disenchant a Bind-on-Equip item when the spell could not be cast. Author documentation distinguishes session materials from Retail expansion-based possible-material previews without rates/amounts. The fix reinforces that attempted actions or keypresses are not successful casts; no actual target failure frequency, itemLink eligibility or operation receipt was published. Forever-specific exclusions in the same changelog do not establish Retail noDisenchant facts. Same author's Price Genie 0.4.7 December 8 release remains Forever 1.60.1 only and explicitly uses Classic chance estimates (description line 214), not independent observations. Neither package audited or executed. New release delta only; earlier author descriptions and Price Genie model scope already recorded. Recent named searches for Warmaul Legplates, Cobalt Ore, Fel Iron Ore, Runecloth Headband and Titanium Ore returned known historical studies/reference families; ahprice Headband N=28 and globalmenace Titanium 1000-ore report already preserved, no new weight. No qualifying independent Retail N/H/Q, zero bins, histogram, refund or exact held-item/skill/spec/build data recovered; token T0053 remains identity complete. No evidence JSONL, prices or gameplay.",
   "new_evidence_file_this_run": [],
-  "next": "Pursue only newly published original target Retail receipts with exact itemLink or consumed-input/completed-cast-linked output observations; do not recycle unchanged transaction/valuation helpers, excluded Forever studies or cumulative snapshots. Preserve prior correction candidates and held Northrend vectors.",
+  "next": "Only inspect genuinely new original target Retail receipts or source releases with changed capture semantics; require completed-cast/consumed-input-linked output and profile provenance. Do not repeat unchanged model helpers, market snapshots, excluded Forever cohorts or token identities.",
   "previous_run_model_summary": "No new model or correction admitted; existing evidence unchanged."
 }
