@@ -1,38 +1,36 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-08T19:01:13.523Z",
-  "status": "active_historical_source_denominator_scope_extended_no_new_numerical_admissions",
+  "updated_at": "2026-12-08T20:09:40.079Z",
+  "status": "active_craftsim_export_serialization_scope_guard_no_new_numerical_admissions",
   "task_ids": [
-    "T0026",
-    "T0049",
-    "T0003",
     "T0039",
     "T0040",
     "T0041",
-    "T0042"
+    "T0045",
+    "T0047",
+    "T0052"
   ],
   "exact_gaps_targeted": [
-    "T0026/T0049 and legacy/Dragonflight processing denominator provenance: bound historical Looter capture omissions by dated revision without changing existing usable means or inventing completed counts."
+    "New original input-linked crafting/salvage receipts with exact per-recipe denominator, input and output rank, skill/profile, refunds and complete event coverage; evaluate whether generic saved-variable leads are actual export evidence."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "type": "historical_capture_semantics",
-      "finding": "Three additional dated Looter mirror snapshots (2022-12-06, 2022-12-16, 2023-01-27) demonstrate same-ID five-minute filtering in item-source processing capture. This is a historical provenance guard, not a new cohort, inferred correction factor or proof of current server semantics."
+      "type": "source_serialization_guard",
+      "finding": "Pinned CraftLog ExportJSON serializes the current session, not the raw saved-variable database. ClearData reinitializes session. RecipeData source explicitly notes results are not persisted across sessions; generic saved-variable hits are not evidence of completed processing. Nested CraftRecipeData.GetJSON uses self.numCrafts, self.expectedStats and self.observedStats while actual fields are nested in self.craftingStatData (initialized and populated there). No assignments to those top-level fields in the pinned class. JSONBuilder:Add stringifies nil; AddList calls Count(list) then pairs(list). Source indicates a potential invalid JSON / nil-list export failure on a populated recipe, not a reproduced runtime failure; no repair or new export requested. Session serializer exports totalProfit, numCrafts, totalItems, totalSavedReagents and craftRecipeData, not the in-memory craftResults list or session totalReagents. Recipe serializer also omits craftResults and reagent-combination result arrays. A successful aggregate export may support scoped expected quantities when attributable denominators and totals are actually present, but cannot alone establish per-operation hits, zero outcomes, or at-cast context. Do not treat global session numCrafts as each recipe's N or infer observations from recipe metadata.",
+      "source": "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/CraftRecipeData.lua"
     }
   ],
   "source_links": [
-    "https://github.com/erorus/wowhead-looter/blob/54600fbfea0866dced9dea2d5816258a359d6658/Interface/AddOns/%2BWowhead_Looter/Wowhead_Looter.lua",
-    "https://github.com/erorus/wowhead-looter/blob/741fc8d767d4d10ffc02388346059221da79500d/Interface/AddOns/%2BWowhead_Looter/Wowhead_Looter.lua",
-    "https://github.com/erorus/wowhead-looter/blob/b220d55355085b88d15e3d60e337357ad4da903e/Interface/AddOns/%2BWowhead_Looter/Wowhead_Looter.lua",
-    "https://www.wowhead.com/client",
-    "https://www.wowhead.com/news/help-contribute-to-the-wowhead-database-wowhead-client-looter-highlight-342952",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/d50c0f1ba5d44f19091b550074efe521d7610b58/research/coordination/quiet-status/legacy.json"
+    "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/CraftRecipeData.lua",
+    "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/CraftSessionData.lua",
+    "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/JSONBuilder.lua",
+    "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Modules/CraftLog/CraftLog.lua"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "93d4970f1605da300238f285df7ed0d264f0e140",
-  "verified_commit_sha": "d50c0f1ba5d44f19091b550074efe521d7610b58",
-  "checked_research_branch_head_before_status_write": "d50c0f1ba5d44f19091b550074efe521d7610b58",
+  "previous_checkpoint": "4b7079fed17a48669be3beb8b3f4296a787f9747",
+  "verified_commit_sha": "a15e90e3a05796951d36a417a4abed07a07ed0ee",
+  "checked_research_branch_head_before_status_write": "a15e90e3a05796951d36a417a4abed07a07ed0ee",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -48,25 +46,29 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "historicalSourceBlobsRead": 3,
-    "allThreeSpellAndGuardMatches": true,
-    "roleStatusFilesSearchedForRevisionSHAs": 5,
+    "staticAssertionsPassed": 15,
+    "sourceBlobsRead": 4,
     "workerReportsRetrieved": 4,
-    "workerDeltaChangedPaths": 4,
-    "workerDeltaEvidenceFiles": 0,
     "existingCI": [
-      47545558326,
-      48132284670,
-      41484262496
+      {
+        "id": 47545558326,
+        "conclusion": "success"
+      },
+      {
+        "id": 48145904147,
+        "conclusion": "success"
+      }
     ],
+    "pr22": "closed; merged false in retrieved metadata",
+    "pr23": "closed; merged false in retrieved metadata",
     "canonicalBuildExecuted": false,
     "liveClientExecuted": false,
     "newNumericalAdmissions": 0
   },
   "blockers": [
-    "No current Retail Looter implementation or publisher server processing denominator contract recovered. Original operation-linked receipts and at-cast profiles remain unavailable.",
-    "Historical selection is not quantified; no change to supported means, occurrence, confidence, eligibility or existing scoped decisions justified solely by this guard.",
-    "Canonical build/runtime not executed; current Looter semantics not established."
+    "No actual original CraftSim processing export with attributable per-recipe counts and complete operation coverage recovered; generic indexed backup hits were not fetched, to avoid collecting unrelated customer/account data.",
+    "Potential recipe JSON serializer field mismatch identified statically; actual populated export behavior and release equivalence not tested. No numerical change warranted.",
+    "Original receipts, current Looter server denominator semantics and canonical runtime validation remain outstanding."
   ],
   "exhausted_sources": [
     {
@@ -159,7 +161,7 @@
       "reason": "Dec 8 historical mirror latest May 2023 and three earlier pinned Dec 2022/Jan 2023 source snapshots checked. Reopen only for genuinely new publisher revision/processing aggregation documentation, exact source-version association or original operation receipts; do not re-audit unchanged mirror."
     }
   ],
-  "next_concrete_step": "Seek distinct original Retail input/output-linked processing receipt or current publisher denominator contract; preserve historical filtered observations as source-specific, do not adjust N by arbitrary cooldown multiplier. No repeated mirror/changelog search absent substantive delta.",
+  "next_concrete_step": "Seek author-published or intentionally shared original CraftSim per-recipe exports with validated JSON, exact operation denominator and input/output identities; require a separate operation-linked ledger for hit/histogram/zero fields. Do not revisit generic saved-variable backup searches or repeat unchanged Tradewright audits. Preserve supported existing means and catalogue decisions.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -16659,5 +16661,57 @@
     "sourceReviewOnly": true,
     "canonicalBuildExecuted": false,
     "liveClientExecuted": false
+  },
+  "latest_dec8_craftsim_export_scope_guard": {
+    "checkedAt": "2026-12-08T20:09:40.079Z",
+    "researchPin": "a15e90e3a05796951d36a417a4abed07a07ed0ee",
+    "mainPin": "f9596b0130c043778fc336436db6f491c7bb17a3",
+    "sourcePin": "e15fb18c1004b2f373ee3247b2ade0b917fbea69",
+    "sourceBlobs": {
+      "Classes/CraftRecipeData.lua": "dad9fe8a96fa8dd42de0d3e3536254c6209b8cfc",
+      "Classes/CraftSessionData.lua": "a735009fa4e945d9f616e6d824925888fdee714f",
+      "Classes/JSONBuilder.lua": "0fdcf4820075765072494ce0bfb0376b94a8e862",
+      "Modules/CraftLog/CraftLog.lua": "1eb5113629e9e3a35d020e9a4d4725cd9dd5236f"
+    },
+    "taskIDs": [
+      "T0039",
+      "T0040",
+      "T0041",
+      "T0045",
+      "T0047",
+      "T0052"
+    ],
+    "sourceLinks": [
+      "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/CraftRecipeData.lua",
+      "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/CraftSessionData.lua",
+      "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/JSONBuilder.lua",
+      "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Modules/CraftLog/CraftLog.lua"
+    ],
+    "sourceSearch": {
+      "queries": [
+        "CraftSimDB salvage",
+        "TradewrightInventoryDB salvageLog",
+        "EnchantrixLocalDB"
+      ],
+      "craftSimSavedVariableSearchHits": 3,
+      "distinctBackupRepositories": 2,
+      "searchExcerptScope": "customer-history header and isSalvageRecipe metadata, not outcome records; no backups fetched or account/customer identifiers retained",
+      "tradewrightHits": 7,
+      "tradewrightPlayerReceiptHits": 0,
+      "enchantrixHits": 0,
+      "limitations": "GitHub indexed default-branch query results only; no exhaustive corpus absence claim. No private backup ingestion."
+    },
+    "findings": [
+      "Pinned CraftLog ExportJSON serializes the current session, not the raw saved-variable database. ClearData reinitializes session. RecipeData source explicitly notes results are not persisted across sessions; generic saved-variable hits are not evidence of completed processing.",
+      "Nested CraftRecipeData.GetJSON uses self.numCrafts, self.expectedStats and self.observedStats while actual fields are nested in self.craftingStatData (initialized and populated there). No assignments to those top-level fields in the pinned class. JSONBuilder:Add stringifies nil; AddList calls Count(list) then pairs(list). Source indicates a potential invalid JSON / nil-list export failure on a populated recipe, not a reproduced runtime failure; no repair or new export requested.",
+      "Session serializer exports totalProfit, numCrafts, totalItems, totalSavedReagents and craftRecipeData, not the in-memory craftResults list or session totalReagents. Recipe serializer also omits craftResults and reagent-combination result arrays. A successful aggregate export may support scoped expected quantities when attributable denominators and totals are actually present, but cannot alone establish per-operation hits, zero outcomes, or at-cast context. Do not treat global session numCrafts as each recipe's N or infer observations from recipe metadata."
+    ],
+    "staticAssertionsPassed": 15,
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
+    "originalExportRetrieved": false,
+    "actualLuaOrClientExecuted": false,
+    "workerReportsRetrieved": 4,
+    "limitations": "Pinned source-only checks, no actual exported payload, source package equivalence, or canonical build/runtime execution. No direct review of historical backup payloads. Existing prior Tradewright grouped-hit issues already documented by Dragonflight worker; no repeat admission."
   }
 }
