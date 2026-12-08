@@ -1,36 +1,37 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-08T20:09:40.079Z",
-  "status": "active_craftsim_export_serialization_scope_guard_no_new_numerical_admissions",
+  "updated_at": "2026-12-08T20:59:11.975Z",
+  "status": "active_rank_sensitive_copy_adapter_guard_no_new_numerical_admissions",
   "task_ids": [
     "T0039",
-    "T0040",
     "T0041",
-    "T0045",
-    "T0047",
-    "T0052"
+    "T0046",
+    "T0048",
+    "T0049"
   ],
   "exact_gaps_targeted": [
-    "New original input-linked crafting/salvage receipts with exact per-recipe denominator, input and output rank, skill/profile, refunds and complete event coverage; evaluate whether generic saved-variable leads are actual export evidence."
+    "Verify whether current build adapter preserves output identity and quality-rank safeguards when deduplicating differently scoped source copies; retain independently supported rank outputs and unknowns."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "type": "source_serialization_guard",
-      "finding": "Pinned CraftLog ExportJSON serializes the current session, not the raw saved-variable database. ClearData reinitializes session. RecipeData source explicitly notes results are not persisted across sessions; generic saved-variable hits are not evidence of completed processing. Nested CraftRecipeData.GetJSON uses self.numCrafts, self.expectedStats and self.observedStats while actual fields are nested in self.craftingStatData (initialized and populated there). No assignments to those top-level fields in the pinned class. JSONBuilder:Add stringifies nil; AddList calls Count(list) then pairs(list). Source indicates a potential invalid JSON / nil-list export failure on a populated recipe, not a reproduced runtime failure; no repair or new export requested. Session serializer exports totalProfit, numCrafts, totalItems, totalSavedReagents and craftRecipeData, not the in-memory craftResults list or session totalReagents. Recipe serializer also omits craftResults and reagent-combination result arrays. A successful aggregate export may support scoped expected quantities when attributable denominators and totals are actually present, but cannot alone establish per-operation hits, zero outcomes, or at-cast context. Do not treat global session numCrafts as each recipe's N or infer observations from recipe metadata.",
-      "source": "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/CraftRecipeData.lua"
+      "type": "source_adapter_identity_guard",
+      "finding": "Main's build adapter unconditionally replaces the snapshot estimator's S26-aware same_output predicate with name-token equality. The pinned estimator explicitly rejects differing known IDs/ranks, empty tokens, and rank-known versus rank-unknown name-only matches; the adapter loses these safeguards. In the cross-group duplicate suppression path, if rows share cohort/input, matching reported numbers and unlock applicability, an exact-ID rank-1 row can suppress a distinct explicit-rank-2 name-only row as copy:vaguerGroup. This is a source-derived counterfactual, not an observed active dropped output or full Python/Lua runtime test. Equal-specificity groups alone do not demonstrate suppression. Preserve existing numerical records; a scoped implementation review should retain S21 different-material protection AND S26 exact-rank/ID guards, test ambiguous name aliases and actual effective rows before changing code.",
+      "new_independent_cohorts": 0,
+      "new_numerical_admissions": 0
     }
   ],
   "source_links": [
-    "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/CraftRecipeData.lua",
-    "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/CraftSessionData.lua",
-    "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Classes/JSONBuilder.lua",
-    "https://github.com/derfloh205/CraftSim/blob/e15fb18c1004b2f373ee3247b2ade0b917fbea69/Modules/CraftLog/CraftLog.lua"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_v3_to_baselines.py#L308-L319",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff/research/v3/tools/build_estimates.py#L622-L646",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff/research/v3/tools/build_estimates.py#L655-L686",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff/research/v3/strategy.md",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff/research/coordination/quiet-status/dragonflight.json"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "4b7079fed17a48669be3beb8b3f4296a787f9747",
-  "verified_commit_sha": "a15e90e3a05796951d36a417a4abed07a07ed0ee",
-  "checked_research_branch_head_before_status_write": "a15e90e3a05796951d36a417a4abed07a07ed0ee",
+  "previous_checkpoint": "b82b453fec7b241d267a144f03c394d34d3a4f2b",
+  "verified_commit_sha": "e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff",
+  "checked_research_branch_head_before_status_write": "e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -46,29 +47,24 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "staticAssertionsPassed": 15,
-    "sourceBlobsRead": 4,
+    "staticAndSourceDerivedSyntheticAssertionsPassed": 11,
+    "engine": "JavaScript source-derived predicate comparison, not full Python estimator or Lua runtime",
     "workerReportsRetrieved": 4,
     "existingCI": [
       {
-        "id": 47545558326,
-        "conclusion": "success"
-      },
-      {
-        "id": 48145904147,
+        "id": 48156215157,
+        "head": "e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff",
         "conclusion": "success"
       }
     ],
-    "pr22": "closed; merged false in retrieved metadata",
-    "pr23": "closed; merged false in retrieved metadata",
     "canonicalBuildExecuted": false,
     "liveClientExecuted": false,
     "newNumericalAdmissions": 0
   },
   "blockers": [
-    "No actual original CraftSim processing export with attributable per-recipe counts and complete operation coverage recovered; generic indexed backup hits were not fetched, to avoid collecting unrelated customer/account data.",
-    "Potential recipe JSON serializer field mismatch identified statically; actual populated export behavior and release equivalence not tested. No numerical change warranted.",
-    "Original receipts, current Looter server denominator semantics and canonical runtime validation remain outstanding."
+    "No new original processing receipts located; new searches returned previously screened sources or non-Retail projects.",
+    "Actual affected effective rows and full canonical pipeline/runtime impact of the predicate override not established; no code change authorized by routine research.",
+    "Current server denominator/operation coverage and at-cast eligibility/profile still unresolved."
   ],
   "exhausted_sources": [
     {
@@ -161,7 +157,7 @@
       "reason": "Dec 8 historical mirror latest May 2023 and three earlier pinned Dec 2022/Jan 2023 source snapshots checked. Reopen only for genuinely new publisher revision/processing aggregation documentation, exact source-version association or original operation receipts; do not re-audit unchanged mirror."
     }
   ],
-  "next_concrete_step": "Seek author-published or intentionally shared original CraftSim per-recipe exports with validated JSON, exact operation denominator and input/output identities; require a separate operation-linked ledger for hit/histogram/zero fields. Do not revisit generic saved-variable backup searches or repeat unchanged Tradewright audits. Preserve supported existing means and catalogue decisions.",
+  "next_concrete_step": "In the separate scoped implementation workflow, test current effective evidence for same-name different-rank rows and compare native vs adapter copy dispositions under exact cohort identities; preserve scoped catalogue receipts. Continue original post-cutoff processing-log searches only on new source/context triggers.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -16713,5 +16709,80 @@
     "actualLuaOrClientExecuted": false,
     "workerReportsRetrieved": 4,
     "limitations": "Pinned source-only checks, no actual exported payload, source package equivalence, or canonical build/runtime execution. No direct review of historical backup payloads. Existing prior Tradewright grouped-hit issues already documented by Dragonflight worker; no repeat admission."
+  },
+  "latest_dec8_rank_sensitive_adapter_guard": {
+    "checkedAt": "2026-12-08T20:59:11.975Z",
+    "researchPin": "e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff",
+    "mainPin": "f9596b0130c043778fc336436db6f491c7bb17a3",
+    "compilerBlob": "a3209a00cd252c76898d062879797d2bf75cca53",
+    "adapterBlob": "597fef07d1f604fa293ca863745fea6fa52d9759",
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_v3_to_baselines.py#L308-L319",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff/research/v3/tools/build_estimates.py#L622-L646",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff/research/v3/tools/build_estimates.py#L655-L686",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff/research/v3/strategy.md",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/e46f3f6d3c3403c61f3a085e36a346f9c4bba4ff/research/coordination/quiet-status/dragonflight.json"
+    ],
+    "finding": "Main's build adapter unconditionally replaces the snapshot estimator's S26-aware same_output predicate with name-token equality. The pinned estimator explicitly rejects differing known IDs/ranks, empty tokens, and rank-known versus rank-unknown name-only matches; the adapter loses these safeguards. In the cross-group duplicate suppression path, if rows share cohort/input, matching reported numbers and unlock applicability, an exact-ID rank-1 row can suppress a distinct explicit-rank-2 name-only row as copy:vaguerGroup. This is a source-derived counterfactual, not an observed active dropped output or full Python/Lua runtime test. Equal-specificity groups alone do not demonstrate suppression. Preserve existing numerical records; a scoped implementation review should retain S21 different-material protection AND S26 exact-rank/ID guards, test ambiguous name aliases and actual effective rows before changing code.",
+    "syntheticCases": [
+      {
+        "case": "same exact ID/rank",
+        "pinnedPredicate": true,
+        "adapterPredicate": true
+      },
+      {
+        "case": "distinct exact IDs same name",
+        "pinnedPredicate": false,
+        "adapterPredicate": true
+      },
+      {
+        "case": "explicit different rank with missing ID",
+        "pinnedPredicate": false,
+        "adapterPredicate": true
+      },
+      {
+        "case": "rank unknown, name only vs ranked exact ID",
+        "pinnedPredicate": false,
+        "adapterPredicate": true
+      },
+      {
+        "case": "same ID, rank annotation absent in one copy",
+        "pinnedPredicate": true,
+        "adapterPredicate": true
+      },
+      {
+        "case": "different material names",
+        "pinnedPredicate": false,
+        "adapterPredicate": false
+      },
+      {
+        "case": "empty tokens",
+        "pinnedPredicate": false,
+        "adapterPredicate": true
+      }
+    ],
+    "assertions": [
+      "source pin rank and identity checks",
+      "main adapter overrides exact predicate",
+      "suppression uses predicate and more-specific key",
+      "same exact ID/rank",
+      "distinct exact IDs same name",
+      "explicit different rank with missing ID",
+      "rank unknown, name only vs ranked exact ID",
+      "same ID, rank annotation absent in one copy",
+      "different material names",
+      "empty tokens",
+      "conditional cross-group suppression counterexample"
+    ],
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
+    "actualActiveRegressionDemonstrated": false,
+    "workerReportContext": {
+      "midnight": "20:09:02 UTC: cross-expansion guide output-link conflict, no new numeric cohort",
+      "warWithin": "20:22:18 UTC: no new numerical cohort",
+      "dragonflight": "20:35:47 UTC: held nonmonotonic cumulative revisions 191→192 and 138→137; no independent samples",
+      "legacy": "20:39:09 UTC: two non-Retail acquisition leads, no new cohort"
+    },
+    "limitations": "No canonical build, actual runtime, or affected-row census. Predicate comparison is source-derived synthetic JS; no original evidence was modified. Prior cumulative snapshot findings reused only as worker context, not new manager evidence."
   }
 }
