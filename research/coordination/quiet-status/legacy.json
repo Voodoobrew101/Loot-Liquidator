@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-08T17:38:36.266Z",
+  "updated_at": "2026-12-08T18:36:42.178Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,26 +20,40 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "task": "T0047/T0052",
-      "finding": "Pinned mainline UI source confirms GetLootRollItemInfo is roll-ID scoped; current display setup reads but does not use disenchant flags. No target eligibility or numerical cohort established.",
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "finding": "Historical 2023 Looter capture is filtered loot-window observation, with item-ID cooldown; not a full completed-operation ledger. Current aggregate semantics still unverified.",
       "sources": [
-        "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/GroupLootFrame.lua#L312-L366",
-        "https://warcraft.wiki.gg/wiki/API:GetLootRollItemInfo?oldid=6809305",
-        "https://wowlua.dev/api/global/GetLootRollItemInfo"
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L12-L25",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L2944-L2959",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3019-L3042",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3158-L3177",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3369-L3436",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3498-L3559",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3590-L3599",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L6528-L6539",
+        "https://www.wowhead.com/client",
+        "https://github.com/erorus/wowhead-looter/commit/b1295c9a87613e130728b60355495033cc0b2fcf"
       ]
     }
   ],
   "source_urls": [
-    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/GroupLootFrame.lua#L312-L366",
-    "https://warcraft.wiki.gg/wiki/API:GetLootRollItemInfo?oldid=6809305",
-    "https://wowlua.dev/api/global/GetLootRollItemInfo"
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L12-L25",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L2944-L2959",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3019-L3042",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3158-L3177",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3369-L3436",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3498-L3559",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3590-L3599",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L6528-L6539",
+    "https://www.wowhead.com/client",
+    "https://github.com/erorus/wowhead-looter/commit/b1295c9a87613e130728b60355495033cc0b2fcf"
   ],
-  "numeric_summary": "No new qualifying independent numerical cohort; eligibility API scope clarified without target client evidence.",
+  "numeric_summary": "No new numerical cohort; historical Looter selection/cooldown semantics verified, current published denominator unknown.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "460a9d97c194218568898904bcb254081c8dd062",
-  "verified_commit_sha": "460a9d97c194218568898904bcb254081c8dd062",
+  "verified_parent_sha": "8bfa931063075a0b67c63d25066303d2f7ae0002",
+  "verified_commit_sha": "8bfa931063075a0b67c63d25066303d2f7ae0002",
   "commit_note": "verified_commit_sha pins observed pre-write branch head; status commit cannot self-reference. Verify exact content and commit/branch externally after write.",
   "backlog_triage": {
     "admitted": 0,
@@ -52,7 +66,8 @@
     "No original operation receipts or exact current Retail itemLink/eligibility; cumulative source aggregate collection build, dates, skill/spec and zero outcomes remain unknown.",
     "24880 and prior 24995 changed cumulative observations require same-lineage, file-qualified correction review, not additive weight.",
     "Current build raw target DB2 rows remain unrecovered; no client tests authorized.",
-    "Northrend output-side aggregate direct page blocked; indexed raw count vectors not authenticated as completed operations, per-output hits, total units or independent data."
+    "Northrend output-side aggregate direct page blocked; indexed raw count vectors not authenticated as completed operations, per-output hits, total units or independent data.",
+    "Historical Looter 2023-05-10 explicitly filters repeated same-item ID loot events, timing/latency and locked input; current collector and server denominator semantics remain unverified. No extrapolation/correction factor."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -4043,10 +4058,27 @@
       ],
       "disposition": "New-to-owned-ledger pinned UI code scope clarification; no numerical or eligibility admission",
       "reason": "New-to-owned-ledger source-code check of potential eligibility API: pinned Gethe client UI mirror live commit 440c243e015489ff216f2f57a92530ee10643c2d, GroupLootFrame.lua lines 312–366, requires self.rollID and calls GetLootRollItemInfo(self.rollID) at line 317, destructuring canDisenchant/reasonDisenchant/deSkillRequired. The mainline display function then configures Need, Greed and Transmog, but does not use the disenchant return values for any button or persist them on self. Wiki documentation describes loot-roll/group skill semantics, not inventory item ID/ItemLink eligibility. wowlua explicitly calls the signature guessed and says Blizzard documentation omits it; it is derivative of the wiki, not independent API validation. This rules out treating the presence of these names in UI source as proof of a current bag-item disenchant gate, a completed cast, or a current Retail Warmaul 24995 eligibility result. Exact client build and actual API return on a target item not verified; no client execution or code changes. Fresh named searches for Warmaul Legplates, matching TBC Arcane Dust gear, Cobalt Ore and Fel Iron Ore returned prior reference families, already-screened player reports and non-Retail sources, no independently published target operation receipts. No new N/H/Q, output IDs, zero bins, histograms, skill/spec or collection build; T0053 identity remains complete. Prior held milling counts and same-lineage corrections unchanged. No prices retained; no new JSONL."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L12-L25",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L2944-L2959",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3019-L3042",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3158-L3177",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3369-L3436",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3498-L3559",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3590-L3599",
+        "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L6528-L6539",
+        "https://www.wowhead.com/client",
+        "https://github.com/erorus/wowhead-looter/commit/b1295c9a87613e130728b60355495033cc0b2fcf"
+      ],
+      "disposition": "Historical capture semantics verified; current server aggregation and raw cohorts still held",
+      "reason": "New-to-owned-ledger historical source-code audit: erorus public unofficial Wowhead Looter version-history mirror, pinned commit b1295c9a87613e130728b60355495033cc0b2fcf (2023-05-10; code WL_VERSION=100100, blob c2b42e96909c79fa8316de775f9c8d3f7ec3de81). DE spell 13262, milling 51005, prospecting 31252 are item-source loot spells. Lines 3158–3160 set SUCCEEDED on matching action; the loot-open handler lines 3376–3436 requires tracked success within 1000 ms, rejects high latency (WL_PING_MAX=300 at line 51), checks locked source item ID, and applies a cooldown keyed by item ID with entries pruned after 300000 ms. Thus repeated same-ID operations within the cooldown can be omitted in this historical implementation; it is not a census of all casts. Lines 3498–3599 create accepted loot-window events and aggregate displayed quantities by output ID, not a separate receipt of consumed inputs/refunds; source tracking stores the first parsed item ID, not complete input bonus-link profile (3023–3029). No independent completed zero-loot cast ledger established. Export summary counts loot events (6528–6539), not all successful processing spells. Direct publisher changelog https://www.wowhead.com/client records a 2022-12-02 loot/disenchant error fix and September 30 2026 loot-tracking updates; current implementation and server aggregation are unaudited. Historical code semantics must not be projected onto current aggregate counts or used to derive a correction factor. This narrows denominator provenance for 24995/25003/30364 and 36909/23424 and held Northrend milling vectors; no new target N/H/Q, zero bins, exact itemLink, skill/spec, collection build, output identities or eligibility. No new original numerical cohort recovered; T0053 source identity already complete. No new evidence JSONL, game actions, prices, or code changes. Current source searches surfaced already-screened families; unofficial mirror has no target receipts."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek a genuinely new published Retail input-linked operation ledger or source-reported mean, or original source documentation that resolves held Looter denominator semantics. For T0047/T0052 require inventory-item exact link/build evidence, not group-loot roll eligibility. Preserve prior 24995/24880 corrections for Master.",
+  "next_concrete_step": "Seek a newer publicly available Looter capture revision or publisher documentation of server denominator construction and an original input-linked Retail receipt. Do not re-audit the pinned 2023 mirror or treat its filtered observations as all casts; preserve cumulative 24995/24880 correction candidates and held milling vectors for Master.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4055,13 +4087,20 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/Gethe/wow-ui-source/blob/440c243e015489ff216f2f57a92530ee10643c2d/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/GroupLootFrame.lua#L312-L366",
-    "https://warcraft.wiki.gg/wiki/API:GetLootRollItemInfo?oldid=6809305",
-    "https://wowlua.dev/api/global/GetLootRollItemInfo"
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L12-L25",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L2944-L2959",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3019-L3042",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3158-L3177",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3369-L3436",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3498-L3559",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L3590-L3599",
+    "https://github.com/erorus/wowhead-looter/blob/b1295c9a87613e130728b60355495033cc0b2fcf/Interface/AddOns/+Wowhead_Looter/Wowhead_Looter.lua#L6528-L6539",
+    "https://www.wowhead.com/client",
+    "https://github.com/erorus/wowhead-looter/commit/b1295c9a87613e130728b60355495033cc0b2fcf"
   ],
-  "latest_run_source_date": null,
-  "latest_run": "New-to-owned-ledger source-code check of potential eligibility API: pinned Gethe client UI mirror live commit 440c243e015489ff216f2f57a92530ee10643c2d, GroupLootFrame.lua lines 312–366, requires self.rollID and calls GetLootRollItemInfo(self.rollID) at line 317, destructuring canDisenchant/reasonDisenchant/deSkillRequired. The mainline display function then configures Need, Greed and Transmog, but does not use the disenchant return values for any button or persist them on self. Wiki documentation describes loot-roll/group skill semantics, not inventory item ID/ItemLink eligibility. wowlua explicitly calls the signature guessed and says Blizzard documentation omits it; it is derivative of the wiki, not independent API validation. This rules out treating the presence of these names in UI source as proof of a current bag-item disenchant gate, a completed cast, or a current Retail Warmaul 24995 eligibility result. Exact client build and actual API return on a target item not verified; no client execution or code changes. Fresh named searches for Warmaul Legplates, matching TBC Arcane Dust gear, Cobalt Ore and Fel Iron Ore returned prior reference families, already-screened player reports and non-Retail sources, no independently published target operation receipts. No new N/H/Q, output IDs, zero bins, histograms, skill/spec or collection build; T0053 identity remains complete. Prior held milling counts and same-lineage corrections unchanged. No prices retained; no new JSONL.",
+  "latest_run_source_date": "2023-05-10",
+  "latest_run": "New-to-owned-ledger historical source-code audit: erorus public unofficial Wowhead Looter version-history mirror, pinned commit b1295c9a87613e130728b60355495033cc0b2fcf (2023-05-10; code WL_VERSION=100100, blob c2b42e96909c79fa8316de775f9c8d3f7ec3de81). DE spell 13262, milling 51005, prospecting 31252 are item-source loot spells. Lines 3158–3160 set SUCCEEDED on matching action; the loot-open handler lines 3376–3436 requires tracked success within 1000 ms, rejects high latency (WL_PING_MAX=300 at line 51), checks locked source item ID, and applies a cooldown keyed by item ID with entries pruned after 300000 ms. Thus repeated same-ID operations within the cooldown can be omitted in this historical implementation; it is not a census of all casts. Lines 3498–3599 create accepted loot-window events and aggregate displayed quantities by output ID, not a separate receipt of consumed inputs/refunds; source tracking stores the first parsed item ID, not complete input bonus-link profile (3023–3029). No independent completed zero-loot cast ledger established. Export summary counts loot events (6528–6539), not all successful processing spells. Direct publisher changelog https://www.wowhead.com/client records a 2022-12-02 loot/disenchant error fix and September 30 2026 loot-tracking updates; current implementation and server aggregation are unaudited. Historical code semantics must not be projected onto current aggregate counts or used to derive a correction factor. This narrows denominator provenance for 24995/25003/30364 and 36909/23424 and held Northrend milling vectors; no new target N/H/Q, zero bins, exact itemLink, skill/spec, collection build, output identities or eligibility. No new original numerical cohort recovered; T0053 source identity already complete. No new evidence JSONL, game actions, prices, or code changes. Current source searches surfaced already-screened families; unofficial mirror has no target receipts.",
   "new_evidence_file_this_run": [],
-  "next": "Seek a genuinely new published Retail input-linked operation ledger or source-reported mean, or original source documentation that resolves held Looter denominator semantics. For T0047/T0052 require inventory-item exact link/build evidence, not group-loot roll eligibility. Preserve prior 24995/24880 corrections for Master.",
-  "previous_run_model_summary": "No new numerical model or correction admitted; existing evidence unchanged."
+  "next": "Seek a newer publicly available Looter capture revision or publisher documentation of server denominator construction and an original input-linked Retail receipt. Do not re-audit the pinned 2023 mirror or treat its filtered observations as all casts; preserve cumulative 24995/24880 correction candidates and held milling vectors for Master.",
+  "previous_run_model_summary": "No new model or correction admitted; existing evidence unchanged."
 }
