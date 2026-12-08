@@ -2,8 +2,8 @@
   "role": "dragonflight",
   "agent": "dragonflight",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-08T20:35:47.028Z",
-  "status": "No new independent cohort. Two existing cumulative Looter tables have changed displayed counts in opposite directions; preserve as held snapshot-revision context, not new casts.",
+  "updated_at": "2026-12-08T21:32:45.867Z",
+  "status": "No new independent numeric cohort; two newly screened raid-loot listings lack processing capture, and two exact existing gear tables are duplicates.",
   "task_ids": [
     "T0020",
     "T0019",
@@ -13,8 +13,8 @@
     "T0041"
   ],
   "exact_gaps_targeted": [
-    "Draconium 189143/188658, Serevite ranks, Khaz'gorite and Prismatic Ore: exact ranks, actual completed casts, refunds, per-output units/hits and histograms.",
-    "Bubble Poppy 191467 -> 198412/198413/198414; Saxifrage 191464 -> 198418/198419/198420; DE 194401/194380 -> 194123/194124/200113: source revision provenance, measured denominators and stack totals."
+    "Draconium 189143/188658, Serevite ranks, Khaz'gorite, Prismatic Ore: actual completed casts, stage-separated output IDs/ranks, refunds, hit counts and zero-inclusive histograms.",
+    "Bubble Poppy 191467 and Saxifrage 191464: original ranked milling operations and output units; Dragonflight DE: independently sourced actual event ledger, not repeated cumulative tables."
   ],
   "newly_verified_fields": [],
   "newly_verified_cohorts": [],
@@ -24,18 +24,16 @@
   "current_run_evidence_file": null,
   "evidence_file": null,
   "source_links": [
-    "https://www.wowhead.com/ptr/item=194401/expedition-guards-chestguard",
-    "https://www.wowhead.com/ptr-2/item=194401/expedition-guards-chestguard",
-    "https://www.wowhead.com/ptr/item=194380/expedition-guards-helm",
-    "https://www.wowhead.com/item=194401/expedition-guards-chestguard",
-    "https://www.wowhead.com/item=194380/expedition-guards-helm",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b69c243a8aafc1b3325a8412d1e10cdc773bd975/research/v3/evidence/dragonflight/2026-11-18T1543-three-df-looter-gear-tables.jsonl",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b69c243a8aafc1b3325a8412d1e10cdc773bd975/research/v3/evidence/dragonflight/2026-11-02T0932-four-looter-gear-cohorts-and-priority-search.jsonl",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-08",
-    "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight"
+    "https://www.curseforge.com/wow/addons/loot-logger",
+    "https://www.curseforge.com/wow/addons/spoilslootlogger",
+    "https://www.wowhead.com/ptr/item=195181/rapid-fire",
+    "https://www.wowhead.com/ptr-2/item=202467/faulds-of-the-cinderwolf",
+    "https://www.wowhead.com/ptr/spell=374627/dragon-isles-prospecting",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0dd024e9186499d9aa544b8cf748b6560ad801d7/research/v3/evidence/dragonflight/2026-11-09T0549-five-gear-looter-plus-lure.jsonl",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0dd024e9186499d9aa544b8cf748b6560ad801d7/research/v3/evidence/dragonflight/2026-11-18T1632-seven-unindexed-looter-denominators.jsonl"
   ],
-  "verified_parent_sha": "b69c243a8aafc1b3325a8412d1e10cdc773bd975",
-  "verified_commit_sha": "b69c243a8aafc1b3325a8412d1e10cdc773bd975",
+  "verified_parent_sha": "0dd024e9186499d9aa544b8cf748b6560ad801d7",
+  "verified_commit_sha": "0dd024e9186499d9aa544b8cf748b6560ad801d7",
   "commit_sha_scope": "Verified pre-write branch head; resulting commit checked via immutable read-back after write.",
   "blockers": [
     "No new independent R1 Draconium 189143, ranked Bubble Poppy 191467 or Saxifrage 191464 completed-operation ledger.",
@@ -8500,11 +8498,32 @@
       "findings": "No new independent processing cohort. PTR 12.1.7 and PTR-2 12.2.0 indexed Chestguard 194401 table now displays denominator 192, Chromatic Dust 194123 174 (91%, range 1–3), Vibrant Shard 194124 13 (7%), Resonant Crystal 200113 5 (3%). Existing Nov 18 rows 154301–154303 display 191, 173/13/5. Helm 194380 PTR displays denominator 137 with 50 dust (36%, 1–3), 73 shard (53%, 1–2), 14 crystal (10%); Nov 2 rows 9007–9009 display 138, 51/73/14, so count decreased rather than increased. Source snapshots may be revised, differently filtered or indexed at different dates; do not subtract to infer an event or append as an independent cohort. Live Chestguard identity page has no rendered table; live Helm page requires JavaScript. Other returned gear tables are previously indexed/held. Owner issue delta: zero results. No new ore or herb study.",
       "limits": "Publication searches overlap earlier runs; indexed PTR tables are not verified live raw operations, no data dates/skill/spec/variant/zero/refund/unit totals. Default-branch search is limited, but the historical files were verified on the pinned research branch. No new numerical JSONL; status-only provenance comparison. Master should review snapshot revision lineage and archival of oversized status rather than treating the differences as measurements.",
       "new_independent_cohorts": 0
+    },
+    {
+      "at": "2026-12-08T21:32:45.867Z",
+      "scope": "Named processing-publication delta, previously unscreened raid loot logger listings, and exact existing gear cohort alias checks",
+      "whereLooked": [
+        "14 web queries: named Draconium/Serevite/Khaz'gorite/Prismatic/Bubble Poppy/Saxifrage and Chromatic Dust publication delta; GitHub, Reddit, Blizzard, CurseForge and WowInterface export searches; loot logger discovery.",
+        "Owner issue search is:issue updated:>=2026-12-08 (zero returned).",
+        "Three default-branch GitHub code searches for Rapid Fire, 195181 and 202467; two pinned research-branch evidence files read and parsed."
+      ],
+      "source_links": [
+        "https://www.curseforge.com/wow/addons/loot-logger",
+        "https://www.curseforge.com/wow/addons/spoilslootlogger",
+        "https://www.wowhead.com/ptr/item=195181/rapid-fire",
+        "https://www.wowhead.com/ptr-2/item=202467/faulds-of-the-cinderwolf",
+        "https://www.wowhead.com/ptr/spell=374627/dragon-isles-prospecting",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0dd024e9186499d9aa544b8cf748b6560ad801d7/research/v3/evidence/dragonflight/2026-11-09T0549-five-gear-looter-plus-lure.jsonl",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0dd024e9186499d9aa544b8cf748b6560ad801d7/research/v3/evidence/dragonflight/2026-11-18T1632-seven-unindexed-looter-denominators.jsonl"
+      ],
+      "findings": "No independent processing observations. Ghorax Loot Logger (Retail 11.0.2, Sep 24 2024) explicitly records raid need-roll winners, boss, item and timestamp; Caiphas Spoils LootLogger (Retail 12.1.0, Oct 19 2026 v1.14.5) records raid bosses/rolls/winners. Neither listing documents a profession input-linked operation or zero/refund ledger. Rapid Fire 195181 displayed 25 total, 23 Chromatic Dust 194123 (92%, range 1–3), 2 Vibrant Shard 194124 (8%): identical to existing rows dragonflight-20261109-0549-004/005. Faulds of the Cinderwolf 202467 displayed 31 total, 17 Resonant Crystal 200113 (55%), 14 Vibrant Shard 194124 (45%, 1–2), 2 Chromatic Dust 194123 (6%, 1–3): identical to existing rows dragonflight-20261118-000015..000017. These are existing cumulative provider tables, not additional casts or independent cohorts. Bugy resurfaced, not re-transcribed. No new ore/herb source or owner issue.",
+      "limits": "Publication-delta searches overlap prior runs; no exhaustive search claim. Addon packages not inspected; no original consented player export. No new identity or measured numeric fields. Existing displayed occurrences are not a verified zero-inclusive ledger. No new JSONL; no catalogue re-review. Master archival review remains necessary for the oversized status file.",
+      "new_independent_cohorts": 0
     }
   ],
-  "next_concrete_step": "Prioritize genuinely new player exports or changed owner intake; hold cumulative table revision differences until source version/filter semantics and independent event lineage are established. Request Master archival review of oversized status; avoid repeating exhausted generic searches.",
+  "next_concrete_step": "Use changed owner intake or genuinely new original processing export; avoid re-searching exhausted generic addon listings and cumulative Looter aliases. Seek operation-complete ledger with recipe/profile and exact ranked IDs. Master archival review requested in status; no shared edits.",
   "validation": {
-    "scope": "Owned quiet status only; all 384 previous search entries preserved; evidence unchanged",
+    "scope": "Owned quiet status only; all 385 prior search entries preserved; evidence unchanged.",
     "new_evidence_records": 0
   },
   "production_changed": false,
@@ -8521,7 +8540,7 @@
       "research/v3/roles/worker.md",
       "research/v3/queue.json"
     ],
-    "scope": "All five files retrieved and compared at pinned head b69c243a8aafc1b3325a8412d1e10cdc773bd975; latest own status blob verified before writing. No cutoff re-review.",
+    "scope": "Five files fetched at 0dd024e9186499d9aa544b8cf748b6560ad801d7; research based on 0dd024e9186499d9aa544b8cf748b6560ad801d7; current instructions unchanged if head advanced.",
     "blob_shas": {
       "research/v3/README.md": "558c8a27ede5cf3d9cebe6301b6bebaa863950e0",
       "research/v3/evidence-format.md": "033f29672c1f9c4244cf045d7657d602fe60a2c1",
@@ -8544,27 +8563,24 @@
     "scope": "Read-only owner receipt and registry check; no full catalogue re-review."
   },
   "last_search_review": {
-    "at": "2026-12-08T20:35:47.028Z",
-    "scope": "Changed cumulative Looter snapshot comparison, named publication delta and owner issue delta; no cutoff re-catalogue",
+    "at": "2026-12-08T21:32:45.867Z",
+    "scope": "Named processing-publication delta, previously unscreened raid loot logger listings, and exact existing gear cohort alias checks",
     "whereLooked": [
-      "Six date-filtered named processing queries covering Draconium, Serevite, Khaz'gorite, Prismatic Ore, Bubble Poppy/Saxifrage and Chromatic Dust",
-      "Two item-name exact-count Wowhead queries, two direct live page opens",
-      "Two GitHub default-branch code searches and pinned historical evidence file comparisons for Expedition Guard's Chestguard and Helm",
-      "Owner repository issues updated >=2026-12-08"
+      "14 web queries: named Draconium/Serevite/Khaz'gorite/Prismatic/Bubble Poppy/Saxifrage and Chromatic Dust publication delta; GitHub, Reddit, Blizzard, CurseForge and WowInterface export searches; loot logger discovery.",
+      "Owner issue search is:issue updated:>=2026-12-08 (zero returned).",
+      "Three default-branch GitHub code searches for Rapid Fire, 195181 and 202467; two pinned research-branch evidence files read and parsed."
     ],
     "source_links": [
-      "https://www.wowhead.com/ptr/item=194401/expedition-guards-chestguard",
-      "https://www.wowhead.com/ptr-2/item=194401/expedition-guards-chestguard",
-      "https://www.wowhead.com/ptr/item=194380/expedition-guards-helm",
-      "https://www.wowhead.com/item=194401/expedition-guards-chestguard",
-      "https://www.wowhead.com/item=194380/expedition-guards-helm",
-      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b69c243a8aafc1b3325a8412d1e10cdc773bd975/research/v3/evidence/dragonflight/2026-11-18T1543-three-df-looter-gear-tables.jsonl",
-      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b69c243a8aafc1b3325a8412d1e10cdc773bd975/research/v3/evidence/dragonflight/2026-11-02T0932-four-looter-gear-cohorts-and-priority-search.jsonl",
-      "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-08",
-      "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight"
+      "https://www.curseforge.com/wow/addons/loot-logger",
+      "https://www.curseforge.com/wow/addons/spoilslootlogger",
+      "https://www.wowhead.com/ptr/item=195181/rapid-fire",
+      "https://www.wowhead.com/ptr-2/item=202467/faulds-of-the-cinderwolf",
+      "https://www.wowhead.com/ptr/spell=374627/dragon-isles-prospecting",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0dd024e9186499d9aa544b8cf748b6560ad801d7/research/v3/evidence/dragonflight/2026-11-09T0549-five-gear-looter-plus-lure.jsonl",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0dd024e9186499d9aa544b8cf748b6560ad801d7/research/v3/evidence/dragonflight/2026-11-18T1632-seven-unindexed-looter-denominators.jsonl"
     ],
-    "findings": "No new independent processing cohort. PTR 12.1.7 and PTR-2 12.2.0 indexed Chestguard 194401 table now displays denominator 192, Chromatic Dust 194123 174 (91%, range 1–3), Vibrant Shard 194124 13 (7%), Resonant Crystal 200113 5 (3%). Existing Nov 18 rows 154301–154303 display 191, 173/13/5. Helm 194380 PTR displays denominator 137 with 50 dust (36%, 1–3), 73 shard (53%, 1–2), 14 crystal (10%); Nov 2 rows 9007–9009 display 138, 51/73/14, so count decreased rather than increased. Source snapshots may be revised, differently filtered or indexed at different dates; do not subtract to infer an event or append as an independent cohort. Live Chestguard identity page has no rendered table; live Helm page requires JavaScript. Other returned gear tables are previously indexed/held. Owner issue delta: zero results. No new ore or herb study.",
-    "limits": "Publication searches overlap earlier runs; indexed PTR tables are not verified live raw operations, no data dates/skill/spec/variant/zero/refund/unit totals. Default-branch search is limited, but the historical files were verified on the pinned research branch. No new numerical JSONL; status-only provenance comparison. Master should review snapshot revision lineage and archival of oversized status rather than treating the differences as measurements.",
+    "findings": "No independent processing observations. Ghorax Loot Logger (Retail 11.0.2, Sep 24 2024) explicitly records raid need-roll winners, boss, item and timestamp; Caiphas Spoils LootLogger (Retail 12.1.0, Oct 19 2026 v1.14.5) records raid bosses/rolls/winners. Neither listing documents a profession input-linked operation or zero/refund ledger. Rapid Fire 195181 displayed 25 total, 23 Chromatic Dust 194123 (92%, range 1–3), 2 Vibrant Shard 194124 (8%): identical to existing rows dragonflight-20261109-0549-004/005. Faulds of the Cinderwolf 202467 displayed 31 total, 17 Resonant Crystal 200113 (55%), 14 Vibrant Shard 194124 (45%, 1–2), 2 Chromatic Dust 194123 (6%, 1–3): identical to existing rows dragonflight-20261118-000015..000017. These are existing cumulative provider tables, not additional casts or independent cohorts. Bugy resurfaced, not re-transcribed. No new ore/herb source or owner issue.",
+    "limits": "Publication-delta searches overlap prior runs; no exhaustive search claim. Addon packages not inspected; no original consented player export. No new identity or measured numeric fields. Existing displayed occurrences are not a verified zero-inclusive ledger. No new JSONL; no catalogue re-review. Master archival review remains necessary for the oversized status file.",
     "new_independent_cohorts": 0
   },
   "held_source_lead": {
@@ -13311,5 +13327,19 @@
     "build": null,
     "baseline_admission": false,
     "notes": "Existing material IDs carried from pinned historical records; no new identity claim. Page version is not observation epoch. No inference of net new casts or hits."
+  },
+  "raid_loot_logger_scope_screen": {
+    "classification": "No processing cohort in inspected public descriptions",
+    "sources": [
+      "https://www.curseforge.com/wow/addons/loot-logger",
+      "https://www.curseforge.com/wow/addons/spoilslootlogger"
+    ],
+    "findings": "Raid loot winner/distribution logs, not documented input-linked profession operation records. Package source and actual exports not inspected.",
+    "casts": null,
+    "castsWithDrop": null,
+    "totalQuantity": null,
+    "zeroOutcomes": null,
+    "histogram": null,
+    "baseline_admission": false
   }
 }
