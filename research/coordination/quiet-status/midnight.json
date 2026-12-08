@@ -1,11 +1,10 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-08T01:09:19.586Z",
-  "status": "active_no_new_numeric_cohort_release_screen",
+  "updated_at": "2026-12-08T02:11:10.763Z",
+  "status": "active_no_new_numeric_cohort_indexed_variant_screen",
   "task_ids": [
-    "T0026",
-    "T0025",
     "T0049",
+    "T0026",
     "T0005",
     "T0039",
     "T0003",
@@ -16,8 +15,8 @@
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "T0026/T0049: original item-linked live DE receipts including cast denominator and at-cast ilvl/bonus, profession profile and ranked output quantities.",
-    "T0005/T0039/T0003/T0004/T0001/T0002/T0006/T0045: rank-specific completed ore/milling operations, zeros, refunds and yield distributions."
+    "272246: original destruction receipt linking actual at-cast ilvl/bonus, build, eligibility, completed operation, ranked output and profession profile; equipped variants cannot resolve this.",
+    "Rank-specific prospect/mill operations, known zeros, refunds and output distributions."
   ],
   "triage": [
     {
@@ -8012,6 +8011,34 @@
           "reason": "Release notes only minor fixes/polish. Publisher specifies TSM estimates or built-in tables for non-Retail clients. No published Retail operation measurements in description/changelog; archive not inspected. Earlier release already screened; this is only a new version check."
         }
       ]
+    },
+    {
+      "category": "new_indexed_equipment_variant_not_processing",
+      "screened_on": "2026-12-08T02:11:10.763Z",
+      "task_ids": [
+        "T0049",
+        "T0026"
+      ],
+      "inputItemID": 272246,
+      "inputName": "Miststalker's Wristbands",
+      "sources": [
+        "https://worldofwarcraft.blizzard.com/en-us/worldsoul/eu/armory/character/kazzak/ifandmedumme/",
+        "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/vexvicular"
+      ],
+      "source_reported_equipped_ilvl": 305,
+      "generic_preview_ilvl": 206,
+      "actual_at_cast_ilvl": null,
+      "bonusIDs": null,
+      "completed_casts": null,
+      "castsWithDrop": null,
+      "totalQuantity": null,
+      "zero_outcomes": null,
+      "histogram": null,
+      "actual_build": null,
+      "skill": null,
+      "specialization": null,
+      "admitted": false,
+      "reason": "Newly surfaced indexed official Armory equipment rows show the named wrist item at 305, corroborating already-known variant distinction only. Direct open failed on these pages; no raw item ID/bonus link verified from armory response. Not a new processing cohort or new level claim. No evidence these items were destroyed, no eligibility or actual at-cast variant established. Do not continue enumerating equivalent equipped variants."
     }
   ],
   "newly_verified_fields_or_cohorts": [],
@@ -8020,10 +8047,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/easy-disenchant/files/10098565",
-    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10109855",
-    "https://www.curseforge.com/wow/addons/easy-disenchant",
-    "https://www.curseforge.com/wow/addons/what-to-disenchant"
+    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/eu/armory/character/kazzak/ifandmedumme/",
+    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/vexvicular",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/94"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -19938,13 +19965,13 @@
       "reason": "Release notes only minor fixes/polish. Publisher specifies TSM estimates or built-in tables for non-Retail clients. No published Retail operation measurements in description/changelog; archive not inspected. Earlier release already screened; this is only a new version check."
     }
   ],
-  "next_concrete_step": "Seek newly published original player processing exports or independently accessible existing session ledgers with exact input/output and profile; no repeated cumulative Looter retrieval or addon marketing review without changed evidence. Master-approved status compaction remains needed.",
+  "next_concrete_step": "Seek actual newly available destroyed-item receipts or independent original processing datasets with rank, build and operation/profile denominators; do not enumerate more equipped-only armory variants, unchanged intake, or repeated market/guide sources. Reopen exhausted leads only on changed original data. Master-approved status compaction remains necessary.",
   "commit_sha": null,
-  "verified_commit_sha": "ef4c1cfd80f00282e27c673596b72a09005da018",
-  "commit_note": "Prior immutable checkpoint read-back exactly matches current status blob 776a928b427465a3684326975333c0dd8d80a1c1. Current commit cannot self-reference; verify immutable read-back after update.",
+  "verified_commit_sha": "86c10411c764afdf2cde294e720628cb7c31a2ce",
+  "commit_note": "Prior immutable checkpoint exact read-back matches current status blob dc9794c615d443e0da18d8d3a8eaa543e37904b5. Current commit cannot self-reference; verify immutable read-back after update.",
   "new_leads_screened": [
-    "https://www.curseforge.com/wow/addons/easy-disenchant/files/10098565",
-    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10109855"
+    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/eu/armory/character/kazzak/ifandmedumme/",
+    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/vexvicular"
   ],
   "catalogue_checkpoint": {
     "source_count": 731,
@@ -19959,12 +19986,11 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "ef4c1cfd80f00282e27c673596b72a09005da018",
+  "previous_verified_status_commit_sha": "86c10411c764afdf2cde294e720628cb7c31a2ce",
   "current_search_delta": {
     "channels": [
-      "Current publisher release notes for two Retail addons, Dec 6–7",
-      "Fresh recent named processing-source searches and repository new-issue search since Dec 5"
+      "Fresh indexed public player reports (Reddit, Blizzard forums) since Nov 20; processing-name searches with 21-day freshness; official Armory index and direct-open checks; dedicated intake issue search since Nov 25."
     ],
-    "result": "No new qualifying independent Retail operation cohort; no newly created project issues returned. Already screened ore reports, variant previews, market guides and Classic posts not re-transcribed. Public release descriptions only; binaries, private participant saves and videos not inspected."
+    "result": "No new original numerical cohort. Only pre-existing market/guide sources, Cardinalai duplicate and out-of-scope Forever report returned. Issues #94/#97 unchanged by last updated timestamp; dedicated intake remains owner of submissions. Newly surfaced Armory 305 examples only corroborate known identity distinction, direct access blocked. No private saves, archives or footage inspected."
   }
 }
