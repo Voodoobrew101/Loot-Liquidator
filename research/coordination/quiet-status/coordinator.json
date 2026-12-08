@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-08T15:58:23.188Z",
-  "status": "active_new_source_capture_screen_no_new_admissions",
+  "updated_at": "2026-12-08T17:06:59.630Z",
+  "status": "active_new_producer_sync_scope_no_new_numerical_admissions",
   "task_ids": [
     "T0003",
     "T0026",
@@ -12,22 +12,28 @@
     "T0042"
   ],
   "exact_gaps_targeted": [
-    "Determine whether newly surfaced Retail RPGLootFeed item history can supply complete input-linked processing events, including ranks and zeros.",
-    "Screen newly published Nodewalker release for Retail applicability and distinguish AH inventory shocks from processing rate changes."
+    "T0003/T0026/T0039: determine whether new Tradewright restore/sync source changes improve recoverability of distinct processing entries and whether they establish independent cohorts or complete denominators.",
+    "Check newly published Dec 7 Retail hotfix section for relevant processing epochs, not unrelated rate or item fixes."
   ],
-  "newly_verified_fields_cohorts": [],
+  "newly_verified_fields_cohorts": [
+    {
+      "type": "source_contract_delta",
+      "source": "Tradewright",
+      "finding": "Current development source (changelog 1.6.0; not identified as packaged 1.5.0) changed merge from set to maximum multiplicity of same identity across snapshots. Repeated same-key entries within one snapshot can now survive; conflicting same-key entries across snapshots can still be collapsed. The identity is rounded millisecond time, base input ID and character; it does not include output vector, action, recipe, rank or operation identifier. No actual collision or independent numerical cohort established.",
+      "newNumericalAdmissions": 0
+    }
+  ],
   "source_links": [
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/23c4e303cb50a24fe37bcdd270769a1052204fd2/RPGLootFeed/Features/ItemLoot/ItemLoot.lua",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/23c4e303cb50a24fe37bcdd270769a1052204fd2/RPGLootFeed/LootDisplay/LootDisplay.lua",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/23c4e303cb50a24fe37bcdd270769a1052204fd2/RPGLootFeed/Features/ItemLoot/ItemLootSample.lua",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/23c4e303cb50a24fe37bcdd270769a1052204fd2/RPGLootFeed/utils/HistoryService.lua",
-    "https://www.curseforge.com/wow/addons/nodewalker/files/10126555",
-    "https://eu.forums.blizzard.com/en/wow/t/eu-auction-house-economy-under-threat-%E2%80%93-massive-material-dumps-and-suspected-exploits-%E2%80%93-blizzard-please-take-action/649071"
+    "https://github.com/ukon1990/Tradewright/compare/60fde85c1598898d242ba516141a018dd1705da9...12f6296fbeb40226a38ca7079c8fe76b09453a55",
+    "https://github.com/ukon1990/Tradewright/blob/60fde85c1598898d242ba516141a018dd1705da9/src/Tradewright/src/util/Tradewright_PersonalRestoreLogic.lua",
+    "https://github.com/ukon1990/Tradewright/blob/12f6296fbeb40226a38ca7079c8fe76b09453a55/src/Tradewright/src/util/Tradewright_PersonalRestoreLogic.lua",
+    "https://www.curseforge.com/wow/addons/tradewright/files/10110945",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfix-4-dicembre-2026"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/60385f1a7ca0a7fbaeebf51faf58f01d88b6c655/research/coordination/quiet-status/coordinator.json",
-  "verified_commit_sha": "60385f1a7ca0a7fbaeebf51faf58f01d88b6c655",
-  "checked_research_branch_head_before_status_write": "37ec623f7233bfe1e6a9aefa0ba962d594da9c23",
+  "previous_checkpoint": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/a38265410c2cb2e2a392d5698112294c9c453717/research/coordination/quiet-status/coordinator.json",
+  "verified_commit_sha": "a38265410c2cb2e2a392d5698112294c9c453717",
+  "checked_research_branch_head_before_status_write": "6ce63e5c8063a85a014954369bb63d3dfdbd0828",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -43,10 +49,10 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": [
-    "Read current pinned charter, three-pass plan and PASS-1, v3 README, evidence format, mechanics, queue, strategy, flags, master role, build prepare/review entry points (long documents inspected by excerpts). No assigned catalogue replay.",
-    "Compared prior coordinator commit 60385f1a to 37ec623f: four commits, only four worker status files. Direct peek retrieved all four reports: Midnight, TWW, DF and Legacy zero new cohorts; existing CI runs 48096801010 and 47545558326 succeeded, not rerun.",
-    "Pinned RPGLootFeed main 23c4e303: ItemLoot event receives output link/quantity and filters secret, raid and non-self chat. Display coalesces rows by item key per frame, and sample explicitly shows two Large Brilliant Shards; no operation count or processing input is encoded in audited event. This is static source review, not a test of release binary, history completeness or runtime.",
-    "Dec 8 Nodewalker 1.11.0 is Forever-only 1.60.1. Dec 7 EU AH supply allegation concerns inventory and prices, not measured conversions. No admission, no new evidence file."
+    "Refreshed exact branch heads; read charter, plan, PASS-1, v3 README, evidence schema, mechanics, queue, strategy, flags and build entrypoint inventories (long documents reviewed in excerpts). No assigned catalogue replay.",
+    "Compared a3826541 to 6ce63e5c: four worker-only status commits. Retrieved all four direct worker automation results; each reports zero new qualifying numerical evidence. Existing main push CI 47545558326 and research push CI 48109063965 succeeded; no new CI execution.",
+    "Upstream compare: 25 commits, 130 changed paths; restore logic changed. Exact old/new function review: millis, salvageIdentity, salvageWithNumberKeys and call unchanged; set dedup replaced by count matching; merge mode added for general restore. Six JavaScript synthetic source-derived assertions passed; not actual Lua execution or measured operation data.",
+    "Dec 7 Retail hotfix published Dec 8 has no processing changes stated; unrelated Omnium Folio RPPM not a profession rate. Dec 7 Tradewright 1.5.0 changelog concerns prices, market, bags; dev source changelog 1.6.0 is separate. No evidence admission."
   ],
   "blockers": [
     "Public profile trackers expose roster/learned-recipe context, not original operation receipts; no historical at-cast character join, rank-resolved output vector, gross/net input basis, N/H/Q or zeros recovered. Package contents unexamined; no runtime or empirical calibration.",
@@ -73,7 +79,8 @@
     "2026-12-08: New targeted searches recovered no independent scoped numerical or identity data; existing original operation receipts and exact profile/rank/refund context remain absent. No canonical compiler/runtime executed. Issue #97 remains designated community intake owner's unsupported transfer-format hold in current main ledger.",
     "2026-12-08: Eight Northrend input/output aggregate vectors independently corroborated via indexed publisher pages. Exact operation semantics, same-universe join, collection epoch and overlap with prior studies unknown; no Q or verified N/H. Arithmetic bounds are hypothetical only. Raw source payload and runtime not executed.",
     "2026-12-08 item-scoped epoch handoff: current broad expansion-range registry cannot safely encode this exact-item correction as a generic Midnight Disenchant rate change. Day-only publication timing cannot distinguish same-day pre/post correction. Actual admission impact not demonstrated; original event logs, ranks and complete output/collection context unavailable. Canonical compiler/runtime not executed.",
-    "2026-12-08: RPGLootFeed history source path documented in architecture returned 404; audited public event and display paths do not establish complete operation-linked denominator, inputs, refunds or zeros. No populated original export or release-byte equivalence verified. Easy Disenchant newest listing surfaced but exact release page unavailable. Canonical build/runtime not executed."
+    "2026-12-08: RPGLootFeed history source path documented in architecture returned 404; audited public event and display paths do not establish complete operation-linked denominator, inputs, refunds or zeros. No populated original export or release-byte equivalence verified. Easy Disenchant newest listing surfaced but exact release page unavailable. Canonical build/runtime not executed.",
+    "2026-12-08: Tradewright updated development restore contract preserves max multiplicity, not verified independent event identity. Cross-snapshot same-key distinct entries and differing output vectors remain ambiguous. No original populated paired snapshots, zero/coverage contract, actual collision, packaged byte equivalence, Lua execution or canonical runtime validation; no new numerical admission."
   ],
   "exhausted_sources": [
     {
@@ -152,9 +159,13 @@
     {
       "url": "https://www.curseforge.com/wow/addons/nodewalker/files/10126555",
       "reason": "Dec 8 release 10126555 explicitly Forever 1.60.1 only. Do not transfer its disenchant estimates to Retail or re-screen unchanged release."
+    },
+    {
+      "url": "https://github.com/ukon1990/Tradewright/compare/60fde85c1598898d242ba516141a018dd1705da9...12f6296fbeb40226a38ca7079c8fe76b09453a55",
+      "reason": "Dec 8 delta checked; reopen only with populated original paired receipts, stable event IDs/coverage contract or substantive producer revision; do not repeat unchanged multiplicity audit or count replicated snapshots as casts."
     }
   ],
-  "next_concrete_step": "Seek new original source-linked operation receipts or demonstrable changed capture contract for active queue; retain output-only logs as partial evidence with unknown N/input/zero coverage. Do not reweight RPGLootFeed sample or same-item display rows or treat AH stock reports as processing epochs.",
+  "next_concrete_step": "Seek new original Retail processing receipts with explicit source identity, ranked input/output, recipe/profile and gross/net denominators; for synchronized exports require stable operation IDs or original non-overlap proof. Preserve legitimate means with unknown N and do not repeat exhausted searches.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -16469,5 +16480,40 @@
       "https://www.curseforge.com/wow/addons/nodewalker/files/10126555",
       "https://eu.forums.blizzard.com/en/wow/t/eu-auction-house-economy-under-threat-%E2%80%93-massive-material-dumps-and-suspected-exploits-%E2%80%93-blizzard-please-take-action/649071"
     ]
+  },
+  "latest_dec8_tradewright_sync_multiplicity_delta": {
+    "checkedAt": "2026-12-08T17:06:59.630Z",
+    "oldSourcePin": "60fde85c1598898d242ba516141a018dd1705da9",
+    "newSourcePin": "12f6296fbeb40226a38ca7079c8fe76b09453a55",
+    "oldRestoreBlob": "5949994c1c2f94ebec01e79051a13ce4381ce7b0",
+    "newRestoreBlob": "b5447f9af4101ee13b833d3d167990305eecc93f",
+    "commitsAhead": 25,
+    "changedPaths": 130,
+    "sourceLinks": [
+      "https://github.com/ukon1990/Tradewright/compare/60fde85c1598898d242ba516141a018dd1705da9...12f6296fbeb40226a38ca7079c8fe76b09453a55",
+      "https://github.com/ukon1990/Tradewright/blob/60fde85c1598898d242ba516141a018dd1705da9/src/Tradewright/src/util/Tradewright_PersonalRestoreLogic.lua",
+      "https://github.com/ukon1990/Tradewright/blob/12f6296fbeb40226a38ca7079c8fe76b09453a55/src/Tradewright/src/util/Tradewright_PersonalRestoreLogic.lua",
+      "https://www.curseforge.com/wow/addons/tradewright/files/10110945",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfix-4-dicembre-2026"
+    ],
+    "fixture": {
+      "engine": "JavaScript source-derived synthetic model, not Lua",
+      "assertionsPassed": 6,
+      "sameSideMultiplicityRecovered": true,
+      "replicatedSnapshotsDeduped": true,
+      "crossSnapshotDistinctSameKeyCollapsed": true,
+      "conflictingOutputDependsOnMergeDirection": true,
+      "distinctTimestampsPreserved": true,
+      "maxMultiplicityNotSum": true
+    },
+    "actualCollisionObserved": false,
+    "originalPayloadRetrieved": false,
+    "newNumericalAdmissions": 0,
+    "workerResultsRetrieved": 4,
+    "ciExistingRuns": [
+      47545558326,
+      48109063965
+    ],
+    "runtimeTested": false
   }
 }
