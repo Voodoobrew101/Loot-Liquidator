@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-08T05:37:41.891Z",
+  "updated_at": "2026-12-08T06:45:35.998Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,26 +20,22 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "task": "T0047/T0052/T0042/T0022/T0044",
-      "disposition": "Verified pinned collector source semantics only; no measurements",
-      "detail": "New-to-owned-ledger original collector code, not a target study: WoWDB Profiler release 12.1.7-1, Dec 2 2026, CurseForge file 9960324, Retail/Forever, tag resolves to 42fd0ee19b959f6dbd2ae85bf850593834721be6. Pinned Constants.lua lines 1226–1240 declares item actions DISENCHANT, MILLING, PROSPECTING. Main.lua 662–722 stores per-input-ID loot-label counters once per source ID within an update and positive material ID:quantity entries; 2075–2183 constructs sources from recognized loot slots and skips already recorded GUIDs and missing slot quantities. Hence these counters are loot-window/source observations, not independently authenticated completed casts, and missing/empty loot need not increment them. Positive quantities may support conditional bins if raw export and provenance are recovered; joint operation boundaries, exact input link/bonus, output rank, skill/spec, refund classification and complete zero exposure are not established by these code paths. Main.lua 893–918 uses WoWDBProfilerData and resets default global entries when stored build or database version is older, then stamps build; a raw export could therefore carry useful build context, but this does not prove server-hotfix date or collection eligibility. Release changelog only updates interface version. No actual target export recovered; no runtime test or claim this code executes correctly on current Retail. No equivalence asserted between WoWDB Profiler and Wowhead Looter. Target 24995, matched gear, 36909 and 23424 remain without new independent N/H/Q. Recent named searches surfaced previously screened sources, Forever material and market pages; no prices retained. T0053 source identity already complete."
+      "task": "T0047/T0052/T0042",
+      "disposition": "New release provenance guard only, no numerical cohort",
+      "detail": "New release-specific exclusion only: JamesLahey Easy Disenchant 1.5.0 Retail file 10098565 dated 2026-12-06 lists 12.2.0, 12.1.7, 12.1.5, 12.1.0 compatibility, not collection builds. Author project description lines 175–203 identifies session material totals, a demo on versions with chances, and a distinct Titan Reforged release using Wrath chances and a no-disenchant list from Titan game files explicitly untested in game. Retail previews remain expansion-based possible material names without amounts or chances. Do not admit demo results, Titan references, session totals lacking consumed-item linkage, or supported client versions as measured Retail cohorts. Package not audited. Public code search for WoWDBProfilerData found code/metadata and an incidental historical account backup, not a voluntarily published target processing dataset; account backup not inspected or retained. Named Warmaul Legplates, Arcane Dust, Cobalt Ore and Fel Iron Ore searches returned known reference families and market listings, not new independent target operation receipts. No new qualifying N/H/Q, zero-inclusive or positive histogram, exact held itemLink, skill/spec, collection patch/hotfix or refund data. Token T0053 remains source-identity complete. No prices retained. No new evidence JSONL."
     }
   ],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/wowdb-profiler/files/9960324",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L662-L722",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L893-L918",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L2075-L2183",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Constants.lua#L1226-L1240",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/WoWDBProfiler.toc"
+    "https://www.curseforge.com/wow/addons/easy-disenchant/files/10098565",
+    "https://www.curseforge.com/wow/addons/easy-disenchant"
   ],
-  "numeric_summary": "No new target N/H/Q, zeros, histograms, rates or independent cohort. New collector counter and build-stamp semantics only.",
+  "numeric_summary": "No new independent Retail target cohort or numerical fields. Distinct release/demo/flavor exclusion only.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "24880 cumulative N 2117→2118, 22445 H 1632→1633 and source-derived positive Q 5682→5686; 25206 and 30363 unchanged. No new independent operation cohort.",
-  "verified_parent_sha": "8aeeccf19d4a60c202388379e389f954d18cd157",
-  "verified_commit_sha": "8aeeccf19d4a60c202388379e389f954d18cd157",
-  "commit_note": "verified_commit_sha is the pinned instructions/queue snapshot; verified_parent_sha is pre-write branch head; result commit read back separately.",
+  "preserved_prior_status_summary": "No new target N/H/Q, zeros, histograms, rates or independent cohort. New collector counter and build-stamp semantics only.",
+  "verified_parent_sha": "1abf8d561e411abed968b4286b7e7d50f1916ac4",
+  "verified_commit_sha": "1abf8d561e411abed968b4286b7e7d50f1916ac4",
+  "commit_note": "verified_commit_sha identifies pinned instructions/queue snapshot; pre-write head observed at same SHA, actual result commit verified separately.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -3921,10 +3917,19 @@
       ],
       "disposition": "New-to-owned-ledger exact release collector semantics; no public target cohort recovered",
       "reason": "New-to-owned-ledger original collector code, not a target study: WoWDB Profiler release 12.1.7-1, Dec 2 2026, CurseForge file 9960324, Retail/Forever, tag resolves to 42fd0ee19b959f6dbd2ae85bf850593834721be6. Pinned Constants.lua lines 1226–1240 declares item actions DISENCHANT, MILLING, PROSPECTING. Main.lua 662–722 stores per-input-ID loot-label counters once per source ID within an update and positive material ID:quantity entries; 2075–2183 constructs sources from recognized loot slots and skips already recorded GUIDs and missing slot quantities. Hence these counters are loot-window/source observations, not independently authenticated completed casts, and missing/empty loot need not increment them. Positive quantities may support conditional bins if raw export and provenance are recovered; joint operation boundaries, exact input link/bonus, output rank, skill/spec, refund classification and complete zero exposure are not established by these code paths. Main.lua 893–918 uses WoWDBProfilerData and resets default global entries when stored build or database version is older, then stamps build; a raw export could therefore carry useful build context, but this does not prove server-hotfix date or collection eligibility. Release changelog only updates interface version. No actual target export recovered; no runtime test or claim this code executes correctly on current Retail. No equivalence asserted between WoWDB Profiler and Wowhead Looter. Target 24995, matched gear, 36909 and 23424 remain without new independent N/H/Q. Recent named searches surfaced previously screened sources, Forever material and market pages; no prices retained. T0053 source identity already complete."
+    },
+    {
+      "task": "T0047/T0052/T0042",
+      "source": [
+        "https://www.curseforge.com/wow/addons/easy-disenchant/files/10098565",
+        "https://www.curseforge.com/wow/addons/easy-disenchant"
+      ],
+      "disposition": "New release-specific exclusion, not original data",
+      "reason": "New release-specific exclusion only: JamesLahey Easy Disenchant 1.5.0 Retail file 10098565 dated 2026-12-06 lists 12.2.0, 12.1.7, 12.1.5, 12.1.0 compatibility, not collection builds. Author project description lines 175–203 identifies session material totals, a demo on versions with chances, and a distinct Titan Reforged release using Wrath chances and a no-disenchant list from Titan game files explicitly untested in game. Retail previews remain expansion-based possible material names without amounts or chances. Do not admit demo results, Titan references, session totals lacking consumed-item linkage, or supported client versions as measured Retail cohorts. Package not audited. Public code search for WoWDBProfilerData found code/metadata and an incidental historical account backup, not a voluntarily published target processing dataset; account backup not inspected or retained. Named Warmaul Legplates, Arcane Dust, Cobalt Ore and Fel Iron Ore searches returned known reference families and market listings, not new independent target operation receipts. No new qualifying N/H/Q, zero-inclusive or positive histogram, exact held itemLink, skill/spec, collection patch/hotfix or refund data. Token T0053 remains source-identity complete. No prices retained. No new evidence JSONL."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Master: reconcile existing 24995/24880 same-lineage correction candidates without additive weighting. Seek voluntarily published build-stamped WoWDBProfilerData raw target entries with source provenance, or original operation-linked Retail export; validate observation counters before interpreting them as casts. T0053 source identity done.",
+  "next_concrete_step": "Seek only voluntarily published input-linked original Retail operation exports or source-supported means with exact identity/profile; do not repeat unchanged addon release screens. Master: reconcile 24995/24880 same-lineage correction candidates without additive weighting; T0053 source identity complete.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -3933,16 +3938,12 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/wowdb-profiler/files/9960324",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L662-L722",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L893-L918",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Main.lua#L2075-L2183",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/Constants.lua#L1226-L1240",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/42fd0ee19b959f6dbd2ae85bf850593834721be6/WoWDBProfiler.toc"
+    "https://www.curseforge.com/wow/addons/easy-disenchant/files/10098565",
+    "https://www.curseforge.com/wow/addons/easy-disenchant"
   ],
   "latest_run_source_date": "2026-12-08",
-  "latest_run": "New-to-owned-ledger original collector code, not a target study: WoWDB Profiler release 12.1.7-1, Dec 2 2026, CurseForge file 9960324, Retail/Forever, tag resolves to 42fd0ee19b959f6dbd2ae85bf850593834721be6. Pinned Constants.lua lines 1226–1240 declares item actions DISENCHANT, MILLING, PROSPECTING. Main.lua 662–722 stores per-input-ID loot-label counters once per source ID within an update and positive material ID:quantity entries; 2075–2183 constructs sources from recognized loot slots and skips already recorded GUIDs and missing slot quantities. Hence these counters are loot-window/source observations, not independently authenticated completed casts, and missing/empty loot need not increment them. Positive quantities may support conditional bins if raw export and provenance are recovered; joint operation boundaries, exact input link/bonus, output rank, skill/spec, refund classification and complete zero exposure are not established by these code paths. Main.lua 893–918 uses WoWDBProfilerData and resets default global entries when stored build or database version is older, then stamps build; a raw export could therefore carry useful build context, but this does not prove server-hotfix date or collection eligibility. Release changelog only updates interface version. No actual target export recovered; no runtime test or claim this code executes correctly on current Retail. No equivalence asserted between WoWDB Profiler and Wowhead Looter. Target 24995, matched gear, 36909 and 23424 remain without new independent N/H/Q. Recent named searches surfaced previously screened sources, Forever material and market pages; no prices retained. T0053 source identity already complete.",
+  "latest_run": "New release-specific exclusion only: JamesLahey Easy Disenchant 1.5.0 Retail file 10098565 dated 2026-12-06 lists 12.2.0, 12.1.7, 12.1.5, 12.1.0 compatibility, not collection builds. Author project description lines 175–203 identifies session material totals, a demo on versions with chances, and a distinct Titan Reforged release using Wrath chances and a no-disenchant list from Titan game files explicitly untested in game. Retail previews remain expansion-based possible material names without amounts or chances. Do not admit demo results, Titan references, session totals lacking consumed-item linkage, or supported client versions as measured Retail cohorts. Package not audited. Public code search for WoWDBProfilerData found code/metadata and an incidental historical account backup, not a voluntarily published target processing dataset; account backup not inspected or retained. Named Warmaul Legplates, Arcane Dust, Cobalt Ore and Fel Iron Ore searches returned known reference families and market listings, not new independent target operation receipts. No new qualifying N/H/Q, zero-inclusive or positive histogram, exact held itemLink, skill/spec, collection patch/hotfix or refund data. Token T0053 remains source-identity complete. No prices retained. No new evidence JSONL.",
   "new_evidence_file_this_run": null,
-  "next": "Master: reconcile existing 24995/24880 same-lineage correction candidates without additive weighting. Seek voluntarily published build-stamped WoWDBProfilerData raw target entries with source provenance, or original operation-linked Retail export; validate observation counters before interpreting them as casts. T0053 source identity done.",
-  "previous_run_model_summary": "No new model; pinned collector audit only."
+  "next": "Seek only voluntarily published input-linked original Retail operation exports or source-supported means with exact identity/profile; do not repeat unchanged addon release screens. Master: reconcile 24995/24880 same-lineage correction candidates without additive weighting; T0053 source identity complete.",
+  "previous_run_model_summary": "No new model or correction; existing evidence unchanged."
 }
