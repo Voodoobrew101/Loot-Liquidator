@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-08T00:15:24.788Z",
-  "status": "active_held_ranked_item_side_enrichment_no_admission",
+  "updated_at": "2026-12-08T01:09:19.586Z",
+  "status": "active_no_new_numeric_cohort_release_screen",
   "task_ids": [
     "T0026",
     "T0025",
@@ -16,8 +16,8 @@
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "T0026/T0025: raw item-side ranked rows for four held armor leads, reconcile reverse snapshots without double counting.",
-    "T0049 and ore/milling: original at-cast profiles and independent complete operation receipts remain missing."
+    "T0026/T0049: original item-linked live DE receipts including cast denominator and at-cast ilvl/bonus, profession profile and ranked output quantities.",
+    "T0005/T0039/T0003/T0004/T0001/T0002/T0006/T0045: rank-specific completed ore/milling operations, zeros, refunds and yield distributions."
   ],
   "triage": [
     {
@@ -7972,352 +7972,58 @@
         }
       ],
       "disposition": "Original generic live item-page raw HTML HTTP 200, disenchanting Listview data verified for four previously screened reverse PTR leads. 255321/255294/255274 counts match reverse observations, not independent studies. 270350 live 17 operations and 13 rank-2 shard occurrences versus reverse snapshot 15/12; no subtraction or independent pooling. Newly observed 255274->243602 and 270350->243602/243605/243606 raw rows; all positive stack endpoints 1–1. Material qualityTier confirmed on four original material pages. Live page environment does not establish at-cast build, eligibility, variant, skill or full receipt semantics. Counts are source-reported fields, not independently confirmed completed operations. No implied zeros or measured unit totals. Prior conflicting WoWDB flags for 255294/255274 stand. Held scoped enrichment only; no new numeric model."
+    },
+    {
+      "category": "new_release_description_screen_no_numeric_admission",
+      "screened_on": "2026-12-08T01:09:19.586Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "findings": [
+        {
+          "url": "https://www.curseforge.com/wow/addons/easy-disenchant/files/10098565",
+          "related_sources": [
+            "https://www.curseforge.com/wow/addons/easy-disenchant"
+          ],
+          "published": "2026-12-06",
+          "version": "Retail 1.5.0",
+          "task_ids": [
+            "T0026",
+            "T0049"
+          ],
+          "screened_on": "2026-12-08T01:09:19.586Z",
+          "disposition": "no_published_processing_cohort_in_release_description",
+          "reason": "Retail release supports 12.1.0/12.1.5/12.1.7/12.2.0; changelog adds localization/options. Publisher describes current-session material tracking, but Retail material previews explicitly omit chances and amounts. No public item-specific completed cast/output ledger in reviewed description or changelog; archives/private saved sessions not inspected. Do not import Classic chances."
+        },
+        {
+          "url": "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10109855",
+          "related_sources": [
+            "https://www.curseforge.com/wow/addons/what-to-disenchant"
+          ],
+          "published": "2026-12-07",
+          "version": "1.3.1",
+          "task_ids": [
+            "T0026",
+            "T0049"
+          ],
+          "screened_on": "2026-12-08T01:09:19.586Z",
+          "disposition": "estimate_not_original_measurement",
+          "reason": "Release notes only minor fixes/polish. Publisher specifies TSM estimates or built-in tables for non-Retail clients. No published Retail operation measurements in description/changelog; archive not inspected. Earlier release already screened; this is only a new version check."
+        }
+      ]
     }
   ],
-  "newly_verified_fields_or_cohorts": [
-    {
-      "inputItemID": 255321,
-      "inputName": "Galactic Aspirant's Leather Cord",
-      "source": "https://www.wowhead.com/item=255321/galactic-aspirants-leather-cord",
-      "source_reported_disenchants": 6,
-      "raw_rows": [
-        {
-          "id": 243603,
-          "outputRank": 2,
-          "count": 6,
-          "outof": 6,
-          "stack": [
-            1,
-            1
-          ],
-          "itemSeasonPhaseData": {
-            "0": {
-              "0": {
-                "0": {
-                  "count": 6,
-                  "outof": 6
-                }
-              }
-            }
-          }
-        }
-      ],
-      "completed_casts": null,
-      "castsWithDrop": null,
-      "totalQuantity": null,
-      "zero_outcomes": null,
-      "histogram": null,
-      "actual_at_cast_ilvl": null,
-      "actual_build": null,
-      "skill": null,
-      "specialization": null,
-      "admitted": false
-    },
-    {
-      "inputItemID": 255294,
-      "inputName": "Galactic Aspirant's Plate Headguard",
-      "source": "https://www.wowhead.com/item=255294/galactic-aspirants-plate-headguard",
-      "source_reported_disenchants": 6,
-      "raw_rows": [
-        {
-          "id": 243603,
-          "outputRank": 2,
-          "count": 6,
-          "outof": 6,
-          "stack": [
-            1,
-            1
-          ],
-          "itemSeasonPhaseData": {
-            "0": {
-              "0": {
-                "0": {
-                  "count": 6,
-                  "outof": 6
-                }
-              }
-            }
-          }
-        }
-      ],
-      "completed_casts": null,
-      "castsWithDrop": null,
-      "totalQuantity": null,
-      "zero_outcomes": null,
-      "histogram": null,
-      "actual_at_cast_ilvl": null,
-      "actual_build": null,
-      "skill": null,
-      "specialization": null,
-      "admitted": false
-    },
-    {
-      "inputItemID": 255274,
-      "inputName": "Galactic Aspirant's Chain Gauntlets",
-      "source": "https://www.wowhead.com/item=255274/galactic-aspirants-chain-gauntlets",
-      "source_reported_disenchants": 8,
-      "raw_rows": [
-        {
-          "id": 243602,
-          "outputRank": 1,
-          "count": 1,
-          "outof": 8,
-          "stack": [
-            1,
-            1
-          ],
-          "itemSeasonPhaseData": {
-            "0": {
-              "0": {
-                "0": {
-                  "count": 1,
-                  "outof": 8
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 243603,
-          "outputRank": 2,
-          "count": 7,
-          "outof": 8,
-          "stack": [
-            1,
-            1
-          ],
-          "itemSeasonPhaseData": {
-            "0": {
-              "0": {
-                "0": {
-                  "count": 7,
-                  "outof": 8
-                }
-              }
-            }
-          }
-        }
-      ],
-      "completed_casts": null,
-      "castsWithDrop": null,
-      "totalQuantity": null,
-      "zero_outcomes": null,
-      "histogram": null,
-      "actual_at_cast_ilvl": null,
-      "actual_build": null,
-      "skill": null,
-      "specialization": null,
-      "admitted": false
-    },
-    {
-      "inputItemID": 270350,
-      "inputName": "Venomous Warmonger's Shawl",
-      "source": "https://www.wowhead.com/item=270350/venomous-warmongers-shawl",
-      "source_reported_disenchants": 17,
-      "raw_rows": [
-        {
-          "id": 243602,
-          "outputRank": 1,
-          "count": 2,
-          "outof": 17,
-          "stack": [
-            1,
-            1
-          ],
-          "itemSeasonPhaseData": {
-            "0": {
-              "0": {
-                "0": {
-                  "count": 2,
-                  "outof": 17
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 243603,
-          "outputRank": 2,
-          "count": 13,
-          "outof": 17,
-          "stack": [
-            1,
-            1
-          ],
-          "itemSeasonPhaseData": {
-            "0": {
-              "0": {
-                "0": {
-                  "count": 13,
-                  "outof": 17
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 243605,
-          "outputRank": 1,
-          "count": 1,
-          "outof": 17,
-          "stack": [
-            1,
-            1
-          ],
-          "itemSeasonPhaseData": {
-            "0": {
-              "0": {
-                "0": {
-                  "count": 1,
-                  "outof": 17
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 243606,
-          "outputRank": 2,
-          "count": 1,
-          "outof": 17,
-          "stack": [
-            1,
-            1
-          ],
-          "itemSeasonPhaseData": {
-            "0": {
-              "0": {
-                "0": {
-                  "count": 1,
-                  "outof": 17
-                }
-              }
-            }
-          }
-        }
-      ],
-      "completed_casts": null,
-      "castsWithDrop": null,
-      "totalQuantity": null,
-      "zero_outcomes": null,
-      "histogram": null,
-      "actual_at_cast_ilvl": null,
-      "actual_build": null,
-      "skill": null,
-      "specialization": null,
-      "admitted": false
-    }
-  ],
+  "newly_verified_fields_or_cohorts": [],
   "newly_verified_cohorts": [],
-  "numeric_fields_advanced": [
-    {
-      "inputItemID": 255321,
-      "outputItemID": 243603,
-      "outputRank": 2,
-      "source_reported_count": 6,
-      "source_reported_outof": 6,
-      "positive_stack": [
-        1,
-        1
-      ],
-      "admitted": false
-    },
-    {
-      "inputItemID": 255294,
-      "outputItemID": 243603,
-      "outputRank": 2,
-      "source_reported_count": 6,
-      "source_reported_outof": 6,
-      "positive_stack": [
-        1,
-        1
-      ],
-      "admitted": false
-    },
-    {
-      "inputItemID": 255274,
-      "outputItemID": 243602,
-      "outputRank": 1,
-      "source_reported_count": 1,
-      "source_reported_outof": 8,
-      "positive_stack": [
-        1,
-        1
-      ],
-      "admitted": false
-    },
-    {
-      "inputItemID": 255274,
-      "outputItemID": 243603,
-      "outputRank": 2,
-      "source_reported_count": 7,
-      "source_reported_outof": 8,
-      "positive_stack": [
-        1,
-        1
-      ],
-      "admitted": false
-    },
-    {
-      "inputItemID": 270350,
-      "outputItemID": 243602,
-      "outputRank": 1,
-      "source_reported_count": 2,
-      "source_reported_outof": 17,
-      "positive_stack": [
-        1,
-        1
-      ],
-      "admitted": false
-    },
-    {
-      "inputItemID": 270350,
-      "outputItemID": 243603,
-      "outputRank": 2,
-      "source_reported_count": 13,
-      "source_reported_outof": 17,
-      "positive_stack": [
-        1,
-        1
-      ],
-      "admitted": false
-    },
-    {
-      "inputItemID": 270350,
-      "outputItemID": 243605,
-      "outputRank": 1,
-      "source_reported_count": 1,
-      "source_reported_outof": 17,
-      "positive_stack": [
-        1,
-        1
-      ],
-      "admitted": false
-    },
-    {
-      "inputItemID": 270350,
-      "outputItemID": 243606,
-      "outputRank": 2,
-      "source_reported_count": 1,
-      "source_reported_outof": 17,
-      "positive_stack": [
-        1,
-        1
-      ],
-      "admitted": false
-    }
-  ],
+  "numeric_fields_advanced": [],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.wowhead.com/item=255321/galactic-aspirants-leather-cord",
-    "https://www.wowhead.com/item=255294/galactic-aspirants-plate-headguard",
-    "https://www.wowhead.com/item=255274/galactic-aspirants-chain-gauntlets",
-    "https://www.wowhead.com/item=270350/venomous-warmongers-shawl",
-    "https://www.wowhead.com/item=243602",
-    "https://www.wowhead.com/item=243603",
-    "https://www.wowhead.com/item=243605",
-    "https://www.wowhead.com/item=243606"
+    "https://www.curseforge.com/wow/addons/easy-disenchant/files/10098565",
+    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10109855",
+    "https://www.curseforge.com/wow/addons/easy-disenchant",
+    "https://www.curseforge.com/wow/addons/what-to-disenchant"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -20200,21 +19906,45 @@
       ],
       "disposition": "held_ranked_raw_item_side_enrichment",
       "reason": "Original generic live item-page raw HTML HTTP 200, disenchanting Listview data verified for four previously screened reverse PTR leads. 255321/255294/255274 counts match reverse observations, not independent studies. 270350 live 17 operations and 13 rank-2 shard occurrences versus reverse snapshot 15/12; no subtraction or independent pooling. Newly observed 255274->243602 and 270350->243602/243605/243606 raw rows; all positive stack endpoints 1–1. Material qualityTier confirmed on four original material pages. Live page environment does not establish at-cast build, eligibility, variant, skill or full receipt semantics. Counts are source-reported fields, not independently confirmed completed operations. No implied zeros or measured unit totals. Prior conflicting WoWDB flags for 255294/255274 stand. Held scoped enrichment only; no new numeric model."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/easy-disenchant/files/10098565",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/easy-disenchant"
+      ],
+      "published": "2026-12-06",
+      "version": "Retail 1.5.0",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "screened_on": "2026-12-08T01:09:19.586Z",
+      "disposition": "no_published_processing_cohort_in_release_description",
+      "reason": "Retail release supports 12.1.0/12.1.5/12.1.7/12.2.0; changelog adds localization/options. Publisher describes current-session material tracking, but Retail material previews explicitly omit chances and amounts. No public item-specific completed cast/output ledger in reviewed description or changelog; archives/private saved sessions not inspected. Do not import Classic chances."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10109855",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/what-to-disenchant"
+      ],
+      "published": "2026-12-07",
+      "version": "1.3.1",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "screened_on": "2026-12-08T01:09:19.586Z",
+      "disposition": "estimate_not_original_measurement",
+      "reason": "Release notes only minor fixes/polish. Publisher specifies TSM estimates or built-in tables for non-Retail clients. No published Retail operation measurements in description/changelog; archive not inspected. Earlier release already screened; this is only a new version check."
     }
   ],
-  "next_concrete_step": "Do not re-fetch these same cumulative snapshots absent new scoped fields. Seek new original participant logs with itemLink/bonus/at-cast build and explicit completed DE operations; next rank-specific ore/milling receipts. Master-approved status compaction remains needed.",
+  "next_concrete_step": "Seek newly published original player processing exports or independently accessible existing session ledgers with exact input/output and profile; no repeated cumulative Looter retrieval or addon marketing review without changed evidence. Master-approved status compaction remains needed.",
   "commit_sha": null,
-  "verified_commit_sha": "1e3bee8c7cab816acddb93404fd6e83e5e3c0166",
-  "commit_note": "Prior immutable checkpoint exact read-back matches blob d2d2128f491970e561f4c0fe2b90e5547ba00a11. Current commit cannot self-reference; verify immutable read-back after write.",
+  "verified_commit_sha": "ef4c1cfd80f00282e27c673596b72a09005da018",
+  "commit_note": "Prior immutable checkpoint read-back exactly matches current status blob 776a928b427465a3684326975333c0dd8d80a1c1. Current commit cannot self-reference; verify immutable read-back after update.",
   "new_leads_screened": [
-    "https://www.wowhead.com/item=255321/galactic-aspirants-leather-cord",
-    "https://www.wowhead.com/item=255294/galactic-aspirants-plate-headguard",
-    "https://www.wowhead.com/item=255274/galactic-aspirants-chain-gauntlets",
-    "https://www.wowhead.com/item=270350/venomous-warmongers-shawl",
-    "https://www.wowhead.com/item=243602",
-    "https://www.wowhead.com/item=243603",
-    "https://www.wowhead.com/item=243605",
-    "https://www.wowhead.com/item=243606"
+    "https://www.curseforge.com/wow/addons/easy-disenchant/files/10098565",
+    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10109855"
   ],
   "catalogue_checkpoint": {
     "source_count": 731,
@@ -20229,13 +19959,12 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "1e3bee8c7cab816acddb93404fd6e83e5e3c0166",
+  "previous_verified_status_commit_sha": "ef4c1cfd80f00282e27c673596b72a09005da018",
   "current_search_delta": {
-    "date_window": "2026-11-21/2026-12-07",
     "channels": [
-      "Original live raw HTML for four previously held item-side listviews and four material rank pages",
-      "Fresh named item and independent recent processing receipt searches"
+      "Current publisher release notes for two Retail addons, Dec 6–7",
+      "Fresh recent named processing-source searches and repository new-issue search since Dec 5"
     ],
-    "result": "Eight raw source rows across four held inputs, exact rank and positive stack endpoints verified. Prior reverse observations not independent. No new complete receipt or admitted cohort. No recataloguing. Private saves, archives and video footage not inspected."
+    "result": "No new qualifying independent Retail operation cohort; no newly created project issues returned. Already screened ore reports, variant previews, market guides and Classic posts not re-transcribed. Public release descriptions only; binaries, private participant saves and videos not inspected."
   }
 }
