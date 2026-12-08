@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-08T19:16:11.976Z",
-  "status": "active_no_new_numeric_cohort_new_collector_provenance_guard",
+  "updated_at": "2026-12-08T20:09:02.609Z",
+  "status": "active_no_new_numeric_cohort_new_guide_identity_guard",
   "task_ids": [
     "T0026",
     "T0049",
@@ -9306,18 +9306,50 @@
       "source": "https://www.curseforge.com/wow/addons/hammerprice/files/10106208",
       "reason": "Direct release page lines 164–194 confirms only Classic TBC 2.5.6 and Forever 1.60.1, neither Retail Midnight. New version introduces crafting/vendor changes; earlier Classic disenchant reference remains out of scope. Archive and private saves not inspected.",
       "disposition": "No numerical admission"
+    },
+    {
+      "category": "screened_updated_guide_cross_expansion_link_conflict_no_empirical_cohort",
+      "screened_on": "2026-12-08T20:09:02.609Z",
+      "task_ids": [
+        "T0045"
+      ],
+      "source": "https://www.goldgoblin.net/en/midnight-inscription/",
+      "reason": "Dec 7 updated English guide lines 125–197: table incorrectly links Argentleaf to Luredrop Pigment, target item 222612, while shopping list correctly labels Argentleaf Pigment and links item 245803. Wowhead PTR item 222612 indexed metadata explicitly dates Luredrop Pigment to The War Within 11.0.0; Warcraft Wiki confirms Midnight Milling of Argentleaf produces Argentleaf Pigment. Both direct Wowhead link opens failed; link target IDs are visible in failed URL, not direct item tooltip verification. Do not use 222612 for Midnight or infer yields from the planned 10/5–7/5–20 mills or 100/50–70/50–200 herbs. Earlier German route already screened; this English link conflict is new, not independent data. No actual casts, outputs, skill/ranks or refunds.",
+      "disposition": "No numerical admission"
+    },
+    {
+      "category": "screened_updated_leveling_plan_not_observations",
+      "screened_on": "2026-12-08T20:09:02.609Z",
+      "task_ids": [
+        "T0003",
+        "T0004",
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0002",
+        "T0006"
+      ],
+      "source": "https://www.goldgoblin.net/en/midnight-jewelcrafting/",
+      "reason": "Dec 7 updated page lines 122–179: suggested Copper route 10, 2–5, 2–10 attempts with 50, 10–25, 10–50 ore; subsequent vial requirements 15–25 Crystalline Glass and 3–5 Stone are planned recipe inputs, not recorded outputs. Prospecting image explicitly missing. General output list omits Eversong Diamond; omission does not establish zero occurrence or locked state. No actual casts, per-output hits, quantity, rank/profile or refund ledger.",
+      "disposition": "No numerical admission"
+    },
+    {
+      "category": "screened_leveling_guide_not_empirical_cohort",
+      "screened_on": "2026-12-08T20:09:02.609Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "source": "https://www.goldgoblin.net/en/midnight-enchanting/",
+      "reason": "Direct page lines 128–166 and 288–294 names ordinary materials and specialization yield improvements, recommends disenchanting from skill 2 to 20, but no completed operation count, equipment identity/ilvl, rarity-specific empirical counts, rank or profile. Shopping budgets 560–630 Dust, 180–200 Shard and 21 Crystal are reagent needs not observed yields. Does not resolve 272246. No new numerical cohort.",
+      "disposition": "No numerical admission"
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "collector_provenance_guard",
-      "source": "https://github.com/ukon1990/Tradewright/commit/82909bfe4b6155a9d4fd17af0bb968aadef4f427",
-      "verified": "Direct December 8 source diff in Tradewright_PersonalRestoreLogic.lua: salvage identity is (millisecond-rounded t, id, who); merge retains the larger multiplicity of matching identities across two copies rather than summing the copies. The identity does not include operation GUID or output vector; matching keys alone do not prove identical original operations, and distinct histories can collide. Treat synchronized histories as potentially overlapping, retain unsynced originals and complete cohort lineage if obtainable; never count merged plus original logs independently. No real player receipt in inspected changes; tests are constructed fixtures."
-    },
-    {
-      "kind": "collector_build_provenance_guard",
-      "source": "https://github.com/ukon1990/Tradewright/commit/1e4aa03f21e017c4ef610c01b5caa44f75586a57",
-      "verified": "Direct December 8 source diff in Tradewright_Data.lua and Events.lua: on login after personal restore, StampMissingCharacterBuilds fills missing character meta.build with the currently running client's GetBuildMetadata; pre-existing interfaceVersion is kept. Therefore a restored character-level build may be newly stamped rather than observed at an earlier cast; do not use it as an at-operation build or prove same hotfix epoch. Test interfaceVersion 120107 is synthetic. No actual processing cohort or player export inspected."
+      "kind": "cross_expansion_output_link_guard",
+      "source": "https://www.goldgoblin.net/en/midnight-inscription/",
+      "verified": "Dec 7 updated English guide lines 125–197: table incorrectly links Argentleaf to Luredrop Pigment, target item 222612, while shopping list correctly labels Argentleaf Pigment and links item 245803. Wowhead PTR item 222612 indexed metadata explicitly dates Luredrop Pigment to The War Within 11.0.0; Warcraft Wiki confirms Midnight Milling of Argentleaf produces Argentleaf Pigment. Both direct Wowhead link opens failed; link target IDs are visible in failed URL, not direct item tooltip verification. Do not use 222612 for Midnight or infer yields from the planned 10/5–7/5–20 mills or 100/50–70/50–200 herbs. Earlier German route already screened; this English link conflict is new, not independent data. No actual casts, outputs, skill/ranks or refunds."
     }
   ],
   "newly_verified_cohorts": [],
@@ -9325,8 +9357,11 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/ukon1990/Tradewright/commit/82909bfe4b6155a9d4fd17af0bb968aadef4f427",
-    "https://github.com/ukon1990/Tradewright/commit/1e4aa03f21e017c4ef610c01b5caa44f75586a57"
+    "https://www.goldgoblin.net/en/midnight-inscription/",
+    "https://www.wowhead.com/ptr/item=222612/luredrop-pigment",
+    "https://warcraft.wiki.gg/wiki/Argentleaf_Pigment",
+    "https://www.goldgoblin.net/en/midnight-jewelcrafting/",
+    "https://www.goldgoblin.net/en/midnight-enchanting/"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -21835,15 +21870,54 @@
       ],
       "disposition": "new_source_version_restore_build_guard_no_empirical_cohort",
       "reason": "Direct December 8 source diff in Tradewright_Data.lua and Events.lua: on login after personal restore, StampMissingCharacterBuilds fills missing character meta.build with the currently running client's GetBuildMetadata; pre-existing interfaceVersion is kept. Therefore a restored character-level build may be newly stamped rather than observed at an earlier cast; do not use it as an at-operation build or prove same hotfix epoch. Test interfaceVersion 120107 is synthetic. No actual processing cohort or player export inspected."
+    },
+    {
+      "url": "https://www.goldgoblin.net/en/midnight-inscription/",
+      "screened_on": "2026-12-08T20:09:02.609Z",
+      "task_ids": [
+        "T0045"
+      ],
+      "disposition": "screened_updated_guide_cross_expansion_link_conflict_no_empirical_cohort",
+      "reason": "Dec 7 updated English guide lines 125–197: table incorrectly links Argentleaf to Luredrop Pigment, target item 222612, while shopping list correctly labels Argentleaf Pigment and links item 245803. Wowhead PTR item 222612 indexed metadata explicitly dates Luredrop Pigment to The War Within 11.0.0; Warcraft Wiki confirms Midnight Milling of Argentleaf produces Argentleaf Pigment. Both direct Wowhead link opens failed; link target IDs are visible in failed URL, not direct item tooltip verification. Do not use 222612 for Midnight or infer yields from the planned 10/5–7/5–20 mills or 100/50–70/50–200 herbs. Earlier German route already screened; this English link conflict is new, not independent data. No actual casts, outputs, skill/ranks or refunds.",
+      "related_sources": [
+        "https://www.wowhead.com/ptr/item=222612/luredrop-pigment",
+        "https://warcraft.wiki.gg/wiki/Argentleaf_Pigment"
+      ]
+    },
+    {
+      "url": "https://www.goldgoblin.net/en/midnight-jewelcrafting/",
+      "screened_on": "2026-12-08T20:09:02.609Z",
+      "task_ids": [
+        "T0003",
+        "T0004",
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0002",
+        "T0006"
+      ],
+      "disposition": "screened_updated_leveling_plan_not_observations",
+      "reason": "Dec 7 updated page lines 122–179: suggested Copper route 10, 2–5, 2–10 attempts with 50, 10–25, 10–50 ore; subsequent vial requirements 15–25 Crystalline Glass and 3–5 Stone are planned recipe inputs, not recorded outputs. Prospecting image explicitly missing. General output list omits Eversong Diamond; omission does not establish zero occurrence or locked state. No actual casts, per-output hits, quantity, rank/profile or refund ledger."
+    },
+    {
+      "url": "https://www.goldgoblin.net/en/midnight-enchanting/",
+      "screened_on": "2026-12-08T20:09:02.609Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "screened_leveling_guide_not_empirical_cohort",
+      "reason": "Direct page lines 128–166 and 288–294 names ordinary materials and specialization yield improvements, recommends disenchanting from skill 2 to 20, but no completed operation count, equipment identity/ilvl, rarity-specific empirical counts, rank or profile. Shopping budgets 560–630 Dust, 180–200 Shard and 21 Crystal are reagent needs not observed yields. Does not resolve 272246. No new numerical cohort."
     }
   ],
-  "next_concrete_step": "Seek genuinely new public original Retail operation exports with unique cast IDs, exact ranked outputs, input bonus/ilvl, cast-time build and skill/spec, refunds and zero coverage. For Tradewright obtain original unsynced source ledger and verify per-event rather than restored character build; do not pool original and merged copies. Preserve 272246 historical successful captures without treating selected preview or restored profile as at-cast metadata. Prioritize 237362/237363, 237359/237361, 237364/237365 and 236761, and only newly accessible data rather than exhausted unchanged pages.",
+  "next_concrete_step": "Seek newly published original Retail receipts rather than repeatedly re-reading guides or cutoff sources; require actual cast ledger, item/bonus IDs, ranked output events, skill/spec/unlock, refund basis and at-cast build. For 272246 preserve historical positive events without treating preview ilvl as at-cast evidence. Do not map Argentleaf to TWW item 222612 or infer quantities from leveling plans. Reopen only on genuinely new accessible source data.",
   "commit_sha": null,
-  "verified_commit_sha": "6ab21e8f382ce3d8792aeac645d1d4c046ce7ca9",
-  "commit_note": "Previous immutable checkpoint 6ab21e8f382ce3d8792aeac645d1d4c046ce7ca9 exact content matched owned blob 4789c55755266248b87469f28eda28ffc5244c55. Current commit cannot self-reference; immutable read-back follows update.",
+  "verified_commit_sha": "4aaa6738a75d6a3974fde53239743217f92f67f3",
+  "commit_note": "Previous immutable checkpoint 4aaa6738a75d6a3974fde53239743217f92f67f3 exact content matched current owned blob 170887a423bf601b1f1c9d2b3a892c3072c4e24a. This commit cannot self-reference; immutable read-back follows write.",
   "new_leads_screened": [
-    "https://github.com/ukon1990/Tradewright/commit/82909bfe4b6155a9d4fd17af0bb968aadef4f427",
-    "https://github.com/ukon1990/Tradewright/commit/1e4aa03f21e017c4ef610c01b5caa44f75586a57"
+    "https://www.goldgoblin.net/en/midnight-inscription/",
+    "https://www.goldgoblin.net/en/midnight-jewelcrafting/",
+    "https://www.goldgoblin.net/en/midnight-enchanting/"
   ],
   "catalogue_checkpoint": {
     "source_count": 731,
@@ -21858,14 +21932,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "6ab21e8f382ce3d8792aeac645d1d4c046ce7ca9",
+  "previous_verified_status_commit_sha": "4aaa6738a75d6a3974fde53239743217f92f67f3",
   "current_search_delta": {
     "channels": [
-      "current queue and owned prior screening history",
-      "recent public web and GitHub repository searches",
-      "direct Dec 8 Tradewright source diffs"
+      "current pinned queue and role instructions",
+      "post-cutoff public web searches for named gear, ore, herbs and original participant exports",
+      "direct GoldGoblin English guide sections and linked output ID check"
     ],
-    "result": "No new numerical cohort. Two new source-version provenance checks establish concrete sync-overlap and restored-build guards. Other returned guides, sources and collector lineages were previously screened; not re-catalogued. Public aggregate response, original participant exports, private saves and release archives remain unavailable/uninspected.",
-    "new_unique_leads": 2
+    "result": "No new independent numerical cohort. New English guide cross-expansion link conflict (222612 versus 245803); two other leveling guides contain planned inputs only. Older David111 comment and other previously published sources are cutoff-era, not re-catalogued. Raw participant exports, private saves, archive contents and at-cast profiles remain unavailable/uninspected.",
+    "new_unique_leads": 3
   }
 }
