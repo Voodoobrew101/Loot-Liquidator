@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-09T11:43:47.617Z",
+  "updated_at": "2026-12-09T12:38:48.098Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -22,19 +22,17 @@
   "source_urls": [
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/main/tools/community_research.py#L23",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/main/tools/validate_craft_export.py#L44-L79",
-    "https://www.wowhead.com/item=24995/warmaul-legplates",
-    "https://www.wowhead.com/item=25003/bloodfist-legplates",
-    "https://www.wowhead.com/item=30364/resonating-axe",
-    "https://legacyofwarcraft.com/db/retail/item/23424.html"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/main/tests/test_compact_transfer.py",
+    "https://www.curseforge.com/wow/addons/callipso-rarity-zone-tracker/files/9818221",
+    "https://www.curseforge.com/wow/addons/callipso-rarity-zone-tracker",
+    "https://www.curseforge.com/wow/addons/thewowdb-companion/files/10142641"
   ],
-  "numeric_summary": "No new qualifying numerical or identity fields; issue #97 compact-format acquisition hold verified, legacy target coverage unknown.",
+  "numeric_summary": "No new qualifying numerical or identity fields; original receipt and current exact-item profile gaps remain. Issue #97 unchanged; inspected compact tests cover /1, not /4.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "6ac0e9bd018f83b4c716fc9154b9bb9355096aa5",
-  "verified_commit_sha": "6ac0e9bd018f83b4c716fc9154b9bb9355096aa5",
+  "verified_parent_sha": "69006776f1a2fada90353a14c5f239a2b8d2a272",
+  "verified_commit_sha": "69006776f1a2fada90353a14c5f239a2b8d2a272",
   "commit_note": "verified_commit_sha pins observed pre-write branch head (status cannot self-reference its own commit). Post-write read-back checks are performed against returned commit.",
   "backlog_triage": {
     "admitted": 0,
@@ -4244,10 +4242,23 @@
       ],
       "disposition": "New post-cutoff community-export acquisition lead; format hold and validator limitation, not a numerical cohort",
       "reason": "New-to-owned-status post-cutoff acquisition lead, not a verified legacy cohort: community issue #97 (Nov 27 2026, open; last reply Nov 28) contains a pasted compact loot-liquidator.cast-transfer/4 payload, encoding craft-groups-zlib-ascii13, stated compressedBytes=52099 and groupBytes=178329. These are bytes, not casts, items or quantity. The community reply explicitly holds the export and requests complete Export pages. Read-only main code check: tools/community_research.py blob 4de19e7bc5722654f6ce463f1043916437370109 imports validate_craft_export.unpack_transfer; validator blob fd7ad6a03c69789155850bec9356e8613bc451e1 only unwraps cast-transfer/1 with zlib-base64, then requires cast-log/1 pages. This particular validator path does not directly support the submitted /4 format. No decoder execution, no assertion about every other intake tool, no recovered original operation vectors, no target item presence or Retail profile assumed, no duplicate community review or issue contact. Route any /4 intake compatibility work through Master/community owner; use only their verified nonoverlapping target records if subsequently available. Fresh named target searches returned already-screened historical/market sources; direct Live Warmaul 24995 tooltip ilvl14 and index variant 74, Bloodfist 25003 ilvl14/74, Resonating Axe 30364 ilvl14 and PTR variant 80, and Fel Iron 23424 API-derived common ilvl15 Prospectable reproduce earlier profile discrepancies, not observed processing. No new N/H/Q, zero bins, histograms, refund, actual skill/spec, exact held itemLink or collection build/hotfix; T0053 identity remains complete. No new evidence JSONL, gameplay, prices or catalogue reassessment."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/main/tests/test_compact_transfer.py",
+        "https://www.curseforge.com/wow/addons/callipso-rarity-zone-tracker/files/9818221",
+        "https://www.curseforge.com/wow/addons/callipso-rarity-zone-tracker",
+        "https://www.curseforge.com/wow/addons/thewowdb-companion/files/10142641"
+      ],
+      "disposition": "New source-method screen and community acquisition follow-up; no numerical admission",
+      "reason": "Read current v3 instructions/queue at 69006776f1a2fada90353a14c5f239a2b8d2a272. Followed prior concrete step: issue #97 remains open, last updated Nov 28 2026, exactly one reply requesting Export pages, no new processing submission in inspected recent issue list. New read-only compatibility check: main tests/test_compact_transfer.py blob 7b85b64da251c25e517c05541281436693c346a4 exercises cast-transfer/1 zlib-base64, raw pages and truncation/fail-closed cases, not /4 ascii13; inspected main tree retains prior validator/community intake blobs. No tests executed or decode attempted; no claim about all tools. Master/community owns compatibility. New acquisition screen: Callipso Rarity Zone Tracker first public v1.0.0 Nov 25, file 9818221, Retail 12.1.5/12.1.7 and Forever 1.60.1; author describes shared Rarity collectible attempts and drops blended with original chance after >=3 players contribute. Three contributors is a model threshold, not target completed casts. No target processing receipt, input linkage or gross unit histogram in documentation; no package inspection. TheWoWDB Companion Dec 8 0.20.86 file 10142641 advertises latest shared drop rates but is Forever-only; do not assign Retail weight. Existing Easy Disenchant 1.5.1 release and historical Cobalt/Fel Iron/Warmaul reference families already screened, not reweighted. Fresh searches did not yield independent original target quantities, measured chances, zeros, eligibility or skill/spec/build. T0053 remains identity complete. No evidence file, code, gameplay, price retention or catalogue reassessment."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Master/community-owned intake: check issue #97 for a complete paged export or independently verified compatible /4 decode and target-item coverage; do not duplicate ingestion, solicit new gameplay, or assume the compressed payload contains legacy operations. Seek genuinely new independently supported target means/operation receipts; reopen DFCN/Log Everything only on actual workbook/export or package bytes. Same-lineage 24995/24880 correction candidates remain for Master.",
+  "next_concrete_step": "Await a new published operation ledger/complete issue #97 pages or Master/community-verified /4 decode and nonoverlapping target coverage. Seek new original exact-target receipts rather than re-screening unchanged historical tables and recorder descriptions; reopen DFCN/Log Everything on actual workbook/export bytes. Preserve same-lineage 24995/24880 correction candidates for Master.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4258,16 +4269,14 @@
   "sources_reviewed_this_run": [
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
     "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/main/tools/community_research.py#L23",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/main/tools/validate_craft_export.py#L44-L79",
-    "https://www.wowhead.com/item=24995/warmaul-legplates",
-    "https://www.wowhead.com/item=25003/bloodfist-legplates",
-    "https://www.wowhead.com/item=30364/resonating-axe",
-    "https://legacyofwarcraft.com/db/retail/item/23424.html"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/main/tests/test_compact_transfer.py",
+    "https://www.curseforge.com/wow/addons/callipso-rarity-zone-tracker/files/9818221",
+    "https://www.curseforge.com/wow/addons/callipso-rarity-zone-tracker",
+    "https://www.curseforge.com/wow/addons/thewowdb-companion/files/10142641"
   ],
-  "latest_run_source_date": "2026-11-28",
-  "latest_run": "New-to-owned-status post-cutoff acquisition lead, not a verified legacy cohort: community issue #97 (Nov 27 2026, open; last reply Nov 28) contains a pasted compact loot-liquidator.cast-transfer/4 payload, encoding craft-groups-zlib-ascii13, stated compressedBytes=52099 and groupBytes=178329. These are bytes, not casts, items or quantity. The community reply explicitly holds the export and requests complete Export pages. Read-only main code check: tools/community_research.py blob 4de19e7bc5722654f6ce463f1043916437370109 imports validate_craft_export.unpack_transfer; validator blob fd7ad6a03c69789155850bec9356e8613bc451e1 only unwraps cast-transfer/1 with zlib-base64, then requires cast-log/1 pages. This particular validator path does not directly support the submitted /4 format. No decoder execution, no assertion about every other intake tool, no recovered original operation vectors, no target item presence or Retail profile assumed, no duplicate community review or issue contact. Route any /4 intake compatibility work through Master/community owner; use only their verified nonoverlapping target records if subsequently available. Fresh named target searches returned already-screened historical/market sources; direct Live Warmaul 24995 tooltip ilvl14 and index variant 74, Bloodfist 25003 ilvl14/74, Resonating Axe 30364 ilvl14 and PTR variant 80, and Fel Iron 23424 API-derived common ilvl15 Prospectable reproduce earlier profile discrepancies, not observed processing. No new N/H/Q, zero bins, histograms, refund, actual skill/spec, exact held itemLink or collection build/hotfix; T0053 identity remains complete. No new evidence JSONL, gameplay, prices or catalogue reassessment.",
+  "latest_run_source_date": "2026-12-08",
+  "latest_run": "Read current v3 instructions/queue at 69006776f1a2fada90353a14c5f239a2b8d2a272. Followed prior concrete step: issue #97 remains open, last updated Nov 28 2026, exactly one reply requesting Export pages, no new processing submission in inspected recent issue list. New read-only compatibility check: main tests/test_compact_transfer.py blob 7b85b64da251c25e517c05541281436693c346a4 exercises cast-transfer/1 zlib-base64, raw pages and truncation/fail-closed cases, not /4 ascii13; inspected main tree retains prior validator/community intake blobs. No tests executed or decode attempted; no claim about all tools. Master/community owns compatibility. New acquisition screen: Callipso Rarity Zone Tracker first public v1.0.0 Nov 25, file 9818221, Retail 12.1.5/12.1.7 and Forever 1.60.1; author describes shared Rarity collectible attempts and drops blended with original chance after >=3 players contribute. Three contributors is a model threshold, not target completed casts. No target processing receipt, input linkage or gross unit histogram in documentation; no package inspection. TheWoWDB Companion Dec 8 0.20.86 file 10142641 advertises latest shared drop rates but is Forever-only; do not assign Retail weight. Existing Easy Disenchant 1.5.1 release and historical Cobalt/Fel Iron/Warmaul reference families already screened, not reweighted. Fresh searches did not yield independent original target quantities, measured chances, zeros, eligibility or skill/spec/build. T0053 remains identity complete. No evidence file, code, gameplay, price retention or catalogue reassessment.",
   "new_evidence_file_this_run": [],
-  "next": "Master/community-owned intake: check issue #97 for a complete paged export or independently verified compatible /4 decode and target-item coverage; do not duplicate ingestion, solicit new gameplay, or assume the compressed payload contains legacy operations. Seek genuinely new independently supported target means/operation receipts; reopen DFCN/Log Everything only on actual workbook/export or package bytes. Same-lineage 24995/24880 correction candidates remain for Master.",
+  "next": "Await a new published operation ledger/complete issue #97 pages or Master/community-verified /4 decode and nonoverlapping target coverage. Seek new original exact-target receipts rather than re-screening unchanged historical tables and recorder descriptions; reopen DFCN/Log Everything on actual workbook/export bytes. Preserve same-lineage 24995/24880 correction candidates for Master.",
   "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
 }
