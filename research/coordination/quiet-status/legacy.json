@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-09T02:40:52.426Z",
+  "updated_at": "2026-12-09T03:44:01.600Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,34 +20,26 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "task": "T0047/T0052/T0042",
-      "finding": "New pinned source-code audit of previously screened SalvageSniper (Skyrider31, eaf84f05df67a04513344ff6129df852a18a17eb; author README targets Forever/Classic, TOC also lists Retail compatibility). Data.lua 79–100 defines 20 tracked Classic material keys, excluding Arcane Dust 22445, Greater Planar Essence 22446, Lesser Planar Essence 22447, Small/Large Prismatic Shards 22448/22449 and Void Crystal 22450. Disenchant.lua 76–92 counts only configured material IDs; 889–926 counts player successful spell 13262 events, opening a 4.5-second loot attribution window, rather than counting clicks. 850–862 retains active input EV/vendor value but not input ID or itemLink; 667–741 aggregates positive bag deltas, filters bank/mail and opposing essence conversion deltas, and does not store a per-cast output vector or zeros. Core.lua 1166–1277 coalesces same-second graph events and stores daily aggregate success counts and material totals separately. Thus even an original export from this revision lacks exact item/profile attribution and omits TBC target materials; absence is not observed zero. Dec 7 v1.1.7 package file 10107214 is explicitly Classic/Forever; no assertion pinned main equals that package. No public target logs located; no game test. Fresh named Warmaul, Cobalt and Fel Iron searches surfaced prior Wowhead/wiki/market families rather than independent original receipts. T0053 remains identity complete. No new target IDs, observed N/H/Q, zero bins, per-hit ranges/histograms, refunds, skill/spec/build or eligibility; no new JSONL or prices.",
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "finding": "New-to-owned-ledger acquisition-source scope screen: Atraeau/WoW-Addons explicitly describes itself as a WoW: Forever addon development environment despite mentioning the modern 12.0 client. WowApiExport/Core.lua header describes export of running-client API documentation and global inventory, not item-processing receipts. Neither inspected page establishes a Retail itemLink eligibility decision or actual N/H/Q, zeros, per-cast yields, refunds, skill/spec, or target collection build. No code execution, full repository audit, or pinned release/dump verification; do not transfer Forever API availability or infer noDisenchant. Fresh dated named searches for Warmaul Legplates 24995, Cobalt Ore 36909 and Fel Iron Ore 23424 returned the already-ledgered historical Looter/wiki/Thottbot and 180-ore report, unrelated price pages and non-Retail projects; no independent target operation receipt. Localized official December 7 Midnight 12.1.7 hotfix index was visible but direct open again inaccessible, no new target rate change; December 8 Forever hotfix is a different edition. Token 45661/T0053 already complete for identity. No new evidence JSONL, prices or gameplay; no change to previous held source decisions.",
       "source": [
-        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/SalvageSniper.toc#L1-L10",
-        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Data.lua#L79-L100",
-        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L76-L92",
-        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L667-L741",
-        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L841-L926",
-        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Core.lua#L1166-L1277",
-        "https://www.curseforge.com/wow/addons/salvagesniper/files/10107214"
+        "https://github.com/Atraeau/WoW-Addons",
+        "https://github.com/Atraeau/WoW-Addons/blob/main/src/WowApiExport/Core.lua",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfix-4-dicembre-2026"
       ]
     }
   ],
   "source_urls": [
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/SalvageSniper.toc#L1-L10",
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Data.lua#L79-L100",
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L76-L92",
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L667-L741",
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L841-L926",
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Core.lua#L1166-L1277",
-    "https://www.curseforge.com/wow/addons/salvagesniper/files/10107214"
+    "https://github.com/Atraeau/WoW-Addons",
+    "https://github.com/Atraeau/WoW-Addons/blob/main/src/WowApiExport/Core.lua",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfix-4-dicembre-2026"
   ],
   "numeric_summary": "No new qualifying independent Retail measurements or identity field; no numerical record added.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "6389fa2364d6a4485cbcaf0ada4f26bbbb3a6be0",
-  "verified_commit_sha": "6389fa2364d6a4485cbcaf0ada4f26bbbb3a6be0",
+  "verified_parent_sha": "b4e07c29a41f6fd80201e1134c4d16d3bbef1a9e",
+  "verified_commit_sha": "b4e07c29a41f6fd80201e1134c4d16d3bbef1a9e",
   "commit_note": "verified_commit_sha pins observed pre-write branch head; status commit cannot self-reference; external read-back verifies new commit and blob.",
   "backlog_triage": {
     "admitted": 0,
@@ -4158,10 +4150,20 @@
       ],
       "disposition": "Previously screened project, new pinned capture-code audit: successful spell count, but restricted material list and no item-level cast ledger",
       "reason": "New pinned source-code audit of previously screened SalvageSniper (Skyrider31, eaf84f05df67a04513344ff6129df852a18a17eb; author README targets Forever/Classic, TOC also lists Retail compatibility). Data.lua 79–100 defines 20 tracked Classic material keys, excluding Arcane Dust 22445, Greater Planar Essence 22446, Lesser Planar Essence 22447, Small/Large Prismatic Shards 22448/22449 and Void Crystal 22450. Disenchant.lua 76–92 counts only configured material IDs; 889–926 counts player successful spell 13262 events, opening a 4.5-second loot attribution window, rather than counting clicks. 850–862 retains active input EV/vendor value but not input ID or itemLink; 667–741 aggregates positive bag deltas, filters bank/mail and opposing essence conversion deltas, and does not store a per-cast output vector or zeros. Core.lua 1166–1277 coalesces same-second graph events and stores daily aggregate success counts and material totals separately. Thus even an original export from this revision lacks exact item/profile attribution and omits TBC target materials; absence is not observed zero. Dec 7 v1.1.7 package file 10107214 is explicitly Classic/Forever; no assertion pinned main equals that package. No public target logs located; no game test. Fresh named Warmaul, Cobalt and Fel Iron searches surfaced prior Wowhead/wiki/market families rather than independent original receipts. T0053 remains identity complete. No new target IDs, observed N/H/Q, zero bins, per-hit ranges/histograms, refunds, skill/spec/build or eligibility; no new JSONL or prices."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/Atraeau/WoW-Addons",
+        "https://github.com/Atraeau/WoW-Addons/blob/main/src/WowApiExport/Core.lua",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfix-4-dicembre-2026"
+      ],
+      "disposition": "New alternative API-export scope check; Forever, not Retail outcome evidence; official localized hotfix index only",
+      "reason": "New-to-owned-ledger acquisition-source scope screen: Atraeau/WoW-Addons explicitly describes itself as a WoW: Forever addon development environment despite mentioning the modern 12.0 client. WowApiExport/Core.lua header describes export of running-client API documentation and global inventory, not item-processing receipts. Neither inspected page establishes a Retail itemLink eligibility decision or actual N/H/Q, zeros, per-cast yields, refunds, skill/spec, or target collection build. No code execution, full repository audit, or pinned release/dump verification; do not transfer Forever API availability or infer noDisenchant. Fresh dated named searches for Warmaul Legplates 24995, Cobalt Ore 36909 and Fel Iron Ore 23424 returned the already-ledgered historical Looter/wiki/Thottbot and 180-ore report, unrelated price pages and non-Retail projects; no independent target operation receipt. Localized official December 7 Midnight 12.1.7 hotfix index was visible but direct open again inaccessible, no new target rate change; December 8 Forever hotfix is a different edition. Token 45661/T0053 already complete for identity. No new evidence JSONL, prices or gameplay; no change to previous held source decisions."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published exact-item Retail processing receipts with input ID/bonus link, successful spell events and complete per-operation output quantities; prefer raw export from a recorder that includes TBC material IDs, not aggregate session logs. Skip unchanged reference families and already resolved token identity.",
+  "next_concrete_step": "Prioritize newly published exact-input Retail operation receipts and complete output vectors for 24995/25003/30364 and 36909/23424; inspect only new source versions or exports with actual target fields. Skip unchanged source families, acquisition tools without receipts, and resolved 45661 identity.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4170,17 +4172,13 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/SalvageSniper.toc#L1-L10",
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Data.lua#L79-L100",
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L76-L92",
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L667-L741",
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L841-L926",
-    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Core.lua#L1166-L1277",
-    "https://www.curseforge.com/wow/addons/salvagesniper/files/10107214"
+    "https://github.com/Atraeau/WoW-Addons",
+    "https://github.com/Atraeau/WoW-Addons/blob/main/src/WowApiExport/Core.lua",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfix-4-dicembre-2026"
   ],
   "latest_run_source_date": "2026-12-09",
-  "latest_run": "New pinned source-code audit of previously screened SalvageSniper (Skyrider31, eaf84f05df67a04513344ff6129df852a18a17eb; author README targets Forever/Classic, TOC also lists Retail compatibility). Data.lua 79–100 defines 20 tracked Classic material keys, excluding Arcane Dust 22445, Greater Planar Essence 22446, Lesser Planar Essence 22447, Small/Large Prismatic Shards 22448/22449 and Void Crystal 22450. Disenchant.lua 76–92 counts only configured material IDs; 889–926 counts player successful spell 13262 events, opening a 4.5-second loot attribution window, rather than counting clicks. 850–862 retains active input EV/vendor value but not input ID or itemLink; 667–741 aggregates positive bag deltas, filters bank/mail and opposing essence conversion deltas, and does not store a per-cast output vector or zeros. Core.lua 1166–1277 coalesces same-second graph events and stores daily aggregate success counts and material totals separately. Thus even an original export from this revision lacks exact item/profile attribution and omits TBC target materials; absence is not observed zero. Dec 7 v1.1.7 package file 10107214 is explicitly Classic/Forever; no assertion pinned main equals that package. No public target logs located; no game test. Fresh named Warmaul, Cobalt and Fel Iron searches surfaced prior Wowhead/wiki/market families rather than independent original receipts. T0053 remains identity complete. No new target IDs, observed N/H/Q, zero bins, per-hit ranges/histograms, refunds, skill/spec/build or eligibility; no new JSONL or prices.",
+  "latest_run": "New-to-owned-ledger acquisition-source scope screen: Atraeau/WoW-Addons explicitly describes itself as a WoW: Forever addon development environment despite mentioning the modern 12.0 client. WowApiExport/Core.lua header describes export of running-client API documentation and global inventory, not item-processing receipts. Neither inspected page establishes a Retail itemLink eligibility decision or actual N/H/Q, zeros, per-cast yields, refunds, skill/spec, or target collection build. No code execution, full repository audit, or pinned release/dump verification; do not transfer Forever API availability or infer noDisenchant. Fresh dated named searches for Warmaul Legplates 24995, Cobalt Ore 36909 and Fel Iron Ore 23424 returned the already-ledgered historical Looter/wiki/Thottbot and 180-ore report, unrelated price pages and non-Retail projects; no independent target operation receipt. Localized official December 7 Midnight 12.1.7 hotfix index was visible but direct open again inaccessible, no new target rate change; December 8 Forever hotfix is a different edition. Token 45661/T0053 already complete for identity. No new evidence JSONL, prices or gameplay; no change to previous held source decisions.",
   "new_evidence_file_this_run": [],
-  "next": "Seek newly published exact-item Retail processing receipts with input ID/bonus link, successful spell events and complete per-operation output quantities; prefer raw export from a recorder that includes TBC material IDs, not aggregate session logs. Skip unchanged reference families and already resolved token identity.",
+  "next": "Prioritize newly published exact-input Retail operation receipts and complete output vectors for 24995/25003/30364 and 36909/23424; inspect only new source versions or exports with actual target fields. Skip unchanged source families, acquisition tools without receipts, and resolved 45661 identity.",
   "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
 }
