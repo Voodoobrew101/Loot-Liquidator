@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-09T02:16:43.271Z",
-  "status": "active_no_new_numeric_cohort_non_retail_recorders_excluded",
+  "updated_at": "2026-12-09T03:13:08.573Z",
+  "status": "active_no_new_numeric_cohort_inventory_delta_recorder_screened",
   "task_ids": [
     "T0026",
     "T0049",
@@ -9428,18 +9428,48 @@
       "source": "https://www.curseforge.com/wow/addons/journey-ledger",
       "reason": "New companion recorder, direct publisher page lines 107–144 and 160–197: Forever 1.60.1 only. Describes DE material receipts linked to quest/creature origins and local per-character history; separate saves from No Quest Ledger do not prove independent operations. No actual participant receipt or archive inspected. Exclude from Retail Midnight.",
       "disposition": "No numerical admission"
+    },
+    {
+      "category": "new_retail_recorder_inventory_delta_not_verified_cast_ledger",
+      "screened_on": "2026-12-09T03:13:08.573Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045"
+      ],
+      "source": "https://www.curseforge.com/wow/addons/log-everything/files/10129048",
+      "reason": "Direct release lines 164–202 confirms Dec 8 version 1.13.0 Retail 12.1.7/12.1.5 and Forever 1.60.1; no changelog. Direct project description lines 179–218 (older Nov 25 page) advertises profession craft/skill-up material tracking, events CSV/full JSON export; specifically says profession materials counted from bags while profession window open and events pruned by default after 30 days. Bag changes can include unrelated transfers or refunds; skill-up material accounting and pruned events do not establish completed operations or complete zero-inclusive distributions. No public player export, original cast IDs, source-linked ranked inputs/outputs, at-cast item variant/profile, or refund attribution retrieved. No archive/source code or private saves inspected; current release may differ from older description. Potential partial source only if original export and event semantics are verified.",
+      "disposition": "No numerical admission"
+    },
+    {
+      "category": "new_version_still_non_retail",
+      "screened_on": "2026-12-09T03:13:08.573Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "source": "https://www.curseforge.com/wow/addons/gobble/files/10104150",
+      "reason": "Dec 7 v2.0.5 release and direct project page lines 106–143,180–189 confirm Forever 1.60.1 only; newer Dec 8 v2.0.6 indexed listing also Forever. Prior 1.9.7 already screened; no new Retail study. Do not treat automatic DE history or learned rates as transferable. No archive or private saves inspected.",
+      "disposition": "No numerical admission"
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "publisher_client_scope",
-      "source": "https://www.curseforge.com/wow/addons/no-quest-ledger",
-      "verified": "New post-cutoff recorder lead, direct publisher page lines 106–143 and 159–198: Forever 1.60.1 only; describes per-character DE history and CSV export, not a public original player cohort. The November 30 release likewise lists Forever only. No participant save or archive inspected; not transferable to Retail Midnight."
+      "kind": "recorder_provenance",
+      "source": "https://www.curseforge.com/wow/addons/log-everything/files/10129048",
+      "verified": "Direct release lines 164–202 confirms Dec 8 version 1.13.0 Retail 12.1.7/12.1.5 and Forever 1.60.1; no changelog. Direct project description lines 179–218 (older Nov 25 page) advertises profession craft/skill-up material tracking, events CSV/full JSON export; specifically says profession materials counted from bags while profession window open and events pruned by default after 30 days. Bag changes can include unrelated transfers or refunds; skill-up material accounting and pruned events do not establish completed operations or complete zero-inclusive distributions. No public player export, original cast IDs, source-linked ranked inputs/outputs, at-cast item variant/profile, or refund attribution retrieved. No archive/source code or private saves inspected; current release may differ from older description. Potential partial source only if original export and event semantics are verified."
     },
     {
-      "kind": "publisher_client_scope",
-      "source": "https://www.curseforge.com/wow/addons/journey-ledger",
-      "verified": "New companion recorder, direct publisher page lines 107–144 and 160–197: Forever 1.60.1 only. Describes DE material receipts linked to quest/creature origins and local per-character history; separate saves from No Quest Ledger do not prove independent operations. No actual participant receipt or archive inspected. Exclude from Retail Midnight."
+      "kind": "recorder_provenance",
+      "source": "https://www.curseforge.com/wow/addons/gobble/files/10104150",
+      "verified": "Dec 7 v2.0.5 release and direct project page lines 106–143,180–189 confirm Forever 1.60.1 only; newer Dec 8 v2.0.6 indexed listing also Forever. Prior 1.9.7 already screened; no new Retail study. Do not treat automatic DE history or learned rates as transferable. No archive or private saves inspected."
     }
   ],
   "newly_verified_cohorts": [],
@@ -9447,9 +9477,10 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/no-quest-ledger",
-    "https://www.curseforge.com/wow/addons/no-quest-ledger/files/9938521",
-    "https://www.curseforge.com/wow/addons/journey-ledger"
+    "https://www.curseforge.com/wow/addons/log-everything/files/10129048",
+    "https://www.curseforge.com/wow/addons/log-everything",
+    "https://www.curseforge.com/wow/addons/gobble/files/10104150",
+    "https://www.curseforge.com/wow/addons/gobble"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -22219,15 +22250,79 @@
         "skill": null,
         "specialization": null
       }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/log-everything/files/10129048",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/log-everything"
+      ],
+      "published": "2026-12-08",
+      "version": "1.13.0",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045"
+      ],
+      "disposition": "new_retail_recorder_inventory_delta_not_verified_cast_ledger",
+      "reason": "Direct release lines 164–202 confirms Dec 8 version 1.13.0 Retail 12.1.7/12.1.5 and Forever 1.60.1; no changelog. Direct project description lines 179–218 (older Nov 25 page) advertises profession craft/skill-up material tracking, events CSV/full JSON export; specifically says profession materials counted from bags while profession window open and events pruned by default after 30 days. Bag changes can include unrelated transfers or refunds; skill-up material accounting and pruned events do not establish completed operations or complete zero-inclusive distributions. No public player export, original cast IDs, source-linked ranked inputs/outputs, at-cast item variant/profile, or refund attribution retrieved. No archive/source code or private saves inspected; current release may differ from older description. Potential partial source only if original export and event semantics are verified.",
+      "screened_on": "2026-12-09T03:13:08.573Z",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/gobble/files/10104150",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/gobble"
+      ],
+      "published": "2026-12-07",
+      "version": "2.0.5",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "new_version_still_non_retail",
+      "reason": "Dec 7 v2.0.5 release and direct project page lines 106–143,180–189 confirm Forever 1.60.1 only; newer Dec 8 v2.0.6 indexed listing also Forever. Prior 1.9.7 already screened; no new Retail study. Do not treat automatic DE history or learned rates as transferable. No archive or private saves inspected.",
+      "screened_on": "2026-12-09T03:13:08.573Z",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      }
     }
   ],
-  "next_concrete_step": "Seek new public Retail original cast/loot receipts or documented exports with per-operation item-instance levels/build, exact ranked inputs/outputs, zero outcomes, skill/spec and refund basis. Do not revisit Forever-only ledger projects without an explicit Retail release or new original evidence. Preserve 272246 and ranked prospect/mill gaps, avoid cutoff catalogue duplication.",
+  "next_concrete_step": "Seek publicly shared original Retail cast-linked exports or per-operation logs, especially 272246 item-instance/bonus/build and 237362/237363 ore ranks with Eversong Diamond unlock. Inspect Log Everything only if actual public export or source schema becomes available; do not infer casts from bag deltas, skill-ups, or pruned events. Continue other Midnight ore/milling profile gaps without re-cataloguing cutoff corpus.",
   "commit_sha": null,
-  "verified_commit_sha": "01583e37aa9cbcc4e6aa4a24a9e9cfe0e7258e0e",
-  "commit_note": "Previous immutable checkpoint 01583e37aa9cbcc4e6aa4a24a9e9cfe0e7258e0e matches owned blob b89efecabfd2e10964d089c64d5569cc9f136f12; new commit cannot self-reference, immutable read-back follows write.",
+  "verified_commit_sha": "4756679948bc71157500340732ddcd66d7a06b0e",
+  "commit_note": "Previous immutable checkpoint 4756679948bc71157500340732ddcd66d7a06b0e matches owned blob 39d4e9541e1fd27be929d26873ffd49e55b99ae5; new commit cannot self-reference; immutable read-back follows write.",
   "new_leads_screened": [
-    "https://www.curseforge.com/wow/addons/no-quest-ledger",
-    "https://www.curseforge.com/wow/addons/journey-ledger"
+    "https://www.curseforge.com/wow/addons/log-everything/files/10129048",
+    "https://www.curseforge.com/wow/addons/gobble/files/10104150"
   ],
   "catalogue_checkpoint": {
     "source_count": 731,
@@ -22242,14 +22337,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "01583e37aa9cbcc4e6aa4a24a9e9cfe0e7258e0e",
+  "previous_verified_status_commit_sha": "4756679948bc71157500340732ddcd66d7a06b0e",
   "current_search_delta": {
     "channels": [
-      "refreshed branch and five current instructions/queue",
-      "fresh post-cutoff Retail DE/ore/milling receipt searches",
-      "direct publisher client-scope checks"
+      "refreshed branch and five current repository instructions/queue",
+      "fresh post-cutoff named-material and forum searches",
+      "new version and export semantics screening"
     ],
-    "result": "Two newly identified ledger projects are Forever-only; no new Retail empirical records. Repeated JD3K/Cardinalai and prior auction models not retranscribed or counted. No original public receipt with new cast, rank, or profile data retrieved.",
+    "result": "Log Everything 1.13.0 is a potential Retail export lead but described profession tracking uses inventory deltas and skill-up accounting, not a verified cast/loot ledger; Gobble 2.0.5 remains Forever-only. Prior JD3K/Cardinalai, EzDisenchant and Tradewright sources not retranscribed. No original independent numerical cohort or exact at-cast profile recovered.",
     "new_unique_leads": 2
   }
 }
