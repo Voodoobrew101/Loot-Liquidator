@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-09T18:38:45.269Z",
+  "updated_at": "2026-12-09T19:45:51.545Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,20 +20,17 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://github.com/goldcap-gg/goldcap-addon/blob/4223ce988c032daf0b43cac9ca57e5ea849475fe/GoldCap/Core/Disenchant.lua",
-    "https://github.com/goldcap-gg/goldcap-addon/blob/4223ce988c032daf0b43cac9ca57e5ea849475fe/GoldCap/UI/DisenchantFrame.lua#L2025-L2059",
-    "https://github.com/goldcap-gg/goldcap-addon/blob/4223ce988c032daf0b43cac9ca57e5ea849475fe/GoldCap/GoldCap.toc",
-    "https://goldcap.gg/changelog",
-    "https://www.curseforge.com/wow/addons/ah-analyzer-pro/files/9389864",
-    "https://www.curseforge.com/wow/addons/ah-analyzer-pro/files/9951412",
-    "https://www.curseforge.com/wow/addons/ah-analyzer-pro"
+    "https://github.com/ErorNya/ForeverFlip/blob/c787d90824ecdf8ecd8337315ea5dc66e2786ea6/ForeverFlip/Modules/Disenchant.lua",
+    "https://github.com/ErorNya/ForeverFlip/blob/c787d90824ecdf8ecd8337315ea5dc66e2786ea6/ForeverFlip/ForeverFlip.toc",
+    "https://github.com/ErorNya/ForeverFlip/releases/tag/v3.4.0",
+    "https://github.com/ErorNya/ForeverFlip/releases"
   ],
-  "numeric_summary": "No new qualifying numeric cohort. New GoldCap source contract proves capped/decayed group sums and empty-loot exclusion; AHSentinel blends prior and shared observations, actual target receipts unavailable.",
-  "evidence_file": [],
+  "numeric_summary": "No new qualifying numerical cohort. ForeverFlip v3.4.0 source establishes broad Retail band aggregation, a 15-observation learning threshold and positive-loot-only acceptance without a required success flag in onLoot; actual target receipts absent.",
+  "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "fa25e644e51e125165ea4f949db169ba18f0f7ea",
-  "verified_commit_sha": "fa25e644e51e125165ea4f949db169ba18f0f7ea",
+  "verified_parent_sha": "5591215a9798dc626c7b843b22a2966d01e53e4d",
+  "verified_commit_sha": "5591215a9798dc626c7b843b22a2966d01e53e4d",
   "commit_note": "verified_commit_sha records inspected pre-write head; resulting status commit/blob verified separately. No self-referential SHA.",
   "backlog_triage": {
     "admitted": 0,
@@ -4337,10 +4334,21 @@
       ],
       "disposition": "New source-pinned GoldCap measurement-store contract and AHSentinel model lineage screen; no qualifying numerical admission",
       "reason": "Refreshed branch and read current v3 README/schema/mechanics/worker/legacy queue at fa25e644e51e125165ea4f949db169ba18f0f7ea. Followed a new post-cutoff acquisition trigger: GoldCap Retail disenchant learning announced Dec 5 (0.47.0); 0.52.0 released Dec 9. Pinned public source at 4223ce988c032daf0b43cac9ca57e5ea849475fe (changelog 0.53.0 unreleased, not assumed identical to distributed package). Core/Disenchant.lua blob acfac58d15549f0effccc2e36117d090b83200bc: pre-Dragonflight groups combine quality, expansion, armor/weapon/profession class and 5-level bands; unknown expansion/level rejected. Store deYields.kinds keeps n and per-material summed units, with WINDOW=50; on reaching 50 the next observation multiplies stored sums by 49/50, sets n=49 and adds new quantity and one. Thus n and sums after decay are effective smoothing state, not lifetime completed-cast counts or integer gross totals; no per-output hit bins, raw per-item IDs, skill/spec/build partition or joint outcome history in that store. UI/DisenchantFrame.lua blob b17064b39a737bb7c3abae7fd0fec462dd99e868 lines 52–56, 101–102, 1967–1981, 2025–2059 associates own button press success spell 13262 with first LOOT_READY within 3 seconds, and skips empty loot maps before Learn; independent raw successful-cast ledger is necessary for zero-inclusive N. No tests executed, no actual target saved variables or observed yields inspected. This is a new recorder contract, not Blizzard bracket verification or an eligible cohort. New-to-owned-ledger AHSentinel publisher documentation: 0.63.0 Oct 31 file 9389864 explicitly initializes model with 75/20/5 green armor and reversed dust/essence for weapons, blends own/shared observations, and gives illustrative 12 own/340 shared display; examples are not measured target denominators. Latest listed 0.65.486 Dec 1 file 9951412 supports multiple flavors including Retail 12.1.5 and Forever 1.60.1, but documentation frames sharing in terms of Forever; game-flavor separation, exact original cohorts and anti-duplication semantics not verified, package not inspected. No public target raw rows or independent current Retail mean recovered. Named Warmaul 24995, Cobalt 36909, Fel Iron 23424 and post-cutoff Retail processing export searches returned historical reference/market listings or recorder descriptions; no additive weight or cutoff catalogue review. T0053 remains done. No new input/output IDs, N/H/Q, zero bins, conditional ranges/histograms, refunds, current held itemLink, skill/spec or collection build/hotfix. No evidence JSONL, gameplay, prices, runtime, code, schedules or production changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/ErorNya/ForeverFlip/blob/c787d90824ecdf8ecd8337315ea5dc66e2786ea6/ForeverFlip/Modules/Disenchant.lua",
+        "https://github.com/ErorNya/ForeverFlip/blob/c787d90824ecdf8ecd8337315ea5dc66e2786ea6/ForeverFlip/ForeverFlip.toc",
+        "https://github.com/ErorNya/ForeverFlip/releases/tag/v3.4.0",
+        "https://github.com/ErorNya/ForeverFlip/releases"
+      ],
+      "disposition": "New version-pinned source capture and aggregation contract; held without original observations",
+      "reason": "Refreshed branch and read v3 README/schema/mechanics/worker/legacy queue at 5591215a9798dc626c7b843b22a2966d01e53e4d. New-to-owned-ledger source contract: ForeverFlip (Auction Codex) v3.4.0 release Dec 8 2026, pinned c787d90824ecdf8ecd8337315ea5dc66e2786ea6, TOC blob 705770441a5357af5b0a8149a962842d8de099dd supports interfaces 16001 and 120105; these are compatibility metadata, not observation builds. Modules/Disenchant.lua blob 2df3719be5d5976cc7631ce6fcda33ad70aa9442: Retail band key x<expansion>:<quality>:<a/w> pools ALL item levels in a class and expansion above cosmetic cutoff; no individual variant, skill/spec/build or hotfix key. DE.LEARN=15 is a display threshold, not a reported sample. F.db.deSeen[band] stores n and summed material units only; onLoot clears the pending cast, accepts within 15 seconds and returns false if no positive loot entries; it does not require the success flag c.done before recording. onCast tracks GUID and failures, and lockedItem rejects two different IDs but not different variants of the same ID. Therefore n counts accepted nonempty linked loot windows, not independently confirmed exhaustive successful operations; no per-output occurrence counts, zero-inclusive histogram, conditional ranges or raw item profile are preserved in deSeen. For older Retail expansions no fallback model is returned until the threshold is reached; no actual target sample was published in inspected release/code. Classic table is separate and partially credited to ForeverForge Auction, not an independent Retail study. Code inspected, not executed; other journal storage and actual saved variables were not audited, so no claim that every possible export lacks records. Named current searches for Warmaul 24995, Cobalt 36909 and Fel Iron 23424 yielded already screened historical references/market results; December 3 Runecloth Belt 45-operation buffed study already held as Forever (not reweighted). No new target input/output IDs, N/H/Q, zero bins, refunds, conditional histograms, current eligibility, collection build/hotfix or supported independent mean. T0053 source identity done. No evidence JSONL, prices, gameplay, code, schedules or catalogue changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published original Retail exact-item operation ledger (including independently logged successful casts and zero outcomes, not GoldCap decayed deYields or AHSentinel mixed priors). Accept Master/community-verified complete /4 export when available. Only revisit collector families on an actual new receipt or independently accessible source bytes.",
+  "next_concrete_step": "Seek an independently published current Retail per-operation ledger with exact input variant, successful cast identity and all output/zero events. Do not infer exact-item hits or eligibility from ForeverFlip deSeen pooled nonempty loot-window counters. Reopen screened collector families only for a new original receipt or materially changed capture contract; accept Master/community-verified complete /4 export if available.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4349,17 +4357,14 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/goldcap-gg/goldcap-addon/blob/4223ce988c032daf0b43cac9ca57e5ea849475fe/GoldCap/Core/Disenchant.lua",
-    "https://github.com/goldcap-gg/goldcap-addon/blob/4223ce988c032daf0b43cac9ca57e5ea849475fe/GoldCap/UI/DisenchantFrame.lua#L2025-L2059",
-    "https://github.com/goldcap-gg/goldcap-addon/blob/4223ce988c032daf0b43cac9ca57e5ea849475fe/GoldCap/GoldCap.toc",
-    "https://goldcap.gg/changelog",
-    "https://www.curseforge.com/wow/addons/ah-analyzer-pro/files/9389864",
-    "https://www.curseforge.com/wow/addons/ah-analyzer-pro/files/9951412",
-    "https://www.curseforge.com/wow/addons/ah-analyzer-pro"
+    "https://github.com/ErorNya/ForeverFlip/blob/c787d90824ecdf8ecd8337315ea5dc66e2786ea6/ForeverFlip/Modules/Disenchant.lua",
+    "https://github.com/ErorNya/ForeverFlip/blob/c787d90824ecdf8ecd8337315ea5dc66e2786ea6/ForeverFlip/ForeverFlip.toc",
+    "https://github.com/ErorNya/ForeverFlip/releases/tag/v3.4.0",
+    "https://github.com/ErorNya/ForeverFlip/releases"
   ],
-  "latest_run_source_date": "2026-12-09",
-  "latest_run": "Refreshed branch and read current v3 README/schema/mechanics/worker/legacy queue at fa25e644e51e125165ea4f949db169ba18f0f7ea. Followed a new post-cutoff acquisition trigger: GoldCap Retail disenchant learning announced Dec 5 (0.47.0); 0.52.0 released Dec 9. Pinned public source at 4223ce988c032daf0b43cac9ca57e5ea849475fe (changelog 0.53.0 unreleased, not assumed identical to distributed package). Core/Disenchant.lua blob acfac58d15549f0effccc2e36117d090b83200bc: pre-Dragonflight groups combine quality, expansion, armor/weapon/profession class and 5-level bands; unknown expansion/level rejected. Store deYields.kinds keeps n and per-material summed units, with WINDOW=50; on reaching 50 the next observation multiplies stored sums by 49/50, sets n=49 and adds new quantity and one. Thus n and sums after decay are effective smoothing state, not lifetime completed-cast counts or integer gross totals; no per-output hit bins, raw per-item IDs, skill/spec/build partition or joint outcome history in that store. UI/DisenchantFrame.lua blob b17064b39a737bb7c3abae7fd0fec462dd99e868 lines 52–56, 101–102, 1967–1981, 2025–2059 associates own button press success spell 13262 with first LOOT_READY within 3 seconds, and skips empty loot maps before Learn; independent raw successful-cast ledger is necessary for zero-inclusive N. No tests executed, no actual target saved variables or observed yields inspected. This is a new recorder contract, not Blizzard bracket verification or an eligible cohort. New-to-owned-ledger AHSentinel publisher documentation: 0.63.0 Oct 31 file 9389864 explicitly initializes model with 75/20/5 green armor and reversed dust/essence for weapons, blends own/shared observations, and gives illustrative 12 own/340 shared display; examples are not measured target denominators. Latest listed 0.65.486 Dec 1 file 9951412 supports multiple flavors including Retail 12.1.5 and Forever 1.60.1, but documentation frames sharing in terms of Forever; game-flavor separation, exact original cohorts and anti-duplication semantics not verified, package not inspected. No public target raw rows or independent current Retail mean recovered. Named Warmaul 24995, Cobalt 36909, Fel Iron 23424 and post-cutoff Retail processing export searches returned historical reference/market listings or recorder descriptions; no additive weight or cutoff catalogue review. T0053 remains done. No new input/output IDs, N/H/Q, zero bins, conditional ranges/histograms, refunds, current held itemLink, skill/spec or collection build/hotfix. No evidence JSONL, gameplay, prices, runtime, code, schedules or production changes.",
+  "latest_run_source_date": "2026-12-08",
+  "latest_run": "Refreshed branch and read v3 README/schema/mechanics/worker/legacy queue at 5591215a9798dc626c7b843b22a2966d01e53e4d. New-to-owned-ledger source contract: ForeverFlip (Auction Codex) v3.4.0 release Dec 8 2026, pinned c787d90824ecdf8ecd8337315ea5dc66e2786ea6, TOC blob 705770441a5357af5b0a8149a962842d8de099dd supports interfaces 16001 and 120105; these are compatibility metadata, not observation builds. Modules/Disenchant.lua blob 2df3719be5d5976cc7631ce6fcda33ad70aa9442: Retail band key x<expansion>:<quality>:<a/w> pools ALL item levels in a class and expansion above cosmetic cutoff; no individual variant, skill/spec/build or hotfix key. DE.LEARN=15 is a display threshold, not a reported sample. F.db.deSeen[band] stores n and summed material units only; onLoot clears the pending cast, accepts within 15 seconds and returns false if no positive loot entries; it does not require the success flag c.done before recording. onCast tracks GUID and failures, and lockedItem rejects two different IDs but not different variants of the same ID. Therefore n counts accepted nonempty linked loot windows, not independently confirmed exhaustive successful operations; no per-output occurrence counts, zero-inclusive histogram, conditional ranges or raw item profile are preserved in deSeen. For older Retail expansions no fallback model is returned until the threshold is reached; no actual target sample was published in inspected release/code. Classic table is separate and partially credited to ForeverForge Auction, not an independent Retail study. Code inspected, not executed; other journal storage and actual saved variables were not audited, so no claim that every possible export lacks records. Named current searches for Warmaul 24995, Cobalt 36909 and Fel Iron 23424 yielded already screened historical references/market results; December 3 Runecloth Belt 45-operation buffed study already held as Forever (not reweighted). No new target input/output IDs, N/H/Q, zero bins, refunds, conditional histograms, current eligibility, collection build/hotfix or supported independent mean. T0053 source identity done. No evidence JSONL, prices, gameplay, code, schedules or catalogue changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek newly published original Retail exact-item operation ledger (including independently logged successful casts and zero outcomes, not GoldCap decayed deYields or AHSentinel mixed priors). Accept Master/community-verified complete /4 export when available. Only revisit collector families on an actual new receipt or independently accessible source bytes.",
+  "next": "Seek an independently published current Retail per-operation ledger with exact input variant, successful cast identity and all output/zero events. Do not infer exact-item hits or eligibility from ForeverFlip deSeen pooled nonempty loot-window counters. Reopen screened collector families only for a new original receipt or materially changed capture contract; accept Master/community-verified complete /4 export if available.",
   "previous_run_model_summary": "No model or correction admitted; prior evidence preserved."
 }
