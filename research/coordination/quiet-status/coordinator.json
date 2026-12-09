@@ -1,35 +1,36 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-09T17:02:54.353Z",
-  "status": "active_exact_build_salvage_batch_contract_verified_no_admission",
+  "updated_at": "2026-12-09T17:59:21.426Z",
+  "status": "active_historical_salvage_identity_source_and_future_schema_boundary_no_admission",
   "task_ids": [
     "T0003",
     "T0039",
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "Identify a build-pinned, non-crafting native verification contract for exact salvage recipe input membership and nominal gross target batch; distinguish schematic quantityMax in salvage context from ordinary output quantities and DB2 treasure identity."
+    "Retrieve actual generated input/recipe/batch rows from a distinct public source, distinguish historical data pin from current extractor commit, and check new 12.2 table-schema compatibility without code edits."
   ],
   "newly_verified_fields_cohorts": [
-    "Build-specific native UI mirror, live commit b18f66778c663357622c38cc9b2c13e3b17bd6cb, commit message 12.1.7 (71319), committer 2026-12-09T16:31:32Z: for isSalvage the stock form initializes the salvage slot with recipeSchematic.quantityMax; the slot stores this as quantityRequired and renders selected input stack/required amount. Therefore for this native salvage UI path quantityMax is the displayed required target input quantity, not a measured output yield. GetSalvagableItemIDs separately returns a list of item IDs for a recipeID, not a batch or output table. This supplies a read-only verification contract for newly sourced recipe rows, not a license to invoke crafting or infer eligibility at historical casts.",
-    "Pinned WoWDBDefs includes builds 71319 and 71368 in layouts A2C6F26C (ItemSalvage: ID, SkillLineID, MinSkill, Flags) and D8C41341 (ItemSalvageLoot: ID, SalvagedItemID, ItemSalvageID, ResultingTreasureID). The definitions contain neither target batch, output-item quantities nor probabilities. ResultingTreasureID is not an output item ID. No actual native table rows or recipe instances were acquired; a schema sharing layout across builds does not establish unchanged rows.",
-    "Pinned main Professions.lua explicitly restricts the dedicated verified salvage path to recipe 1229930 (5) and 1280394 (1); it excludes salvage from generic fixed-output candidates. Its separate generic char.recipes metadata stores schematic quantityMin/Max as output metadata even on learned salvage; no proven downstream valuation error from that storage alone. Do not expand recipe allowlist or treat publisher's 115 as coverage. No new independent cohort or numerical admission."
+    "Direct upstream source read: 8 Midnight herb IDs (236761,236767,236770,236771,236776,236777,236778,236779) map to recipe 1269575, gross nominal batch 10, and 7 ore IDs (237359,237361,237362,237363,237364,237365,237366) map to 1231127, batch 5. Generated files last changed September 26 in explicitly labeled Retail build 12.1.5.69952, not December build 71319 or 12.2. Corroborates existing queue mechanics and main spell identities; no rank inference or observed operations.",
+    "Historical generated cooking map last changed September 28: five plant-part inputs 275285–275289 map to 1296450 and five animal-part inputs 275280–275284 to 1296449, batch 1; generated shatter map 243602/243603 maps to 1280394 batch 1. Cooking extractor explicitly maps ItemSalvageID 257/256 to those recipes, but takes EffectBasePointsF from matching SpellID rows without effect-index filtering, so independent raw rows or native schematic required before broad admission. These are input identity/batch references, not output yield, and not an independently dated operation cohort. Main verified salvage routes remain 1229930 and 1280394; no expanded route or unsupported consumer claimed.",
+    "Dec 9 Molinari upstream patch changes five extractors from spellname to spell at interface 120200. Main import_profession_catalog.py explicitly reads SpellName from 12.1.5.70783, and profession_effect_inventory.py does so at 12.1.5.70961. Both are pinned offline CSV import paths: a future 12.2 refresh needs build-aware table selection and ID/Name_lang validation, not a retrofit of pinned historical data. No current runtime breakage demonstrated."
   ],
   "source_links": [
-    "https://github.com/Gethe/wow-ui-source/blob/b18f66778c663357622c38cc9b2c13e3b17bd6cb/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeSchematicForm.lua#L1116-L1124",
-    "https://github.com/Gethe/wow-ui-source/blob/b18f66778c663357622c38cc9b2c13e3b17bd6cb/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeSalvageSlot.lua#L3-L8",
-    "https://github.com/Gethe/wow-ui-source/blob/b18f66778c663357622c38cc9b2c13e3b17bd6cb/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeSalvageSlot.lua#L42-L46",
-    "https://github.com/Gethe/wow-ui-source/blob/b18f66778c663357622c38cc9b2c13e3b17bd6cb/Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua#L825-L837",
-    "https://github.com/wowdev/WoWDBDefs/blob/f0cd4d4e72ffed523067b0d348b0fda934723551/definitions/ItemSalvage.dbd",
-    "https://github.com/wowdev/WoWDBDefs/blob/f0cd4d4e72ffed523067b0d348b0fda934723551/definitions/ItemSalvageLoot.dbd",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/LootLiquidator/Professions.lua#L100-L139",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/LootLiquidator/Professions.lua#L1834-L1874"
+    "https://github.com/p3lim-wow/Molinari/blob/954b9abb1f9f6b1482a4215d1edabbe1bdaf62a9/data/Standard/millable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/954b9abb1f9f6b1482a4215d1edabbe1bdaf62a9/data/Standard/prospectable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/c4fe540902c5d846c248f72df9bc312b1b0a79c1/data/Standard/cooking.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/eaf4337fdf4a378eeabc155f889a0ce6ff045561/scripts/cooking.py",
+    "https://github.com/p3lim-wow/Molinari/blob/eaf4337fdf4a378eeabc155f889a0ce6ff045561/data/Standard/shatterable.lua",
+    "https://github.com/p3lim-wow/Molinari/commit/eaf4337fdf4a378eeabc155f889a0ce6ff045561",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/import_profession_catalog.py",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/profession_effect_inventory.py",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/LootLiquidator/Professions.lua"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "bfe92a00e2eb5a640fd36619bfeccf2d123b7735",
-  "verified_commit_sha": "a0726b93022ab74fc8bdc2c30f1b9519a9671393",
-  "checked_research_branch_head_before_status_write": "a0726b93022ab74fc8bdc2c30f1b9519a9671393",
+  "previous_checkpoint": "4e3a113b034a86905b8427b7da21b1e3da6ff268",
+  "verified_commit_sha": "d09ed2d382ee23fa4dc3286c3a532050e54a1f5b",
+  "checked_research_branch_head_before_status_write": "d09ed2d382ee23fa4dc3286c3a532050e54a1f5b",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -45,37 +46,31 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "comparedFrom": "bfe92a00e2eb5a640fd36619bfeccf2d123b7735",
-    "comparedTo": "a0726b93022ab74fc8bdc2c30f1b9519a9671393",
+    "comparedFrom": "4e3a113b034a86905b8427b7da21b1e3da6ff268",
+    "comparedTo": "d09ed2d382ee23fa4dc3286c3a532050e54a1f5b",
     "changedPaths": [
       "research/coordination/quiet-status/dragonflight.json",
       "research/coordination/quiet-status/legacy.json",
       "research/coordination/quiet-status/midnight.json",
       "research/coordination/quiet-status/war-within.json"
     ],
-    "newEvidenceFilesSinceComparedRevision": 0,
     "existingCI": [
       {
-        "id": 48351285847,
-        "head": "a0726b93022ab74fc8bdc2c30f1b9519a9671393",
-        "conclusion": "success"
-      },
-      {
-        "id": 47545558326,
-        "head": "f9596b0130c043778fc336436db6f491c7bb17a3",
+        "id": 48365397082,
+        "head": "d09ed2d382ee23fa4dc3286c3a532050e54a1f5b",
         "conclusion": "success"
       }
     ],
-    "workerAutomationRunResultsRead": 4,
-    "newNumericalAdmissions": 0,
+    "workerReportsRead": 4,
     "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
     "canonicalBuildExecuted": false,
     "liveClientExecuted": false,
-    "validationType": "Exact-build UI mirror and schema source inspection; current main static comparison only. No new test suite executed."
+    "validationType": "Direct pinned source, file history and static importer comparison; no new test suite executed."
   },
   "blockers": [
-    "Actual build-specific ItemSalvage/ItemSalvageLoot, recipe-schematic values and Callipso package bytes remain unavailable; no new input/recipe/batch tuple, output identities or yield admitted. Native contract alone does not prove individual batch values, actual current character eligibility, complete cast denominators or historical at-cast profile.",
-    "Follen/wowdata candidate CLI README indexed; GitHub fetch returned 404 and web direct open inaccessible. No binary executed, source inspected or DB2 acquired from it.",
+    "Historical generated recipe tables do not authenticate build 71319 raw DB2/schematic values, actual character eligibility, rank mapping, output quantity or complete operation denominators. No new independent numerical evidence.",
+    "12.2 Spell table migration is an upstream compatibility lead only. No actual 12.2 table bytes or LL import execution checked.",
     "Earlier scoped crystal and 251255 lineage gaps and 272246 full valuation/tooltip execution remain unresolved."
   ],
   "exhausted_sources": [
@@ -231,9 +226,13 @@
     {
       "url": "https://github.com/Gethe/wow-ui-source/blob/b18f66778c663357622c38cc9b2c13e3b17bd6cb/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRecipeSchematicForm.lua#L1116-L1124",
       "reason": "Dec 9 build 71319 UI and paired schema contract now verified. Reopen only with actual source row/schematic values, a changed build contract or a demonstrated consumer defect, not a repeat inspection."
+    },
+    {
+      "url": "https://github.com/p3lim-wow/Molinari/blob/954b9abb1f9f6b1482a4215d1edabbe1bdaf62a9/data/Standard/millable.lua",
+      "reason": "Historical 69952 generated milling/prospecting data and September cooking mappings inspected on December 9. Reopen only with distinct build-pinned generated data, raw rows, native schematic or independent operations; December extractor patch does not update those data files."
     }
   ],
-  "next_concrete_step": "Acquire actual build-pinned item-to-salvage/treasure rows plus exact recipe schematic nominal target quantity; check membership using GetSalvagableItemIDs and quantityMax only in verified salvage context, without performing operations. If no distinct source bytes available, prioritize new original complete operation-linked exports over another unchanged metadata search.",
+  "next_concrete_step": "Acquire actual new build-pinned raw rows/schematics or a genuine new original completed-operation export. For a future explicitly authorized 12.2 catalogue refresh validate Spell ID/Name_lang and effect index with separate build fixture; do not alter pinned historical inputs or widen supported routes.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -18699,5 +18698,69 @@
     "newNumericalAdmissions": 0,
     "workerReportsRead": 4,
     "scope": "Read-only static source contract, not runtime verification or numerical study."
+  },
+  "latest_dec9_molinari_identity_schema_review": {
+    "checkedAt": "2026-12-09T17:59:21.426Z",
+    "extractorCommit": "eaf4337fdf4a378eeabc155f889a0ce6ff045561",
+    "oreHerbDataLastCommit": "954b9abb1f9f6b1482a4215d1edabbe1bdaf62a9",
+    "oreHerbDataBuild": "12.1.5.69952",
+    "cookingDataLastCommit": "c4fe540902c5d846c248f72df9bc312b1b0a79c1",
+    "herbs": [
+      236761,
+      236767,
+      236770,
+      236771,
+      236776,
+      236777,
+      236778,
+      236779
+    ],
+    "herbRecipe": 1269575,
+    "herbBatch": 10,
+    "ores": [
+      237359,
+      237361,
+      237362,
+      237363,
+      237364,
+      237365,
+      237366
+    ],
+    "oreRecipe": 1231127,
+    "oreBatch": 5,
+    "plantPartInputs": [
+      275285,
+      275286,
+      275287,
+      275288,
+      275289
+    ],
+    "plantRecipe": 1296450,
+    "animalPartInputs": [
+      275280,
+      275281,
+      275282,
+      275283,
+      275284
+    ],
+    "animalRecipe": 1296449,
+    "cookingBatch": 1,
+    "mainImporterBuilds": [
+      "12.1.5.70783",
+      "12.1.5.70961"
+    ],
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
+    "sourceLinks": [
+      "https://github.com/p3lim-wow/Molinari/blob/954b9abb1f9f6b1482a4215d1edabbe1bdaf62a9/data/Standard/millable.lua",
+      "https://github.com/p3lim-wow/Molinari/blob/954b9abb1f9f6b1482a4215d1edabbe1bdaf62a9/data/Standard/prospectable.lua",
+      "https://github.com/p3lim-wow/Molinari/blob/c4fe540902c5d846c248f72df9bc312b1b0a79c1/data/Standard/cooking.lua",
+      "https://github.com/p3lim-wow/Molinari/blob/eaf4337fdf4a378eeabc155f889a0ce6ff045561/scripts/cooking.py",
+      "https://github.com/p3lim-wow/Molinari/blob/eaf4337fdf4a378eeabc155f889a0ce6ff045561/data/Standard/shatterable.lua",
+      "https://github.com/p3lim-wow/Molinari/commit/eaf4337fdf4a378eeabc155f889a0ce6ff045561",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/import_profession_catalog.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/profession_effect_inventory.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/LootLiquidator/Professions.lua"
+    ]
   }
 }
