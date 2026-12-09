@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-09T19:45:51.545Z",
+  "updated_at": "2026-12-09T20:41:21.008Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -18,19 +18,42 @@
     "T0053: source identity already complete; client validation outside worker scope",
     "T0050: Runecloth Headband 13866 modern exact itemLink and material identity, completed operations/H/Q/histograms, distinguish historical means from observed current routing"
   ],
-  "newly_verified_fields_cohorts": [],
-  "source_urls": [
-    "https://github.com/ErorNya/ForeverFlip/blob/c787d90824ecdf8ecd8337315ea5dc66e2786ea6/ForeverFlip/Modules/Disenchant.lua",
-    "https://github.com/ErorNya/ForeverFlip/blob/c787d90824ecdf8ecd8337315ea5dc66e2786ea6/ForeverFlip/ForeverFlip.toc",
-    "https://github.com/ErorNya/ForeverFlip/releases/tag/v3.4.0",
-    "https://github.com/ErorNya/ForeverFlip/releases"
+  "newly_verified_fields_cohorts": [
+    {
+      "kind": "generated_reference_corroboration",
+      "measured": false,
+      "source_commit": "2584acc1564160ddcbeaba468ab7d06d5b8f4ee7",
+      "prospecting": [
+        {
+          "inputItemID": 23424,
+          "recipeSpellID": 382980,
+          "inputsPerCast": 5
+        },
+        {
+          "inputItemID": 36909,
+          "recipeSpellID": 382979,
+          "inputsPerCast": 5
+        }
+      ],
+      "note": "Exact input-to-spell mapping corroborates prior spell identity, not actual successful casts; no new study or admission."
+    }
   ],
-  "numeric_summary": "No new qualifying numerical cohort. ForeverFlip v3.4.0 source establishes broad Retail band aggregation, a 15-observation learning threshold and positive-loot-only acceptance without a required success flag in onLoot; actual target receipts absent.",
+  "source_urls": [
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/prospectable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/millable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/disenchantable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/nondisenchantable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/api/items.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/addon.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/Molinari.toc",
+    "https://www.curseforge.com/wow/addons/molinari/files/9781781"
+  ],
+  "numeric_summary": "No new measured cohort. New independent static reference corroborates Fel Iron 23424 -> 382980 and Cobalt 36909 -> 382979, nominal 5 each, plus Outland/Northrend milling input maps. Actual server eligibility, cast counts, outcomes and collection profile remain unknown.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "5591215a9798dc626c7b843b22a2966d01e53e4d",
-  "verified_commit_sha": "5591215a9798dc626c7b843b22a2966d01e53e4d",
+  "verified_parent_sha": "20e8f7be25a3a1fa95482aaffcf77fd2db63a8ac",
+  "verified_commit_sha": "20e8f7be25a3a1fa95482aaffcf77fd2db63a8ac",
   "commit_note": "verified_commit_sha records inspected pre-write head; resulting status commit/blob verified separately. No self-referential SHA.",
   "backlog_triage": {
     "admitted": 0,
@@ -4345,10 +4368,25 @@
       ],
       "disposition": "New version-pinned source capture and aggregation contract; held without original observations",
       "reason": "Refreshed branch and read v3 README/schema/mechanics/worker/legacy queue at 5591215a9798dc626c7b843b22a2966d01e53e4d. New-to-owned-ledger source contract: ForeverFlip (Auction Codex) v3.4.0 release Dec 8 2026, pinned c787d90824ecdf8ecd8337315ea5dc66e2786ea6, TOC blob 705770441a5357af5b0a8149a962842d8de099dd supports interfaces 16001 and 120105; these are compatibility metadata, not observation builds. Modules/Disenchant.lua blob 2df3719be5d5976cc7631ce6fcda33ad70aa9442: Retail band key x<expansion>:<quality>:<a/w> pools ALL item levels in a class and expansion above cosmetic cutoff; no individual variant, skill/spec/build or hotfix key. DE.LEARN=15 is a display threshold, not a reported sample. F.db.deSeen[band] stores n and summed material units only; onLoot clears the pending cast, accepts within 15 seconds and returns false if no positive loot entries; it does not require the success flag c.done before recording. onCast tracks GUID and failures, and lockedItem rejects two different IDs but not different variants of the same ID. Therefore n counts accepted nonempty linked loot windows, not independently confirmed exhaustive successful operations; no per-output occurrence counts, zero-inclusive histogram, conditional ranges or raw item profile are preserved in deSeen. For older Retail expansions no fallback model is returned until the threshold is reached; no actual target sample was published in inspected release/code. Classic table is separate and partially credited to ForeverForge Auction, not an independent Retail study. Code inspected, not executed; other journal storage and actual saved variables were not audited, so no claim that every possible export lacks records. Named current searches for Warmaul 24995, Cobalt 36909 and Fel Iron 23424 yielded already screened historical references/market results; December 3 Runecloth Belt 45-operation buffed study already held as Forever (not reweighted). No new target input/output IDs, N/H/Q, zero bins, refunds, conditional histograms, current eligibility, collection build/hotfix or supported independent mean. T0053 source identity done. No evidence JSONL, prices, gameplay, code, schedules or catalogue changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/prospectable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/millable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/disenchantable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/nondisenchantable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/api/items.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/addon.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/Molinari.toc",
+        "https://www.curseforge.com/wow/addons/molinari/files/9781781"
+      ],
+      "disposition": "New exact-item static recipe mapping corroboration; no measured cohort",
+      "reason": "New exact-input static corroboration, not a measured cohort: Molinari master pinned 2584acc1564160ddcbeaba468ab7d06d5b8f4ee7 (2026-12-09 00:26:35Z), Standard/prospectable.lua blob 88b9c53ba97252e89ff4b9c9b9ef3430bc25718b explicitly maps Fel Iron 23424 and Adamantite 23425 to spell 382980, Cobalt 36909, Titanium 36910 and Saronite 36912 to 382979, all nominal 5 inputs. Standard/millable.lua blob 718e0e54f81018f8a24bbc97973befa23334ffc8 maps Outland herb IDs 22785/22786/22787/22789/22790/22791/22792/22793 to spell 382991 and Northrend 36901/36903/36904/36905/36906/36907/37921/39970 to 382990, each nominal 5. These are generated reference rows, not observed operation counts or yields; generation origin/build not recovered, and prior Wowhead spell IDs already documented, so no additive study weight or assertion of globally new recipe records. TOC blob 57ab5ec1ad78eb6aa4a4c6ac44ce71a7c76414c1 explicitly lists Retail 120105/120107 and Standard-specific data loading; not proof of exact collection build. Published release 120100.152 (Nov 23) is separate from this Dec 9 master pin; package not inspected. Both exact Standard special-allow and deny tables (blobs d64795431eceaec39b8e32868452ccdaaaff5577 and c360189e59adabebfb4393e94123d0632955b7bf) lack explicit entries for 24995/25003/30364. API items.lua blob 9b09ac186b60037b1874a14e8cc1c6e47549ae3c uses C_Item.GetItemInfo(itemID) quality/class/inventory/cosmetic checks and known spell 13262; addon.lua blob 037ff6ea519e5449c91cf1a3d268121b17583127 checks deny table and stack size. Absence from deny table and item-ID heuristic are not actual exact-variant server eligibility or cast success; no live client tests or code execution. Named Warmaul/Cobalt/Fel Iron searches, post-cutoff Reddit/forum searches and public export discovery returned known historical tables, market listings and Forever-only recorders, not original target receipts. No issue updated since Dec 8 returned by inspected issue search. T0053 source identity remains complete. No new output IDs, completed casts, hit counts, total units, zeros, conditional histogram, refunds, skill/spec or collection build/hotfix; no evidence JSONL, price data, gameplay, code, schedules or catalogue changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek an independently published current Retail per-operation ledger with exact input variant, successful cast identity and all output/zero events. Do not infer exact-item hits or eligibility from ForeverFlip deSeen pooled nonempty loot-window counters. Reopen screened collector families only for a new original receipt or materially changed capture contract; accept Master/community-verified complete /4 export if available.",
+  "next_concrete_step": "Seek independently published Retail successful-cast ledgers or complete Master/community-verified exports, particularly 24995 exact held variant and Cobalt/Fel Iron complete outcomes. Static Molinari input/spell maps corroborate nominal batch only; do not reopen for the same IDs or infer cast acceptance from its deny-list omission. Reopen previously exhausted sources only on genuine new receipts or changed relevant data.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4357,14 +4395,18 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/ErorNya/ForeverFlip/blob/c787d90824ecdf8ecd8337315ea5dc66e2786ea6/ForeverFlip/Modules/Disenchant.lua",
-    "https://github.com/ErorNya/ForeverFlip/blob/c787d90824ecdf8ecd8337315ea5dc66e2786ea6/ForeverFlip/ForeverFlip.toc",
-    "https://github.com/ErorNya/ForeverFlip/releases/tag/v3.4.0",
-    "https://github.com/ErorNya/ForeverFlip/releases"
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/prospectable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/millable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/disenchantable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/data/Standard/nondisenchantable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/api/items.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/addon.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/2584acc1564160ddcbeaba468ab7d06d5b8f4ee7/Molinari.toc",
+    "https://www.curseforge.com/wow/addons/molinari/files/9781781"
   ],
-  "latest_run_source_date": "2026-12-08",
-  "latest_run": "Refreshed branch and read v3 README/schema/mechanics/worker/legacy queue at 5591215a9798dc626c7b843b22a2966d01e53e4d. New-to-owned-ledger source contract: ForeverFlip (Auction Codex) v3.4.0 release Dec 8 2026, pinned c787d90824ecdf8ecd8337315ea5dc66e2786ea6, TOC blob 705770441a5357af5b0a8149a962842d8de099dd supports interfaces 16001 and 120105; these are compatibility metadata, not observation builds. Modules/Disenchant.lua blob 2df3719be5d5976cc7631ce6fcda33ad70aa9442: Retail band key x<expansion>:<quality>:<a/w> pools ALL item levels in a class and expansion above cosmetic cutoff; no individual variant, skill/spec/build or hotfix key. DE.LEARN=15 is a display threshold, not a reported sample. F.db.deSeen[band] stores n and summed material units only; onLoot clears the pending cast, accepts within 15 seconds and returns false if no positive loot entries; it does not require the success flag c.done before recording. onCast tracks GUID and failures, and lockedItem rejects two different IDs but not different variants of the same ID. Therefore n counts accepted nonempty linked loot windows, not independently confirmed exhaustive successful operations; no per-output occurrence counts, zero-inclusive histogram, conditional ranges or raw item profile are preserved in deSeen. For older Retail expansions no fallback model is returned until the threshold is reached; no actual target sample was published in inspected release/code. Classic table is separate and partially credited to ForeverForge Auction, not an independent Retail study. Code inspected, not executed; other journal storage and actual saved variables were not audited, so no claim that every possible export lacks records. Named current searches for Warmaul 24995, Cobalt 36909 and Fel Iron 23424 yielded already screened historical references/market results; December 3 Runecloth Belt 45-operation buffed study already held as Forever (not reweighted). No new target input/output IDs, N/H/Q, zero bins, refunds, conditional histograms, current eligibility, collection build/hotfix or supported independent mean. T0053 source identity done. No evidence JSONL, prices, gameplay, code, schedules or catalogue changes.",
+  "latest_run_source_date": "2026-12-09",
+  "latest_run": "New exact-input static corroboration, not a measured cohort: Molinari master pinned 2584acc1564160ddcbeaba468ab7d06d5b8f4ee7 (2026-12-09 00:26:35Z), Standard/prospectable.lua blob 88b9c53ba97252e89ff4b9c9b9ef3430bc25718b explicitly maps Fel Iron 23424 and Adamantite 23425 to spell 382980, Cobalt 36909, Titanium 36910 and Saronite 36912 to 382979, all nominal 5 inputs. Standard/millable.lua blob 718e0e54f81018f8a24bbc97973befa23334ffc8 maps Outland herb IDs 22785/22786/22787/22789/22790/22791/22792/22793 to spell 382991 and Northrend 36901/36903/36904/36905/36906/36907/37921/39970 to 382990, each nominal 5. These are generated reference rows, not observed operation counts or yields; generation origin/build not recovered, and prior Wowhead spell IDs already documented, so no additive study weight or assertion of globally new recipe records. TOC blob 57ab5ec1ad78eb6aa4a4c6ac44ce71a7c76414c1 explicitly lists Retail 120105/120107 and Standard-specific data loading; not proof of exact collection build. Published release 120100.152 (Nov 23) is separate from this Dec 9 master pin; package not inspected. Both exact Standard special-allow and deny tables (blobs d64795431eceaec39b8e32868452ccdaaaff5577 and c360189e59adabebfb4393e94123d0632955b7bf) lack explicit entries for 24995/25003/30364. API items.lua blob 9b09ac186b60037b1874a14e8cc1c6e47549ae3c uses C_Item.GetItemInfo(itemID) quality/class/inventory/cosmetic checks and known spell 13262; addon.lua blob 037ff6ea519e5449c91cf1a3d268121b17583127 checks deny table and stack size. Absence from deny table and item-ID heuristic are not actual exact-variant server eligibility or cast success; no live client tests or code execution. Named Warmaul/Cobalt/Fel Iron searches, post-cutoff Reddit/forum searches and public export discovery returned known historical tables, market listings and Forever-only recorders, not original target receipts. No issue updated since Dec 8 returned by inspected issue search. T0053 source identity remains complete. No new output IDs, completed casts, hit counts, total units, zeros, conditional histogram, refunds, skill/spec or collection build/hotfix; no evidence JSONL, price data, gameplay, code, schedules or catalogue changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek an independently published current Retail per-operation ledger with exact input variant, successful cast identity and all output/zero events. Do not infer exact-item hits or eligibility from ForeverFlip deSeen pooled nonempty loot-window counters. Reopen screened collector families only for a new original receipt or materially changed capture contract; accept Master/community-verified complete /4 export if available.",
+  "next": "Seek independently published Retail successful-cast ledgers or complete Master/community-verified exports, particularly 24995 exact held variant and Cobalt/Fel Iron complete outcomes. Static Molinari input/spell maps corroborate nominal batch only; do not reopen for the same IDs or infer cast acceptance from its deny-list omission. Reopen previously exhausted sources only on genuine new receipts or changed relevant data.",
   "previous_run_model_summary": "No model or correction admitted; prior evidence preserved."
 }
