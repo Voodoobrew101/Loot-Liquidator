@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-09T13:44:41.186Z",
+  "updated_at": "2026-12-09T14:46:21.525Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,20 +20,20 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://repos.wowace.com/wow/reagentmaker/file/42baf007f3c7/ProspectingData.lua",
-    "https://www.wowace.com/projects/reagentmaker",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
-    "https://www.wowhead.com/item=36909/cobalt-ore",
-    "https://www.wowhead.com/mop-classic/item=23424/fel-iron-ore",
-    "https://www.wowhead.com/item=22445/arcane-dust"
+    "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/tests/loot_test.lua#L425-L533",
+    "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/tests/disenchant_test.lua#L1-L28",
+    "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/tools/professions-data.mjs",
+    "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/GoldForever_Professions/GoldForever_Professions_Mainline.toc",
+    "https://github.com/gold-forever/addon/compare/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0...bf5c05568a751a8c88481cb1927b7bec2640fe1b",
+    "https://www.curseforge.com/wow/addons/disenchantrix/files/10066980"
   ],
-  "numeric_summary": "No newly verified empirical numerical/identity fields. ReagentMaker Enchantrix-derived Cobalt/Fel Iron model provenance and tuple labels clarified; no new numerical weight.",
+  "numeric_summary": "No newly verified empirical target fields or cohorts; original recorder test contract confirms successful no-loot casts are not represented in loot-only rows. Synthetic fixtures not evidence.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "f16a60200b3f704b6bf29237aeec5b7af9f2040f",
-  "verified_commit_sha": "f16a60200b3f704b6bf29237aeec5b7af9f2040f",
-  "commit_note": "verified_commit_sha pins the observed pre-write branch head; status cannot self-reference its own commit. Post-write read-back checks against the returned commit.",
+  "verified_parent_sha": "bf54de824aa643db05c1619fa024e6be7cbf823a",
+  "verified_commit_sha": "bf54de824aa643db05c1619fa024e6be7cbf823a",
+  "commit_note": "verified_commit_sha is the pre-write head inspected, not a self-referential status commit. Returned commit and file blob verified after write.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -4268,10 +4268,23 @@
       ],
       "disposition": "Historical derivative model lineage clarification, no numerical admission",
       "reason": "New provenance/units check on previously used identity reference, not a new cohort: contrebasse ReagentMaker ProspectingData.lua revision 42baf007f3c7 (2015-07-30, lines 36,152–156,199–290) explicitly credits Enchantrix; third tuple value is described as chanceToHaveOne, not measured sample. Fel Iron 23424 modeled tuples have batch 5, 0.19 for each 23077/21929/23112/23079/23117/23107 and 0.011 for each 23436/23439/23440/23437/23438/23441. Cobalt 36909 modeled tuples have batch 5, 0.25 for each 36923/36929/36917/36926/36920/36932 and 0.013 for each 36927/36933/36918/36930/36924/36921. Source also uses a literal 2 for Pyrite Volatile Earth in the same tuple shape; do not assume uniform empirical probability semantics or treat model as current Retail evidence. No original Enchantrix cohort ID, count, build, skill, hit/quantity distribution, refunds or zeros specified. No independent weight or recataloguing. Recent named searches for Warmaul, Fel Iron and Cobalt across Wowhead, Warcraft Wiki and independent guide/source sites returned known historical table families, 565-ore Fel Iron and 180-ore Cobalt reports; these are not new casts. Issue #97 still open, last update Nov 28, one comment; latest issue listing shows no new submissions. No new qualifying original target receipt or exact current Retail eligibility. T0053 source identity done. No new evidence JSONL, gameplay, price retention, code changes or release actions."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/tests/loot_test.lua#L425-L533",
+        "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/tests/disenchant_test.lua#L1-L28",
+        "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/tools/professions-data.mjs",
+        "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/GoldForever_Professions/GoldForever_Professions_Mainline.toc",
+        "https://github.com/gold-forever/addon/compare/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0...bf5c05568a751a8c88481cb1927b7bec2640fe1b",
+        "https://www.curseforge.com/wow/addons/disenchantrix/files/10066980"
+      ],
+      "disposition": "New recorder test-contract and generated-catalogue scope check, no numerical admission",
+      "reason": "Refreshed branch and read v3 rules/schema/mechanics/worker/legacy queue at bf54de824aa643db05c1619fa024e6be7cbf823a. New direct test-contract evidence for previously screened Gold Forever recorder: source at bf5c05568a751a8c88481cb1927b7bec2640fe1b (Dec 9 2026), tests/loot_test.lua blob 0a1a0deb83475504923a1820bb431d9f71bba86b lines 425–533 explicitly asserts a successful simulated cast without loot writes no row (484–489); no-source loot windows can be attributed to the last target (447–449); stale target and interrupted casts are excluded (469–475). Synthetic IDs 16000/16001 and dust 10940 x2 are fixtures, not player observations. Thus loot-only export rows cannot establish an exhaustive successful-cast denominator or zero outcomes without an independent cast ledger; no tests executed. Both prior audited recorder blobs remain identical (Loot.lua 095a61a46d1ab576456e75a89954e1f325de90ab; Disenchant.lua 77d498c01bd66b4750ddadc67106dec737d3cacb). New Dec 9 profession planner generator b061425a2e1b20391960fb18b4730944d0e88dc0 queries Forever recipes/items and trainer/rank references, not random yield receipts, despite Mainline TOC loading same generated catalogue. Do not transfer that catalogue's data to Retail. Server repository endpoint returned 404; original public target exports remain unavailable. Disenchantrix 1.2.0 Dec 5 declares Forever-only and wiki-based table corrections, not new Retail data. Fresh named Warmaul/Cobalt/Fel Iron searches returned existing market/reference families; no new independent operation ledger or supported mean. T0053 remains done. No newly verified target N/H/Q, zeros, refunds, exact itemLink, skill/spec or build; no new evidence JSONL, prices, gameplay, code or catalogue changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek independent post-cutoff exact-input operation ledger or complete issue #97 pages / community-verified compatible decode; reopen DFCN or Log Everything only on actual workbook/export bytes. Avoid rechecking ReagentMaker and Enchantrix-derived models or other exhausted historical families absent original provenance. Preserve same-lineage 24995/24880 correction candidates for Master.",
+  "next_concrete_step": "Seek new independent exact-input receipt with cast ledger including successful operations without loot windows, or community-verified complete /4 export. Do not infer zero-inclusive N from Gold Forever loot rows; reopen DFCN/Log Everything on original workbook/export bytes only. Preserve prior same-lineage corrections for Master.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4280,16 +4293,16 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://repos.wowace.com/wow/reagentmaker/file/42baf007f3c7/ProspectingData.lua",
-    "https://www.wowace.com/projects/reagentmaker",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
-    "https://www.wowhead.com/item=36909/cobalt-ore",
-    "https://www.wowhead.com/mop-classic/item=23424/fel-iron-ore",
-    "https://www.wowhead.com/item=22445/arcane-dust"
+    "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/tests/loot_test.lua#L425-L533",
+    "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/tests/disenchant_test.lua#L1-L28",
+    "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/tools/professions-data.mjs",
+    "https://github.com/gold-forever/addon/blob/bf5c05568a751a8c88481cb1927b7bec2640fe1b/GoldForever_Professions/GoldForever_Professions_Mainline.toc",
+    "https://github.com/gold-forever/addon/compare/14ed47cf0e2e03f54f6cbd2b2ac098a2834d02a0...bf5c05568a751a8c88481cb1927b7bec2640fe1b",
+    "https://www.curseforge.com/wow/addons/disenchantrix/files/10066980"
   ],
   "latest_run_source_date": "2026-12-09",
-  "latest_run": "Refreshed branch and read current v3 rules, evidence format, mechanics, worker role and legacy queue at f16a60200b3f704b6bf29237aeec5b7af9f2040f. New provenance/units check on previously used identity reference, not a new cohort: contrebasse ReagentMaker ProspectingData.lua revision 42baf007f3c7 (2015-07-30, lines 36,152–156,199–290) explicitly credits Enchantrix; third tuple value is described as chanceToHaveOne, not measured sample. Fel Iron 23424 modeled tuples have batch 5, 0.19 for each 23077/21929/23112/23079/23117/23107 and 0.011 for each 23436/23439/23440/23437/23438/23441. Cobalt 36909 modeled tuples have batch 5, 0.25 for each 36923/36929/36917/36926/36920/36932 and 0.013 for each 36927/36933/36918/36930/36924/36921. Source also uses a literal 2 for Pyrite Volatile Earth in the same tuple shape; do not assume uniform empirical probability semantics or treat model as current Retail evidence. No original Enchantrix cohort ID, count, build, skill, hit/quantity distribution, refunds or zeros specified. No independent weight or recataloguing. Recent named searches for Warmaul, Fel Iron and Cobalt across Wowhead, Warcraft Wiki and independent guide/source sites returned known historical table families, 565-ore Fel Iron and 180-ore Cobalt reports; these are not new casts. Issue #97 still open, last update Nov 28, one comment; latest issue listing shows no new submissions. No new qualifying original target receipt or exact current Retail eligibility. T0053 source identity done. No new evidence JSONL, gameplay, price retention, code changes or release actions.",
+  "latest_run": "Refreshed branch and read v3 rules/schema/mechanics/worker/legacy queue at bf54de824aa643db05c1619fa024e6be7cbf823a. New direct test-contract evidence for previously screened Gold Forever recorder: source at bf5c05568a751a8c88481cb1927b7bec2640fe1b (Dec 9 2026), tests/loot_test.lua blob 0a1a0deb83475504923a1820bb431d9f71bba86b lines 425–533 explicitly asserts a successful simulated cast without loot writes no row (484–489); no-source loot windows can be attributed to the last target (447–449); stale target and interrupted casts are excluded (469–475). Synthetic IDs 16000/16001 and dust 10940 x2 are fixtures, not player observations. Thus loot-only export rows cannot establish an exhaustive successful-cast denominator or zero outcomes without an independent cast ledger; no tests executed. Both prior audited recorder blobs remain identical (Loot.lua 095a61a46d1ab576456e75a89954e1f325de90ab; Disenchant.lua 77d498c01bd66b4750ddadc67106dec737d3cacb). New Dec 9 profession planner generator b061425a2e1b20391960fb18b4730944d0e88dc0 queries Forever recipes/items and trainer/rank references, not random yield receipts, despite Mainline TOC loading same generated catalogue. Do not transfer that catalogue's data to Retail. Server repository endpoint returned 404; original public target exports remain unavailable. Disenchantrix 1.2.0 Dec 5 declares Forever-only and wiki-based table corrections, not new Retail data. Fresh named Warmaul/Cobalt/Fel Iron searches returned existing market/reference families; no new independent operation ledger or supported mean. T0053 remains done. No newly verified target N/H/Q, zeros, refunds, exact itemLink, skill/spec or build; no new evidence JSONL, prices, gameplay, code or catalogue changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek independent post-cutoff exact-input operation ledger or complete issue #97 pages / community-verified compatible decode; reopen DFCN or Log Everything only on actual workbook/export bytes. Avoid rechecking ReagentMaker and Enchantrix-derived models or other exhausted historical families absent original provenance. Preserve same-lineage 24995/24880 correction candidates for Master.",
+  "next": "Seek new independent exact-input receipt with cast ledger including successful operations without loot windows, or community-verified complete /4 export. Do not infer zero-inclusive N from Gold Forever loot rows; reopen DFCN/Log Everything on original workbook/export bytes only. Preserve prior same-lineage corrections for Master.",
   "previous_run_model_summary": "No model or correction admitted; prior evidence preserved."
 }
