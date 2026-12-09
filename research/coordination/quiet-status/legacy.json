@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-09T01:40:16.968Z",
+  "updated_at": "2026-12-09T02:40:52.426Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,24 +20,34 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "task": "T0047/T0052/T0042/T0022/T0044",
-      "finding": "New alternative source scope verified; Profession Master current listing is non-Retail and no original input-linked receipts are published in its description. Disenchantry comment bodies inaccessible.",
-      "sources": [
-        "https://www.curseforge.com/wow/addons/profession-master",
-        "https://www.curseforge.com/wow/addons/disenchantry/comments"
+      "task": "T0047/T0052/T0042",
+      "finding": "New pinned source-code audit of previously screened SalvageSniper (Skyrider31, eaf84f05df67a04513344ff6129df852a18a17eb; author README targets Forever/Classic, TOC also lists Retail compatibility). Data.lua 79–100 defines 20 tracked Classic material keys, excluding Arcane Dust 22445, Greater Planar Essence 22446, Lesser Planar Essence 22447, Small/Large Prismatic Shards 22448/22449 and Void Crystal 22450. Disenchant.lua 76–92 counts only configured material IDs; 889–926 counts player successful spell 13262 events, opening a 4.5-second loot attribution window, rather than counting clicks. 850–862 retains active input EV/vendor value but not input ID or itemLink; 667–741 aggregates positive bag deltas, filters bank/mail and opposing essence conversion deltas, and does not store a per-cast output vector or zeros. Core.lua 1166–1277 coalesces same-second graph events and stores daily aggregate success counts and material totals separately. Thus even an original export from this revision lacks exact item/profile attribution and omits TBC target materials; absence is not observed zero. Dec 7 v1.1.7 package file 10107214 is explicitly Classic/Forever; no assertion pinned main equals that package. No public target logs located; no game test. Fresh named Warmaul, Cobalt and Fel Iron searches surfaced prior Wowhead/wiki/market families rather than independent original receipts. T0053 remains identity complete. No new target IDs, observed N/H/Q, zero bins, per-hit ranges/histograms, refunds, skill/spec/build or eligibility; no new JSONL or prices.",
+      "source": [
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/SalvageSniper.toc#L1-L10",
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Data.lua#L79-L100",
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L76-L92",
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L667-L741",
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L841-L926",
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Core.lua#L1166-L1277",
+        "https://www.curseforge.com/wow/addons/salvagesniper/files/10107214"
       ]
     }
   ],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/profession-master",
-    "https://www.curseforge.com/wow/addons/disenchantry/comments"
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/SalvageSniper.toc#L1-L10",
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Data.lua#L79-L100",
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L76-L92",
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L667-L741",
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L841-L926",
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Core.lua#L1166-L1277",
+    "https://www.curseforge.com/wow/addons/salvagesniper/files/10107214"
   ],
-  "numeric_summary": "No new qualifying independent Retail measurement or identity field; no numerical record added.",
+  "numeric_summary": "No new qualifying independent Retail measurements or identity field; no numerical record added.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "bd62f028cdbae37f102af62b5e6f1c4b880c0ab1",
-  "verified_commit_sha": "bd62f028cdbae37f102af62b5e6f1c4b880c0ab1",
+  "verified_parent_sha": "6389fa2364d6a4485cbcaf0ada4f26bbbb3a6be0",
+  "verified_commit_sha": "6389fa2364d6a4485cbcaf0ada4f26bbbb3a6be0",
   "commit_note": "verified_commit_sha pins observed pre-write branch head; status commit cannot self-reference; external read-back verifies new commit and blob.",
   "backlog_triage": {
     "admitted": 0,
@@ -4134,10 +4144,24 @@
       ],
       "disposition": "Alternative source scope and comment-access screen; no new numerical cohort",
       "reason": "Profession Master 7.3.3 (Dec 7 2026, project 574050) lists Classic/Forever/TBC/Wrath/Cataclysm/MoP, not Retail; its direct description (lines 243–255) is a recipe, crafter and specialization directory, not a published processing-receipt corpus. No package audit. Disenchantry comments page returns the shell and sign-in prompt without comment bodies (lines 172–180); no target receipt recoverable there, not proof that comments contain none. Named target searches and original-author results returned already catalogued Fel Iron qoothecat and Cobalt 180-ore reports and historical tables. Dec 7 official Retail note remains indexed but direct access blocked, already documented from the forum; do not count as a new rate-change record. No new N/H/Q, zeros, per-hit ranges, input/output IDs, skill/spec/build, eligibility or refunds. T0053 identity remains complete; no new JSONL, prices or gameplay."
+    },
+    {
+      "task": "T0047/T0052/T0042",
+      "source": [
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/SalvageSniper.toc#L1-L10",
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Data.lua#L79-L100",
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L76-L92",
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L667-L741",
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L841-L926",
+        "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Core.lua#L1166-L1277",
+        "https://www.curseforge.com/wow/addons/salvagesniper/files/10107214"
+      ],
+      "disposition": "Previously screened project, new pinned capture-code audit: successful spell count, but restricted material list and no item-level cast ledger",
+      "reason": "New pinned source-code audit of previously screened SalvageSniper (Skyrider31, eaf84f05df67a04513344ff6129df852a18a17eb; author README targets Forever/Classic, TOC also lists Retail compatibility). Data.lua 79–100 defines 20 tracked Classic material keys, excluding Arcane Dust 22445, Greater Planar Essence 22446, Lesser Planar Essence 22447, Small/Large Prismatic Shards 22448/22449 and Void Crystal 22450. Disenchant.lua 76–92 counts only configured material IDs; 889–926 counts player successful spell 13262 events, opening a 4.5-second loot attribution window, rather than counting clicks. 850–862 retains active input EV/vendor value but not input ID or itemLink; 667–741 aggregates positive bag deltas, filters bank/mail and opposing essence conversion deltas, and does not store a per-cast output vector or zeros. Core.lua 1166–1277 coalesces same-second graph events and stores daily aggregate success counts and material totals separately. Thus even an original export from this revision lacks exact item/profile attribution and omits TBC target materials; absence is not observed zero. Dec 7 v1.1.7 package file 10107214 is explicitly Classic/Forever; no assertion pinned main equals that package. No public target logs located; no game test. Fresh named Warmaul, Cobalt and Fel Iron searches surfaced prior Wowhead/wiki/market families rather than independent original receipts. T0053 remains identity complete. No new target IDs, observed N/H/Q, zero bins, per-hit ranges/histograms, refunds, skill/spec/build or eligibility; no new JSONL or prices."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek only new original Retail input-linked processing receipts or changed raw capture/profile fields for exact target IDs; do not repeat previously screened tables, Forever models, cumulative snapshots or already-resolved token identities.",
+  "next_concrete_step": "Seek newly published exact-item Retail processing receipts with input ID/bonus link, successful spell events and complete per-operation output quantities; prefer raw export from a recorder that includes TBC material IDs, not aggregate session logs. Skip unchanged reference families and already resolved token identity.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4146,12 +4170,17 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/profession-master",
-    "https://www.curseforge.com/wow/addons/disenchantry/comments"
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/SalvageSniper.toc#L1-L10",
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Data.lua#L79-L100",
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L76-L92",
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L667-L741",
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Disenchant.lua#L841-L926",
+    "https://github.com/Skyrider31/SalvageSniper/blob/eaf84f05df67a04513344ff6129df852a18a17eb/Core.lua#L1166-L1277",
+    "https://www.curseforge.com/wow/addons/salvagesniper/files/10107214"
   ],
-  "latest_run_source_date": "2026-12-08",
-  "latest_run": "Profession Master 7.3.3 (Dec 7 2026, project 574050) lists Classic/Forever/TBC/Wrath/Cataclysm/MoP, not Retail; its direct description (lines 243–255) is a recipe, crafter and specialization directory, not a published processing-receipt corpus. No package audit. Disenchantry comments page returns the shell and sign-in prompt without comment bodies (lines 172–180); no target receipt recoverable there, not proof that comments contain none. Named target searches and original-author results returned already catalogued Fel Iron qoothecat and Cobalt 180-ore reports and historical tables. Dec 7 official Retail note remains indexed but direct access blocked, already documented from the forum; do not count as a new rate-change record. No new N/H/Q, zeros, per-hit ranges, input/output IDs, skill/spec/build, eligibility or refunds. T0053 identity remains complete; no new JSONL, prices or gameplay.",
+  "latest_run_source_date": "2026-12-09",
+  "latest_run": "New pinned source-code audit of previously screened SalvageSniper (Skyrider31, eaf84f05df67a04513344ff6129df852a18a17eb; author README targets Forever/Classic, TOC also lists Retail compatibility). Data.lua 79–100 defines 20 tracked Classic material keys, excluding Arcane Dust 22445, Greater Planar Essence 22446, Lesser Planar Essence 22447, Small/Large Prismatic Shards 22448/22449 and Void Crystal 22450. Disenchant.lua 76–92 counts only configured material IDs; 889–926 counts player successful spell 13262 events, opening a 4.5-second loot attribution window, rather than counting clicks. 850–862 retains active input EV/vendor value but not input ID or itemLink; 667–741 aggregates positive bag deltas, filters bank/mail and opposing essence conversion deltas, and does not store a per-cast output vector or zeros. Core.lua 1166–1277 coalesces same-second graph events and stores daily aggregate success counts and material totals separately. Thus even an original export from this revision lacks exact item/profile attribution and omits TBC target materials; absence is not observed zero. Dec 7 v1.1.7 package file 10107214 is explicitly Classic/Forever; no assertion pinned main equals that package. No public target logs located; no game test. Fresh named Warmaul, Cobalt and Fel Iron searches surfaced prior Wowhead/wiki/market families rather than independent original receipts. T0053 remains identity complete. No new target IDs, observed N/H/Q, zero bins, per-hit ranges/histograms, refunds, skill/spec/build or eligibility; no new JSONL or prices.",
   "new_evidence_file_this_run": [],
-  "next": "Seek only new original Retail input-linked processing receipts or changed raw capture/profile fields for exact target IDs; do not repeat previously screened tables, Forever models, cumulative snapshots or already-resolved token identities.",
+  "next": "Seek newly published exact-item Retail processing receipts with input ID/bonus link, successful spell events and complete per-operation output quantities; prefer raw export from a recorder that includes TBC material IDs, not aggregate session logs. Skip unchanged reference families and already resolved token identity.",
   "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
 }
