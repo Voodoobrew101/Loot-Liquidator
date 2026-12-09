@@ -1,35 +1,32 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-09T05:06:31.102Z",
-  "status": "active_source_profession_identity_conflict_screened_no_new_numeric_cohort",
+  "updated_at": "2026-12-09T06:06:10.825Z",
+  "status": "active_pinned_reagent_membership_scope_screen_no_new_numeric_cohort",
   "task_ids": [
+    "T0003",
     "T0041",
-    "T0048",
     "T0049",
     "T0026"
   ],
   "exact_gaps_targeted": [
-    "Do not attribute profession class-19 gear to the guide heading or infer profession at cast; verify exact equipped effect, parent/expansion skill and item identity independently. Seek new original complete Retail receipts."
+    "Separate generic reagent membership from method-specific eligibility, exact recipe/rank selection, and equipped skill identity; screen a new published source for missing processing inputs without recataloguing prior evidence."
   ],
   "newly_verified_fields_cohorts": [
-    "Three guide-to-item profession contradictions documented, with exact item IDs and source-reported +11 equipped skill bonuses; these are static item facts, not at-cast profile measurements or conversion yields."
+    "Pinned release source adds profession reagent icons from ordinary and modified recipe reagents, folds skill lines to roots and ORs all alternative reagent memberships into one item mask. No salvage table is read. Release TOC supports 12.1.7 and PTR 12.2.0 but generated Retail data explicitly remains 12.1.5.70961. Known processing inputs show gaps: both Brilliant Silver ranks lack JC bit, all eight queued Midnight herb IDs lack Inscription bit, and ranked DF Bubble Poppy/Saxifrage plus Prismatic Leaper lack it. Conversely Copper/Tin have JC bit, which proves reagent membership only, not exact prospecting eligibility. Missing profession-equipment IDs cannot resolve guide contradictions. Do not use these masks as method eligibility, at-cast profile, actual recipe/rank allocation, or a numerical prior. Source behavior is consistent with its advertised purpose; no Loot Liquidator defect demonstrated. No duplicated cutoff source found by exact source-name scan of prior coordinator and four pinned worker status files. Direct exact build Wago Item and CSV pages inaccessible."
   ],
   "source_links": [
-    "https://thewowdb.com/guides/professions/midnight/mining/",
-    "https://thewowdb.com/guides/professions/midnight/enchanting/",
-    "https://thewowdb.com/guides/professions/midnight/jewelcrafting/",
-    "https://thewowdb.com/item/artisan-enchanter-s-hat-222849/",
-    "https://thewowdb.com/item/thalassian-scrapmaster-s-gauntlets-244810/",
-    "https://thewowdb.com/item/thalassian-herbalist-s-cowl-267060/",
-    "https://warcraft.wiki.gg/wiki/ItemType",
-    "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-4-2026",
-    "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-8-2026"
+    "https://github.com/Shadhuntdev/TooltipExtraData/blob/3f5c0ad723591e2da90cbfe05ea10827f459a2a9/scripts/build-profession-data.ps1",
+    "https://github.com/Shadhuntdev/TooltipExtraData/blob/3f5c0ad723591e2da90cbfe05ea10827f459a2a9/Data/ProfessionData_Retail.lua",
+    "https://github.com/Shadhuntdev/TooltipExtraData/blob/3f5c0ad723591e2da90cbfe05ea10827f459a2a9/TooltipExtraData.toc",
+    "https://www.curseforge.com/wow/addons/tooltipextradata/files/10045598",
+    "https://www.wowhead.com/spell=1231127/midnight-prospecting",
+    "https://wago.tools/db2/Item/csv?build=12.1.7.71319"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "f1b1000793c5c5da73831a6d0aaebef48c3b1103",
-  "verified_commit_sha": "0c5a8e5e3492f28358cbf3f2097515c12e0d9cbf",
-  "checked_research_branch_head_before_status_write": "0c5a8e5e3492f28358cbf3f2097515c12e0d9cbf",
+  "previous_checkpoint": "8ce085d4e64d02a7c197f883fc35880a122a632c",
+  "verified_commit_sha": "f53f4ea1cfd48e26b3df3fffe07d7e7a78f7628f",
+  "checked_research_branch_head_before_status_write": "f53f4ea1cfd48e26b3df3fffe07d7e7a78f7628f",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -46,25 +43,31 @@
   },
   "validation_this_run": {
     "workerReportsRetrieved": 4,
-    "workerReportsPinnedAt": "0c5a8e5e3492f28358cbf3f2097515c12e0d9cbf",
-    "guideToItemComparisons": 3,
-    "contradictoryGuideLabels": 3,
-    "staticComparisonAssertionsPassed": 3,
+    "workerReportsPinnedAt": "f53f4ea1cfd48e26b3df3fffe07d7e7a78f7628f",
+    "staticAssertionsPassed": 13,
     "existingCI": [
       {
-        "id": 48229948730,
-        "head": "0c5a8e5e3492f28358cbf3f2097515c12e0d9cbf",
+        "id": 48238248454,
+        "head": "f53f4ea1cfd48e26b3df3fffe07d7e7a78f7628f",
         "conclusion": "success"
       },
       {
         "id": 47545558326,
         "head": "f9596b0130c043778fc336436db6f491c7bb17a3",
         "conclusion": "success"
+      }
+    ],
+    "integrationPushRunsReturned": 0,
+    "oldPRs": [
+      {
+        "number": 22,
+        "state": "closed",
+        "merged": false
       },
       {
-        "id": 41484262496,
-        "head": "3d667d053db587c91401cfed7ecc56862b8340c9",
-        "conclusion": "success"
+        "number": 23,
+        "state": "closed",
+        "merged": false
       }
     ],
     "canonicalBuildExecuted": false,
@@ -72,8 +75,8 @@
     "newNumericalAdmissions": 0
   },
   "blockers": [
-    "Primary build-pinned raw Item/ItemSparse and effect records not independently retrieved; TheWoWDB guide grouping contradicts its own item pages, and exact grouping implementation/cause is unknown. No proof of corresponding Loot Liquidator defect.",
-    "No new original complete Retail processing receipt in targeted searches; prior sources deduplicated. Actual effective-row rank-adapter incidence and runtime regression remain unverified."
+    "Raw exact-build DB2 Item/ItemEffect and operation-linked profile/receipt records unavailable. Reagent-only older build mask cannot resolve method legality or actual profession skill.",
+    "No new independent processing ledger; actual effective-row adapter incidence, package equivalence and runtime validation remain unverified."
   ],
   "exhausted_sources": [
     {
@@ -192,9 +195,13 @@
     {
       "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-4-2026",
       "reason": "Dec 7–8 Retail hotfix sections screened; no explicit conversion rate changes. Reopen on substantive new processing note, not same dated sections."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/tooltipextradata/files/10045598",
+      "reason": "v1.7.1 exact source tag inspected; static older-build generic reagent membership only. Reopen for genuinely new method-specific DB2 or complete original processing source, not an unchanged icon table."
     }
   ],
-  "next_concrete_step": "Use authenticated exact-build item rows and equipped effects (not guide heading) if a new operation-linked profession profile needs resolution. Seek distinct complete Retail original receipt or actual effective-row identity regression; do not repeat these guide or patch-note screens.",
+  "next_concrete_step": "Seek new operation-linked exact recipe/target and contemporaneous profile evidence. For eligibility use build-pinned method-specific salvage/item records, not generic profession icons; no new admission until supported.",
   "scoped_mask_candidates": {
     "status": "REVIEW_HANDOFF_ONLY_NOT_REGISTERED_OR_APPLIED",
     "sourcePin": "f8040447cee2fdb8527438a629fc71d7495bf40c",
@@ -17233,5 +17240,190 @@
       "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-8-2026"
     ],
     "newNumericalAdmissions": 0
+  },
+  "prior_dec9_profession_guide_status": {
+    "updated_at": "2026-12-09T05:06:31.102Z",
+    "status": "active_source_profession_identity_conflict_screened_no_new_numeric_cohort",
+    "task_ids": [
+      "T0041",
+      "T0048",
+      "T0049",
+      "T0026"
+    ],
+    "exact_gaps_targeted": [
+      "Do not attribute profession class-19 gear to the guide heading or infer profession at cast; verify exact equipped effect, parent/expansion skill and item identity independently. Seek new original complete Retail receipts."
+    ],
+    "newly_verified_fields_cohorts": [
+      "Three guide-to-item profession contradictions documented, with exact item IDs and source-reported +11 equipped skill bonuses; these are static item facts, not at-cast profile measurements or conversion yields."
+    ],
+    "source_links": [
+      "https://thewowdb.com/guides/professions/midnight/mining/",
+      "https://thewowdb.com/guides/professions/midnight/enchanting/",
+      "https://thewowdb.com/guides/professions/midnight/jewelcrafting/",
+      "https://thewowdb.com/item/artisan-enchanter-s-hat-222849/",
+      "https://thewowdb.com/item/thalassian-scrapmaster-s-gauntlets-244810/",
+      "https://thewowdb.com/item/thalassian-herbalist-s-cowl-267060/",
+      "https://warcraft.wiki.gg/wiki/ItemType",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-4-2026",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-8-2026"
+    ],
+    "validation_this_run": {
+      "workerReportsRetrieved": 4,
+      "workerReportsPinnedAt": "0c5a8e5e3492f28358cbf3f2097515c12e0d9cbf",
+      "guideToItemComparisons": 3,
+      "contradictoryGuideLabels": 3,
+      "staticComparisonAssertionsPassed": 3,
+      "existingCI": [
+        {
+          "id": 48229948730,
+          "head": "0c5a8e5e3492f28358cbf3f2097515c12e0d9cbf",
+          "conclusion": "success"
+        },
+        {
+          "id": 47545558326,
+          "head": "f9596b0130c043778fc336436db6f491c7bb17a3",
+          "conclusion": "success"
+        },
+        {
+          "id": 41484262496,
+          "head": "3d667d053db587c91401cfed7ecc56862b8340c9",
+          "conclusion": "success"
+        }
+      ],
+      "canonicalBuildExecuted": false,
+      "liveClientExecuted": false,
+      "newNumericalAdmissions": 0
+    },
+    "blockers": [
+      "Primary build-pinned raw Item/ItemSparse and effect records not independently retrieved; TheWoWDB guide grouping contradicts its own item pages, and exact grouping implementation/cause is unknown. No proof of corresponding Loot Liquidator defect.",
+      "No new original complete Retail processing receipt in targeted searches; prior sources deduplicated. Actual effective-row rank-adapter incidence and runtime regression remain unverified."
+    ],
+    "next_concrete_step": "Use authenticated exact-build item rows and equipped effects (not guide heading) if a new operation-linked profession profile needs resolution. Seek distinct complete Retail original receipt or actual effective-row identity regression; do not repeat these guide or patch-note screens."
+  },
+  "latest_dec9_reagent_membership_scope": {
+    "checkedAt": "2026-12-09T06:06:10.825Z",
+    "sourceCommit": "3f5c0ad723591e2da90cbfe05ea10827f459a2a9",
+    "sourceTag": "v1.7.1",
+    "releaseFileID": 10045598,
+    "sourceDataBuild": "12.1.5.70961",
+    "scriptBlob": "5774b8d51c8268f32b36f7b1bef9808ff6dd6c2c",
+    "retailBlob": "d27dfe6353d70ed4265e913cb2e7a4891a091ca8",
+    "tocBlob": "44c70f5bbfbcfdfeb6e06c0238598ec2e44496be",
+    "generatedItemCount": 3396,
+    "rows": [
+      {
+        "id": 237364,
+        "mask": 6
+      },
+      {
+        "id": 237365,
+        "mask": 6
+      },
+      {
+        "id": 237359,
+        "mask": 74
+      },
+      {
+        "id": 237361,
+        "mask": 74
+      },
+      {
+        "id": 237362,
+        "mask": 74
+      },
+      {
+        "id": 237363,
+        "mask": 74
+      },
+      {
+        "id": 236761,
+        "mask": 2193
+      },
+      {
+        "id": 236767,
+        "mask": 2193
+      },
+      {
+        "id": 236770,
+        "mask": 2049
+      },
+      {
+        "id": 236771,
+        "mask": 2049
+      },
+      {
+        "id": 236776,
+        "mask": 2049
+      },
+      {
+        "id": 236777,
+        "mask": 2049
+      },
+      {
+        "id": 236778,
+        "mask": 2049
+      },
+      {
+        "id": 236779,
+        "mask": 2049
+      },
+      {
+        "id": 191467,
+        "mask": 1
+      },
+      {
+        "id": 191464,
+        "mask": 2049
+      },
+      {
+        "id": 200061,
+        "mask": 2048
+      },
+      {
+        "id": 222849,
+        "mask": null
+      },
+      {
+        "id": 244810,
+        "mask": null
+      },
+      {
+        "id": 267060,
+        "mask": null
+      }
+    ],
+    "assertions": {
+      "pinnedTag": true,
+      "version": true,
+      "interface": true,
+      "olderData": true,
+      "separateProducts": true,
+      "classicReagents": true,
+      "modernCategoryAlternatives": true,
+      "orByItem": true,
+      "noSalvageTable": true,
+      "silverMissingJC": true,
+      "otherOreJC": true,
+      "herbsMissingInscription": true,
+      "dfMissingInscription": true
+    },
+    "finding": "Pinned release source adds profession reagent icons from ordinary and modified recipe reagents, folds skill lines to roots and ORs all alternative reagent memberships into one item mask. No salvage table is read. Release TOC supports 12.1.7 and PTR 12.2.0 but generated Retail data explicitly remains 12.1.5.70961. Known processing inputs show gaps: both Brilliant Silver ranks lack JC bit, all eight queued Midnight herb IDs lack Inscription bit, and ranked DF Bubble Poppy/Saxifrage plus Prismatic Leaper lack it. Conversely Copper/Tin have JC bit, which proves reagent membership only, not exact prospecting eligibility. Missing profession-equipment IDs cannot resolve guide contradictions. Do not use these masks as method eligibility, at-cast profile, actual recipe/rank allocation, or a numerical prior. Source behavior is consistent with its advertised purpose; no Loot Liquidator defect demonstrated. No duplicated cutoff source found by exact source-name scan of prior coordinator and four pinned worker status files. Direct exact build Wago Item and CSV pages inaccessible.",
+    "links": [
+      "https://github.com/Shadhuntdev/TooltipExtraData/blob/3f5c0ad723591e2da90cbfe05ea10827f459a2a9/scripts/build-profession-data.ps1",
+      "https://github.com/Shadhuntdev/TooltipExtraData/blob/3f5c0ad723591e2da90cbfe05ea10827f459a2a9/Data/ProfessionData_Retail.lua",
+      "https://github.com/Shadhuntdev/TooltipExtraData/blob/3f5c0ad723591e2da90cbfe05ea10827f459a2a9/TooltipExtraData.toc",
+      "https://www.curseforge.com/wow/addons/tooltipextradata/files/10045598",
+      "https://www.wowhead.com/spell=1231127/midnight-prospecting",
+      "https://wago.tools/db2/Item/csv?build=12.1.7.71319"
+    ],
+    "workerReports": {
+      "midnight": "2026-12-09T05:15:13.415Z",
+      "warWithin": "2026-12-09T05:23:34.803Z",
+      "dragonflight": "2026-12-09T05:33:49.686Z",
+      "legacy": "2026-12-09T05:43:34Z"
+    },
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
+    "limitations": "Static source inspection and actual generated-map parsing only. Package bytes, raw DB2 rows, native processing eligibility, actual rank effects and runtime consumer incidence not verified. Existing CI read, not rerun."
   }
 }
