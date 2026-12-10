@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-10T21:42:27.637Z",
+  "updated_at": "2026-12-10T22:45:22.934Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -18,25 +18,37 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "source_capture_semantics",
+      "kind": "documented_acquisition_scope",
       "measured": false,
-      "source": "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L96-L165",
-      "note": "RPGLootFeed v1.42.7 item events contain received item identity and amount, not consumed input or completed operation identity; profession skill changes separate."
+      "source": "https://www.curseforge.com/wow/addons/mobkompass-retail",
+      "note": "Retail farm receipts count picked-up loot; no documented input-linked processing denominator."
+    },
+    {
+      "kind": "documented_acquisition_scope",
+      "measured": false,
+      "source": "https://www.curseforge.com/wow/addons/moblootguide-retail",
+      "note": "Mob kill/loot counts and local records, not documented processing casts; external and imported data explicitly differentiated."
+    },
+    {
+      "kind": "release_flavor",
+      "measured": false,
+      "source": "https://www.curseforge.com/wow/addons/itemtree/files/10195633",
+      "note": "ItemTree 1.4.4 Forever-only; upload/changelog date discrepancy, no Retail cohort."
     }
   ],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/rpglootfeed",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/RPGLootFeed.toc",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L96-L165",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L234-L313",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/Professions/Professions.lua#L88-L162"
+    "https://www.curseforge.com/wow/addons/mobkompass-retail",
+    "https://www.curseforge.com/wow/addons/mobkompass-retail/files/10179827",
+    "https://www.curseforge.com/wow/addons/moblootguide-retail",
+    "https://www.curseforge.com/wow/addons/itemtree/files/10195633",
+    "https://api.github.com/repos/Voodoobrew101/Loot-Liquidator/issues?state=all&sort=updated&direction=desc&per_page=5"
   ],
-  "numeric_summary": "No new qualifying Retail numerical fields, exact target identities or independent cohorts. Receipt-only events cannot supply operation denominators.",
+  "numeric_summary": "No new qualifying Retail numerical fields, exact target identities or independent cohorts. Mob kill/loot counts are not processing operation counts.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "3ae3a4d9e3940a8c6f9a1444062f886efeb4e4e9",
-  "verified_commit_sha": "3ae3a4d9e3940a8c6f9a1444062f886efeb4e4e9",
+  "verified_parent_sha": "c87d292a70dee4c3156d2e527066ee8b63794a9b",
+  "verified_commit_sha": "c87d292a70dee4c3156d2e527066ee8b63794a9b",
   "commit_note": "verified_commit_sha is the inspected pre-write research revision; resulting status commit/blob checked separately, not self-referential.",
   "backlog_triage": {
     "admitted": 0,
@@ -4631,10 +4643,22 @@
       ],
       "disposition": "New acquisition-source code review; no target observations",
       "reason": "Read five required v3 documents/queue at pinned 3ae3a4d9e3940a8c6f9a1444062f886efeb4e4e9. New-to-owned-ledger acquisition lead RPGLootFeed v1.42.7 (Dec 10 listing; upstream tag pinned ea193d0a1f3f6bb65398f2e1e48d6f153fea0050, TOC blob c35a6e87dc31151987c63ede4f8537fe6b3bbb08 supports Retail 120107/120200 and other flavors). ItemLoot.lua blob e5761a8f6d0aabe02d80a24b6c3b9f0b0bf150a0 lines 96–165 emits received item link/ID, quantity and item metadata from CHAT_MSG_LOOT, not a consumed input link or completed cast ID; fromLink explicitly denotes replaced equipment for upgrades. Lines 234–313 parse positive own-loot messages, ignore secret values and raid loot, and use pending item requests keyed by item ID. Professions.lua blob 5ea9a95bddc073b4c92e3aabcf443690e44dfd0d lines 88–162 separately tracks CHAT_MSG_SKILL skill changes, not operation denominators. These inspected paths cannot establish complete target N/H/Q, zeros, refund classification or input-linked skill/build. No published original target export recovered; no package execution or proof of distributed binary equivalence. Named fresh searches for Warmaul, Cobalt, Fel Iron and Outland material receipts returned previously known references, market pages and non-Retail results. Previously exhausted BagPlanner and DFCN CraftHelper leads were not admitted: BagPlanner v1.5.0 Dec 10 changes bank planning, same relevant DE blobs as earlier audit; DFCN v1.26 previously held. T0053 remains done. No new eligible numeric fields, identities or independent cohort; no evidence JSONL or prices. No catalogue/implementation/production/schedule changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://www.curseforge.com/wow/addons/mobkompass-retail",
+        "https://www.curseforge.com/wow/addons/mobkompass-retail/files/10179827",
+        "https://www.curseforge.com/wow/addons/moblootguide-retail",
+        "https://www.curseforge.com/wow/addons/itemtree/files/10195633",
+        "https://api.github.com/repos/Voodoobrew101/Loot-Liquidator/issues?state=all&sort=updated&direction=desc&per_page=5"
+      ],
+      "disposition": "New acquisition documentation and changed non-Retail release; no qualifying observations",
+      "reason": "Refreshed and read README, evidence-format, mechanics, worker and queue at pinned c87d292a70dee4c3156d2e527066ee8b63794a9b. New-to-owned-ledger author acquisition-path screen: MobKompass 0.28.0 Retail 12.1.7 (Dec 10, file 10179827), publisher description lines 185–233, documents kill/gather/loot session receipts and Auctionator-dependent disenchant valuation; Retail farm receipts count picked-up loot, not documented completed processing operations or consumed-item linkage. Companion MobLootGuide 0.19.0 Retail 12.1.7 (Dec 10), publisher description lines 180–231 and 259–263, tracks mob kills/loots, uses local SavedVariables, omits hidden unit values, distinguishes imported MobInfo2 estimates and external archive display. Its denominator thresholds and illustrative counts are not observed disenchant samples; overlapping companion tooltip displays do not establish independent cohorts. No raw target processing export published on inspected pages. New release trigger for previously screened ItemTree 1.4.4 file 10195633, uploaded Dec 10 (changelog labeled Dec 11, date discrepancy preserved): Forever 1.60.1 only, new raid/drop data and display/eligibility fixes, not Retail evidence. All three documentation-only, no archive/source execution or verification of undocumented capture semantics. Targeted named post-cutoff Warmaul, Cobalt and Fel Iron searches and original forum/Reddit queries yielded known historical mirror vectors, PTR/reference pages and previously screened Forever studies; no new original target measurements. Latest sorted repository issue listing still #97 updated Nov 28, no new export in returned list. T0053 source identity remains complete; no new target exact IDs, completed N/H/Q, known zeros, conditional histograms, refunds, skill/spec, variant eligibility, collection build/hotfix or supported mean. No new evidence JSONL, gameplay, prices, implementation, catalogue, production or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek genuinely new original Retail input-linked receipts or independently documented completed homogeneous target sessions; avoid unchanged receipt-only collectors, non-Retail aggregates and cutoff catalogue duplication.",
+  "next_concrete_step": "Seek new published original Retail target operation exports or documented homogeneous completed sessions; only revisit previously screened sources on a changed raw-data or identity trigger, and do not reweight cutoff sources.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4643,15 +4667,15 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/rpglootfeed",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/RPGLootFeed.toc",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L96-L165",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L234-L313",
-    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/Professions/Professions.lua#L88-L162"
+    "https://www.curseforge.com/wow/addons/mobkompass-retail",
+    "https://www.curseforge.com/wow/addons/mobkompass-retail/files/10179827",
+    "https://www.curseforge.com/wow/addons/moblootguide-retail",
+    "https://www.curseforge.com/wow/addons/itemtree/files/10195633",
+    "https://api.github.com/repos/Voodoobrew101/Loot-Liquidator/issues?state=all&sort=updated&direction=desc&per_page=5"
   ],
   "latest_run_source_date": "2026-12-10",
-  "latest_run": "Read five required v3 documents/queue at pinned 3ae3a4d9e3940a8c6f9a1444062f886efeb4e4e9. New-to-owned-ledger acquisition lead RPGLootFeed v1.42.7 (Dec 10 listing; upstream tag pinned ea193d0a1f3f6bb65398f2e1e48d6f153fea0050, TOC blob c35a6e87dc31151987c63ede4f8537fe6b3bbb08 supports Retail 120107/120200 and other flavors). ItemLoot.lua blob e5761a8f6d0aabe02d80a24b6c3b9f0b0bf150a0 lines 96–165 emits received item link/ID, quantity and item metadata from CHAT_MSG_LOOT, not a consumed input link or completed cast ID; fromLink explicitly denotes replaced equipment for upgrades. Lines 234–313 parse positive own-loot messages, ignore secret values and raid loot, and use pending item requests keyed by item ID. Professions.lua blob 5ea9a95bddc073b4c92e3aabcf443690e44dfd0d lines 88–162 separately tracks CHAT_MSG_SKILL skill changes, not operation denominators. These inspected paths cannot establish complete target N/H/Q, zeros, refund classification or input-linked skill/build. No published original target export recovered; no package execution or proof of distributed binary equivalence. Named fresh searches for Warmaul, Cobalt, Fel Iron and Outland material receipts returned previously known references, market pages and non-Retail results. Previously exhausted BagPlanner and DFCN CraftHelper leads were not admitted: BagPlanner v1.5.0 Dec 10 changes bank planning, same relevant DE blobs as earlier audit; DFCN v1.26 previously held. T0053 remains done. No new eligible numeric fields, identities or independent cohort; no evidence JSONL or prices. No catalogue/implementation/production/schedule changes.",
+  "latest_run": "Refreshed and read README, evidence-format, mechanics, worker and queue at pinned c87d292a70dee4c3156d2e527066ee8b63794a9b. New-to-owned-ledger author acquisition-path screen: MobKompass 0.28.0 Retail 12.1.7 (Dec 10, file 10179827), publisher description lines 185–233, documents kill/gather/loot session receipts and Auctionator-dependent disenchant valuation; Retail farm receipts count picked-up loot, not documented completed processing operations or consumed-item linkage. Companion MobLootGuide 0.19.0 Retail 12.1.7 (Dec 10), publisher description lines 180–231 and 259–263, tracks mob kills/loots, uses local SavedVariables, omits hidden unit values, distinguishes imported MobInfo2 estimates and external archive display. Its denominator thresholds and illustrative counts are not observed disenchant samples; overlapping companion tooltip displays do not establish independent cohorts. No raw target processing export published on inspected pages. New release trigger for previously screened ItemTree 1.4.4 file 10195633, uploaded Dec 10 (changelog labeled Dec 11, date discrepancy preserved): Forever 1.60.1 only, new raid/drop data and display/eligibility fixes, not Retail evidence. All three documentation-only, no archive/source execution or verification of undocumented capture semantics. Targeted named post-cutoff Warmaul, Cobalt and Fel Iron searches and original forum/Reddit queries yielded known historical mirror vectors, PTR/reference pages and previously screened Forever studies; no new original target measurements. Latest sorted repository issue listing still #97 updated Nov 28, no new export in returned list. T0053 source identity remains complete; no new target exact IDs, completed N/H/Q, known zeros, conditional histograms, refunds, skill/spec, variant eligibility, collection build/hotfix or supported mean. No new evidence JSONL, gameplay, prices, implementation, catalogue, production or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek genuinely new original Retail input-linked receipts or independently documented completed homogeneous target sessions; avoid unchanged receipt-only collectors, non-Retail aggregates and cutoff catalogue duplication.",
+  "next": "Seek new published original Retail target operation exports or documented homogeneous completed sessions; only revisit previously screened sources on a changed raw-data or identity trigger, and do not reweight cutoff sources.",
   "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
 }
