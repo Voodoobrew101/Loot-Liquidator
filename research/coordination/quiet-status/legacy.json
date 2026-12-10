@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-10T20:45:24Z",
+  "updated_at": "2026-12-10T21:42:27.637Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -9,39 +9,34 @@
     "T0042",
     "T0022",
     "T0044",
-    "T0053",
-    "T0050"
+    "T0053"
   ],
   "exact_gaps_targeted": [
-    "T0047/T0052: Warmaul 24995, Bloodfist 25003, Resonating Axe 30364 exact itemLink, eligible Retail profile, original DE operation denominator and output H/Q/histograms/zeros",
-    "T0042/T0022/T0044: Cobalt 36909 and Fel Iron 23424 original operation-linked counts, refunds, material zeros and skill/build context",
-    "T0053: source identity already complete; client validation outside worker scope",
-    "T0050: Runecloth Headband 13866 modern exact itemLink and material identity, completed operations/H/Q/histograms, distinguish historical means from observed current routing"
+    "T0047/T0052: Warmaul Legplates 24995 and matching BC armor/weapon profiles; exact itemLink and collection build, actual completed casts, output hits/units/zero bins and skill/spec",
+    "T0042/T0022/T0044: Cobalt 36909/Fel Iron 23424 completed prospect operations vs nominal inputs and refunds; per-output hits/units/histograms and profile",
+    "T0053: closed source identity; current client validation outside worker scope"
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "source_scope_and_capture_documentation",
+      "kind": "source_capture_semantics",
       "measured": false,
-      "source": "https://www.curseforge.com/wow/addons/disenchant-queue",
-      "note": "Forever-only; selective loot attribution, item-level range grouping and pooled buff profiles per publisher documentation; no target observations."
-    },
-    {
-      "kind": "nonretail_snapshot_discrepancy",
-      "measured": false,
-      "source": "https://ahprice.com/item/13866?server=us-pvp-neutral%7CNeutral",
-      "note": "Indexed 13866 N=29/H=22,7 vs prior N=28/H=22,4,2; cannot assume cumulative nesting; no Retail admission."
+      "source": "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L96-L165",
+      "note": "RPGLootFeed v1.42.7 item events contain received item identity and amount, not consumed input or completed operation identity; profession skill changes separate."
     }
   ],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/disenchant-queue",
-    "https://ahprice.com/item/13866?server=us-pvp-neutral%7CNeutral"
+    "https://www.curseforge.com/wow/addons/rpglootfeed",
+    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/RPGLootFeed.toc",
+    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L96-L165",
+    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L234-L313",
+    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/Professions/Professions.lua#L88-L162"
   ],
-  "numeric_summary": "No new qualifying Retail numerical fields or exact identities. Incidental changed Forever display held outside Retail; no additive weight.",
+  "numeric_summary": "No new qualifying Retail numerical fields, exact target identities or independent cohorts. Receipt-only events cannot supply operation denominators.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "45672e5f0a1a45c5b0722d47df1107a83e7e38ee",
-  "verified_commit_sha": "45672e5f0a1a45c5b0722d47df1107a83e7e38ee",
+  "verified_parent_sha": "3ae3a4d9e3940a8c6f9a1444062f886efeb4e4e9",
+  "verified_commit_sha": "3ae3a4d9e3940a8c6f9a1444062f886efeb4e4e9",
   "commit_note": "verified_commit_sha is the inspected pre-write research revision; resulting status commit/blob checked separately, not self-referential.",
   "backlog_triage": {
     "admitted": 0,
@@ -4624,10 +4619,22 @@
       ],
       "disposition": "New acquisition-source documentation and incidental non-Retail aggregate discrepancy; no eligible cohort",
       "reason": "Read all five required v3 files at pinned 45672e5f0a1a45c5b0722d47df1107a83e7e38ee. Newly discovered acquisition route by Akinta: Disenchant Queue 1.3.2, Oct 19 2026, publisher page lines 107–136, 188–218, is exclusively Forever 1.60.1. Author describes switching from pre-TBC tables to local item-level-range observations at 10 results; attribution is limited to loot clearly associated with window casts, and Arcane Salvager buffed yields are pooled with other yields. The threshold is not observed N; no published original target receipts, raw operation linkage, zero coverage, or exact cohort/profile established. Documentation only; package/source implementation not inspected or executed. Name not found in owned exhausted-source ledger; not a claim of catalogue novelty. Named post-cutoff Warmaul, Cobalt, Fel Iron, Runecloth Headband and original Retail processing searches returned historical reference families, market listings and previously reviewed non-Retail data. An incidental indexed ahprice Headband 13866 snapshot now displays N=29, H=22 Illusion Dust 16204 and H=7 Greater Eternal Essence 16203, positive ranges 1–3 and 1–2, rounded reported unconditional means 1.3 and 0.4; no shard row displayed. This conflicts with earlier verified N=28 H=22/4/2 (including 14344) and is not a monotonic cumulative vector; no inferred additions, deletions, zero shard count or new independent study. Indexed extract only, not direct original receipt or collection build verification; Forever profile, no Retail transfer, no repeat polling. No new exact target identity, eligible Retail N/H/Q, zeros, histograms, refunds, skill/spec, current variant eligibility, build/hotfix or supported mean. T0053 remains done. No evidence JSONL, gameplay, prices, implementation, catalogue, production or schedule changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://www.curseforge.com/wow/addons/rpglootfeed",
+        "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/RPGLootFeed.toc",
+        "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L96-L165",
+        "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L234-L313",
+        "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/Professions/Professions.lua#L88-L162"
+      ],
+      "disposition": "New acquisition-source code review; no target observations",
+      "reason": "Read five required v3 documents/queue at pinned 3ae3a4d9e3940a8c6f9a1444062f886efeb4e4e9. New-to-owned-ledger acquisition lead RPGLootFeed v1.42.7 (Dec 10 listing; upstream tag pinned ea193d0a1f3f6bb65398f2e1e48d6f153fea0050, TOC blob c35a6e87dc31151987c63ede4f8537fe6b3bbb08 supports Retail 120107/120200 and other flavors). ItemLoot.lua blob e5761a8f6d0aabe02d80a24b6c3b9f0b0bf150a0 lines 96–165 emits received item link/ID, quantity and item metadata from CHAT_MSG_LOOT, not a consumed input link or completed cast ID; fromLink explicitly denotes replaced equipment for upgrades. Lines 234–313 parse positive own-loot messages, ignore secret values and raid loot, and use pending item requests keyed by item ID. Professions.lua blob 5ea9a95bddc073b4c92e3aabcf443690e44dfd0d lines 88–162 separately tracks CHAT_MSG_SKILL skill changes, not operation denominators. These inspected paths cannot establish complete target N/H/Q, zeros, refund classification or input-linked skill/build. No published original target export recovered; no package execution or proof of distributed binary equivalence. Named fresh searches for Warmaul, Cobalt, Fel Iron and Outland material receipts returned previously known references, market pages and non-Retail results. Previously exhausted BagPlanner and DFCN CraftHelper leads were not admitted: BagPlanner v1.5.0 Dec 10 changes bank planning, same relevant DE blobs as earlier audit; DFCN v1.26 previously held. T0053 remains done. No new eligible numeric fields, identities or independent cohort; no evidence JSONL or prices. No catalogue/implementation/production/schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek genuinely new original Retail input-linked receipts, or independently documented completed single-input operations; no further polling of non-Retail aggregates or unchanged collectors. Preserve cutoff decisions and T0053 closure.",
+  "next_concrete_step": "Seek genuinely new original Retail input-linked receipts or independently documented completed homogeneous target sessions; avoid unchanged receipt-only collectors, non-Retail aggregates and cutoff catalogue duplication.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4636,12 +4643,15 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/disenchant-queue",
-    "https://ahprice.com/item/13866?server=us-pvp-neutral%7CNeutral"
+    "https://www.curseforge.com/wow/addons/rpglootfeed",
+    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/RPGLootFeed.toc",
+    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L96-L165",
+    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/ItemLoot/ItemLoot.lua#L234-L313",
+    "https://github.com/McTalian-WoW-Addons/RPGLootFeed/blob/ea193d0a1f3f6bb65398f2e1e48d6f153fea0050/RPGLootFeed/Features/Professions/Professions.lua#L88-L162"
   ],
   "latest_run_source_date": "2026-12-10",
-  "latest_run": "Read all five required v3 files at pinned 45672e5f0a1a45c5b0722d47df1107a83e7e38ee. Newly discovered acquisition route by Akinta: Disenchant Queue 1.3.2, Oct 19 2026, publisher page lines 107–136, 188–218, is exclusively Forever 1.60.1. Author describes switching from pre-TBC tables to local item-level-range observations at 10 results; attribution is limited to loot clearly associated with window casts, and Arcane Salvager buffed yields are pooled with other yields. The threshold is not observed N; no published original target receipts, raw operation linkage, zero coverage, or exact cohort/profile established. Documentation only; package/source implementation not inspected or executed. Name not found in owned exhausted-source ledger; not a claim of catalogue novelty. Named post-cutoff Warmaul, Cobalt, Fel Iron, Runecloth Headband and original Retail processing searches returned historical reference families, market listings and previously reviewed non-Retail data. An incidental indexed ahprice Headband 13866 snapshot now displays N=29, H=22 Illusion Dust 16204 and H=7 Greater Eternal Essence 16203, positive ranges 1–3 and 1–2, rounded reported unconditional means 1.3 and 0.4; no shard row displayed. This conflicts with earlier verified N=28 H=22/4/2 (including 14344) and is not a monotonic cumulative vector; no inferred additions, deletions, zero shard count or new independent study. Indexed extract only, not direct original receipt or collection build verification; Forever profile, no Retail transfer, no repeat polling. No new exact target identity, eligible Retail N/H/Q, zeros, histograms, refunds, skill/spec, current variant eligibility, build/hotfix or supported mean. T0053 remains done. No evidence JSONL, gameplay, prices, implementation, catalogue, production or schedule changes.",
+  "latest_run": "Read five required v3 documents/queue at pinned 3ae3a4d9e3940a8c6f9a1444062f886efeb4e4e9. New-to-owned-ledger acquisition lead RPGLootFeed v1.42.7 (Dec 10 listing; upstream tag pinned ea193d0a1f3f6bb65398f2e1e48d6f153fea0050, TOC blob c35a6e87dc31151987c63ede4f8537fe6b3bbb08 supports Retail 120107/120200 and other flavors). ItemLoot.lua blob e5761a8f6d0aabe02d80a24b6c3b9f0b0bf150a0 lines 96–165 emits received item link/ID, quantity and item metadata from CHAT_MSG_LOOT, not a consumed input link or completed cast ID; fromLink explicitly denotes replaced equipment for upgrades. Lines 234–313 parse positive own-loot messages, ignore secret values and raid loot, and use pending item requests keyed by item ID. Professions.lua blob 5ea9a95bddc073b4c92e3aabcf443690e44dfd0d lines 88–162 separately tracks CHAT_MSG_SKILL skill changes, not operation denominators. These inspected paths cannot establish complete target N/H/Q, zeros, refund classification or input-linked skill/build. No published original target export recovered; no package execution or proof of distributed binary equivalence. Named fresh searches for Warmaul, Cobalt, Fel Iron and Outland material receipts returned previously known references, market pages and non-Retail results. Previously exhausted BagPlanner and DFCN CraftHelper leads were not admitted: BagPlanner v1.5.0 Dec 10 changes bank planning, same relevant DE blobs as earlier audit; DFCN v1.26 previously held. T0053 remains done. No new eligible numeric fields, identities or independent cohort; no evidence JSONL or prices. No catalogue/implementation/production/schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek genuinely new original Retail input-linked receipts, or independently documented completed single-input operations; no further polling of non-Retail aggregates or unchanged collectors. Preserve cutoff decisions and T0053 closure.",
+  "next": "Seek genuinely new original Retail input-linked receipts or independently documented completed homogeneous target sessions; avoid unchanged receipt-only collectors, non-Retail aggregates and cutoff catalogue duplication.",
   "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
 }
