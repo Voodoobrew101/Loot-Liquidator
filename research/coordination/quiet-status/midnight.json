@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-10T19:13:39.489Z",
+  "updated_at": "2026-12-10T20:16:32.197Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -12107,12 +12107,11 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/wowdb-profiler/files/9960324",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/12.1.7-1/Main.lua#L662-L755",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/12.1.7-1/Main.lua#L1832-L1857",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/12.1.7-1/Main.lua#L2075-L2138",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/12.1.7-1/Main.lua#L893-L918",
-    "https://github.com/MMOSimca/WoWDBProfiler/blob/12.1.7-1/Constants.lua#L1224-L1239"
+    "https://eu.forums.blizzard.com/en/wow/t/bug-recently-obtained-items-disappeared-from-my-bags/649361",
+    "https://us.forums.blizzard.com/en/wow/t/no-midnight-profession-knowledge-point-tokens-for-certain-weeklies-and-patron-orders/2444395",
+    "https://eu.forums.blizzard.com/en/wow/t/items-dissapearing-wow-midnight/649410",
+    "https://eu.forums.blizzard.com/en/wow/t/new-bug-items-going-missing-in-bags-after-transferring-them-from-bank/649378",
+    "https://wowgoldshop.eu/news/wow-midnight-items-missing-from-bags-blizzard-investigating/"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -27394,44 +27393,35 @@
         "specialization": null
       },
       "reason": "Resolves Dec 6 held release-metadata lead, not a repeat of its stale page. Version-specific publisher file confirms Dec 2 interface-only update and mixed Retail/Forever. Exact upstream tag retrieved: Constants marks DE/milling/prospecting as item-target actions. Main GenericLootUpdate groups by base input item identifier, increments loot-event counter once per source ID per update and appends output itemID:quantity entries; empty list returns after source processing. LOOT_OPENED obtains output IDs/quantities from loot slots, can abort when verification/extrapolation fails, and uses GUID deduplication. The input verification converts locked bag item link to base ID and overwrites identifier; the literal Lua `not current_action.spell_label == \"DISENCHANT\"` expression warrants caution about intended verification semantics. OnInitialize resets global data when build increases or database version advances, storing one build_num and region. These are collector code semantics, not proof of complete operations, zero outcomes, item variants, skill or profile; server aggregation and public item pages were not inspected in this run. No original participant SavedVariables or published raw receipt retrieved. WoWDB Profiler is not Wowhead Looter; never transfer its counting semantics to the latter or infer current eligibility of 272246. No additive evidence or model change."
-    }
-  ],
-  "next_concrete_step": "Seek genuinely new public participant receipts or accepted community intake rather than repeatedly screen unchanged tooling. A voluntary existing WoWDBProfiler save may provide build-scoped loot-event aggregates and positive output quantities, but require independent full operation ledger, variant, profile and zero ascertainment before use as completed-cast evidence; no source-author contact or new in-game action. Prioritize 272246, 237362/237363, 242608/242712 and 236761/245807/245808.",
-  "commit_sha": null,
-  "verified_commit_sha": "9f381a18cffbec9a29f1c8f1f34c2c4d6cbdceb9",
-  "commit_note": "Prior immutable checkpoint 9f381a18cffbec9a29f1c8f1f34c2c4d6cbdceb9 exact text matches current owned blob 3afcdf64f4535f656c7dc02d41dc4065551508ac. Containing commit cannot self-reference; verify new checkpoint externally with exact immutable readback.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://www.curseforge.com/wow/addons/wowdb-profiler/files/9960324",
+      "url": "https://eu.forums.blizzard.com/en/wow/t/bug-recently-obtained-items-disappeared-from-my-bags/649361",
       "related_sources": [
-        "https://github.com/MMOSimca/WoWDBProfiler/blob/12.1.7-1/Main.lua#L662-L755",
-        "https://github.com/MMOSimca/WoWDBProfiler/blob/12.1.7-1/Main.lua#L1832-L1857",
-        "https://github.com/MMOSimca/WoWDBProfiler/blob/12.1.7-1/Main.lua#L2075-L2138",
-        "https://github.com/MMOSimca/WoWDBProfiler/blob/12.1.7-1/Main.lua#L893-L918",
-        "https://github.com/MMOSimca/WoWDBProfiler/blob/12.1.7-1/Constants.lua#L1224-L1239"
+        "https://us.forums.blizzard.com/en/wow/t/no-midnight-profession-knowledge-point-tokens-for-certain-weeklies-and-patron-orders/2444395",
+        "https://eu.forums.blizzard.com/en/wow/t/items-dissapearing-wow-midnight/649410",
+        "https://eu.forums.blizzard.com/en/wow/t/new-bug-items-going-missing-in-bags-after-transferring-them-from-bank/649378",
+        "https://wowgoldshop.eu/news/wow-midnight-items-missing-from-bags-blizzard-investigating/"
       ],
-      "screened_on": "2026-12-10T19:13:39.489Z",
+      "screened_on": "2026-12-10T20:16:32.197Z",
       "task_ids": [
         "T0026",
         "T0049",
         "T0005",
+        "T0001",
         "T0039",
         "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
         "T0045"
       ],
-      "disposition": "held_newly_verified_collector_release_aggregate_loot_count_not_complete_cast_ledger",
+      "disposition": "new_collection_integrity_warning_not_target_processing_measurement",
       "source_reported": {
-        "release": "12.1.7-1",
-        "published": "2026-12-02",
-        "supported_versions": [
-          "12.1.7",
-          "12.1.5",
-          "1.60.1"
-        ],
-        "main_lua_blob": "d27e883704cda1087cf678b7320e7fa8d345bc8b",
-        "constants_lua_blob": "e01e7021a4830814857c904f0f7aec4121dec336",
+        "reported_event_date": "2026-12-09",
         "inputItemID": null,
         "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
@@ -27442,7 +27432,53 @@
         "skill": null,
         "specialization": null
       },
-      "reason": "Resolves Dec 6 held release-metadata lead, not a repeat of its stale page. Version-specific publisher file confirms Dec 2 interface-only update and mixed Retail/Forever. Exact upstream tag retrieved: Constants marks DE/milling/prospecting as item-target actions. Main GenericLootUpdate groups by base input item identifier, increments loot-event counter once per source ID per update and appends output itemID:quantity entries; empty list returns after source processing. LOOT_OPENED obtains output IDs/quantities from loot slots, can abort when verification/extrapolation fails, and uses GUID deduplication. The input verification converts locked bag item link to base ID and overwrites identifier; the literal Lua `not current_action.spell_label == \"DISENCHANT\"` expression warrants caution about intended verification semantics. OnInitialize resets global data when build increases or database version advances, storing one build_num and region. These are collector code semantics, not proof of complete operations, zero outcomes, item variants, skill or profile; server aggregation and public item pages were not inspected in this run. No original participant SavedVariables or published raw receipt retrieved. WoWDB Profiler is not Wowhead Looter; never transfer its counting semantics to the latter or infer current eligibility of 272246. No additive evidence or model change."
+      "reason": "New Dec 9 direct player reports on Retail forums describe crafted Light’s Potential potions appearing in loot history but absent from bags, other crafting outputs absent, and backpack contents reappearing or reshuffling on relog. US report separately describes missing profession knowledge rewards and partial reappearance after relog. EU customer-support topic 649410 was merged into 649361; not an independent cohort. Dec 10 third-party report attributes acknowledgement to Blizzard, but original blue response not retrieved and secondary page direct access failed; no verified fix time, affected build or scope for DE/prospecting/milling. These are inventory-observation integrity cautions, not proof of processing loss or yield change. Do not classify absent bag increments as zero outputs or infer successful/failed casts from inventory changes alone; reconcile cast-linked loot receipts and refund events with stable inventory if source overlaps affected period. No material rates, eligibility or quantities admitted."
+    }
+  ],
+  "next_concrete_step": "Seek genuinely new public participant cast-linked receipts or accepted community intake, not repeats of exhausted source searches. For any Dec 9+ source reporting bag deltas only, reconcile loot, cast, refund and stable-inventory evidence; do not infer zeros or actual operations from missing bag increments. Prioritize 272246 eligibility/current variant, 237362/237363, 242608/242712 and 236761/245807/245808.",
+  "commit_sha": null,
+  "verified_commit_sha": "9746953fe041a89faef9e6d616cb127aa96e2aaa",
+  "commit_note": "Prior immutable checkpoint 9746953fe041a89faef9e6d616cb127aa96e2aaa exact text matches latest owned blob 941667bf686da62cd8d64cc9a827c5bef5906e58. Containing commit cannot self-reference; verify new checkpoint by immutable readback.",
+  "new_leads_screened": [
+    {
+      "url": "https://eu.forums.blizzard.com/en/wow/t/bug-recently-obtained-items-disappeared-from-my-bags/649361",
+      "related_sources": [
+        "https://us.forums.blizzard.com/en/wow/t/no-midnight-profession-knowledge-point-tokens-for-certain-weeklies-and-patron-orders/2444395",
+        "https://eu.forums.blizzard.com/en/wow/t/items-dissapearing-wow-midnight/649410",
+        "https://eu.forums.blizzard.com/en/wow/t/new-bug-items-going-missing-in-bags-after-transferring-them-from-bank/649378",
+        "https://wowgoldshop.eu/news/wow-midnight-items-missing-from-bags-blizzard-investigating/"
+      ],
+      "screened_on": "2026-12-10T20:16:32.197Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045"
+      ],
+      "disposition": "new_collection_integrity_warning_not_target_processing_measurement",
+      "source_reported": {
+        "reported_event_date": "2026-12-09",
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "New Dec 9 direct player reports on Retail forums describe crafted Light’s Potential potions appearing in loot history but absent from bags, other crafting outputs absent, and backpack contents reappearing or reshuffling on relog. US report separately describes missing profession knowledge rewards and partial reappearance after relog. EU customer-support topic 649410 was merged into 649361; not an independent cohort. Dec 10 third-party report attributes acknowledgement to Blizzard, but original blue response not retrieved and secondary page direct access failed; no verified fix time, affected build or scope for DE/prospecting/milling. These are inventory-observation integrity cautions, not proof of processing loss or yield change. Do not classify absent bag increments as zero outputs or infer successful/failed casts from inventory changes alone; reconcile cast-linked loot receipts and refund events with stable inventory if source overlaps affected period. No material rates, eligibility or quantities admitted."
     }
   ],
   "catalogue_checkpoint": {
@@ -27458,14 +27494,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "9f381a18cffbec9a29f1c8f1f34c2c4d6cbdceb9",
+  "previous_verified_status_commit_sha": "9746953fe041a89faef9e6d616cb127aa96e2aaa",
   "current_search_delta": {
     "channels": [
-      "Refreshed current branch 3ed462ad798cf0045153bef1d93b1b5de1b9c28a; required README, evidence-format, mechanics, worker role and queue retrieved; six open Midnight tasks reviewed. Prior immutable status checkpoint 9f381a18cffbec9a29f1c8f1f34c2c4d6cbdceb9 exact text matches latest owned file.",
-      "Post-cutoff public search across DE, prospecting and milling surfaced no new player cohort; Sintezza, Anvilbook, CopyMeChat and Disenchant Buddy already screened, not re-transcribed. Recent repository issue search returned no results; not evidence that no private data exists.",
-      "Previously held WoWDB Profiler Dec 2 release now confirmed by specific publisher file and tagged upstream source; examined item loot aggregation and build-reset semantics. Collector metadata and code are not new material observations."
+      "Refreshed branch and read required README, evidence-format, mechanics, worker and current queue; reviewed six open Midnight tasks without recataloguing cutoff corpus. Prior checkpoint exact readback verified.",
+      "Recent player reports, public forums and indexed sources screened across DE, ore prospecting and herb milling. Existing Cardinalai/JD3K and market-source results not re-transcribed; Runecloth Belt/Forever results excluded. Repository issue search updated since Dec 9 returned no results.",
+      "New Dec 9 Retail inventory integrity reports inspected; target processing-specific impact and official fix timing unverified."
     ],
-    "result": "Zero new independent Midnight cohorts and zero numerical fields advanced. No evidence file created. Current-client eligibility, per-rank completed cast denominators, per-output zeros/hits/quantities and at-cast profiles remain unresolved.",
+    "result": "Zero new independent Midnight cohorts or numerical fields advanced. New collection-integrity caution for post-reset inventory-only observations; no effect on measured historical cohorts established. No new evidence JSONL.",
     "new_unique_leads": 1
   }
 }
