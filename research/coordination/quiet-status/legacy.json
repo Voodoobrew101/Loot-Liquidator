@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-10T01:41:07.684Z",
+  "updated_at": "2026-12-10T02:42:20.571Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,31 +20,30 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "release_delta_screen",
+      "kind": "source_capture_screen",
       "measured": false,
-      "source": "Disenchant Crafted Items 3.0.3",
-      "note": "GetItemInfo update only; documented available-item count/clicks not completed operation records."
+      "source": "Kiwi Farm 2.29 / pinned master",
+      "note": "ItemLink-keyed session loot quantity, conditional on available price and rarity; no input-linked processing denominator or zero events in inspected loot handler."
     },
     {
-      "kind": "source_scope_screen",
+      "kind": "release_delta_screen",
       "measured": false,
-      "source": "EasyMill 1.1.0",
-      "note": "MoP Classic 5.5.0; explicitly includes simulation mode; no Retail cohort."
+      "source": "Gathering 2.91",
+      "note": "Restored lifetime stats/profile management, no documented new processing receipt."
     }
   ],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/disenchant-crafted-items/files/9956537",
-    "https://www.curseforge.com/wow/addons/disenchant-crafted-items",
-    "https://www.curseforge.com/wow/addons/easymill",
-    "https://www.wowaddons.net/inscription/",
-    "https://www.wowaddons.net/tag/enchanting/"
+    "https://www.curseforge.com/wow/addons/kiwifarm/files/10036398",
+    "https://www.curseforge.com/wow/addons/kiwifarm",
+    "https://github.com/michaelnpsp/KiwiFarm/blob/b54da76dc08230a97f0a6680b9647fd35423cac1/KiwiFarm.lua#L1262-L1295",
+    "https://www.curseforge.com/wow/addons/gathering/files/10145811"
   ],
   "numeric_summary": "No new measured cohorts, input/output identities or numerical fields.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "5ce262229403ccfe689717f66b64f0bca8e77c3f",
-  "verified_commit_sha": "5ce262229403ccfe689717f66b64f0bca8e77c3f",
+  "verified_parent_sha": "55aad50350bf3da1bfa9d1f3b9666498bd2f9de0",
+  "verified_commit_sha": "55aad50350bf3da1bfa9d1f3b9666498bd2f9de0",
   "commit_note": "verified_commit_sha records inspected pre-write head; resulting status commit/blob verified separately. No self-referential SHA.",
   "backlog_triage": {
     "admitted": 0,
@@ -4428,10 +4427,21 @@
       ],
       "disposition": "New release and acquisition-source scope screens; no eligible independent cohort",
       "reason": "Refreshed and read v3 README, evidence format, mechanics, worker and legacy queue at 5ce262229403ccfe689717f66b64f0bca8e77c3f. New-to-owned-ledger post-cutoff release screen: Sunsequent Disenchant Crafted Items 3.0.3, Dec 1 2026, file 9956537, lists Retail 12.1.5 and seven other client versions (compatibility, not observation builds). Direct file changelog line 225 only updates GetItemInfo calls. Author project description lines 192–221 documents crafted-item selection, available bag-item count, one action per click, avoidance of repeated targets and optional autoloot; not a published operation ledger or evidence that target gear was processed. Do not equate availability counts or clicks with confirmed casts. New-to-owned-ledger EasyMill author listing: _rootkit version 1.1.0 July 28 2025, project 1302997, explicitly MoP Classic 5.5.0 and includes preview/test mode that does not use herbs. Exclude simulated batches and non-Retail source from measured Retail evidence. No code/package audit of either, no claim about undocumented functionality. Alternative addon index wowaddons.net inscription/enchanting pages surfaced already screened ProspectMate, Prospect Me, Somora, Profession Assistance and other queues; no public original target operation rows. Exact-name and post-cutoff searches across public indexes, Reddit and Blizzard forums returned historical/model tables and market listings; no new eligible original receipts. Repository issue search updated >= Dec 9 returned no issues. T0053 identity remains done; no reweighting of original or cutoff cohorts. No new target input/output IDs, N/H/Q, zeros, refunds, conditional histogram, actual itemLink/eligibility, skill/spec, collection build/hotfix or independent mean. No new evidence JSONL, prices, gameplay, code, schedule, production or catalogue changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://www.curseforge.com/wow/addons/kiwifarm/files/10036398",
+        "https://www.curseforge.com/wow/addons/kiwifarm",
+        "https://github.com/michaelnpsp/KiwiFarm/blob/b54da76dc08230a97f0a6680b9647fd35423cac1/KiwiFarm.lua#L1262-L1295",
+        "https://www.curseforge.com/wow/addons/gathering/files/10145811"
+      ],
+      "disposition": "New capture-source audit and changed release screen; no qualifying numerical cohort",
+      "reason": "Refreshed and read v3 README, evidence format, mechanics, worker and legacy queue at 55aad50350bf3da1bfa9d1f3b9666498bd2f9de0. New-to-owned-ledger Kiwi Farm 2.29 Retail file 10036398 (Dec 4, 2026; 12.1.7/12.1.5 compatibility only) release describes mob-count handling and pull duration, not processing receipts. Pinned public master b54da76dc08230a97f0a6680b9647fd35423cac1, KiwiFarm.lua blob 4441f6cfe474eaf9c6961a1b1cc3b6b108ff7f4b: session starts registering CHAT_MSG_LOOT; lines 1262–1295 aggregate quantity and valuation by looted itemLink only, and only if item price and rarity are available; no consumed input, completed cast, zero, refund or per-operation material link in this handler. Disenchant price paths use external Auctionator/Aux/Goldwright/TSM estimates, not an independent observed yield model. Do not treat session output quantity or mob counts as completed operation N. Source inspected, not executed; distributed release not independently inspected or equated to pinned master. Changed release trigger for previously screened Gathering: 2.91 Dec 8 file 10145811 restores lifetime stats and changes profile management, no documented new input-linked processing ledger. Lifetime totals are not target receipts; package not inspected. Fresh named and post-cutoff Retail receipt searches returned historical Arcane Dust references, market listings and already-screened acquisition families, no new independent target cohorts. Repository issue search is:issue updated >= Dec 9 returned zero results. T0053 identity done. No new exact IDs, N/H/Q, known zeros, conditional ranges/histograms, refunds, skill/spec, exact variant eligibility or collection build/hotfix; no evidence JSONL, prices, gameplay, schedules, code, production or catalogue changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published input-linked Retail operation receipts or Master-reviewed community exports. Reopen screened source families only with changed relevant data; target completed N/H/Q, zeros, profile, and refunds remain unknown.",
+  "next_concrete_step": "Seek newly published input-linked Retail operation receipts or Master-reviewed community exports; reopen source families only when relevant capture or original data changes. Target completed N/H/Q, zeros, profile and refunds remain unknown.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4440,15 +4450,14 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/disenchant-crafted-items/files/9956537",
-    "https://www.curseforge.com/wow/addons/disenchant-crafted-items",
-    "https://www.curseforge.com/wow/addons/easymill",
-    "https://www.wowaddons.net/inscription/",
-    "https://www.wowaddons.net/tag/enchanting/"
+    "https://www.curseforge.com/wow/addons/kiwifarm/files/10036398",
+    "https://www.curseforge.com/wow/addons/kiwifarm",
+    "https://github.com/michaelnpsp/KiwiFarm/blob/b54da76dc08230a97f0a6680b9647fd35423cac1/KiwiFarm.lua#L1262-L1295",
+    "https://www.curseforge.com/wow/addons/gathering/files/10145811"
   ],
   "latest_run_source_date": "2026-12-09",
-  "latest_run": "Refreshed and read v3 README, evidence format, mechanics, worker and legacy queue at 5ce262229403ccfe689717f66b64f0bca8e77c3f. New-to-owned-ledger post-cutoff release screen: Sunsequent Disenchant Crafted Items 3.0.3, Dec 1 2026, file 9956537, lists Retail 12.1.5 and seven other client versions (compatibility, not observation builds). Direct file changelog line 225 only updates GetItemInfo calls. Author project description lines 192–221 documents crafted-item selection, available bag-item count, one action per click, avoidance of repeated targets and optional autoloot; not a published operation ledger or evidence that target gear was processed. Do not equate availability counts or clicks with confirmed casts. New-to-owned-ledger EasyMill author listing: _rootkit version 1.1.0 July 28 2025, project 1302997, explicitly MoP Classic 5.5.0 and includes preview/test mode that does not use herbs. Exclude simulated batches and non-Retail source from measured Retail evidence. No code/package audit of either, no claim about undocumented functionality. Alternative addon index wowaddons.net inscription/enchanting pages surfaced already screened ProspectMate, Prospect Me, Somora, Profession Assistance and other queues; no public original target operation rows. Exact-name and post-cutoff searches across public indexes, Reddit and Blizzard forums returned historical/model tables and market listings; no new eligible original receipts. Repository issue search updated >= Dec 9 returned no issues. T0053 identity remains done; no reweighting of original or cutoff cohorts. No new target input/output IDs, N/H/Q, zeros, refunds, conditional histogram, actual itemLink/eligibility, skill/spec, collection build/hotfix or independent mean. No new evidence JSONL, prices, gameplay, code, schedule, production or catalogue changes.",
+  "latest_run": "Refreshed and read v3 README, evidence format, mechanics, worker and legacy queue at 55aad50350bf3da1bfa9d1f3b9666498bd2f9de0. New-to-owned-ledger Kiwi Farm 2.29 Retail file 10036398 (Dec 4, 2026; 12.1.7/12.1.5 compatibility only) release describes mob-count handling and pull duration, not processing receipts. Pinned public master b54da76dc08230a97f0a6680b9647fd35423cac1, KiwiFarm.lua blob 4441f6cfe474eaf9c6961a1b1cc3b6b108ff7f4b: session starts registering CHAT_MSG_LOOT; lines 1262–1295 aggregate quantity and valuation by looted itemLink only, and only if item price and rarity are available; no consumed input, completed cast, zero, refund or per-operation material link in this handler. Disenchant price paths use external Auctionator/Aux/Goldwright/TSM estimates, not an independent observed yield model. Do not treat session output quantity or mob counts as completed operation N. Source inspected, not executed; distributed release not independently inspected or equated to pinned master. Changed release trigger for previously screened Gathering: 2.91 Dec 8 file 10145811 restores lifetime stats and changes profile management, no documented new input-linked processing ledger. Lifetime totals are not target receipts; package not inspected. Fresh named and post-cutoff Retail receipt searches returned historical Arcane Dust references, market listings and already-screened acquisition families, no new independent target cohorts. Repository issue search is:issue updated >= Dec 9 returned zero results. T0053 identity done. No new exact IDs, N/H/Q, known zeros, conditional ranges/histograms, refunds, skill/spec, exact variant eligibility or collection build/hotfix; no evidence JSONL, prices, gameplay, schedules, code, production or catalogue changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek newly published input-linked Retail operation receipts or Master-reviewed community exports. Reopen screened source families only with changed relevant data; target completed N/H/Q, zeros, profile, and refunds remain unknown.",
+  "next": "Seek newly published input-linked Retail operation receipts or Master-reviewed community exports; reopen source families only when relevant capture or original data changes. Target completed N/H/Q, zeros, profile and refunds remain unknown.",
   "previous_run_model_summary": "No model or correction admitted; prior evidence preserved."
 }
