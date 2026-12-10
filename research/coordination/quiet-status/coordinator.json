@@ -1,52 +1,51 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-10T02:00:35.133Z",
-  "status": "active_dragonflight_scoped_category_review_no_new_numeric_admission",
+  "updated_at": "2026-12-10T03:09:58.140Z",
+  "status": "active_tww_native_scope_and_midnight_variant_context_no_numeric_admission",
   "task_ids": [
-    "DF-DE-202502 (local coordination scope; no queue modification)"
+    "TWW-DE-223549 (local scope review; no queue change)",
+    "T0026",
+    "T0049"
   ],
   "exact_gaps_targeted": [
-    "Determine whether the new Dragonflight worker item 202502 source lead is an exact identity gap or already has a candidate category model; distinguish displayed occurrence rows from operation evidence and keep PTR/variant aliases separate from independent measurements."
+    "223549: distinguish exact native mapping, generic category band and numerical baseline availability; verify item level ambiguity without treating provider occurrences as measured casts.",
+    "272246: corroborate difference between base item and current displayed gear level without assuming at-cast eligibility."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "static_category_scope_reconciliation",
-      "inputItemID": 202502,
-      "exactNativeMapMatch": false,
-      "exactAliasMatch": false,
-      "candidateGearKey": "gear:9:4:armor",
-      "candidateNativeBand": 310,
-      "candidateRecordID": "evidence:category:Disenchant:gear:9:4:armor:x1:scope:0fe2a5e798ae",
-      "candidateOutputIDs": [
-        194124,
-        200113
-      ],
-      "additionalHeldNamedOutput": "Chromatic Dust",
-      "newIndependentCohorts": 0,
+      "inputItemID": 223549,
+      "kind": "static_identity_scope",
+      "candidateBand": 317,
+      "exactItemMatch": false,
+      "exactCategoryKeyTextMatch": false,
+      "admitted": false
+    },
+    {
+      "inputItemID": 272246,
+      "kind": "secondary_variant_context",
+      "reportedDisplayedLevel": 334,
+      "basePreviewLevel": 206,
       "admitted": false
     }
   ],
   "source_links": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/afb9da1e84620628d42236efa6bbd32befaeed43/research/coordination/quiet-status/dragonflight.json",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/72e902c54dc7659d700ab0d1537f411ce7b5e346/research/coordination/quiet-status/war-within.json",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-item-categories.lua",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-category-baselines.lua",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/research/reviewed-operation-aliases.json",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_build_review.py",
-    "https://www.wowhead.com/ptr/item=202502/coils-of-the-vermillion-forge",
-    "https://www.wowhead.com/ptr-2/item=202502/coils-of-the-vermillion-forge?bonus=7982",
-    "https://www.wowhead.com/item=202502/coils-of-the-vermillion-forge"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/72e902c54dc7659d700ab0d1537f411ce7b5e346/research/v3/evidence/master/backlog-catalogue-20261120/final-source-decisions.json",
+    "https://legacyofwarcraft.com/db/retail/item/223549.html",
+    "https://www.wowhead.com/ptr-2/item=223549/algari-greatsword",
+    "https://www.mythicdrake.com/items/item-272246/",
+    "https://gamgem.com/world-of-warcraft/items/miststalkers-wristbands",
+    "https://wowauctionhouse.com/guides/midnight-enchanting-shards-and-enchants/"
   ],
   "evidence_files": [],
-  "previous_checkpoint": {
-    "updated_at": "2026-12-10T01:07:47.524Z",
-    "status": "active_ranked_weapon_scope_review_no_new_numeric_admission",
-    "commit": "f205faddae0faea706fc6bf8d9a6ba01af41088d",
-    "blob": "35d0de031a3c40e229007ed2f44fc89959c7c4fb"
-  },
-  "verified_commit_sha": "afb9da1e84620628d42236efa6bbd32befaeed43",
-  "verified_commit_sha_scope": "Pinned research revision containing the worker status examined; main category and source-review files separately pinned; not current runtime verification.",
-  "checked_research_branch_head_before_status_write": "afb9da1e84620628d42236efa6bbd32befaeed43",
+  "previous_checkpoint": "490c4bd1b6e29d0a3f90f12a44185ceaad1147f9",
+  "verified_commit_sha": "72e902c54dc7659d700ab0d1537f411ce7b5e346",
+  "verified_commit_sha_scope": "Immutable research head checked immediately before status write; no runtime execution.",
+  "checked_research_branch_head_before_status_write": "72e902c54dc7659d700ab0d1537f411ce7b5e346",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -62,21 +61,14 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "newIndependentCohorts": 0,
-    "newNumericalAdmissions": 0,
-    "workerReportsRead": 4,
-    "automationResultRetrieval": "Four direct get attempts returned action not found; worker repository receipts read instead.",
-    "existingCI": [
-      {
-        "id": 48450422556,
-        "head": "afb9da1e84620628d42236efa6bbd32befaeed43",
-        "conclusion": "success"
-      }
-    ],
-    "staticCategoryFilesRead": 3,
-    "canonicalBuildExecuted": false,
-    "liveClientExecuted": false,
-    "coverageMeasured": false
+    "workerAutomationResults": "All four latest worker results retrieved directly: Midnight, War Within, Dragonflight, Legacy completed; no new numerical admissions.",
+    "mainPushCI": {
+      "runID": 47545558326,
+      "conclusion": "success",
+      "executedByManager": false
+    },
+    "runtimeTestsExecuted": false,
+    "staticReview": true
   },
   "blockers": [
     "250014: worker recovered two linked ranks and positive stack endpoints; no exact 250014 identity in three scoped catalogue artifacts or three checked main source-scope/alias files. This does not establish absence from all research or runtime. Source epoch, original complete operations, actual at-cast item profile, eligibility, and overlap with earlier anonymous 23 snapshot unresolved. No additive sample or measured yield; no assumption of zero for 27 minus 26.",
@@ -88,7 +80,8 @@
     "Four ranked worker snapshots: direct web text omits raw listview data; actual at-cast item variant/epoch, source coverage, event attribution and denominators unknown. 250001 same-name fact collapsed ranks; 250021 PTR variant lineage unknown; no additive evidence. Four derived conditional stack means not unconditional EV.",
     "248072/248076/248064: eight worker-recovered ranked rows and four conditional stack means, six unchanged aggregate row count/denominator matches for Glaive and Baton. Mace live 23 differs from old PTR 21; existing catalogue already preserves two old rows as source occurrence facts without model IDs. Full receipts, at-cast variant/build/skill, raw HTML independent review and compiled effect unverified. No additive casts or EV.",
     "202502: identical provider tables across PTR variants not independent; live indexed page omits numerical table. No exact native category/alias entry in checked main files. Existing Dragonflight epic armor category only a candidate, with measured retained subset, unknown operation applicability to this item, and no dust output in that record; do not infer excluded dust, change model, or combine counts. Actual item-at-cast rarity, native variant, successful-operation denominator, source epochs and profiles unresolved.",
-    "Direct automation run-result retrieval failed (action not found); no schedule changes. Worker checkpoint files and existing CI only verified."
+    "Direct automation run-result retrieval failed (action not found); no schedule changes. Worker checkpoint files and existing CI only verified.",
+    "223549: exact source rank links, completed operations, total quantities, source epoch, item variant and eligible at-cast profile unresolved. Native band 317 exists but no exact category key match in inspected baseline text; runtime fallback not tested."
   ],
   "exhausted_sources": [
     {
@@ -297,8 +290,8 @@
       "reason": "Old 21-denominator indexed snapshot corroborated and reviewed; do not repeat unchanged query. Reopen with original operation receipt or independently useful scope evidence."
     }
   ],
-  "next_concrete_step": "Seek new original, input-linked Retail processing receipts or independent published per-input means; for 202502 reopen only if raw linked table or original variant-qualified ledger becomes available, or scoped consumer test demonstrates an actual missing supported valuation. Do not repeat unchanged PTR variants or duplicate worker/source catalogue ownership.",
-  "publication_screen": "Fresh public search returned previously reviewed JD3K, GoldMaker, market/guide references and older player posts; no new independent Retail operation receipt identified.",
+  "next_concrete_step": "Seek new original input-linked receipts or credible per-input means. For 223549 reopen only on rank-linked raw rows plus original scope/denominator or an isolated actual consumer test identifying a missing supported valuation. For 272246 seek exact item link and observed at-cast context, not another generic gear page. Preserve worker and catalogue ownership.",
+  "publication_screen": "Fresh source screen found market guide dated Dec 2 with no numeric conversion coefficients and inaccurate/inapplicable rank generalizations; no original Retail operation receipt. Forever sources excluded. Newly inspected item pages used only for identity context.",
   "archive": {
     "purpose": "Lossless status compaction by immutable Git reference; no original evidence or Git history removed. Exact archived entries remain authoritative for dedupe, unresolved tasks, corrections and historic findings.",
     "commit": "b465ac79c170a71c78d4a0b505b705d974d6bccb",
@@ -7334,6 +7327,151 @@
       "https://www.wowhead.com/ptr/item=202502/coils-of-the-vermillion-forge",
       "https://www.wowhead.com/ptr-2/item=202502/coils-of-the-vermillion-forge?bonus=7982",
       "https://www.wowhead.com/item=202502/coils-of-the-vermillion-forge"
+    ]
+  },
+  "latest_dec10_tww_223549_native_scope": {
+    "checkedAt": "2026-12-10T03:09:58.140Z",
+    "priorSummary": {
+      "updated_at": "2026-12-10T02:00:35.133Z",
+      "status": "active_dragonflight_scoped_category_review_no_new_numeric_admission",
+      "task_ids": [
+        "DF-DE-202502 (local coordination scope; no queue modification)"
+      ],
+      "exact_gaps_targeted": [
+        "Determine whether the new Dragonflight worker item 202502 source lead is an exact identity gap or already has a candidate category model; distinguish displayed occurrence rows from operation evidence and keep PTR/variant aliases separate from independent measurements."
+      ],
+      "newly_verified_fields_cohorts": [
+        {
+          "kind": "static_category_scope_reconciliation",
+          "inputItemID": 202502,
+          "exactNativeMapMatch": false,
+          "exactAliasMatch": false,
+          "candidateGearKey": "gear:9:4:armor",
+          "candidateNativeBand": 310,
+          "candidateRecordID": "evidence:category:Disenchant:gear:9:4:armor:x1:scope:0fe2a5e798ae",
+          "candidateOutputIDs": [
+            194124,
+            200113
+          ],
+          "additionalHeldNamedOutput": "Chromatic Dust",
+          "newIndependentCohorts": 0,
+          "admitted": false
+        }
+      ],
+      "source_links": [
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/afb9da1e84620628d42236efa6bbd32befaeed43/research/coordination/quiet-status/dragonflight.json",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-item-categories.lua",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-category-baselines.lua",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/research/reviewed-operation-aliases.json",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tools/research_build_review.py",
+        "https://www.wowhead.com/ptr/item=202502/coils-of-the-vermillion-forge",
+        "https://www.wowhead.com/ptr-2/item=202502/coils-of-the-vermillion-forge?bonus=7982",
+        "https://www.wowhead.com/item=202502/coils-of-the-vermillion-forge"
+      ],
+      "evidence_files": [],
+      "previous_checkpoint": {
+        "updated_at": "2026-12-10T01:07:47.524Z",
+        "status": "active_ranked_weapon_scope_review_no_new_numeric_admission",
+        "commit": "f205faddae0faea706fc6bf8d9a6ba01af41088d",
+        "blob": "35d0de031a3c40e229007ed2f44fc89959c7c4fb"
+      },
+      "verified_commit_sha": "afb9da1e84620628d42236efa6bbd32befaeed43",
+      "verified_commit_sha_scope": "Pinned research revision containing the worker status examined; main category and source-review files separately pinned; not current runtime verification.",
+      "checked_research_branch_head_before_status_write": "afb9da1e84620628d42236efa6bbd32befaeed43",
+      "validation_this_run": {
+        "newIndependentCohorts": 0,
+        "newNumericalAdmissions": 0,
+        "workerReportsRead": 4,
+        "automationResultRetrieval": "Four direct get attempts returned action not found; worker repository receipts read instead.",
+        "existingCI": [
+          {
+            "id": 48450422556,
+            "head": "afb9da1e84620628d42236efa6bbd32befaeed43",
+            "conclusion": "success"
+          }
+        ],
+        "staticCategoryFilesRead": 3,
+        "canonicalBuildExecuted": false,
+        "liveClientExecuted": false,
+        "coverageMeasured": false
+      },
+      "publication_screen": "Fresh public search returned previously reviewed JD3K, GoldMaker, market/guide references and older player posts; no new independent Retail operation receipt identified.",
+      "next_concrete_step": "Seek new original, input-linked Retail processing receipts or independent published per-input means; for 202502 reopen only if raw linked table or original variant-qualified ledger becomes available, or scoped consumer test demonstrates an actual missing supported valuation. Do not repeat unchanged PTR variants or duplicate worker/source catalogue ownership."
+    },
+    "workerBlob": "75fec295edb8a4d7ae3582c7563ab186c2aab7e6",
+    "workerUpdatedAt": "2026-12-10T02:19:19.786Z",
+    "workerReportedTable": {
+      "inputItemID": 223549,
+      "displayedDenominator": 175,
+      "stormDustCounts": [
+        135,
+        24,
+        3
+      ],
+      "gleamingShardCounts": [
+        10,
+        3
+      ],
+      "sumPositiveOccurrences": 175,
+      "rankIDs": null,
+      "completedCasts": null,
+      "totalQuantity": null,
+      "zeroOutcomes": null,
+      "atCastProfile": null
+    },
+    "independentItemCheck": {
+      "quality": "uncommon",
+      "type": "two-hand sword",
+      "mirrorHeadlineItemLevel": 545,
+      "mirrorTooltipItemLevel": 79,
+      "ptrTooltipItemLevel": 79,
+      "sourceTableRetrieved": false,
+      "interpretation": "Conflicting page-level versus tooltip levels are not actual at-cast levels; no inference of exact variant or completed operations. Equality of positive occurrence sum and displayed denominator does not establish exclusivity, zeros or measured casts."
+    },
+    "nativeMap": {
+      "blob": "cd1ee4d8c4c4d1fc0a9ee345a81ac2725b86744e",
+      "exactItemMatch": false,
+      "candidateBand": {
+        "key": "gear:10:2:weapon",
+        "id": 317,
+        "min": 1,
+        "max": 999
+      }
+    },
+    "categoryBaseline": {
+      "blob": "3e583e8444248b7c9afca94d418b67478554154b",
+      "exactCandidateKeyTextMatches": 0,
+      "scope": "Static text check only; other model sources and runtime path not tested."
+    },
+    "catalogue": {
+      "blob": "b820d68e9447acd484e78831dd534b8d30c7f79f",
+      "exactItemIDTextMatches": 0
+    },
+    "aliases": {
+      "blob": "53a11e79759159a4b4784b15a6020951a2c62d65",
+      "exactItemIDTextMatches": 0
+    },
+    "midnightVariantContext": {
+      "itemID": 272246,
+      "basePreviewLevel": 206,
+      "baseSourceReportedRead": "2026-11-03",
+      "otherSiteDisplayedLevel": 334,
+      "otherSiteSampleDate": "2026-12-09",
+      "notes": "MythicDrake reports usage 2/25 Balance and 1/25 Havoc; no exact equipped item link, historical at-cast profile or operation outcome. GamGem attributes base preview to Blizzard API; native map independently lists 206. No new measured sample; loadout counts are not processing denominators."
+    },
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/72e902c54dc7659d700ab0d1537f411ce7b5e346/research/coordination/quiet-status/war-within.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-item-categories.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-category-baselines.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/research/reviewed-operation-aliases.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/72e902c54dc7659d700ab0d1537f411ce7b5e346/research/v3/evidence/master/backlog-catalogue-20261120/final-source-decisions.json",
+      "https://legacyofwarcraft.com/db/retail/item/223549.html",
+      "https://www.wowhead.com/ptr-2/item=223549/algari-greatsword",
+      "https://www.mythicdrake.com/items/item-272246/",
+      "https://gamgem.com/world-of-warcraft/items/miststalkers-wristbands",
+      "https://wowauctionhouse.com/guides/midnight-enchanting-shards-and-enchants/"
     ]
   }
 }
