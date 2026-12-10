@@ -1,51 +1,38 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-10T03:09:58.140Z",
-  "status": "active_tww_native_scope_and_midnight_variant_context_no_numeric_admission",
+  "updated_at": "2026-12-10T04:05:44.094Z",
+  "status": "active_existing_tww_category_candidates_located_no_new_numeric_admission",
   "task_ids": [
-    "TWW-DE-223549 (local scope review; no queue change)",
-    "T0026",
-    "T0049"
+    "TWW-DE-223549 (local shipped candidate scope; no queue change)"
   ],
   "exact_gaps_targeted": [
-    "223549: distinguish exact native mapping, generic category band and numerical baseline availability; verify item level ambiguity without treating provider occurrences as measured casts.",
-    "272246: corroborate difference between base item and current displayed gear level without assuming at-cast eligibility."
+    "Distinguish absence from separate generated category-baseline file from absence of compiled runtime candidates; determine whether exact item identity is required by selector."
   ],
   "newly_verified_fields_cohorts": [
     {
       "inputItemID": 223549,
-      "kind": "static_identity_scope",
-      "candidateBand": 317,
-      "exactItemMatch": false,
-      "exactCategoryKeyTextMatch": false,
-      "admitted": false
-    },
-    {
-      "inputItemID": 272246,
-      "kind": "secondary_variant_context",
-      "reportedDisplayedLevel": 334,
-      "basePreviewLevel": 206,
+      "kind": "compiled_candidate_scope",
+      "gearKey": "gear:10:2:weapon",
+      "recordsWithNumericExpectedQuantity": 11,
+      "recordsWithoutNumericExpectedQuantity": 6,
+      "existingLegacyMean": 2.25,
+      "existingLegacyOutputID": 219946,
       "admitted": false
     }
   ],
   "source_links": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/72e902c54dc7659d700ab0d1537f411ce7b5e346/research/coordination/quiet-status/war-within.json",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-item-categories.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-category-baselines.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/research/reviewed-operation-aliases.json",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/72e902c54dc7659d700ab0d1537f411ce7b5e346/research/v3/evidence/master/backlog-catalogue-20261120/final-source-decisions.json",
-    "https://legacyofwarcraft.com/db/retail/item/223549.html",
-    "https://www.wowhead.com/ptr-2/item=223549/algari-greatsword",
-    "https://www.mythicdrake.com/items/item-272246/",
-    "https://gamgem.com/world-of-warcraft/items/miststalkers-wristbands",
-    "https://wowauctionhouse.com/guides/midnight-enchanting-shards-and-enchants/"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/LootLiquidator/ItemDBRuntime.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/LootLiquidator/Database.lua#L716-L723",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/LootLiquidator/Database.lua#L1126-L1208",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/tests/test_disenchant_category_runtime.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/6e2340dbdcee6f62540977c8ba63579d6ea124a2/research/coordination/quiet-status/war-within.json"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "490c4bd1b6e29d0a3f90f12a44185ceaad1147f9",
-  "verified_commit_sha": "72e902c54dc7659d700ab0d1537f411ce7b5e346",
-  "verified_commit_sha_scope": "Immutable research head checked immediately before status write; no runtime execution.",
-  "checked_research_branch_head_before_status_write": "72e902c54dc7659d700ab0d1537f411ce7b5e346",
+  "previous_checkpoint": "f5c3331e0fadb14ac3cccda9c514b98e64c6b19b",
+  "verified_commit_sha": "6e2340dbdcee6f62540977c8ba63579d6ea124a2",
+  "verified_commit_sha_scope": "Research head and owned file checked immediately before status update. Shipped compiled data separately pinned to main; no addon execution.",
+  "checked_research_branch_head_before_status_write": "6e2340dbdcee6f62540977c8ba63579d6ea124a2",
   "main_head_checked": "f9596b0130c043778fc336436db6f491c7bb17a3",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -61,14 +48,18 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "workerAutomationResults": "All four latest worker results retrieved directly: Midnight, War Within, Dragonflight, Legacy completed; no new numerical admissions.",
+    "workerAutomationResults": "All four latest results directly retrieved and completed, matching repository checkpoint scope; zero new admissions reported.",
     "mainPushCI": {
       "runID": 47545558326,
       "conclusion": "success",
       "executedByManager": false
     },
+    "staticReview": true,
+    "compiledExactGearKeyMatches": 17,
     "runtimeTestsExecuted": false,
-    "staticReview": true
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
+    "pr22and23": "closed unmerged; no operation taken"
   },
   "blockers": [
     "250014: worker recovered two linked ranks and positive stack endpoints; no exact 250014 identity in three scoped catalogue artifacts or three checked main source-scope/alias files. This does not establish absence from all research or runtime. Source epoch, original complete operations, actual at-cast item profile, eligibility, and overlap with earlier anonymous 23 snapshot unresolved. No additive sample or measured yield; no assumption of zero for 27 minus 26.",
@@ -81,7 +72,8 @@
     "248072/248076/248064: eight worker-recovered ranked rows and four conditional stack means, six unchanged aggregate row count/denominator matches for Glaive and Baton. Mace live 23 differs from old PTR 21; existing catalogue already preserves two old rows as source occurrence facts without model IDs. Full receipts, at-cast variant/build/skill, raw HTML independent review and compiled effect unverified. No additive casts or EV.",
     "202502: identical provider tables across PTR variants not independent; live indexed page omits numerical table. No exact native category/alias entry in checked main files. Existing Dragonflight epic armor category only a candidate, with measured retained subset, unknown operation applicability to this item, and no dust output in that record; do not infer excluded dust, change model, or combine counts. Actual item-at-cast rarity, native variant, successful-operation denominator, source epochs and profiles unresolved.",
     "Direct automation run-result retrieval failed (action not found); no schedule changes. Worker checkpoint files and existing CI only verified.",
-    "223549: exact source rank links, completed operations, total quantities, source epoch, item variant and eligible at-cast profile unresolved. Native band 317 exists but no exact category key match in inspected baseline text; runtime fallback not tested."
+    "223549: exact source rank links, completed operations, total quantities, source epoch, item variant and eligible at-cast profile unresolved. Native band 317 exists but no exact category key match in inspected baseline text; runtime fallback not tested.",
+    "223549: static shipped category candidate review finds 17 gearKey entries, including 11 with numeric means; no actual item-at-cast variant/legality, source-selection outcome, profile-specific projected quantities, price environment, or rendering verified. Do not conclude absence of supported data solely from separate category baseline file. Do not interpret record count as independent cohorts."
   ],
   "exhausted_sources": [
     {
@@ -290,8 +282,8 @@
       "reason": "Old 21-denominator indexed snapshot corroborated and reviewed; do not repeat unchanged query. Reopen with original operation receipt or independently useful scope evidence."
     }
   ],
-  "next_concrete_step": "Seek new original input-linked receipts or credible per-input means. For 223549 reopen only on rank-linked raw rows plus original scope/denominator or an isolated actual consumer test identifying a missing supported valuation. For 272246 seek exact item link and observed at-cast context, not another generic gear page. Preserve worker and catalogue ownership.",
-  "publication_screen": "Fresh source screen found market guide dated Dec 2 with no numeric conversion coefficients and inaccurate/inapplicable rank generalizations; no original Retail operation receipt. Forever sources excluded. Newly inspected item pages used only for identity context.",
+  "next_concrete_step": "Prioritize genuinely new original ranked input-linked receipts or published means. For 223549, avoid further static mirror checks; reopen only with exact item variant/profile and an actual isolated selector/valuation/tooltip probe or new source receipts. No separate runtime changes or catalogue replay.",
+  "publication_screen": "No new publication search this run; focused on already-compiled candidate reachability, not repeated source scans.",
   "archive": {
     "purpose": "Lossless status compaction by immutable Git reference; no original evidence or Git history removed. Exact archived entries remain authoritative for dedupe, unresolved tasks, corrections and historic findings.",
     "commit": "b465ac79c170a71c78d4a0b505b705d974d6bccb",
@@ -7473,5 +7465,142 @@
       "https://gamgem.com/world-of-warcraft/items/miststalkers-wristbands",
       "https://wowauctionhouse.com/guides/midnight-enchanting-shards-and-enchants/"
     ]
+  },
+  "latest_dec10_tww_223549_shipped_candidate_scope": {
+    "checkedAt": "2026-12-10T04:05:44.094Z",
+    "priorSummary": {
+      "updated_at": "2026-12-10T03:09:58.140Z",
+      "status": "active_tww_native_scope_and_midnight_variant_context_no_numeric_admission",
+      "task_ids": [
+        "TWW-DE-223549 (local scope review; no queue change)",
+        "T0026",
+        "T0049"
+      ],
+      "exact_gaps_targeted": [
+        "223549: distinguish exact native mapping, generic category band and numerical baseline availability; verify item level ambiguity without treating provider occurrences as measured casts.",
+        "272246: corroborate difference between base item and current displayed gear level without assuming at-cast eligibility."
+      ],
+      "newly_verified_fields_cohorts": [
+        {
+          "inputItemID": 223549,
+          "kind": "static_identity_scope",
+          "candidateBand": 317,
+          "exactItemMatch": false,
+          "exactCategoryKeyTextMatch": false,
+          "admitted": false
+        },
+        {
+          "inputItemID": 272246,
+          "kind": "secondary_variant_context",
+          "reportedDisplayedLevel": 334,
+          "basePreviewLevel": 206,
+          "admitted": false
+        }
+      ],
+      "source_links": [
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/72e902c54dc7659d700ab0d1537f411ce7b5e346/research/coordination/quiet-status/war-within.json",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-item-categories.lua",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/disenchant-category-baselines.lua",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f9596b0130c043778fc336436db6f491c7bb17a3/database/research/reviewed-operation-aliases.json",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/72e902c54dc7659d700ab0d1537f411ce7b5e346/research/v3/evidence/master/backlog-catalogue-20261120/final-source-decisions.json",
+        "https://legacyofwarcraft.com/db/retail/item/223549.html",
+        "https://www.wowhead.com/ptr-2/item=223549/algari-greatsword",
+        "https://www.mythicdrake.com/items/item-272246/",
+        "https://gamgem.com/world-of-warcraft/items/miststalkers-wristbands",
+        "https://wowauctionhouse.com/guides/midnight-enchanting-shards-and-enchants/"
+      ],
+      "validation_this_run": {
+        "workerAutomationResults": "All four latest worker results retrieved directly: Midnight, War Within, Dragonflight, Legacy completed; no new numerical admissions.",
+        "mainPushCI": {
+          "runID": 47545558326,
+          "conclusion": "success",
+          "executedByManager": false
+        },
+        "runtimeTestsExecuted": false,
+        "staticReview": true
+      },
+      "verified_commit_sha": "72e902c54dc7659d700ab0d1537f411ce7b5e346",
+      "next_concrete_step": "Seek new original input-linked receipts or credible per-input means. For 223549 reopen only on rank-linked raw rows plus original scope/denominator or an isolated actual consumer test identifying a missing supported valuation. For 272246 seek exact item link and observed at-cast context, not another generic gear page. Preserve worker and catalogue ownership."
+    },
+    "inputItemID": 223549,
+    "scope": "Static shipped ItemDB and selector review; not executed addon or live client. Candidate assumes expansion10, uncommon quality2, weapon class2, eligible item and compatible profile.",
+    "gearKey": "gear:10:2:weapon",
+    "nativeBandCandidate": 317,
+    "mainCommit": "f9596b0130c043778fc336436db6f491c7bb17a3",
+    "compiledBlob": "90f4ac39bfa9f843476269b1f7ddd50df89ba44d",
+    "exactGearKeyOccurrences": 17,
+    "recordsWithNumericExpectedQuantity": 11,
+    "recordsWithoutNumericExpectedQuantity": 6,
+    "recordIDsWithNumericExpectedQuantity": [
+      "evidence:reviewed-backlog:dea:bfa576a7b53d3432c475810b",
+      "evidence:v3:Disenchant:229143:x1",
+      "evidence:v3:Disenchant:229147:x1",
+      "evidence:v3:Disenchant:229149:x1",
+      "evidence:v3:Disenchant:229150:x1",
+      "evidence:v3:Disenchant:229155:x1",
+      "evidence:v3:Disenchant:229162:x1",
+      "evidence:v3:Disenchant:232446:x1",
+      "evidence:v3:Disenchant:238249:x1",
+      "evidence:v3:Disenchant:gear:10:2:weapon:x1",
+      "Disenchant:gear:10:2:weapon:itemdb:fallback"
+    ],
+    "recordIDsWithoutNumericExpectedQuantity": [
+      "evidence:capture:Disenchant:227692:exp10:build70783",
+      "evidence:v3:Disenchant:225368:x1",
+      "evidence:v3:Disenchant:225374:x1",
+      "evidence:v3:Disenchant:235660:x1",
+      "evidence:v3:Disenchant:238188:x1",
+      "evidence:v3:Disenchant:238251:x1"
+    ],
+    "exampleExistingFields": [
+      {
+        "recordID": "Disenchant:gear:10:2:weapon:itemdb:fallback",
+        "outputID": 219946,
+        "expectedPerOperation": 2.25,
+        "source": "personal-observed-pooled",
+        "sourceKey": "legacy",
+        "status": "provisional",
+        "reportedRecordSamples": 4,
+        "chance": null,
+        "range": null
+      },
+      {
+        "recordID": "evidence:v3:Disenchant:gear:10:2:weapon:x1",
+        "outputID": 219947,
+        "expectedPerOperation": 0.3902830521082097,
+        "status": "measured",
+        "note": "Compiled field; not independently validated in this run. Do not interpret weighted support as original N."
+      },
+      {
+        "recordID": "evidence:reviewed-backlog:dea:bfa576a7b53d3432c475810b",
+        "outputIDs": [
+          219946,
+          219947,
+          219948
+        ],
+        "expectedPerOperation": [
+          0.8888888888888888,
+          1.4781144781144782,
+          1.1717171717171717
+        ],
+        "status": "historical",
+        "note": "Existing 297-operation source model, normalized under explicitly assumed profile; modelConfidenceCap=0 on shown field. Do not add new samples or sum with unrelated cohort."
+      }
+    ],
+    "selector": {
+      "path": "LootLiquidator/Database.lua",
+      "lines": [
+        716,
+        723,
+        1126,
+        1146,
+        1172,
+        1208
+      ],
+      "finding": "ComputeEvidenceModel includes exact f.id and physical gearKey; applies rarity/class/level band, source weight, recipe, input rank, expansion, retained/community profile and context gates. Missing exact native map does not establish missing model; selector execution and current item action legality still unverified."
+    },
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
+    "runtimeTestsExecuted": false
   }
 }
