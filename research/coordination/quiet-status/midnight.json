@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-10T08:15:26.191Z",
-  "status": "active_new_participant_search_no_independent_cohort",
+  "updated_at": "2026-12-10T09:15:38.291Z",
+  "status": "active_new_release_screened_no_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -15,8 +15,8 @@
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "272246 actual at-cast item link/ilvl305 versus generic 206, rarity and build/profile; separate vendor variant evidence from historical cast",
-    "237362/237363, 242608/242712, 237359/237361, 237364/237365, 236761/245807/245808 exact rank-linked completed operation counts, quantities, hit and zero histograms, refunds and skill/unlock context"
+    "272246: historical successful Retail casts at ilvl305 and 292 on build70783 are already documented; missing actual 305 bonus link, current-client variant eligibility, skill/complete allocation, original 140-operation Looter ledger, overlap and all-cast distribution. Base 206 is not a universal eligibility statement.",
+    "237362/237363, 242608/242712, 237359/237361, 237364/237365, 236761/245807/245808 exact rank-linked completed operations, yields, hits, zeros, refunds and at-cast skill/unlock profiles."
   ],
   "triage": [
     {
@@ -12101,20 +12101,39 @@
       "reason": "Direct publisher description and example JSON (lines 163–196) show snapshot of character/realm, profession ID/name, current/max skill and known recipes. Sample skill 100/100 is illustrative and not tied to a processing cast. No item link, completed operation, output quantity, rank, refund, zero or at-cast profile in the documented export; no archive or private saves inspected. Previously unlisted lead screened without recataloguing old evidence."
     }
   ],
-  "newly_verified_fields_or_cohorts": [],
+  "newly_verified_fields_or_cohorts": [
+    {
+      "type": "status_scope_clarification_not_new_cohort",
+      "inputItemID": 272246,
+      "source": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b6610848604f68f8f3b40834397b79ce53eb8fb5/research/integration/measured-captures/2026-11-07-pr49-mixed-rarity-41-disenchants/export-page-1.json",
+      "source_blob_sha": "6ce1a76c57391f84261f017c68cd4c4345966a2c",
+      "operationID": "Cast-3-3883-0-108241-13262-002AF010D6",
+      "contextID": "context:113",
+      "itemLevel": 292,
+      "rarity": 4,
+      "classID": 4,
+      "subClassID": 2,
+      "build": "70783",
+      "specialization": "none",
+      "allocationKnown": false,
+      "baseSkill": null,
+      "bonusSkill": null,
+      "effectiveSkill": null,
+      "outputItemID": 243605,
+      "outputRank": 1,
+      "outputQuantity": 1,
+      "independentReview": "PENDING",
+      "disposition": "Existing event context verified directly; no new cast or numerical admission. Recorded specialization none is not proof of complete node allocation."
+    }
+  ],
   "newly_verified_cohorts": [],
   "numeric_fields_advanced": [],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/ThingEngineering/wowthing-collector/blob/main/WoWthing_Collector.toc",
-    "https://github.com/ThingEngineering/wowthing-collector/blob/main/Modules/Professions.lua",
-    "https://github.com/ThingEngineering/wowthing-collector/blob/main/Modules/ProfessionTraits.lua",
-    "https://github.com/ThingEngineering/wowthing-collector/blob/main/Modules/Bags.lua",
-    "https://github.com/ThingEngineering/wowthing-collector/blob/main/Core.lua",
-    "https://www.wowaddons.net/data-export/",
-    "https://www.wowaddons.net/data-export/page/2/",
-    "https://www.curseforge.com/wow/addons/wowthing-collector"
+    "https://www.curseforge.com/wow/addons/ezdisenchant/files/10168704",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b6610848604f68f8f3b40834397b79ce53eb8fb5/research/integration/measured-captures/2026-11-06-disenchants/observations.jsonl",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b6610848604f68f8f3b40834397b79ce53eb8fb5/research/integration/measured-captures/2026-11-07-pr49-mixed-rarity-41-disenchants/export-page-1.json"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -27085,45 +27104,22 @@
         "specialization": null
       },
       "reason": "New lead from public data-export directory (both pages screened); upstream TOC and selected modules retrieved via GitHub. Professions.lua updates current/max skill and known recipes on skill-line/trade-list events; traits module records specialization snapshot; Bags.lua responds to inventory changes with delayed scans. These are character/inventory snapshots, not documented complete input-linked processing receipts; TOC has no dedicated salvage/processing module. Core inspected for relevant event registrations. No public original participant export obtained; no inference from bag deltas, no claim about uninspected modules or server-side datasets. Directory's WoWthing detail and profession tag direct retrieval failed; publisher and upstream source accessible separately. No re-cataloguing or numerical admission."
-    }
-  ],
-  "next_concrete_step": "Seek new actual participant processing receipt/accepted intake handoff with at-cast variant for 272246 and rank-specific 237362/237363, 242608/242712, Copper/Silver and milling. Do not repeat known Armory/market/recorder sources without new actual operation data. WoWthing snapshot source exhausted unless public operation-linked data appears.",
-  "commit_sha": null,
-  "verified_commit_sha": "f2c5a6c7cf992359fc809dddcdfc9bb6b6ca0d56",
-  "commit_note": "Prior immutable f2c5a6c7cf992359fc809dddcdfc9bb6b6ca0d56 exactly matches status blob 74cf27ec72225acf6d4c1bbc596c69a053025aea. This containing commit cannot self-reference; verify by immutable readback.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://github.com/ThingEngineering/wowthing-collector/blob/main/WoWthing_Collector.toc",
-      "related_sources": [
-        "https://github.com/ThingEngineering/wowthing-collector/blob/main/Modules/Professions.lua",
-        "https://github.com/ThingEngineering/wowthing-collector/blob/main/Modules/ProfessionTraits.lua",
-        "https://github.com/ThingEngineering/wowthing-collector/blob/main/Modules/Bags.lua",
-        "https://github.com/ThingEngineering/wowthing-collector/blob/main/Core.lua",
-        "https://www.wowaddons.net/data-export/",
-        "https://www.wowaddons.net/data-export/page/2/",
-        "https://www.curseforge.com/wow/addons/wowthing-collector"
-      ],
-      "screened_on": "2026-12-10T08:15:26.191Z",
+      "url": "https://www.curseforge.com/wow/addons/ezdisenchant/files/10168704",
+      "published": "2026-12-09",
+      "version": "1.5.0",
+      "screened_on": "2026-12-10T09:15:38.291Z",
       "task_ids": [
         "T0026",
-        "T0049",
-        "T0039",
-        "T0005",
-        "T0045"
+        "T0049"
       ],
-      "disposition": "held_newly_screened_collector_snapshot_not_original_operation_cohort",
+      "disposition": "excluded_new_release_forever_learning_not_retail_operation_receipt",
       "source_reported": {
-        "collector_version": "12.1.5.6",
-        "toc_interface": 120105,
-        "toc_blob_sha": "7fc5d4c80f78a0d8c920a2135be9a23cdd194be5",
-        "profession_blob_sha": "88c24d4b647f01d35351ae98288361591e604889",
-        "traits_blob_sha": "517dbcf564b696eab4d4578af0ea19aa8db3fad8",
-        "bags_blob_sha": "6808831c297a2f8ab743356b4763bd8bb249358c",
-        "core_blob_sha": "c63b0cf7ea1e302051825757fd305e257dd91",
+        "supported_retail_version": "12.1.7",
+        "supported_forever_version": "1.60.1",
         "inputItemID": null,
-        "inputRank": null,
         "outputItemID": null,
-        "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
@@ -27134,7 +27130,40 @@
         "skill": null,
         "specialization": null
       },
-      "reason": "New lead from public data-export directory (both pages screened); upstream TOC and selected modules retrieved via GitHub. Professions.lua updates current/max skill and known recipes on skill-line/trade-list events; traits module records specialization snapshot; Bags.lua responds to inventory changes with delayed scans. These are character/inventory snapshots, not documented complete input-linked processing receipts; TOC has no dedicated salvage/processing module. Core inspected for relevant event registrations. No public original participant export obtained; no inference from bag deltas, no claim about uninspected modules or server-side datasets. Directory's WoWthing detail and profession tag direct retrieval failed; publisher and upstream source accessible separately. No re-cataloguing or numerical admission."
+      "reason": "Original publisher release lines 164–209 directly inspected. Both clients supported; newly described exclusion of non-disenchantable soulbound PvP/quest/raid gear and preservation/combination of learned AH Flip Forever results expressly concern Forever. No original Retail participant receipt, target IDs, operation counts, material quantities or profile. Archive and private saves not inspected. Do not transfer Forever observations to Retail."
+    }
+  ],
+  "next_concrete_step": "Seek genuinely new participant receipt or accepted intake handoff for rank-specific ore/herb operations and current-client 272246 variants, preserving old build70783 eligibility distinction. No repeat of exhausted sources absent new payload or version; request Master review of event-context completeness rather than assuming skill or node allocation.",
+  "commit_sha": null,
+  "verified_commit_sha": "d8dad429071b281c56468fa3711d81f671b507ed",
+  "commit_note": "Prior immutable status commit exactly matches blob ccf7ae7977a3e078b94b3cf08f016f1f46e8c177. Containing commit cannot self-reference; verify via immutable readback.",
+  "new_leads_screened": [
+    {
+      "url": "https://www.curseforge.com/wow/addons/ezdisenchant/files/10168704",
+      "published": "2026-12-09",
+      "version": "1.5.0",
+      "screened_on": "2026-12-10T09:15:38.291Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_release_forever_learning_not_retail_operation_receipt",
+      "source_reported": {
+        "supported_retail_version": "12.1.7",
+        "supported_forever_version": "1.60.1",
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Original publisher release lines 164–209 directly inspected. Both clients supported; newly described exclusion of non-disenchantable soulbound PvP/quest/raid gear and preservation/combination of learned AH Flip Forever results expressly concern Forever. No original Retail participant receipt, target IDs, operation counts, material quantities or profile. Archive and private saves not inspected. Do not transfer Forever observations to Retail."
     }
   ],
   "catalogue_checkpoint": {
@@ -27150,14 +27179,15 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "f2c5a6c7cf992359fc809dddcdfc9bb6b6ca0d56",
+  "previous_verified_status_commit_sha": "d8dad429071b281c56468fa3711d81f671b507ed",
   "current_search_delta": {
     "channels": [
-      "Refreshed README, evidence-format, mechanics, worker role and queue on research branch; observed branch head 3a8b2760c3020f55b6e89e6dcf0e1fabb16f3748. Prior owned status byte-for-byte verified.",
-      "Fresh date-limited searches for DE gear, 272246, Umbral Tin and Eversong Diamond, Copper/Silver and pigments, participant posts/spreadsheets and public processing exports. Returned known Armory/PTR mirrors, market pages, historical Reddit studies and guide budgets already exhausted; no re-transcription.",
-      "New public export directory and WoWthing upstream TOC/profession/trait/bag/core modules screened; no published original input-linked operation receipt found."
+      "Refreshed required instructions and queue at 9062347c6a340f682ef2e032f82ebe0577ee67b1; prior status blob matches immutable d8dad429071b281c56468fa3711d81f671b507ed.",
+      "Fresh date-limited participant, forum and addon searches for disenchanting, 272246, Tin/Diamond, Copper/Silver and milling; returned previously catalogued original posts, PTR mirrors and market pages; no duplicate transcription.",
+      "Screened new Dec 9 EzDisenchant 1.5.0 release; direct text does not supply Retail participant processing measurements.",
+      "Corrected misleading current status wording about 272246 by checking the two already reviewed original capture files, not recataloguing them. 305 and 292 historical successful events exist; 292 context:113 reports specialization none with allocationKnown=false and skill unknown."
     ],
-    "result": "Zero new independent cohorts or numeric fields; no evidence file. Prior exact gaps remain. No shared files, production code, catalogue, releases or schedules changed.",
+    "result": "Zero new independent cohorts or numerical fields; no evidence file or code change. Current-client eligibility and original operation data still missing; no shared files, PRs, releases or schedules changed.",
     "new_unique_leads": 1
   }
 }
