@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-10T12:38:30.142Z",
+  "updated_at": "2026-12-10T13:40:17.551Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -20,32 +20,28 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "changed_release_capture_provenance",
+      "kind": "changed_release_documentation",
       "measured": false,
-      "source": "https://github.com/apnotix/SexyLoot/blob/3cf07a6864b957bd075385ff3d59760f9108de8f/MyLoot.lua#L17-L74",
-      "note": "SexyLoot 0.1.35 changed code still preserves unlinked positive loot receipts; unchanged Feed blob and progress-only cast handler. Monetary Ledger is not operation evidence."
+      "source": "https://www.curseforge.com/wow/addons/forever-stats-core/files/10179870",
+      "note": "0.95.0 describes bag capacity alerts and farming valuation only; operation export semantics unverified."
     },
     {
       "kind": "client_flavor",
       "measured": false,
-      "source": "https://www.curseforge.com/wow/addons/jukes-loot-audit",
-      "note": "Jukes Loot Audit documented Forever-only, excluded from Retail evidence."
+      "source": "https://www.curseforge.com/wow/addons/gobble/files/10171801",
+      "note": "2.0.9 Forever only; no Retail transfer."
     }
   ],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/sexyloot/files/10173404",
-    "https://github.com/apnotix/SexyLoot/blob/3cf07a6864b957bd075385ff3d59760f9108de8f/MyLoot.lua#L17-L74",
-    "https://github.com/apnotix/SexyLoot/blob/3cf07a6864b957bd075385ff3d59760f9108de8f/Disenchant.lua#L737-L750",
-    "https://github.com/apnotix/SexyLoot/blob/3cf07a6864b957bd075385ff3d59760f9108de8f/Ledger.lua#L4-L19",
-    "https://github.com/apnotix/SexyLoot/blob/3cf07a6864b957bd075385ff3d59760f9108de8f/Ledger.lua#L120-L137",
-    "https://www.curseforge.com/wow/addons/jukes-loot-audit"
+    "https://www.curseforge.com/wow/addons/forever-stats-core/files/10179870",
+    "https://www.curseforge.com/wow/addons/gobble/files/10171801"
   ],
   "numeric_summary": "No new measured cohorts, exact target identities or numerical fields.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "4934f5230223ff7cc1ab370601d6fde7a96bb68b",
-  "verified_commit_sha": "4934f5230223ff7cc1ab370601d6fde7a96bb68b",
+  "verified_parent_sha": "1e023ee1305dccf37c806ba97fcc176cf7c6d525",
+  "verified_commit_sha": "1e023ee1305dccf37c806ba97fcc176cf7c6d525",
   "commit_note": "verified_commit_sha records inspected pre-write research head; resulting status commit/blob verified separately. No self-referential SHA.",
   "backlog_triage": {
     "admitted": 0,
@@ -4546,10 +4542,19 @@
       ],
       "disposition": "Changed source capture paths verified; no eligible numerical cohort",
       "reason": "Refreshed pinned head 4934f5230223ff7cc1ab370601d6fde7a96bb68b and read README, evidence-format, mechanics, worker and queue. New Dec 9 SexyLoot 0.1.35 release (10173404) documents UI changes. Author master commit 3cf07a6864b957bd075385ff3d59760f9108de8f has matching TOC 0.1.35; compared source blobs to previously audited 0.1.34 commit 472d8ce8f830a1f1fb7c1bd8bed5ecd9cb1c1bd6. Feed.lua unchanged (8d1663693e6c47121ccb434625985946652050e9); MyLoot.lua and Disenchant.lua changed, but inspected current receipt serialization and cast handler retain previous limitations: positive {link,count} receipt sequence only, visible 30-entry cap, session restore gap <=600s; cast success resets progress display, not consumed item/material linkage. Ledger.lua documents monetary transactions with 500-entry retention and excludes zero monetary changes, not a processing operation ledger. Source inspected, not executed; distributed ZIP not inspected. New-to-owned-ledger Jukes Loot Audit author page identifies Forever-only client 1.60.1, not Retail data; no original target receipts published there. Fresh named post-cutoff target searches and broader original data searches returned commodity listings, historical reference tables, already-preserved Cobalt 180-ore report, and previously screened Forever Runecloth Belt test. No newly verified target input/output IDs, completed N/H/Q, zero outcomes, conditional histogram, refunds, variant eligibility, skill/spec, collection build/hotfix or supported mean. T0053 remains complete for source identity. No new evidence JSONL, prices, gameplay, code, catalogue, production or schedule changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://www.curseforge.com/wow/addons/forever-stats-core/files/10179870",
+        "https://www.curseforge.com/wow/addons/gobble/files/10171801"
+      ],
+      "disposition": "Changed release screen; no qualifying observations",
+      "reason": "Refreshed pinned research head 1e023ee1305dccf37c806ba97fcc176cf7c6d525 and read all five required v3 files. New release trigger only: Fionor ForeverStats Core 0.95.0 (Dec 10, file 10179870; Retail 12.1.7/12.1.5 and Forever 1.60.1) documents farming bag-space alerts and auction valuation display, not a processing export/capture change. Previous local-only data and unknown completed-cast/zero coverage disposition remains. Gobble 2.0.9 (Dec 9, file 10171801) remains Forever-only; release describes class-change display, not Retail processing observations. Neither package inspected; no assertion about undocumented internals. Fresh named English/German/French post-cutoff searches for Warmaul, Cobalt and Fel Iron, and recent original player results, produced already-known historical mirrors, mining guides, non-Retail experiments and an auction profile (Warmaul level 14, not an actual held itemLink or disenchant receipt). No new independently grounded target cohort, exact input/output identity, actual completed N/H/Q, zero bins, conditional histogram, refunds, skill/spec, collection build/hotfix or supported mean. T0053 source identity remains complete. No evidence JSONL, prices, gameplay, code, catalogue, production or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published original Retail input-linked receipts or independently documented single-input runs with complete operation/input counts; SKTools only with changed archive access. Do not reopen unchanged sources or count positive receipt streams as completed N.",
+  "next_concrete_step": "Seek newly published original Retail input-linked receipts or independently documented single-input runs with real completed operations and material totals; no repeated release screening absent a capture/export change. SKTools only with changed archive access.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4558,16 +4563,12 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/sexyloot/files/10173404",
-    "https://github.com/apnotix/SexyLoot/blob/3cf07a6864b957bd075385ff3d59760f9108de8f/MyLoot.lua#L17-L74",
-    "https://github.com/apnotix/SexyLoot/blob/3cf07a6864b957bd075385ff3d59760f9108de8f/Disenchant.lua#L737-L750",
-    "https://github.com/apnotix/SexyLoot/blob/3cf07a6864b957bd075385ff3d59760f9108de8f/Ledger.lua#L4-L19",
-    "https://github.com/apnotix/SexyLoot/blob/3cf07a6864b957bd075385ff3d59760f9108de8f/Ledger.lua#L120-L137",
-    "https://www.curseforge.com/wow/addons/jukes-loot-audit"
+    "https://www.curseforge.com/wow/addons/forever-stats-core/files/10179870",
+    "https://www.curseforge.com/wow/addons/gobble/files/10171801"
   ],
-  "latest_run_source_date": "2026-12-09",
-  "latest_run": "Refreshed pinned head 4934f5230223ff7cc1ab370601d6fde7a96bb68b and read README, evidence-format, mechanics, worker and queue. New Dec 9 SexyLoot 0.1.35 release (10173404) documents UI changes. Author master commit 3cf07a6864b957bd075385ff3d59760f9108de8f has matching TOC 0.1.35; compared source blobs to previously audited 0.1.34 commit 472d8ce8f830a1f1fb7c1bd8bed5ecd9cb1c1bd6. Feed.lua unchanged (8d1663693e6c47121ccb434625985946652050e9); MyLoot.lua and Disenchant.lua changed, but inspected current receipt serialization and cast handler retain previous limitations: positive {link,count} receipt sequence only, visible 30-entry cap, session restore gap <=600s; cast success resets progress display, not consumed item/material linkage. Ledger.lua documents monetary transactions with 500-entry retention and excludes zero monetary changes, not a processing operation ledger. Source inspected, not executed; distributed ZIP not inspected. New-to-owned-ledger Jukes Loot Audit author page identifies Forever-only client 1.60.1, not Retail data; no original target receipts published there. Fresh named post-cutoff target searches and broader original data searches returned commodity listings, historical reference tables, already-preserved Cobalt 180-ore report, and previously screened Forever Runecloth Belt test. No newly verified target input/output IDs, completed N/H/Q, zero outcomes, conditional histogram, refunds, variant eligibility, skill/spec, collection build/hotfix or supported mean. T0053 remains complete for source identity. No new evidence JSONL, prices, gameplay, code, catalogue, production or schedule changes.",
+  "latest_run_source_date": "2026-12-10",
+  "latest_run": "Refreshed pinned research head 1e023ee1305dccf37c806ba97fcc176cf7c6d525 and read all five required v3 files. New release trigger only: Fionor ForeverStats Core 0.95.0 (Dec 10, file 10179870; Retail 12.1.7/12.1.5 and Forever 1.60.1) documents farming bag-space alerts and auction valuation display, not a processing export/capture change. Previous local-only data and unknown completed-cast/zero coverage disposition remains. Gobble 2.0.9 (Dec 9, file 10171801) remains Forever-only; release describes class-change display, not Retail processing observations. Neither package inspected; no assertion about undocumented internals. Fresh named English/German/French post-cutoff searches for Warmaul, Cobalt and Fel Iron, and recent original player results, produced already-known historical mirrors, mining guides, non-Retail experiments and an auction profile (Warmaul level 14, not an actual held itemLink or disenchant receipt). No new independently grounded target cohort, exact input/output identity, actual completed N/H/Q, zero bins, conditional histogram, refunds, skill/spec, collection build/hotfix or supported mean. T0053 source identity remains complete. No evidence JSONL, prices, gameplay, code, catalogue, production or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek newly published original Retail input-linked receipts or independently documented single-input runs with complete operation/input counts; SKTools only with changed archive access. Do not reopen unchanged sources or count positive receipt streams as completed N.",
+  "next": "Seek newly published original Retail input-linked receipts or independently documented single-input runs with real completed operations and material totals; no repeated release screening absent a capture/export change. SKTools only with changed archive access.",
   "previous_run_model_summary": "No model or correction admitted; prior evidence preserved."
 }
