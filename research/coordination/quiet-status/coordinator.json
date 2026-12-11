@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T21:02:33.340Z",
-  "status": "active_tww_preview_prior_legacy_conflict_static_review_no_admission",
+  "updated_at": "2026-12-11T21:59:15.498Z",
+  "status": "active_tww_preview_normalization_fail_open_static_path_no_admission",
   "task_ids": [
     "T0010",
     "T0011",
@@ -10,142 +10,60 @@
     "T0040"
   ],
   "exact_gaps_targeted": [
-    "TWW 210802–210807: determine whether nested PREVIEW_ONLY working-prior occurrence/range/mean fields enter actual gold valuation or tooltip, and resolve rank identity/profile without fabricating observations."
+    "TWW 210802–210807: establish whether unknown baseline normalization rejects or retains preview priors, without changing policy or runtime."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "tww_preview_prior_and_legacy_conflict_static_scope",
-      "checked_at": "2026-12-11T21:02:33.340Z",
+      "kind": "preview_only_normalization_fail_open_static_path",
+      "checked_at": "2026-12-11T21:59:15.498Z",
       "main": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
-      "rows": [
-        {
-          "inputID": 210802,
-          "outputID": 224800,
-          "compiledLine": 62357,
-          "legacyExpectedPer10": 10,
-          "legacyChance": null,
-          "candidateExpectedPer10": 0.5,
-          "candidateChance": 0.5,
-          "candidatePositiveRange": [
-            1,
-            1
-          ],
-          "candidateNestedEconomicUse": "PREVIEW_ONLY",
-          "candidateSourceConfidence": 0,
-          "compiledCandidateFieldConfidence": 10
-        },
-        {
-          "inputID": 210803,
-          "outputID": 224801,
-          "compiledLine": 62395,
-          "legacyExpectedPer10": 10,
-          "legacyChance": null,
-          "candidateExpectedPer10": 0.5,
-          "candidateChance": 0.5,
-          "candidatePositiveRange": [
-            1,
-            1
-          ],
-          "candidateNestedEconomicUse": "PREVIEW_ONLY",
-          "candidateSourceConfidence": 0,
-          "compiledCandidateFieldConfidence": 10
-        },
-        {
-          "inputID": 210804,
-          "outputID": 224802,
-          "compiledLine": 62433,
-          "legacyExpectedPer10": 10,
-          "legacyChance": null,
-          "candidateExpectedPer10": 0.5,
-          "candidateChance": 0.5,
-          "candidatePositiveRange": [
-            1,
-            1
-          ],
-          "candidateNestedEconomicUse": "PREVIEW_ONLY",
-          "candidateSourceConfidence": 0,
-          "compiledCandidateFieldConfidence": 10
-        },
-        {
-          "inputID": 210805,
-          "outputID": 224803,
-          "compiledLine": 62471,
-          "legacyExpectedPer10": 10,
-          "legacyChance": null,
-          "candidateExpectedPer10": 0.5,
-          "candidateChance": 0.5,
-          "candidatePositiveRange": [
-            1,
-            1
-          ],
-          "candidateNestedEconomicUse": "PREVIEW_ONLY",
-          "candidateSourceConfidence": 0,
-          "compiledCandidateFieldConfidence": 10
-        },
-        {
-          "inputID": 210806,
-          "outputID": 224804,
-          "compiledLine": 62509,
-          "legacyExpectedPer10": 10,
-          "legacyChance": null,
-          "candidateExpectedPer10": 0.5,
-          "candidateChance": 0.5,
-          "candidatePositiveRange": [
-            1,
-            1
-          ],
-          "candidateNestedEconomicUse": "PREVIEW_ONLY",
-          "candidateSourceConfidence": 0,
-          "compiledCandidateFieldConfidence": 10
-        },
-        {
-          "inputID": 210807,
-          "outputID": 224805,
-          "compiledLine": 62547,
-          "legacyExpectedPer10": 10,
-          "legacyChance": null,
-          "candidateExpectedPer10": 0.5,
-          "candidateChance": 0.5,
-          "candidatePositiveRange": [
-            1,
-            1
-          ],
-          "candidateNestedEconomicUse": "PREVIEW_ONLY",
-          "candidateSourceConfidence": 0,
-          "compiledCandidateFieldConfidence": 10
-        }
+      "inputs": [
+        210802,
+        210803,
+        210804,
+        210805,
+        210806,
+        210807
       ],
-      "finding": "Six exact-input candidate records expose modeled P=.5, E=.5 per 10 herbs and positive range 1–1 despite nested workingEstimate.economicUse=PREVIEW_ONLY and original research fields unknown. Corresponding fixed legacy record has E=10 per 10 herbs, unknown chance/range, and same output ID. Both are unmeasured and rank allocation unresolved. Database source priority and reliability permit modeled values to anchor if eligible; fixed legacy references may participate despite differing context. No explicit PREVIEW_ONLY check was found in Database.lua. Under a strictly hypothetical unchanged-source/no-samples/no-stale/default-weight fusion, raw weights .00875 and .0084 give E=5.1530612244897975 per 10; this arithmetic is a sensitivity scenario, not an observed runtime selection, formula correction or new baseline. Need determine whether preview-only policy is enforced earlier/later, model transformations/normalization change these fields, or displayed chance/range is suppressed. Do not change ranks or assert policy priors are observed. Both 2024 guides already in corpus; no new study.",
-      "validation": "Read pinned generated records for six inputs, extracted modeled fields and original preview label, corresponding legacy record segments; calculated conditional weighted example in JS. Read resolver gates, weighting and selection source; no actual Lua/model/tooltip test or checkout this run.",
-      "newNumericalAdmissions": 0,
+      "verified": {
+        "recordsWithNestedPreviewOnly": 6,
+        "recordsWithEmptyReferenceConditions": 6,
+        "recordsWithRequiresSourceNormalizationField": 0,
+        "recordsWithBaselineProfileField": 0,
+        "recordsWithPatchBuildField": 0,
+        "recordsWithTargetBuildField": 0
+      },
+      "finding": "New static control-flow finding: all six shipped candidate records lack explicit requiresSourceNormalization, baselineProfile, patchBuild and targetBuild; each has empty referenceConditions and nested PREVIEW_ONLY. buildSourceModel copies positive modeled fields but not the nested policy. ApplyGeneralProfessionModel uses an assumed zero-skill source when baselineProfile is absent, and if inversion or projection fails returns the original numeric model unless requiresSourceNormalization is true. ApplyProfessionModel returns the original numbers when baselineProfile or patchBuild is absent; ApplyVerifiedMechanics returns them when patchBuild is absent. contextEligible does not reject an unknown baseline solely for that reason. This establishes a fail-open path conditional on matching input/recipe/rank, source settings and other resolver gates, not proof of which branch a real character takes. The six records cannot be made measured by lowering confidence or assuming skill zero. No new numerical admissions or actual runtime result.",
       "sourceLinks": [
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L62357-L62584",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L84375",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L8-L14",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L686-L700",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L1383-L1438",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L1690-L1720"
-      ]
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L62356-L62585",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L790-L870",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L747-L775",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionCalculations.lua#L702-L819",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L159-L196",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ConversionEngine.lua#L412-L449"
+      ],
+      "validation": "Pinned source inspection; bounded extraction checked six records for field presence. Git ls-remote failed DNS; no Lua binary found in container. No checkout, runtime fixture, compilation, or actual tooltip test.",
+      "newNumericalAdmissions": 0
     }
   ],
   "source_links": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L62357-L62584",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L84375",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L8-L14",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L686-L700",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L1383-L1438",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L1690-L1720"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L62356-L62585",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L790-L870",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L747-L775",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionCalculations.lua#L702-L819",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L159-L196",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ConversionEngine.lua#L412-L449"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "updated_at": "2026-12-11T20:09:33.299Z",
-    "status": "active_tww_rank_pricing_isolated_fixture_no_admission",
-    "commit": "c6c6dbb6f3c489cc70f90d503b22b32e0655e7d3",
-    "blob": "bc965428fa860a4d3c0fba025166c5c1b7b59152"
+    "updated_at": "2026-12-11T21:02:33.340Z",
+    "status": "active_tww_preview_prior_legacy_conflict_static_review_no_admission",
+    "commit": "cc3ea04199a0398b126748f450c07cc38d51bf6e",
+    "blob": "a41a608e3023bcafe3e0ceedd573ef2fc5f6803c"
   },
   "verified_commit_sha": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
-  "verified_commit_sha_scope": "Pinned main static data and resolver source; conditional JS arithmetic only.",
-  "checked_research_branch_head_before_status_write": "b40b951fde0368b7bce7030396d6ea4472d49b93",
+  "verified_commit_sha_scope": "Pinned main record-field extraction and static profession projection/eligibility control-flow inspection only.",
+  "checked_research_branch_head_before_status_write": "78e8c73fb593d879c5c57511121e2a51aaebe36c",
   "main_head_checked": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -173,9 +91,9 @@
       "queue": "c64357b9d70df43822e5f08471f9aa4a8d413b01",
       "master_role": "043a7f185fc3b09b0044e56cad610671094ef6d7"
     },
-    "note": "Read relevant excerpts of charter, plan, pass1, current README, evidence format, mechanics, queue, strategy, flags, role; not full long documents. PR22/23 closed unmerged, catalogue heads unchanged; no duplicate catalogue.",
+    "note": "Refreshed pinned charter, plan, pass1, README, evidence format, mechanics, strategy, queue, flags and master-role excerpts; long instructions not reread in full. PR22/23 closed unmerged. Owner catalogue heads unchanged; no recatalogue.",
     "direct_automation_results_read": 5,
-    "worker_results": "Latest four worker results and community ledger reviewed; no new numerical cohorts; Issue 97 format-held. Research delta since previous coordinator consists of three worker status files.",
+    "worker_results": "Four worker checkpoints and community result retrieved; no newly admitted cohorts. Issue #97 format-held; no release.",
     "existing_CI": {
       "main": {
         "head": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
@@ -183,8 +101,8 @@
         "conclusion": "success"
       },
       "research": {
-        "head": "b40b951fde0368b7bce7030396d6ea4472d49b93",
-        "run_id": 48871321603,
+        "head": "78e8c73fb593d879c5c57511121e2a51aaebe36c",
+        "run_id": 48881203173,
         "conclusion": "success"
       },
       "owner_integration": {
@@ -193,14 +111,14 @@
         "conclusion": "success"
       }
     },
-    "tests_executed": "Static extraction of six candidate and legacy rows plus JS conditional arithmetic; no runtime test, build or pipeline replay.",
+    "tests_executed": "Six record field-presence checks and static control-flow inspection only. Git checkout blocked by DNS; no Lua binary detected.",
     "new_numerical_admissions": 0,
     "build_executed": false,
     "production_or_schedule_changes": false
   },
   "blockers": [
-    "Actual runtime source selection, profession transformations, rank pricing and final tooltip still unverified; preview-only enforcement requires exact consumer regression. No original complete rank-linked receipts.",
-    "Issue #97 unsupported format; status compaction unresolved."
+    "Full resolver/tooltip fixture still blocked by local GitHub DNS and absent Lua command; compiled baseline availability, actual projection branch and final selection remain unverified.",
+    "Original exact-rank completed receipts unavailable; Issue #97 format-held; quiet-status compaction unresolved."
   ],
   "exhausted_sources": [
     {
@@ -608,7 +526,7 @@
       "reason": "Nov 17 records 022–027 already cover both families. Dec 11 worker-gap reconciliation and current static generated legacy check complete. Do not re-screen same catalog for rank or reweight; reopen on independently sourced native quality or actual scoped consumer/operation evidence."
     }
   ],
-  "next_concrete_step": "Use exact shipped records for six inputs in actual resolver fixture; test candidate enabled/disabled and legacy enabled/disabled, inspect PREVIEW_ONLY propagation, chance/range and source contribution, rank routing, and confirm policy before any scoped code correction. Seek original rank-linked completed receipts; no new routine PR.",
+  "next_concrete_step": "Run exact consumer fixture on main in a permitted Lua environment: six shipped inputs, matched rank and source toggles; exercise absent baseline and failed normalization/projection, confirm whether preview-only values influence EV, chance/range and recommendation; retain actual original rank-linked receipts if found. Do not change runtime or open routine PR.",
   "publication_screen": "Same-provider rank pages corroborate existing records, not independent evidence. No source recatalogue or new numerical admissions.",
   "archive": {
     "purpose": "Lossless status compaction by immutable Git reference; no original evidence or Git history removed. Exact archived entries remain authoritative for dedupe, unresolved tasks, corrections and historic findings.",
@@ -10555,5 +10473,37 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L1383-L1438",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L1690-L1720"
     ]
+  },
+  "latest_dec11_tww_preview_normalization_fail_open": {
+    "kind": "preview_only_normalization_fail_open_static_path",
+    "checked_at": "2026-12-11T21:59:15.498Z",
+    "main": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
+    "inputs": [
+      210802,
+      210803,
+      210804,
+      210805,
+      210806,
+      210807
+    ],
+    "verified": {
+      "recordsWithNestedPreviewOnly": 6,
+      "recordsWithEmptyReferenceConditions": 6,
+      "recordsWithRequiresSourceNormalizationField": 0,
+      "recordsWithBaselineProfileField": 0,
+      "recordsWithPatchBuildField": 0,
+      "recordsWithTargetBuildField": 0
+    },
+    "finding": "New static control-flow finding: all six shipped candidate records lack explicit requiresSourceNormalization, baselineProfile, patchBuild and targetBuild; each has empty referenceConditions and nested PREVIEW_ONLY. buildSourceModel copies positive modeled fields but not the nested policy. ApplyGeneralProfessionModel uses an assumed zero-skill source when baselineProfile is absent, and if inversion or projection fails returns the original numeric model unless requiresSourceNormalization is true. ApplyProfessionModel returns the original numbers when baselineProfile or patchBuild is absent; ApplyVerifiedMechanics returns them when patchBuild is absent. contextEligible does not reject an unknown baseline solely for that reason. This establishes a fail-open path conditional on matching input/recipe/rank, source settings and other resolver gates, not proof of which branch a real character takes. The six records cannot be made measured by lowering confidence or assuming skill zero. No new numerical admissions or actual runtime result.",
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L62356-L62585",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L790-L870",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L747-L775",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionCalculations.lua#L702-L819",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L159-L196",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ConversionEngine.lua#L412-L449"
+    ],
+    "validation": "Pinned source inspection; bounded extraction checked six records for field presence. Git ls-remote failed DNS; no Lua binary found in container. No checkout, runtime fixture, compilation, or actual tooltip test.",
+    "newNumericalAdmissions": 0
   }
 }
