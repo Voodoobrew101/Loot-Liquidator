@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T07:04:24.889Z",
-  "status": "active_no_new_numerical_cohort_wtl_exact_cache_scope_reviewed",
+  "updated_at": "2026-12-11T08:01:44.923Z",
+  "status": "active_immutable_retail_cache_metadata_independently_confirmed_no_numerical_admission",
   "task_ids": [
     "T0047",
     "T0052",
@@ -15,28 +15,38 @@
     "T0039"
   ],
   "exact_gaps_targeted": [
-    "T0047/T0052: exact Retail 71401 ItemSparse/ItemDisenchantLoot and applicable hotfix rows for 24995/25003/30364; current build, product, provenance and overlay completeness must be verified independently.",
-    "T0042/T0022/T0044 and T0026/T0049/T0039: seek distinct source-linked gross inputs, completed operations, refunds, output identities/ranks, counts/means, zeros and skill/profile; no new qualifying measurements. T0053 source identity closed."
+    "T0047/T0052: exact build 71401 target ItemSparse/ItemDisenchantLoot rows and matching independently byte-verified overlay for 24995/25003/30364; publisher object now identified but raw data/eligibility remain absent.",
+    "T0042/T0022/T0044 and T0026/T0049/T0039: actual independent gross inputs, completed operations, refunds, output identities/ranks, hits, quantities, zeros, collection epoch and skill/profile; T0053 identity closed."
   ],
-  "newly_verified_fields_cohorts": [],
+  "newly_verified_fields_cohorts": [
+    {
+      "kind": "independent_storage_metadata_confirmation",
+      "measured": false,
+      "buildPath": 71401,
+      "localePath": "enUS",
+      "objectGeneration": "1796947421831234",
+      "sizeBytes": 656415,
+      "storageMD5Base64": "fdJ0tZ+4J03UQdVeKEYw7Q==",
+      "storageCRC32CBase64": "DptfVg==",
+      "note": "Confirms worker's storage metadata, not a second cohort, locally verified raw hash, decoded table or operational observation."
+    }
+  ],
   "source_links": [
-    "https://github.com/Marlamin/wow.tools.local/blob/b6f01a7d69676c93fdbc8cb40d83cee7ff714b53/Managers/HotfixManager.cs#L82-L172",
-    "https://github.com/Marlamin/wow.tools.local/blob/b6f01a7d69676c93fdbc8cb40d83cee7ff714b53/Managers/DBCManager.cs#L65-L126",
-    "https://github.com/Marlamin/wow.tools.local/blob/b6f01a7d69676c93fdbc8cb40d83cee7ff714b53/Utils/DBCacheParser.cs#L16-L47",
-    "https://github.com/Marlamin/wow.tools.local/blob/b6f01a7d69676c93fdbc8cb40d83cee7ff714b53/Controllers/DBC/HotfixController.cs#L198-L204",
-    "https://github.com/Marlamin/wow.tools.local/blob/b6f01a7d69676c93fdbc8cb40d83cee7ff714b53/wwwroot/dbc/hotfixes.html#L47-L54",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/02144e8240431d4fd155c5c946f074063cca70f1/research/coordination/quiet-status/legacy.json"
+    "https://storage.googleapis.com/storage/v1/b/raidbots-static/o/wow%2F71401%2FenUS%2FDBCache-8oBP11NNUZsAYwaf9KYmup.bin",
+    "https://storage.googleapis.com/download/storage/v1/b/raidbots-static/o/wow%2F71401%2FenUS%2FDBCache-8oBP11NNUZsAYwaf9KYmup.bin?generation=1796947421831234&alt=media",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/331a6fb0af09c1f66c75c1734ff50f3b1fa4ea17/research/coordination/quiet-status/legacy.json",
+    "https://archive.wow.tools/"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "updated_at": "2026-12-11T05:59:43.248Z",
-    "status": "active_no_new_numerical_cohort_retail_db2_acquisition_guard_reviewed",
-    "commit": "5deb1c5b8ad6718ec7ed73aebbf07cdf73f29bc9",
-    "blob": "0945cb86d476d7a409d0f209500e28beec59f610"
+    "updated_at": "2026-12-11T07:04:24.889Z",
+    "status": "active_no_new_numerical_cohort_wtl_exact_cache_scope_reviewed",
+    "commit": "715f93d987353d4b6f6371e84468c7d051119b14",
+    "blob": "258643c9b59dce2c9b1de89d942c455c67035dc6"
   },
-  "verified_commit_sha": "02144e8240431d4fd155c5c946f074063cca70f1",
-  "verified_commit_sha_scope": "Exact reviewed pre-write research head; commit read-back and changed-path verification performed separately. No native tables, numerical admissions, or runtime replay.",
-  "checked_research_branch_head_before_status_write": "02144e8240431d4fd155c5c946f074063cca70f1",
+  "verified_commit_sha": "331a6fb0af09c1f66c75c1734ff50f3b1fa4ea17",
+  "verified_commit_sha_scope": "Reviewed exact pinned worker and research status; no raw cache retrieval, numerical study admission, runtime replay or independent build execution.",
+  "checked_research_branch_head_before_status_write": "7f7fbc11f2d16bb6146dae8443c4b4cafb085261",
   "main_head_checked": "b5c3e6aaf561e341367692958550993288cc543a",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -62,32 +72,27 @@
       "strategy": "85ca23973efa7290ed28308e6cf323b8a8405716",
       "flags": "59a6585412c7a178127a7a2b38fb703d94c4010b",
       "queue": "c64357b9d70df43822e5f08471f9aa4a8d413b01",
-      "worker_role": "043a7f185fc3b09b0044e56cad610671094ef6d7"
+      "worker_role": "2c0470bbab9a5f9651c77f0755411516a89dd2bb"
     },
     "worker_status_blobs": {
-      "midnight": "b5866d51debc63edc06b271107024d8b74163230",
-      "war_within": "0ae51a6f81d2138729a1ad4a8cf6217121559ddd",
-      "dragonflight": "b8ef0acc1f5340a9724f19fa1278b5cf1142e03e",
-      "legacy": "b21967bbc82a1edcbf7e9e20a9507438cb0ba527"
+      "midnight": "d4b5fed4c2dfeac9de24f15a674a986f7c758ea7",
+      "war_within": "3354321ba1293a4551e86f290908b74df24c555f",
+      "dragonflight": "0432de598fcaa1e59ee6033fa053655c03947eec",
+      "legacy": "45bfc46364a9a673cbd362efe59758a031994458"
     },
-    "worker_status_scope": "02144e8240431d4fd155c5c946f074063cca70f1",
-    "direct_automation_results_read": 5,
-    "worker_results": "All four worker and community actual recorded results retrieved; completed/enabled. No new measured data. Legacy documents alternative extraction route; WTL source review here is not independent study credit. War Within mixed-era 224756 held; worker noted status size 666791 characters, compaction unresolved (worker-owned).",
+    "worker_status_scope": "331a6fb0af09c1f66c75c1734ff50f3b1fa4ea17",
+    "direct_automation_results_read": 0,
+    "worker_results": "All four exact pinned worker repository reports read; Legacy's fresh verified-cache inventory and metadata lead independently checked against storage object; War Within status compacted by role owner, not altered here. No new measured cohort in those reports. Community daily-state read (last completed 2026-12-10T17:05:00.116Z); direct result unavailable.",
     "worker_result_links": {
-      "midnight": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/02144e8240431d4fd155c5c946f074063cca70f1/research/coordination/quiet-status/midnight.json",
-      "war-within": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/02144e8240431d4fd155c5c946f074063cca70f1/research/coordination/quiet-status/war-within.json",
-      "dragonflight": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/02144e8240431d4fd155c5c946f074063cca70f1/research/coordination/quiet-status/dragonflight.json",
-      "legacy": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/02144e8240431d4fd155c5c946f074063cca70f1/research/coordination/quiet-status/legacy.json"
+      "midnight": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/331a6fb0af09c1f66c75c1734ff50f3b1fa4ea17/research/coordination/quiet-status/midnight.json",
+      "war-within": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/331a6fb0af09c1f66c75c1734ff50f3b1fa4ea17/research/coordination/quiet-status/war-within.json",
+      "dragonflight": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/331a6fb0af09c1f66c75c1734ff50f3b1fa4ea17/research/coordination/quiet-status/dragonflight.json",
+      "legacy": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/331a6fb0af09c1f66c75c1734ff50f3b1fa4ea17/research/coordination/quiet-status/legacy.json"
     },
     "research_delta": {
-      "base": "5deb1c5b8ad6718ec7ed73aebbf07cdf73f29bc9",
-      "head": "02144e8240431d4fd155c5c946f074063cca70f1",
-      "changed_paths": [
-        "research/coordination/quiet-status/dragonflight.json",
-        "research/coordination/quiet-status/legacy.json",
-        "research/coordination/quiet-status/midnight.json",
-        "research/coordination/quiet-status/war-within.json"
-      ]
+      "base": "715f93d987353d4b6f6371e84468c7d051119b14",
+      "head": "331a6fb0af09c1f66c75c1734ff50f3b1fa4ea17",
+      "scope": "Current pinned heads and per-role status blobs inspected; full compare not executed."
     },
     "existing_CI": {
       "main": {
@@ -96,8 +101,8 @@
         "conclusion": "success"
       },
       "research": {
-        "head": "02144e8240431d4fd155c5c946f074063cca70f1",
-        "run_id": 48730505287,
+        "head": "331a6fb0af09c1f66c75c1734ff50f3b1fa4ea17",
+        "run_id": 48739309102,
         "conclusion": "success"
       },
       "owner_integration": {
@@ -111,18 +116,19 @@
       "review": "e0ae3c25b634bb702af79654b439fdc100b5c3ae",
       "prepare": "7bb3056a15c08ffd1f43eb65a85364e3ed2243c9"
     },
-    "pr22_23": "Closed, unchanged; no action.",
-    "issue97": "Open unchanged 2026-11-28T16:59:43Z. Actual Dec 10 community review no new or edited exports; format-held.",
+    "pr22_23": "Both closed, not merged, no action.",
+    "issue97": "Open unchanged 2026-11-28T16:59:43Z, 1 comment. Designated intake remains format-held; no separate decoding.",
     "new_numerical_admissions": 0,
     "tests_executed": false,
     "build_executed": false,
     "production_or_schedule_changes": false,
-    "review_scope": "Current pinned instruction/queue and flag review, verified worker results, existing CI, owner catalogue receipt and current pipeline static review, exact WTL source contract. No native DB2 extraction, original receipt, source package execution, build replay or live verification."
+    "review_scope": "Pinned instructions and queue, current worker reports, existing CI, current pipeline static header and storage metadata corroboration. No new native extraction or runtime replay.",
+    "direct_automation_error": "Automation get action returned HTTP 404 for three worker IDs and community ID attempted; no direct results confirmed; fourth worker direct task ID not established this run."
   },
   "blockers": [
-    "Exact 71401 raw target DB2 and cache bytes/header/hash still unavailable; no original operation receipt, newly supported physical mean or rank/skill cohort. Wago/numeric Raidbots acquisition already inaccessible last checkpoint; did not retry unchanged endpoints.",
-    "WTL latest alias is not a numeric pin; missing overlay can silently return base data, multiple same-build caches are combined. Exact applicability and raw coverage remain unverified. No claim of negative eligibility or unchanged rates from missing rows.",
-    "Issue #97 remains held by designated community intake; worker War Within status compaction issue noted, not modified."
+    "Exact generation-pinned raw cache bytes and target DB2 files still unavailable. Web metadata fetch failed, alternative connector metadata returned HTTP 200; binary file retrieval explicitly rejected application/octet-stream. No independent local MD5/CRC32C, header, applied push IDs, target rows or Retail eligibility claim.",
+    "Official Blizzard, Wago mirror and WoW.tools archive exact build-config URL probes inaccessible via web; no byte evidence. Avoid repeating unchanged endpoints without a new available artifact or acquisition route.",
+    "No original processing receipts, rank/skill profile or new physical means; issue #97 remains format-held under designated intake; direct automation results unavailable (HTTP 404)."
   ],
   "exhausted_sources": [
     {
@@ -486,7 +492,7 @@
       "reason": "WTL b6f01a7d pinned acquisition/overlay contract checked Dec 11. Reopen only on available actual cache and raw exact-build data, extraction receipt, changed producer semantics or demonstrated target consumer defect. Do not repeat README/unchanged mutable alias checks."
     }
   ],
-  "next_concrete_step": "Use a genuinely available exact 71401 Retail raw DB2 and matching cache or read-only extraction receipt; isolate one cache, verify raw hashes, header/version/build/region, layout, applied push IDs/locked rows and compare plain versus hotfixed target group rows. Otherwise prioritize newly published original processing operation receipts or scoped physical means, not further extraction-tool or mutable alias screens without bytes. Preserve cutoff review and worker scopes.",
+  "next_concrete_step": "Use a genuinely available generation-pinned cache and exact 71401 raw DB2 extraction receipt. Verify bytes against publisher size/MD5/CRC32C, local SHA256, header/version/build and isolated cache provenance; compare plain and overlay target rows with layout, applied push IDs and locked/missing-row coverage. Otherwise seek newly published original operation receipts or supported physical means, not repeat unavailable byte routes or cutoff catalogue.",
   "publication_screen": "Targeted fresh searches screened known guides, sources, other-flavor listings, and existing worker findings without duplicate admission. New work is pinned WTL source inspection identifying exact-cache and overlay coverage guards, not measured yields.",
   "archive": {
     "purpose": "Lossless status compaction by immutable Git reference; no original evidence or Git history removed. Exact archived entries remain authoritative for dedupe, unresolved tasks, corrections and historic findings.",
@@ -9017,5 +9023,42 @@
     },
     "newNumericalAdmissions": 0,
     "independentCohorts": 0
+  },
+  "latest_dec11_exact_cache_storage_metadata": {
+    "checked_at": "2026-12-11T08:01:44.923Z",
+    "worker_reference": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/331a6fb0af09c1f66c75c1734ff50f3b1fa4ea17/research/coordination/quiet-status/legacy.json",
+    "storage_metadata_url": "https://storage.googleapis.com/storage/v1/b/raidbots-static/o/wow%2F71401%2FenUS%2FDBCache-8oBP11NNUZsAYwaf9KYmup.bin",
+    "exact_media_url": "https://storage.googleapis.com/download/storage/v1/b/raidbots-static/o/wow%2F71401%2FenUS%2FDBCache-8oBP11NNUZsAYwaf9KYmup.bin?generation=1796947421831234&alt=media",
+    "storage_response": {
+      "status": 200,
+      "contentType": "application/octet-stream",
+      "name": "wow/71401/enUS/DBCache-8oBP11NNUZsAYwaf9KYmup.bin",
+      "generation": "1796947421831234",
+      "metageneration": "1",
+      "size": "656415",
+      "md5Hash": "fdJ0tZ+4J03UQdVeKEYw7Q==",
+      "crc32c": "DptfVg==",
+      "etag": "CMLAiOaGypgDEAE=",
+      "timeCreated": "2026-12-11T00:03:41.885Z"
+    },
+    "findings": [
+      "Independently retrieved exact named GCS object metadata via alternate scrape path; all listed identity, size and checksums agree with Legacy worker report. Provider metadata confirms a storage object, not local byte integrity or scope of actual decoded cache records.",
+      "Exact media file fetch rejected octet-stream; no bytes acquired. Archive documentation confirms content-addressed CDN paths but warns archive completeness/integrity not guaranteed; exact 037251508d8175e6ba6d321f82621c3c config probes failed on original and two mirrors. No target rows, processing observations or server eligibility inferred.",
+      "Do not count worker reported 11312 cache entries/132 pushIds as casts or infer maximum push ID, coverage or target data from storage metadata."
+    ],
+    "unknown": {
+      "local_MD5": null,
+      "local_CRC32C": null,
+      "local_SHA256": null,
+      "header_build": null,
+      "header_version": null,
+      "applied_push_ids": null,
+      "decoded_target_rows": null,
+      "retail_eligibility": null,
+      "completed_operations": null,
+      "output_units": null,
+      "probability": null
+    },
+    "newNumericalAdmissions": 0
   }
 }
