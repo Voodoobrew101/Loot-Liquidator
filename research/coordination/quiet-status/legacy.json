@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T05:37:21.833Z",
+  "updated_at": "2026-12-11T06:43:04.609Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -18,35 +18,26 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "retail_schema_and_extraction_acquisition_provenance",
+      "kind": "alternative_client_extraction_provenance",
       "measured": false,
-      "build": "12.1.7.71401",
-      "tool": "wowsims/forever v1.0.37 db2tool",
-      "schemaCommit": "dcc52f39eb07829a277f34922e1aaa218acea9aa",
-      "itemDisenchantLoot": {
-        "layout": "5845A4AA",
-        "blob": "b3709edc5d614cc46fd95e2384265c42dbf1d7bc"
-      },
-      "itemSparse": {
-        "layout": "6FCC3191",
-        "blob": "fe2e8bbe30f4579d3e168751023c3384e309a3ea"
-      },
-      "note": "Exact build schema listed; raw records, tool execution and Retail cache compatibility unverified."
+      "tool": "wow.tools.local",
+      "sourceCommit": "b6f01a7d69676c93fdbc8cb40d83cee7ff714b53",
+      "readmeBlob": "bb4e8ecb4880b6ae2e80b17d0a07b4ea63439ba8",
+      "note": "Cache acquisition route documented, exact Retail cache and raw target records unavailable. No measured fields."
     }
   ],
   "source_urls": [
-    "https://github.com/wowsims/forever/blob/v1.0.37/tools/db2tool/README.md",
-    "https://github.com/wowsims/forever/blob/v1.0.37/tools/db2tool/main.go",
-    "https://pkg.go.dev/github.com/wowsims/forever/tools/db2tool",
-    "https://github.com/wowdev/WoWDBDefs/blob/dcc52f39eb07829a277f34922e1aaa218acea9aa/definitions/ItemDisenchantLoot.dbd",
-    "https://github.com/wowdev/WoWDBDefs/blob/dcc52f39eb07829a277f34922e1aaa218acea9aa/definitions/ItemSparse.dbd"
+    "https://github.com/Marlamin/wow.tools.local/blob/b6f01a7d69676c93fdbc8cb40d83cee7ff714b53/README.md",
+    "https://www.raidbots.com/developers",
+    "https://github.com/herodope/wow-datamine",
+    "https://wow.thepootler.uk/Files"
   ],
-  "numeric_summary": "Exact-build schema and documented extraction route advanced; no new eligible numerical target fields, identities or cohorts.",
+  "numeric_summary": "No new eligible numeric target fields or independent cohorts. New extraction/cache acquisition provenance only.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "562f2d2cc602489ceef22034aee7b804f7918d7d",
-  "verified_commit_sha": "562f2d2cc602489ceef22034aee7b804f7918d7d",
+  "verified_parent_sha": "e33f6af062252d242593d6d66307ad25dc1695bb",
+  "verified_commit_sha": "e33f6af062252d242593d6d66307ad25dc1695bb",
   "commit_note": "verified_commit_sha denotes inspected immutable instruction revision; verified_parent_sha denotes latest pre-write branch read. Resulting status commit/blob verified externally, not self-referential.",
   "backlog_triage": {
     "admitted": 0,
@@ -4728,10 +4719,21 @@
       ],
       "disposition": "New extraction candidate and exact-build schema provenance; raw target rows and observed yields held",
       "reason": "Refreshed and read the five required v3 instructions/queue at immutable 562f2d2cc602489ceef22034aee7b804f7918d7d. New-to-owned-ledger acquisition tool: WoWSims Forever db2tool v1.0.37 (Go package dated Dec 10, 2026); direct tagged README blob b9a1b88e83a5adcb8146dc63a0b374a092f3413a and main.go blob ada7712af7437c7033d89c12a4d23c56dd74926a inspected. CDN mode selects settings Product and current region version (main.go line 203), retrieves hash/encoding-key verified client files per documentation; --build is offline mode, not a CDN historical-build pin. Exact-build DBCache overlay or explicitly identified compatible carried caches required; missing overlays/locked rows are not evidence of zero or no change. Published example cache is Forever, not Retail. Tool not executed, Retail compatibility and source bytes unverified. Updated exact-build schema provenance (not new mechanics): wowdev/WoWDBDefs dcc52f39eb07829a277f34922e1aaa218acea9aa directly lists Retail 12.1.7.71401 in ItemDisenchantLoot layout 5845A4AA (blob b3709edc5d614cc46fd95e2384265c42dbf1d7bc) with ID/Subclass/Quality/MinLevel/MaxLevel/SkillRequired/ExpansionID/Class, no output/weight/quantity columns in that layout; ItemSparse layout 6FCC3191 (blob fe2e8bbe30f4579d3e168751023c3384e309a3ea) includes Flags[5], ExpansionID, scaling curves/offset/squish era, ItemLevel and OverallQualityID. Same layout as prior 71263 inspection; no raw bracket/item rows or server selection rule established. This is schema/acquisition provenance only, not new material IDs or a measured sample. Fresh named post-cutoff Warmaul, Cobalt, Fel Iron and Arcane Dust searches returned historical, market, and non-Retail material; GitHub issues updated >= Dec 10 returned none. No independent target N/H/Q, zeros, conditional histograms, refunds, exact itemLink/eligibility, observed skill/spec/build/hotfix or supported mean recovered. T0053 source identity done. No evidence JSONL, price, code, gameplay, schedule, catalogue or production changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/Marlamin/wow.tools.local/blob/b6f01a7d69676c93fdbc8cb40d83cee7ff714b53/README.md",
+        "https://www.raidbots.com/developers",
+        "https://github.com/herodope/wow-datamine",
+        "https://wow.thepootler.uk/Files"
+      ],
+      "disposition": "Alternative extraction provenance only; cache bytes and raw Retail records unavailable",
+      "reason": "Refreshed immutable research head e33f6af062252d242593d6d66307ad25dc1695bb; read README, evidence-format, mechanics, worker and queue. New alternative acquisition documentation: WTL README pinned b6f01a7d69676c93fdbc8cb40d83cee7ff714b53, blob bb4e8ecb4880b6ae2e80b17d0a07b4ea63439ba8, supports explicit product/definition/locale settings, DB2 extraction from loaded builds and cached hotfix overlays. It identifies Raidbots as a potential public DBCache acquisition route; direct developer page provided no readable cache metadata or bytes, so exact Retail 71401 availability is not confirmed. WTL \"First detected\" is cache detection time, not server push time. Older-build download depends on Wago, not an independent guaranteed archive. New herodope/wow-datamine indexed original README describes plain versus hotfixed CSV separation, explicit missing/empty/error distinctions, and Forever beta product scope; extracted out/ directory is gitignored, direct repo fetch returned 404, no source pin or actual data inspected. No Retail transfer. Previously screened Pootler library has a newly displayed Dec 9 documentation and comparison export for product wowf 1.60.1.71346, explicitly Forever (file library lines 21–40 and 82–85); all-dataset comparison index is an older cached snapshot, no assertion of exhaustive current Retail coverage. Prior maxdekrieger historical Retail archive is already covered at the same pinned revision, not re-counted. Fresh post-cutoff named Warmaul Legplates/Cobalt Ore/Fel Iron Ore and site-specific Reddit/Blizzard searches produced existing reference/market families and already excluded Forever buff studies, no new independent target receipts. No target exact itemLink, input/output identities, completed N/H/Q, zero bins, conditional histograms, refund, skill/spec, collection build/hotfix or supported mean advanced. T0053 identity complete; no duplicate reward rows. No evidence JSONL, prices, gameplay, code, catalogue, schedules or production changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Master may evaluate tagged db2tool in an isolated read-only extraction environment, using product wow rather than wowf, assert exact 71401 before reading, pin matching Retail DBCache and schema, preserve raw file hashes and undecodable rows, and compare exact items 24995/25003/30364 and matching group rows. If version has advanced, use archived pre-extracted DB2 with offline --build, not CDN --build as a pin. No worker implementation changes. Continue only on newly published original target processing receipts or a new acquisition trigger; static client schema cannot supply empirical yields.",
+  "next_concrete_step": "Master may inspect existing read-only Retail 71401 DB2 and matching DBCache archive or verify the Raidbots cache acquisition path documented by WTL; pin build, product, locale, raw hashes, layout and cache coverage; preserve separate plain/hotfixed records and unresolved overlaps. No new client/game operations authorized. Seek new published input-linked operation receipts rather than repeating unchanged sources; static tables cannot establish server yields. Existing same-lineage corrections remain held for Master.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4740,15 +4742,14 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/wowsims/forever/blob/v1.0.37/tools/db2tool/README.md",
-    "https://github.com/wowsims/forever/blob/v1.0.37/tools/db2tool/main.go",
-    "https://pkg.go.dev/github.com/wowsims/forever/tools/db2tool",
-    "https://github.com/wowdev/WoWDBDefs/blob/dcc52f39eb07829a277f34922e1aaa218acea9aa/definitions/ItemDisenchantLoot.dbd",
-    "https://github.com/wowdev/WoWDBDefs/blob/dcc52f39eb07829a277f34922e1aaa218acea9aa/definitions/ItemSparse.dbd"
+    "https://github.com/Marlamin/wow.tools.local/blob/b6f01a7d69676c93fdbc8cb40d83cee7ff714b53/README.md",
+    "https://www.raidbots.com/developers",
+    "https://github.com/herodope/wow-datamine",
+    "https://wow.thepootler.uk/Files"
   ],
   "latest_run_source_date": "2026-12-10",
-  "latest_run": "Refreshed and read the five required v3 instructions/queue at immutable 562f2d2cc602489ceef22034aee7b804f7918d7d. New-to-owned-ledger acquisition tool: WoWSims Forever db2tool v1.0.37 (Go package dated Dec 10, 2026); direct tagged README blob b9a1b88e83a5adcb8146dc63a0b374a092f3413a and main.go blob ada7712af7437c7033d89c12a4d23c56dd74926a inspected. CDN mode selects settings Product and current region version (main.go line 203), retrieves hash/encoding-key verified client files per documentation; --build is offline mode, not a CDN historical-build pin. Exact-build DBCache overlay or explicitly identified compatible carried caches required; missing overlays/locked rows are not evidence of zero or no change. Published example cache is Forever, not Retail. Tool not executed, Retail compatibility and source bytes unverified. Updated exact-build schema provenance (not new mechanics): wowdev/WoWDBDefs dcc52f39eb07829a277f34922e1aaa218acea9aa directly lists Retail 12.1.7.71401 in ItemDisenchantLoot layout 5845A4AA (blob b3709edc5d614cc46fd95e2384265c42dbf1d7bc) with ID/Subclass/Quality/MinLevel/MaxLevel/SkillRequired/ExpansionID/Class, no output/weight/quantity columns in that layout; ItemSparse layout 6FCC3191 (blob fe2e8bbe30f4579d3e168751023c3384e309a3ea) includes Flags[5], ExpansionID, scaling curves/offset/squish era, ItemLevel and OverallQualityID. Same layout as prior 71263 inspection; no raw bracket/item rows or server selection rule established. This is schema/acquisition provenance only, not new material IDs or a measured sample. Fresh named post-cutoff Warmaul, Cobalt, Fel Iron and Arcane Dust searches returned historical, market, and non-Retail material; GitHub issues updated >= Dec 10 returned none. No independent target N/H/Q, zeros, conditional histograms, refunds, exact itemLink/eligibility, observed skill/spec/build/hotfix or supported mean recovered. T0053 source identity done. No evidence JSONL, price, code, gameplay, schedule, catalogue or production changes.",
+  "latest_run": "Refreshed immutable research head e33f6af062252d242593d6d66307ad25dc1695bb; read README, evidence-format, mechanics, worker and queue. New alternative acquisition documentation: WTL README pinned b6f01a7d69676c93fdbc8cb40d83cee7ff714b53, blob bb4e8ecb4880b6ae2e80b17d0a07b4ea63439ba8, supports explicit product/definition/locale settings, DB2 extraction from loaded builds and cached hotfix overlays. It identifies Raidbots as a potential public DBCache acquisition route; direct developer page provided no readable cache metadata or bytes, so exact Retail 71401 availability is not confirmed. WTL \"First detected\" is cache detection time, not server push time. Older-build download depends on Wago, not an independent guaranteed archive. New herodope/wow-datamine indexed original README describes plain versus hotfixed CSV separation, explicit missing/empty/error distinctions, and Forever beta product scope; extracted out/ directory is gitignored, direct repo fetch returned 404, no source pin or actual data inspected. No Retail transfer. Previously screened Pootler library has a newly displayed Dec 9 documentation and comparison export for product wowf 1.60.1.71346, explicitly Forever (file library lines 21–40 and 82–85); all-dataset comparison index is an older cached snapshot, no assertion of exhaustive current Retail coverage. Prior maxdekrieger historical Retail archive is already covered at the same pinned revision, not re-counted. Fresh post-cutoff named Warmaul Legplates/Cobalt Ore/Fel Iron Ore and site-specific Reddit/Blizzard searches produced existing reference/market families and already excluded Forever buff studies, no new independent target receipts. No target exact itemLink, input/output identities, completed N/H/Q, zero bins, conditional histograms, refund, skill/spec, collection build/hotfix or supported mean advanced. T0053 identity complete; no duplicate reward rows. No evidence JSONL, prices, gameplay, code, catalogue, schedules or production changes.",
   "new_evidence_file_this_run": [],
-  "next": "Master may evaluate tagged db2tool in an isolated read-only extraction environment, using product wow rather than wowf, assert exact 71401 before reading, pin matching Retail DBCache and schema, preserve raw file hashes and undecodable rows, and compare exact items 24995/25003/30364 and matching group rows. If version has advanced, use archived pre-extracted DB2 with offline --build, not CDN --build as a pin. No worker implementation changes. Continue only on newly published original target processing receipts or a new acquisition trigger; static client schema cannot supply empirical yields.",
+  "next": "Master may inspect existing read-only Retail 71401 DB2 and matching DBCache archive or verify the Raidbots cache acquisition path documented by WTL; pin build, product, locale, raw hashes, layout and cache coverage; preserve separate plain/hotfixed records and unresolved overlaps. No new client/game operations authorized. Seek new published input-linked operation receipts rather than repeating unchanged sources; static tables cannot establish server yields. Existing same-lineage corrections remain held for Master.",
   "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
 }
