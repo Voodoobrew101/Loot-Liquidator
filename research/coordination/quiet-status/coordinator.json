@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T10:05:10.866Z",
-  "status": "active_prior_build_squish_curve_recovered_target_scope_held_no_yield_admission",
+  "updated_at": "2026-12-11T11:00:16.185Z",
+  "status": "active_native_level_provenance_gap_isolated_no_yield_admission",
   "task_ids": [
     "T0042",
     "T0022",
@@ -14,95 +14,86 @@
     "T0039"
   ],
   "exact_gaps_targeted": [
-    "T0042/T0022: resolve Cobalt static ilvl20 vs displayed ilvl12 without applying an unauthenticated item-era mapping.",
-    "T0047/T0052: exact-build gear variant and actual at-cast DE profile still unknown.",
-    "All processing: real completed-operation ledgers, ranked outputs, zeros and refunds."
+    "T0047/T0052/T0026: check exact-level scope provenance from native item lookup into DE category selection and capture.",
+    "T0042/T0022: target-specific era and actual prospect eligibility remain held; no additional static catalogue screen.",
+    "Original completed-operation receipts and rank/skill/refund scope remain absent."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "prior_build_publisher_generated_squish_curve_reference",
+      "kind": "native_profile_provenance_consumer_gap",
       "measured": false,
-      "reportedBuild": "12.1.7.71319",
-      "contentHash": "d88458d58098bdb464dcf739334f9cac",
-      "generatedAt": "2026-12-09T18:42:58.442Z",
-      "eraRows": [
-        {
-          "id": 1,
-          "patch": 0,
-          "curveId": 0
-        },
-        {
-          "id": 2,
-          "patch": 120000,
-          "curveId": 92181
-        }
-      ],
-      "curve92181FirstKnots": [
-        {
-          "x": 1,
-          "y": 1
-        },
-        {
-          "x": 10,
-          "y": 10
-        },
-        {
-          "x": 342,
-          "y": 70
-        }
-      ],
-      "conditionalIllustration": {
-        "input": 20,
-        "interpolated": 11.80722891566265,
-        "nearestInteger": 12,
-        "note": "Hypothetical only if era 2 curve applies, linear interpolation and nearest rounding are appropriate. No target ItemSquishEraID, bonus state, rounding behavior or applicability to non-equippable Cobalt verified. Not an observed item level or processing model."
+      "main": "b5c3e6aaf561e341367692958550993288cc543a",
+      "uiBuildReported": "12.1.7.71401",
+      "uiSourceCommit": "80b603e11a77e36327fa890584004bc3eb3a6f6c",
+      "blobs": {
+        "api": "2ca379d4976dc3254c1bf24c4754a60f684740e5",
+        "core": "de95d247b43bddc912aac3fc4b0fde68aa191685",
+        "database": "57e504362575f75dbbb8d3799e1ff27c5fdf4fe0",
+        "recording": "99f55d6b0b9cad111e6193ae66e168ba3e9d3bb8"
       },
+      "finding": "Detailed API returns actualItemLevel, previewLevel boolean and sparseItemLevel; may return nothing. Core retains only first value and falls back to GetItemInfo fourth value or previous exact-link snapshot, without distinguishing origin; do not equate fallback with sparse level. Database exact band predicate and CraftRecording input identities consume scalar itemLevel. Thus preview vs nonpreview or fallback vs detailed level provenance is lost at this boundary; no proof of actual incorrect Retail result or source receipt affected.",
+      "fixture": {
+        "environment": "isolated Lua 5.4 via system shared library; copied exact scalar selection and band predicate, synthetic inputs; no full addon, Lua 5.1 suite, live client, build or gameplay",
+        "syntheticBand": [
+          20,
+          20
+        ],
+        "cases": [
+          [
+            "detailed 12,false,20",
+            12,
+            false
+          ],
+          [
+            "detailed 20,true,20",
+            20,
+            true
+          ],
+          [
+            "detailed 20,false,20",
+            20,
+            true
+          ],
+          [
+            "detailed unavailable; fallback 20",
+            20,
+            true
+          ],
+          [
+            "both unavailable",
+            null,
+            false
+          ]
+        ],
+        "passed": 5
+      },
+      "disposition": "No scientific rate or target item-level admission. Separate scoped engineering review may preserve provenance and assess whether preview/fallback needs conservative exact-band treatment; do not suppress supported generic EV or vendor/AH and do not treat preview flag alone as invalid. Actual at-cast API return and eligibility still needed.",
       "sourceLinks": [
-        "https://www.raidbots.com/static/data/live/metadata.json",
-        "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-squish-era.json",
-        "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-curves.json",
-        "https://www.raidbots.com/developers",
-        "https://gist.github.com/seriallos/1b15ddda52ead945ab58e8140af5ca0a/26a71ea893f0df61d46007f7e3e9af92d65ea845"
+        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L369",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5c3e6aaf561e341367692958550993288cc543a/LootLiquidator/Core.lua#L100-L141",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5c3e6aaf561e341367692958550993288cc543a/LootLiquidator/Database.lua#L1171-L1185",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5c3e6aaf561e341367692958550993288cc543a/LootLiquidator/CraftRecording.lua#L256-L260",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f3afef022610049667b052511980875e98afce81/research/coordination/quiet-status/legacy.json"
       ]
-    },
-    {
-      "kind": "publisher_metadata_scope_corroboration",
-      "itemID": 36909,
-      "measured": false,
-      "apiAttributedLevel": 20,
-      "tsmDisplayedLevel": 12,
-      "wowheadDisplayedLevel": 12,
-      "sourceLinks": [
-        "https://legacyofwarcraft.com/db/retail/item/36909.html",
-        "https://tradeskillmaster.com/retail/us/items/36909",
-        "https://www.wowhead.com/item=36909/cobalt-ore"
-      ],
-      "note": "Publisher attribution to Blizzard API is not original API bytes; third-party display agreement does not prove independent underlying data or actual eligibility."
     }
   ],
   "source_links": [
-    "https://www.raidbots.com/static/data/live/metadata.json",
-    "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-squish-era.json",
-    "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-curves.json",
-    "https://www.raidbots.com/developers",
-    "https://gist.github.com/seriallos/1b15ddda52ead945ab58e8140af5ca0a/26a71ea893f0df61d46007f7e3e9af92d65ea845",
-    "https://legacyofwarcraft.com/db/retail/item/36909.html",
-    "https://tradeskillmaster.com/retail/us/items/36909",
-    "https://www.wowhead.com/item=36909/cobalt-ore",
-    "https://www.raidbots.com/static/data/12.1.7.71401/metadata.json",
-    "https://www.raidbots.com/static/data/12.1.7.71401/item-squish-era.json",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0850c01b9319618833b6a481a733f61c8771336a/research/coordination/quiet-status/legacy.json"
+    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L369",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5c3e6aaf561e341367692958550993288cc543a/LootLiquidator/Core.lua#L100-L141",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5c3e6aaf561e341367692958550993288cc543a/LootLiquidator/Database.lua#L1171-L1185",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5c3e6aaf561e341367692958550993288cc543a/LootLiquidator/CraftRecording.lua#L256-L260",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f3afef022610049667b052511980875e98afce81/research/coordination/quiet-status/legacy.json"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "updated_at": "2026-12-11T09:01:09.485Z",
-    "status": "active_two_additional_publisher_build_71401_static_profiles_verified_no_yield_admission",
-    "commit": "e4559e926a7863b02b9192010bf8363932f93694",
-    "blob": "e99f1ea5dd730117b646f75b7601be5c0505257f"
+    "updated_at": "2026-12-11T10:05:10.866Z",
+    "status": "active_prior_build_squish_curve_recovered_target_scope_held_no_yield_admission",
+    "commit": "8cc964b44e39e244a64d05d943027092796261d8",
+    "blob": "d3353a7a14d7fe27222723cd9d1b0cc81e09ed9a"
   },
-  "verified_commit_sha": "0850c01b9319618833b6a481a733f61c8771336a",
-  "verified_commit_sha_scope": "Pinned pre-write research head, worker status, existing CI and generated prior-build reference; resulting coordinator commit must be verified externally after write. No build or live operation.",
-  "checked_research_branch_head_before_status_write": "0850c01b9319618833b6a481a733f61c8771336a",
+  "verified_commit_sha": "f3afef022610049667b052511980875e98afce81",
+  "verified_commit_sha_scope": "Pre-write research head and pinned main/API source; isolated synthetic Lua expression fixture only.",
+  "checked_research_branch_head_before_status_write": "f3afef022610049667b052511980875e98afce81",
   "main_head_checked": "b5c3e6aaf561e341367692958550993288cc543a",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -131,17 +122,17 @@
       "worker_role": "2c0470bbab9a5f9651c77f0755411516a89dd2bb"
     },
     "worker_status_blobs": {
-      "midnight": "aa8374966d9e2ae0560eb29659e659b23cd0f625",
-      "war_within": "64d512b68b23fa57904b9c300849115504105f28",
-      "dragonflight": "1436f01e57b0b52e991a79f238cbfb4fac35e1a6",
-      "legacy": "3fccf2b7146543d52871ae67c7c0bf619aa22bc5"
+      "midnight": "48bbdec8dc1fb536b53296a0066b474f55295139",
+      "war_within": "8cdc3a58f531c51d47411323833c21ae2403d5eb",
+      "dragonflight": "34f71d4fe29fa27036e9d1b44ed06ece3cef2e89",
+      "legacy": "318c0b3c5217e48e64ebea182591026f9b1660aa"
     },
-    "worker_status_scope": "0850c01b9319618833b6a481a733f61c8771336a",
+    "worker_status_scope": "f3afef022610049667b052511980875e98afce81",
     "direct_automation_results_read": 5,
-    "worker_results": "Four worker and designated community actual completed results retrieved; no numerical advances. Legacy newly reported Cobalt metadata and squish-methodology lead; manager independently retrieved prior-build era and curve reference. DF archival remains role-owned.",
+    "worker_results": "Four latest worker results plus designated community result retrieved by task result read; direct definition endpoint returned 404; no numerical gains.",
     "research_delta": {
-      "base": "e4559e926a7863b02b9192010bf8363932f93694",
-      "head": "0850c01b9319618833b6a481a733f61c8771336a",
+      "base": "8cc964b44e39e244a64d05d943027092796261d8",
+      "head": "f3afef022610049667b052511980875e98afce81",
       "ahead": 4,
       "behind": 0,
       "changedPaths": [
@@ -158,34 +149,30 @@
         "conclusion": "success"
       },
       "research": {
-        "head": "0850c01b9319618833b6a481a733f61c8771336a",
-        "run_id": 48756393361,
+        "head": "f3afef022610049667b052511980875e98afce81",
+        "run_id": 48765620196,
         "conclusion": "success"
       },
       "owner_integration": {
         "head": "3d667d053db587c91401cfed7ecc56862b8340c9",
-        "push_runs": 0,
-        "prior_historical_run_id": 41484262496,
-        "prior_historical_conclusion": "success",
-        "historical_not_refreshed": true
+        "push_runs": 0
       }
     },
     "pipeline_static_read": {
       "review": "e0ae3c25b634bb702af79654b439fdc100b5c3ae",
       "prepare": "7bb3056a15c08ffd1f43eb65a85364e3ed2243c9"
     },
-    "issue97": "Actual designated intake Dec 10 reports no new/edited export; format-held. No build/release.",
-    "pr22_23": "Prior closed state retained, not rechecked; no action.",
+    "issue97": "Designated Dec10 result read: no new/edited exports, format-held, no build/release.",
+    "pr22_23": "Prior closed state retained; not freshly fetched.",
     "new_numerical_admissions": 0,
-    "tests_executed": false,
+    "tests_executed": "5 isolated synthetic Lua 5.4 expression cases only; no full suite",
     "build_executed": false,
     "production_or_schedule_changes": false
   },
   "blockers": [
-    "Raidbots live alias still reports 71319; exact 71401 metadata and squish-era endpoints returned 404 NoSuchKey. No authenticated target rows or native DB2/hotfix bytes.",
-    "Cobalt curve interpolation matches display only under unverified assumptions. Need exact item-specific era and non-equippable applicability, rounding, actual prospect eligibility; do not convert to observed level or processing rule.",
-    "No independent new operation-linked receipts or complete ranked outcome denominator; issue #97 still format-held.",
-    "Worker archival remains role-owned; no other status changes."
+    "Native exact-build target rows and actual item-link/API return at cast remain unavailable; prior-build curve only diagnostic.",
+    "Scalar itemLevel loses detailed API preview/fallback provenance. Isolated fixture demonstrates selector equivalence, not live wrong outcome. Engineering review needed before changing behavior.",
+    "No new original complete operation receipts; #97 format-held. Worker archival remains role-owned."
   ],
   "exhausted_sources": [
     {
@@ -554,9 +541,13 @@
         "https://thewowdb.com/item/cobalt-ore-36909/"
       ],
       "reason": "Dec 11 fresh build 71401 publisher static rows checked. Reopen only for authenticated native data, changed relevant profile or original at-cast itemLink/receipt; not repeated market refresh."
+    },
+    {
+      "url": "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L369",
+      "reason": "Dec 11 exact API source and pinned consumer scalar selection checked with five synthetic cases. Reopen on actual target receipt, materially changed consumer, or explicit scoped engineering assignment, not unchanged API source."
     }
   ],
-  "next_concrete_step": "Seek new original completed-operation receipts or exact-build native rows with item era, bonus and eligibility scope; use prior-build curve reference solely as diagnostic. Do not repeat unchanged exact 71401 endpoints until an updated metadata revision or newly available artifact is reported. Do not reopen already reviewed cutoff sources.",
+  "next_concrete_step": "Seek newly published complete operation receipts or authenticated native item-specific profile/era records. For future scoped engineering, distinguish actual, preview and fallback provenance and test exact-band matching without removing supported generic values; no code edits under routine research. Do not repeat unchanged source screens.",
   "publication_screen": "Fresh targeted searches found known JD3K and market guide; deduped against active and archived coordinator status. Newly recovered prior-build generated era/curve rows, with cross-provider level metadata; not a new yield study.",
   "archive": {
     "purpose": "Lossless status compaction by immutable Git reference; no original evidence or Git history removed. Exact archived entries remain authoritative for dedupe, unresolved tasks, corrections and historic findings.",
@@ -9296,5 +9287,62 @@
       "refunds": null
     },
     "newNumericalAdmissions": 0
+  },
+  "latest_dec11_native_level_provenance_consumer_gap": {
+    "kind": "native_profile_provenance_consumer_gap",
+    "measured": false,
+    "main": "b5c3e6aaf561e341367692958550993288cc543a",
+    "uiBuildReported": "12.1.7.71401",
+    "uiSourceCommit": "80b603e11a77e36327fa890584004bc3eb3a6f6c",
+    "blobs": {
+      "api": "2ca379d4976dc3254c1bf24c4754a60f684740e5",
+      "core": "de95d247b43bddc912aac3fc4b0fde68aa191685",
+      "database": "57e504362575f75dbbb8d3799e1ff27c5fdf4fe0",
+      "recording": "99f55d6b0b9cad111e6193ae66e168ba3e9d3bb8"
+    },
+    "finding": "Detailed API returns actualItemLevel, previewLevel boolean and sparseItemLevel; may return nothing. Core retains only first value and falls back to GetItemInfo fourth value or previous exact-link snapshot, without distinguishing origin; do not equate fallback with sparse level. Database exact band predicate and CraftRecording input identities consume scalar itemLevel. Thus preview vs nonpreview or fallback vs detailed level provenance is lost at this boundary; no proof of actual incorrect Retail result or source receipt affected.",
+    "fixture": {
+      "environment": "isolated Lua 5.4 via system shared library; copied exact scalar selection and band predicate, synthetic inputs; no full addon, Lua 5.1 suite, live client, build or gameplay",
+      "syntheticBand": [
+        20,
+        20
+      ],
+      "cases": [
+        [
+          "detailed 12,false,20",
+          12,
+          false
+        ],
+        [
+          "detailed 20,true,20",
+          20,
+          true
+        ],
+        [
+          "detailed 20,false,20",
+          20,
+          true
+        ],
+        [
+          "detailed unavailable; fallback 20",
+          20,
+          true
+        ],
+        [
+          "both unavailable",
+          null,
+          false
+        ]
+      ],
+      "passed": 5
+    },
+    "disposition": "No scientific rate or target item-level admission. Separate scoped engineering review may preserve provenance and assess whether preview/fallback needs conservative exact-band treatment; do not suppress supported generic EV or vendor/AH and do not treat preview flag alone as invalid. Actual at-cast API return and eligibility still needed.",
+    "sourceLinks": [
+      "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L369",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5c3e6aaf561e341367692958550993288cc543a/LootLiquidator/Core.lua#L100-L141",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5c3e6aaf561e341367692958550993288cc543a/LootLiquidator/Database.lua#L1171-L1185",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/b5c3e6aaf561e341367692958550993288cc543a/LootLiquidator/CraftRecording.lua#L256-L260",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/f3afef022610049667b052511980875e98afce81/research/coordination/quiet-status/legacy.json"
+    ]
   }
 }
