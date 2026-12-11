@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T09:40:54.211Z",
-  "status": "active_held_cobalt_71401_static_profile_and_squish_context",
+  "updated_at": "2026-12-11T10:38:41.869Z",
+  "status": "active_held_71401_ui_target_context_provenance",
   "task_ids": [
     "T0047",
     "T0052",
@@ -19,52 +19,47 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "publisher_rendered_static_item_profile_reference",
+      "kind": "client_ui_source_methodology",
       "measured": false,
-      "reportedBuild": "12.1.7.71401",
-      "rows": [
-        {
-          "itemID": 36909,
-          "name": "Cobalt Ore",
-          "itemLevel": 20,
-          "qualityLabel": "Common",
-          "expansionID": 2,
-          "flags": [
-            262144,
-            -2147475456,
-            0,
-            0,
-            0
-          ],
-          "maxStack": 1000,
-          "reportedRequirement": "Jewelcrafting (1)",
-          "source": "https://thewowdb.com/item/cobalt-ore-36909/",
-          "lines": "269, 289–294, 328–360"
-        }
+      "build": "12.1.7.71401",
+      "commit": "80b603e11a77e36327fa890584004bc3eb3a6f6c",
+      "blob": "b0df85d2c1e221c4bca43f3b68de6abd311c2125",
+      "inputItemIDs": [
+        24995,
+        25003,
+        24880,
+        30363,
+        30364,
+        25206
       ],
-      "note": "Publisher-reported metadata, not authenticated raw DB2, actual player skill or observed outcomes."
+      "note": "Target context methodology only, not an observed result for any listed ID.",
+      "sources": [
+        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L80-L116",
+        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L181-L242",
+        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L191-L204",
+        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L370"
+      ]
     },
     {
-      "kind": "source_supported_item_level_model_methodology",
+      "kind": "api_schema_confirmation",
       "measured": false,
-      "source": "https://gist.github.com/seriallos/1b15ddda52ead945ab58e8140af5ca0a/26a71ea893f0df61d46007f7e3e9af92d65ea845",
-      "revision": "26a71ea893f0df61d46007f7e3e9af92d65ea845",
-      "note": "PTR/beta-tested third-party item-level algorithm describes era curves, bonus level, drop-level and offsets; no target calculation or Retail server processing validation."
+      "build": "12.1.7.71401",
+      "blob": "2ca379d4976dc3254c1bf24c4754a60f684740e5",
+      "note": "Identical to 71319 API documentation; actual/sparse item level are distinct returns; previewLevel is boolean. No target values."
     }
   ],
   "source_urls": [
-    "https://thewowdb.com/item/cobalt-ore-36909/",
-    "https://gist.github.com/seriallos/1b15ddda52ead945ab58e8140af5ca0a/26a71ea893f0df61d46007f7e3e9af92d65ea845",
-    "https://www.wowhead.com/item=36909/cobalt-ore",
-    "https://www.raidbots.com/static/data/12.1.7.71401/item-squish-era.json",
-    "https://www.raidbots.com/static/data/12.1.7.71401/item-curves.json"
+    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L80-L116",
+    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L181-L242",
+    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L191-L204",
+    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L370"
   ],
-  "numeric_summary": "Cobalt 36909 publisher-reported 71401 static ilvl 20, Common, expansion 2, stack 1000, five flags; no measured processing baseline; displayed ilvl 12 unresolved.",
+  "numeric_summary": "No new measured numerical fields. Build 71401 UI target-context and item-level API provenance verified; exact target eligibility, level mapping, and yield receipts remain held.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "5416fcdc69c5a56e9b708c954aaee5744377d9cd",
-  "verified_commit_sha": "5416fcdc69c5a56e9b708c954aaee5744377d9cd",
+  "verified_parent_sha": "017bc8dc76846a4b1cd815c799803675160b4ae3",
+  "verified_commit_sha": "017bc8dc76846a4b1cd815c799803675160b4ae3",
   "commit_note": "verified_commit_sha denotes the immutable instruction revision read; verified_parent_sha is the pre-write branch head. Resulting status commit and exact blob verified externally.",
   "backlog_triage": {
     "admitted": 0,
@@ -4819,10 +4814,21 @@
       ],
       "disposition": "New exact-build publisher Cobalt profile and item-level methodology; empirical outcomes held",
       "reason": "Refreshed and read required v3 README, evidence-format, mechanics, worker and queue at 5416fcdc69c5a56e9b708c954aaee5744377d9cd. Followed explicit Cobalt 36909 profile discrepancy rather than recataloguing. Newly accessible TheWoWDB per-item Quick Facts now reports Retail 12.1.7.71401 (lines 347–360), item level 20, Common (269), expansion ID 2, max stack 1000, flags [262144,-2147475456,0,0,0] (328–343), and Jewelcrafting (1) item requirement (289–294). This is publisher-rendered static metadata, not authenticated DB2 or observed processing skill. Previously screened Wowhead Retail displays item level 12; Legacy of Warcraft attributes item level 20 to Blizzard Game Data API without a build. Exact-build discrepancy is therefore narrowed, not reconciled. New-to-owned-ledger pinned primary methodology from Raidbots author seriallos, gist revision 26a71ea893f0df61d46007f7e3e9af92d65ea845, lines 64–149, describes pre-Midnight era 1 versus era 2 scaling and era-specific bonus/offset/drop-level curve operations; lines 211–256 distinguish ItemBonus types 48/49/51/52/53. Author reports PTR/beta testing and explicitly lists unresolved cases. This is a possible explanation for static versus displayed level differences, not a validated mapping for Cobalt or a server disenchant selection rule. Exact-build Raidbots item-squish-era.json and item-curves.json not retrievable; do not assert 20->12 conversion or equate base ilvl with current bag item. Previously blocked 24880/30363/30364 static publisher pages still unavailable. Recent named Warmaul and Cobalt/Fel Iron searches did not reveal independent target processing receipts; existing Disenqueue and historical Looter families not repeated. No new output IDs, actual N/H/Q, zero bins, histograms, refunds, operation-time skill/spec/build/hotfix or supported means. T0053 identity remains done. No evidence JSONL, prices, code, gameplay, catalogue, production or schedule changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L80-L116",
+        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L181-L242",
+        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L191-L204",
+        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L370"
+      ],
+      "disposition": "New pinned 71401 UI target-context source; no measured target outcome",
+      "reason": "Verified original UI-source mirror live commit 80b603e11a77e36327fa890584004bc3eb3a6f6c, dated 2026-12-10, commit message 12.1.7 (71401). Pinned ItemUtil.lua blob b0df85d2c1e221c4bca43f3b68de6abd311c2125 is new to the owned ledger. Lines 80–116 select Enchanting context via C_Spell.TargetSpellIsEnchanting(); lines 181–242 require an existing ItemLocation and return match/mismatch from C_Item.DoesItemMatchTargetEnchantingSpell only in that active context. This is a generic active-spell UI target predicate, not an item-ID-only eligibility or completed DE API; no evidence spell 13262 enters that context for these exact items, nor does the predicate establish server success or material distribution. Pinned 71401 generated ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5 is byte-identical to the previously verified 71319 blob: GetDetailedItemLevelInfo returns actualItemLevel, boolean previewLevel and sparseItemLevel, not a conversion rule. No additional API cohort. The Cobalt 36909 ilvl20 versus ilvl12 discrepancy and target DE eligibility remain unresolved. Recent named Warmaul, Cobalt/Fel Iron searches returned market and non-Retail material, not independent target receipts; previously screened publisher bracket guide not re-catalogued. No actual completed casts, output IDs, hits, quantities, zeros, histograms, refunds, skill/spec or operation build/hotfix advanced; no prices retained. No new JSONL because no qualifying evidence type/measurements."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Master: compare five 71401 publisher profiles and prior seven 71319 generated profiles; acquire authentic ItemSparse, ItemSquishEra/curve/bonus rows and existing target itemLinks to resolve displayed-vs-static ilvl and server processing scope. Seek independently published complete operation logs; do not calculate target rates from static profiles. No repeated catalogue or exhausted source transcription.",
+  "next_concrete_step": "Master: use pinned UI context distinction when reviewing eligibility claims; require existing target itemLink and actual/sparse item-level fields plus source-supported processing scope. Obtain original raw ItemSparse/ItemDisenchantLoot rows and independent complete receipts from existing sources only. Do not perform gameplay or infer rates from UI matches. No repeated cutoff catalogue, historical Looter snapshots, or unchanged source screens.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4831,15 +4837,14 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://thewowdb.com/item/cobalt-ore-36909/",
-    "https://gist.github.com/seriallos/1b15ddda52ead945ab58e8140af5ca0a/26a71ea893f0df61d46007f7e3e9af92d65ea845",
-    "https://www.wowhead.com/item=36909/cobalt-ore",
-    "https://www.raidbots.com/static/data/12.1.7.71401/item-squish-era.json",
-    "https://www.raidbots.com/static/data/12.1.7.71401/item-curves.json"
+    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L80-L116",
+    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L181-L242",
+    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L191-L204",
+    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L370"
   ],
   "latest_run_source_date": "2026-12-11",
-  "latest_run": "Refreshed and read required v3 README, evidence-format, mechanics, worker and queue at 5416fcdc69c5a56e9b708c954aaee5744377d9cd. Followed explicit Cobalt 36909 profile discrepancy rather than recataloguing. Newly accessible TheWoWDB per-item Quick Facts now reports Retail 12.1.7.71401 (lines 347–360), item level 20, Common (269), expansion ID 2, max stack 1000, flags [262144,-2147475456,0,0,0] (328–343), and Jewelcrafting (1) item requirement (289–294). This is publisher-rendered static metadata, not authenticated DB2 or observed processing skill. Previously screened Wowhead Retail displays item level 12; Legacy of Warcraft attributes item level 20 to Blizzard Game Data API without a build. Exact-build discrepancy is therefore narrowed, not reconciled. New-to-owned-ledger pinned primary methodology from Raidbots author seriallos, gist revision 26a71ea893f0df61d46007f7e3e9af92d65ea845, lines 64–149, describes pre-Midnight era 1 versus era 2 scaling and era-specific bonus/offset/drop-level curve operations; lines 211–256 distinguish ItemBonus types 48/49/51/52/53. Author reports PTR/beta testing and explicitly lists unresolved cases. This is a possible explanation for static versus displayed level differences, not a validated mapping for Cobalt or a server disenchant selection rule. Exact-build Raidbots item-squish-era.json and item-curves.json not retrievable; do not assert 20->12 conversion or equate base ilvl with current bag item. Previously blocked 24880/30363/30364 static publisher pages still unavailable. Recent named Warmaul and Cobalt/Fel Iron searches did not reveal independent target processing receipts; existing Disenqueue and historical Looter families not repeated. No new output IDs, actual N/H/Q, zero bins, histograms, refunds, operation-time skill/spec/build/hotfix or supported means. T0053 identity remains done. No evidence JSONL, prices, code, gameplay, catalogue, production or schedule changes.",
+  "latest_run": "Refreshed required five v3 instruction/queue blobs; immutable revision 017bc8dc76846a4b1cd815c799803675160b4ae3. Verified original UI-source mirror live commit 80b603e11a77e36327fa890584004bc3eb3a6f6c, dated 2026-12-10, commit message 12.1.7 (71401). Pinned ItemUtil.lua blob b0df85d2c1e221c4bca43f3b68de6abd311c2125 is new to the owned ledger. Lines 80–116 select Enchanting context via C_Spell.TargetSpellIsEnchanting(); lines 181–242 require an existing ItemLocation and return match/mismatch from C_Item.DoesItemMatchTargetEnchantingSpell only in that active context. This is a generic active-spell UI target predicate, not an item-ID-only eligibility or completed DE API; no evidence spell 13262 enters that context for these exact items, nor does the predicate establish server success or material distribution. Pinned 71401 generated ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5 is byte-identical to the previously verified 71319 blob: GetDetailedItemLevelInfo returns actualItemLevel, boolean previewLevel and sparseItemLevel, not a conversion rule. No additional API cohort. The Cobalt 36909 ilvl20 versus ilvl12 discrepancy and target DE eligibility remain unresolved. Recent named Warmaul, Cobalt/Fel Iron searches returned market and non-Retail material, not independent target receipts; previously screened publisher bracket guide not re-catalogued. No actual completed casts, output IDs, hits, quantities, zeros, histograms, refunds, skill/spec or operation build/hotfix advanced; no prices retained. No new JSONL because no qualifying evidence type/measurements.",
   "new_evidence_file_this_run": [],
-  "next": "Master: compare five 71401 publisher profiles and prior seven 71319 generated profiles; acquire authentic ItemSparse, ItemSquishEra/curve/bonus rows and existing target itemLinks to resolve displayed-vs-static ilvl and server processing scope. Seek independently published complete operation logs; do not calculate target rates from static profiles. No repeated catalogue or exhausted source transcription.",
-  "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
+  "next": "Master: use pinned UI context distinction when reviewing eligibility claims; require existing target itemLink and actual/sparse item-level fields plus source-supported processing scope. Obtain original raw ItemSparse/ItemDisenchantLoot rows and independent complete receipts from existing sources only. Do not perform gameplay or infer rates from UI matches. No repeated cutoff catalogue, historical Looter snapshots, or unchanged source screens.",
+  "previous_run_model_summary": "No new numerical model or correction; previous evidence preserved."
 }
