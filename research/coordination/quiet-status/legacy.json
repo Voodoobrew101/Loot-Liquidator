@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T04:41:07.561Z",
+  "updated_at": "2026-12-11T05:37:21.833Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -18,36 +18,35 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "retail_build_acquisition_provenance",
+      "kind": "retail_schema_and_extraction_acquisition_provenance",
       "measured": false,
-      "source": "https://blizztrack.com/config/wow/bc/037251508d8175e6ba6d321f82621c3c",
       "build": "12.1.7.71401",
-      "product": "wow",
-      "buildConfig": "037251508d8175e6ba6d321f82621c3c",
-      "cdnConfig": "32d9571f676c2264ea4925a3d63150a5",
-      "productConfig": "53020d32e1a25648c8e1eafd5771935f",
-      "root": "10769e532d6a7bafc3826660ca1822ea",
-      "encoding": [
-        "a143486a23f18ad8294553b1f3f3ba5f",
-        "03a099dd8f0c9a2aa95f7f01742bb6fe"
-      ],
-      "note": "Publisher config rendering only; official raw config download and target DB2 rows unavailable."
+      "tool": "wowsims/forever v1.0.37 db2tool",
+      "schemaCommit": "dcc52f39eb07829a277f34922e1aaa218acea9aa",
+      "itemDisenchantLoot": {
+        "layout": "5845A4AA",
+        "blob": "b3709edc5d614cc46fd95e2384265c42dbf1d7bc"
+      },
+      "itemSparse": {
+        "layout": "6FCC3191",
+        "blob": "fe2e8bbe30f4579d3e168751023c3384e309a3ea"
+      },
+      "note": "Exact build schema listed; raw records, tool execution and Retail cache compatibility unverified."
     }
   ],
   "source_urls": [
-    "https://blizztrack.com/view/wow?type=versions",
-    "https://blizztrack.com/config/wow/bc/037251508d8175e6ba6d321f82621c3c",
-    "https://blizztrack.com/config/wow/cdn/32d9571f676c2264ea4925a3d63150a5",
-    "https://level3.blizzard.com/tpr/wow/config/03/72/037251508d8175e6ba6d321f82621c3c",
-    "https://wago.tools/db2/ItemDisenchantLoot/csv?build=12.1.7.71401",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=24995"
+    "https://github.com/wowsims/forever/blob/v1.0.37/tools/db2tool/README.md",
+    "https://github.com/wowsims/forever/blob/v1.0.37/tools/db2tool/main.go",
+    "https://pkg.go.dev/github.com/wowsims/forever/tools/db2tool",
+    "https://github.com/wowdev/WoWDBDefs/blob/dcc52f39eb07829a277f34922e1aaa218acea9aa/definitions/ItemDisenchantLoot.dbd",
+    "https://github.com/wowdev/WoWDBDefs/blob/dcc52f39eb07829a277f34922e1aaa218acea9aa/definitions/ItemSparse.dbd"
   ],
-  "numeric_summary": "New build-specific extraction provenance pointers; no new eligible target numerical fields, identities or cohorts.",
+  "numeric_summary": "Exact-build schema and documented extraction route advanced; no new eligible numerical target fields, identities or cohorts.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "296a2fcead4fb8012fbdffd014fb90f19f6ebd4d",
-  "verified_commit_sha": "296a2fcead4fb8012fbdffd014fb90f19f6ebd4d",
+  "verified_parent_sha": "562f2d2cc602489ceef22034aee7b804f7918d7d",
+  "verified_commit_sha": "562f2d2cc602489ceef22034aee7b804f7918d7d",
   "commit_note": "verified_commit_sha denotes inspected immutable instruction revision; verified_parent_sha denotes latest pre-write branch read. Resulting status commit/blob verified externally, not self-referential.",
   "backlog_triage": {
     "admitted": 0,
@@ -4717,10 +4716,22 @@
       ],
       "disposition": "New build configuration provenance; raw data unavailable",
       "reason": "Refreshed and read required README, evidence-format, mechanics, worker and queue at immutable 296a2fcead4fb8012fbdffd014fb90f19f6ebd4d. Followed new build-specific raw-data trigger, not a renewed catalogue assignment. BlizzTrack versions snapshot 4186754 indexed Dec 10 03:14 UTC directly identifies product wow 12.1.7.71401 across listed regions, build config 037251508d8175e6ba6d321f82621c3c, CDN config 32d9571f676c2264ea4925a3d63150a5 and product config 53020d32e1a25648c8e1eafd5771935f. Linked build config lines 19–36 explicitly identifies WOW-71401patch12.1.7_Retail and root 10769e532d6a7bafc3826660ca1822ea, encoding pair a143486a23f18ad8294553b1f3f3ba5f / 03a099dd8f0c9a2aa95f7f01742bb6fe. These are new-to-owned-ledger acquisition provenance pointers, not measured outputs, not hashes of target DB2 files. Linked official level3 config download and Wago exact-build CSV/filtered ItemSparse endpoints inaccessible via available web retrieval; no original raw bytes, CASC extraction, hotfix cache, target row or eligibility interpretation validated. Do not infer unchanged server yields or skill from build metadata. Fresh named target queries returned already screened historical references, mixed-version macros, market pages and a MoP Classic prospecting spell aggregate; no independent Retail receipt or eligible mean recovered; no MoP transfer or repeated transcription. T0053 identity done. No new target exact IDs, N/H/Q, zeros, conditional histograms, refund/skill/spec or collection build. No evidence JSONL, gameplay, prices, catalogue, implementation, production or schedule changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/wowsims/forever/blob/v1.0.37/tools/db2tool/README.md",
+        "https://github.com/wowsims/forever/blob/v1.0.37/tools/db2tool/main.go",
+        "https://pkg.go.dev/github.com/wowsims/forever/tools/db2tool",
+        "https://github.com/wowdev/WoWDBDefs/blob/dcc52f39eb07829a277f34922e1aaa218acea9aa/definitions/ItemDisenchantLoot.dbd",
+        "https://github.com/wowdev/WoWDBDefs/blob/dcc52f39eb07829a277f34922e1aaa218acea9aa/definitions/ItemSparse.dbd"
+      ],
+      "disposition": "New extraction candidate and exact-build schema provenance; raw target rows and observed yields held",
+      "reason": "Refreshed and read the five required v3 instructions/queue at immutable 562f2d2cc602489ceef22034aee7b804f7918d7d. New-to-owned-ledger acquisition tool: WoWSims Forever db2tool v1.0.37 (Go package dated Dec 10, 2026); direct tagged README blob b9a1b88e83a5adcb8146dc63a0b374a092f3413a and main.go blob ada7712af7437c7033d89c12a4d23c56dd74926a inspected. CDN mode selects settings Product and current region version (main.go line 203), retrieves hash/encoding-key verified client files per documentation; --build is offline mode, not a CDN historical-build pin. Exact-build DBCache overlay or explicitly identified compatible carried caches required; missing overlays/locked rows are not evidence of zero or no change. Published example cache is Forever, not Retail. Tool not executed, Retail compatibility and source bytes unverified. Updated exact-build schema provenance (not new mechanics): wowdev/WoWDBDefs dcc52f39eb07829a277f34922e1aaa218acea9aa directly lists Retail 12.1.7.71401 in ItemDisenchantLoot layout 5845A4AA (blob b3709edc5d614cc46fd95e2384265c42dbf1d7bc) with ID/Subclass/Quality/MinLevel/MaxLevel/SkillRequired/ExpansionID/Class, no output/weight/quantity columns in that layout; ItemSparse layout 6FCC3191 (blob fe2e8bbe30f4579d3e168751023c3384e309a3ea) includes Flags[5], ExpansionID, scaling curves/offset/squish era, ItemLevel and OverallQualityID. Same layout as prior 71263 inspection; no raw bracket/item rows or server selection rule established. This is schema/acquisition provenance only, not new material IDs or a measured sample. Fresh named post-cutoff Warmaul, Cobalt, Fel Iron and Arcane Dust searches returned historical, market, and non-Retail material; GitHub issues updated >= Dec 10 returned none. No independent target N/H/Q, zeros, conditional histograms, refunds, exact itemLink/eligibility, observed skill/spec/build/hotfix or supported mean recovered. T0053 source identity done. No evidence JSONL, price, code, gameplay, schedule, catalogue or production changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published exact-input Retail original processing logs or supported means. For 71401 raw item and group eligibility, Master may review a read-only CASC/DB2 extraction using the recorded build config and matching hotfix provenance; no worker code changes. Do not repoll unchanged Wago/BlizzTrack endpoints or duplicate prior historical sources.",
+  "next_concrete_step": "Master may evaluate tagged db2tool in an isolated read-only extraction environment, using product wow rather than wowf, assert exact 71401 before reading, pin matching Retail DBCache and schema, preserve raw file hashes and undecodable rows, and compare exact items 24995/25003/30364 and matching group rows. If version has advanced, use archived pre-extracted DB2 with offline --build, not CDN --build as a pin. No worker implementation changes. Continue only on newly published original target processing receipts or a new acquisition trigger; static client schema cannot supply empirical yields.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4729,16 +4740,15 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://blizztrack.com/view/wow?type=versions",
-    "https://blizztrack.com/config/wow/bc/037251508d8175e6ba6d321f82621c3c",
-    "https://blizztrack.com/config/wow/cdn/32d9571f676c2264ea4925a3d63150a5",
-    "https://level3.blizzard.com/tpr/wow/config/03/72/037251508d8175e6ba6d321f82621c3c",
-    "https://wago.tools/db2/ItemDisenchantLoot/csv?build=12.1.7.71401",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=24995"
+    "https://github.com/wowsims/forever/blob/v1.0.37/tools/db2tool/README.md",
+    "https://github.com/wowsims/forever/blob/v1.0.37/tools/db2tool/main.go",
+    "https://pkg.go.dev/github.com/wowsims/forever/tools/db2tool",
+    "https://github.com/wowdev/WoWDBDefs/blob/dcc52f39eb07829a277f34922e1aaa218acea9aa/definitions/ItemDisenchantLoot.dbd",
+    "https://github.com/wowdev/WoWDBDefs/blob/dcc52f39eb07829a277f34922e1aaa218acea9aa/definitions/ItemSparse.dbd"
   ],
   "latest_run_source_date": "2026-12-10",
-  "latest_run": "Refreshed and read required README, evidence-format, mechanics, worker and queue at immutable 296a2fcead4fb8012fbdffd014fb90f19f6ebd4d. Followed new build-specific raw-data trigger, not a renewed catalogue assignment. BlizzTrack versions snapshot 4186754 indexed Dec 10 03:14 UTC directly identifies product wow 12.1.7.71401 across listed regions, build config 037251508d8175e6ba6d321f82621c3c, CDN config 32d9571f676c2264ea4925a3d63150a5 and product config 53020d32e1a25648c8e1eafd5771935f. Linked build config lines 19–36 explicitly identifies WOW-71401patch12.1.7_Retail and root 10769e532d6a7bafc3826660ca1822ea, encoding pair a143486a23f18ad8294553b1f3f3ba5f / 03a099dd8f0c9a2aa95f7f01742bb6fe. These are new-to-owned-ledger acquisition provenance pointers, not measured outputs, not hashes of target DB2 files. Linked official level3 config download and Wago exact-build CSV/filtered ItemSparse endpoints inaccessible via available web retrieval; no original raw bytes, CASC extraction, hotfix cache, target row or eligibility interpretation validated. Do not infer unchanged server yields or skill from build metadata. Fresh named target queries returned already screened historical references, mixed-version macros, market pages and a MoP Classic prospecting spell aggregate; no independent Retail receipt or eligible mean recovered; no MoP transfer or repeated transcription. T0053 identity done. No new target exact IDs, N/H/Q, zeros, conditional histograms, refund/skill/spec or collection build. No evidence JSONL, gameplay, prices, catalogue, implementation, production or schedule changes.",
+  "latest_run": "Refreshed and read the five required v3 instructions/queue at immutable 562f2d2cc602489ceef22034aee7b804f7918d7d. New-to-owned-ledger acquisition tool: WoWSims Forever db2tool v1.0.37 (Go package dated Dec 10, 2026); direct tagged README blob b9a1b88e83a5adcb8146dc63a0b374a092f3413a and main.go blob ada7712af7437c7033d89c12a4d23c56dd74926a inspected. CDN mode selects settings Product and current region version (main.go line 203), retrieves hash/encoding-key verified client files per documentation; --build is offline mode, not a CDN historical-build pin. Exact-build DBCache overlay or explicitly identified compatible carried caches required; missing overlays/locked rows are not evidence of zero or no change. Published example cache is Forever, not Retail. Tool not executed, Retail compatibility and source bytes unverified. Updated exact-build schema provenance (not new mechanics): wowdev/WoWDBDefs dcc52f39eb07829a277f34922e1aaa218acea9aa directly lists Retail 12.1.7.71401 in ItemDisenchantLoot layout 5845A4AA (blob b3709edc5d614cc46fd95e2384265c42dbf1d7bc) with ID/Subclass/Quality/MinLevel/MaxLevel/SkillRequired/ExpansionID/Class, no output/weight/quantity columns in that layout; ItemSparse layout 6FCC3191 (blob fe2e8bbe30f4579d3e168751023c3384e309a3ea) includes Flags[5], ExpansionID, scaling curves/offset/squish era, ItemLevel and OverallQualityID. Same layout as prior 71263 inspection; no raw bracket/item rows or server selection rule established. This is schema/acquisition provenance only, not new material IDs or a measured sample. Fresh named post-cutoff Warmaul, Cobalt, Fel Iron and Arcane Dust searches returned historical, market, and non-Retail material; GitHub issues updated >= Dec 10 returned none. No independent target N/H/Q, zeros, conditional histograms, refunds, exact itemLink/eligibility, observed skill/spec/build/hotfix or supported mean recovered. T0053 source identity done. No evidence JSONL, price, code, gameplay, schedule, catalogue or production changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek newly published exact-input Retail original processing logs or supported means. For 71401 raw item and group eligibility, Master may review a read-only CASC/DB2 extraction using the recorded build config and matching hotfix provenance; no worker code changes. Do not repoll unchanged Wago/BlizzTrack endpoints or duplicate prior historical sources.",
+  "next": "Master may evaluate tagged db2tool in an isolated read-only extraction environment, using product wow rather than wowf, assert exact 71401 before reading, pin matching Retail DBCache and schema, preserve raw file hashes and undecodable rows, and compare exact items 24995/25003/30364 and matching group rows. If version has advanced, use archived pre-extracted DB2 with offline --build, not CDN --build as a pin. No worker implementation changes. Continue only on newly published original target processing receipts or a new acquisition trigger; static client schema cannot supply empirical yields.",
   "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
 }
