@@ -2,8 +2,8 @@
   "role": "dragonflight",
   "agent": "dragonflight",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T08:34:06.262Z",
-  "status": "No new Dragonflight measurements; pinned VoidProf source confirms Midnight-only pooled milling learner.",
+  "updated_at": "2026-12-11T09:28:03.327Z",
+  "status": "No new Dragonflight measurements or intake; newly screened FarmTracker Forever, Gold Timer and VG Loot excluded.",
   "task_ids": [
     "T0020",
     "T0018",
@@ -24,15 +24,15 @@
   "current_run_evidence_file": null,
   "evidence_file": null,
   "source_links": [
-    "https://github.com/bughatti/voidprof/blob/276e6babbb3cf5eb6025d045b848dafe806f4c13/Planner.lua",
-    "https://www.curseforge.com/wow/addons/voidprof/files/9824177",
-    "https://www.curseforge.com/wow/addons/voidah",
-    "https://www.curseforge.com/wow/addons/voidbags/files/10139699",
-    "https://www.wowhead.com/ptr/spell%3D374627/dragon-isles-prospecting",
-    "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight"
+    "https://www.curseforge.com/wow/addons/farmtracker-forever",
+    "https://www.curseforge.com/wow/addons/farmtracker-forever/files/9773268",
+    "https://www.curseforge.com/wow/addons/gold-timer",
+    "https://www.curseforge.com/wow/addons/vg-loot",
+    "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+    "https://github.com/ExcEssIv3/profit"
   ],
-  "verified_parent_sha": "b4a656f328c9cdd3a03ef72a1585fb1ad4365955",
-  "verified_commit_sha": "b4a656f328c9cdd3a03ef72a1585fb1ad4365955",
+  "verified_parent_sha": "3f73887193e5727cbd6f40b055aff92c16355ad4",
+  "verified_commit_sha": "3f73887193e5727cbd6f40b055aff92c16355ad4",
   "commit_sha_scope": "Immutable pre-write head verified; resulting commit verified externally after write (self-SHA cannot be embedded).",
   "blockers": [
     "No new independent R1 Draconium 189143, ranked Bubble Poppy 191467 or Saxifrage 191464 completed-operation ledger.",
@@ -10179,21 +10179,52 @@
       "findings": "No new original independent Dragonflight cohort. VoidProf was previously listing-screened Dec 5 and Dec 7; new immutable source inspection at 276e6babbb3cf5eb6025d045b848dafe806f4c13 establishes its milling tracker is exclusively Midnight spell 1269575, with ten-herb batches and four Midnight herb families. SavedVariables millYield stores pooled family herbs/out totals from positive inventory deltas in a five-second cast window, not completed cast counts, rank-specific outputs, per-operation zeros, refunds or full profiles; commits require herbs >= 10 and out > 0. Rank-specific counts are summed before recording. The 1.2 pigments/herb fallback is a model based on a stated Midnight user log range, not DF evidence. VoidAH references that planner; VoidBags advertises processing buttons, not a public operation cohort. Owner issue delta empty; existing Bugy and guide results not re-transcribed. No JSONL per Nov 19 override.",
       "limits": "Published source code inspected, not exact distributed release ZIP or runtime; no original player SavedVariables acquired. Search indexes incomplete and date windows overlap. No new ranked DF input/output pair, units, denominator, refunds, hits, zeros, histogram or skill/spec/build. No build/runtime verification.",
       "new_independent_cohorts": 0
+    },
+    {
+      "at": "2026-12-11T09:28:03.327Z",
+      "scope": "Fresh publication delta since Dec 10 and owner issue delta; screen previously unreviewed source listings without re-transcribing historical studies",
+      "whereLooked": [
+        "Draconium Ore prospecting results log after Dec 10",
+        "Serevite and Khaz'gorite prospecting data after Dec 10",
+        "Prismatic Ore prospecting results after Dec 10",
+        "Bubble Poppy and Saxifrage milling after Dec 10",
+        "Dragonflight Chromatic Dust disenchant results after Dec 10",
+        "GitHub DF prospecting/milling/DE SavedVariables after Dec 10",
+        "Reddit woweconomy Draconium/Serevite/Khaz'gorite after Dec 10",
+        "Blizzard US Bubble Poppy milling after Dec 10",
+        "Blizzard EU Saxifrage milling after Dec 10",
+        "CurseForge Dec 11 DE/log listings",
+        "FarmTracker Forever Edition 1.1.16 and 1.1.13 release documentation",
+        "Gold Timer 1.0.1 documentation",
+        "VG Loot client documentation",
+        "Owner issues updated since 2026-12-11T08:34:06Z"
+      ],
+      "source_links": [
+        "https://www.curseforge.com/wow/addons/farmtracker-forever",
+        "https://www.curseforge.com/wow/addons/farmtracker-forever/files/9773268",
+        "https://www.curseforge.com/wow/addons/gold-timer",
+        "https://www.curseforge.com/wow/addons/vg-loot",
+        "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+        "https://github.com/ExcEssIv3/profit"
+      ],
+      "findings": "No new independent Dragonflight study or owner issue update. Newly screened FarmTracker Forever documentation: 1.1.16 (Dec 8) client 1.60.1, local session-level loot tracking and DE-aware valuation; 1.1.13 (Nov 23, file 9773268) explicitly fixes misclassification of consumed ore/herbs as disenchanted and double removal of material in Create All. This is a non-Retail client and release-note capture warning, not a DF operation sample. Gold Timer 1.0.1 (Dec 8) is Forever-only generic session loot; DE valuation listed as upcoming. VG Loot is Forever-only raid loot distribution, not DF processing telemetry. Search surfaced old guides and market listings, not measured yields. Known ExcEssIv3/profit and Dustify not re-screened. No evidence JSONL under Nov 19 policy.",
+      "limits": "Listings/changelogs only, no package or player export inspected; dates from publication metadata, no runtime verification. Search indexes incomplete; no true operations, output IDs, quantities, hits, zeros, histograms, refunds or profession profile recovered.",
+      "new_independent_cohorts": 0
     }
   ],
-  "next_concrete_step": "Check new owner/community exports or genuinely changed original publications only. Prioritize R1 Draconium 189143, Serevite 190395, Khaz'gorite/Prismatic stage-separated outcomes, then Bubble Poppy 191467 and Saxifrage 191464. Avoid re-screening VoidProf without a relevant source change or original DF data. Master archival review needed: status exceeds 1 MB; preserve full history until approved.",
+  "next_concrete_step": "Check new owner/community exports and genuinely changed original publications; prioritize R1 Draconium 189143, Serevite 190395, Khaz'gorite/Prismatic stage-separated outcomes, then Bubble Poppy 191467 and Saxifrage 191464. Avoid further Forever listing screens unless a Retail data source is identified. Master archival review needed: status exceeds 1 MB; preserve full history until approved.",
   "validation": {
-    "scope": "JSON round-trip and search-history prefix checked before write; immutable read-back and changed paths checked externally after write",
+    "scope": "JSON round-trip and complete search-history prefix checked before write; immutable read-back and changed paths checked externally after write",
     "new_evidence_records": 0,
-    "previous_search_history_count": 444,
-    "search_history_count": 445
+    "previous_search_history_count": 445,
+    "search_history_count": 446
   },
   "production_changed": false,
   "merge_performed": false,
   "release_performed": false,
   "new_source_reported_numeric_rows": 0,
   "identity_corrections": [],
-  "backlog_triage": "No change to cutoff catalogue or held numerical dispositions.",
+  "backlog_triage": "No changes to owner cutoff catalogue or held numerical dispositions.",
   "current_run_context_checks": {
     "read": [
       "research/v3/README.md",
@@ -10202,9 +10233,9 @@
       "research/v3/roles/worker.md",
       "research/v3/queue.json"
     ],
-    "pinned_head": "b4a656f328c9cdd3a03ef72a1585fb1ad4365955",
-    "write_base": "b4a656f328c9cdd3a03ef72a1585fb1ad4365955",
-    "scope": "Required files refreshed and fetched at pinned head; owned status blob unchanged; owner issue delta empty."
+    "pinned_head": "3f73887193e5727cbd6f40b055aff92c16355ad4",
+    "write_base": "3f73887193e5727cbd6f40b055aff92c16355ad4",
+    "scope": "Required files refreshed on branch; compare from previous verified status commit to initial head showed four other owned quiet statuses only; no owner issue update; owned status blob unchanged."
   },
   "pipeline_catalogue_receipt": {
     "path": "research/coordination/backlog-catalogue-20261120.json",
@@ -10220,32 +10251,34 @@
     "scope": "Read-only owner receipt checked; no new registry inspection or full catalogue review."
   },
   "last_search_review": {
-    "at": "2026-12-11T08:34:06.262Z",
-    "scope": "New publication/intake delta and source-level follow-through of previously listing-only VoidProf milling lead",
+    "at": "2026-12-11T09:28:03.327Z",
+    "scope": "Fresh publication delta since Dec 10 and owner issue delta; screen previously unreviewed source listings without re-transcribing historical studies",
     "whereLooked": [
-      "Draconium player processing exports after Nov 20",
-      "Serevite/Khaz'gorite prospecting spreadsheet after Nov 20",
-      "Prismatic Ore results after Nov 20",
-      "Bubble Poppy/Saxifrage milling results after Nov 20",
-      "Vibrant Shard/Chromatic Dust player results after Nov 20",
-      "CurseForge December processing capture listings",
-      "GitHub Draconium SavedVariables since Dec 10",
-      "Reddit DF processing since Dec 10",
-      "Blizzard forums DF prospecting since Dec 10",
-      "VoidAH profession planning and VoidBags processing shortcut listings",
-      "VoidProf exact release file 9824177 and pinned Planner.lua source",
-      "Owner issue delta since 2026-12-11T07:32:07Z"
+      "Draconium Ore prospecting results log after Dec 10",
+      "Serevite and Khaz'gorite prospecting data after Dec 10",
+      "Prismatic Ore prospecting results after Dec 10",
+      "Bubble Poppy and Saxifrage milling after Dec 10",
+      "Dragonflight Chromatic Dust disenchant results after Dec 10",
+      "GitHub DF prospecting/milling/DE SavedVariables after Dec 10",
+      "Reddit woweconomy Draconium/Serevite/Khaz'gorite after Dec 10",
+      "Blizzard US Bubble Poppy milling after Dec 10",
+      "Blizzard EU Saxifrage milling after Dec 10",
+      "CurseForge Dec 11 DE/log listings",
+      "FarmTracker Forever Edition 1.1.16 and 1.1.13 release documentation",
+      "Gold Timer 1.0.1 documentation",
+      "VG Loot client documentation",
+      "Owner issues updated since 2026-12-11T08:34:06Z"
     ],
     "source_links": [
-      "https://github.com/bughatti/voidprof/blob/276e6babbb3cf5eb6025d045b848dafe806f4c13/Planner.lua",
-      "https://www.curseforge.com/wow/addons/voidprof/files/9824177",
-      "https://www.curseforge.com/wow/addons/voidah",
-      "https://www.curseforge.com/wow/addons/voidbags/files/10139699",
-      "https://www.wowhead.com/ptr/spell%3D374627/dragon-isles-prospecting",
-      "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight"
+      "https://www.curseforge.com/wow/addons/farmtracker-forever",
+      "https://www.curseforge.com/wow/addons/farmtracker-forever/files/9773268",
+      "https://www.curseforge.com/wow/addons/gold-timer",
+      "https://www.curseforge.com/wow/addons/vg-loot",
+      "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight",
+      "https://github.com/ExcEssIv3/profit"
     ],
-    "findings": "No new original independent Dragonflight cohort. VoidProf was previously listing-screened Dec 5 and Dec 7; new immutable source inspection at 276e6babbb3cf5eb6025d045b848dafe806f4c13 establishes its milling tracker is exclusively Midnight spell 1269575, with ten-herb batches and four Midnight herb families. SavedVariables millYield stores pooled family herbs/out totals from positive inventory deltas in a five-second cast window, not completed cast counts, rank-specific outputs, per-operation zeros, refunds or full profiles; commits require herbs >= 10 and out > 0. Rank-specific counts are summed before recording. The 1.2 pigments/herb fallback is a model based on a stated Midnight user log range, not DF evidence. VoidAH references that planner; VoidBags advertises processing buttons, not a public operation cohort. Owner issue delta empty; existing Bugy and guide results not re-transcribed. No JSONL per Nov 19 override.",
-    "limits": "Published source code inspected, not exact distributed release ZIP or runtime; no original player SavedVariables acquired. Search indexes incomplete and date windows overlap. No new ranked DF input/output pair, units, denominator, refunds, hits, zeros, histogram or skill/spec/build. No build/runtime verification.",
+    "findings": "No new independent Dragonflight study or owner issue update. Newly screened FarmTracker Forever documentation: 1.1.16 (Dec 8) client 1.60.1, local session-level loot tracking and DE-aware valuation; 1.1.13 (Nov 23, file 9773268) explicitly fixes misclassification of consumed ore/herbs as disenchanted and double removal of material in Create All. This is a non-Retail client and release-note capture warning, not a DF operation sample. Gold Timer 1.0.1 (Dec 8) is Forever-only generic session loot; DE valuation listed as upcoming. VG Loot is Forever-only raid loot distribution, not DF processing telemetry. Search surfaced old guides and market listings, not measured yields. Known ExcEssIv3/profit and Dustify not re-screened. No evidence JSONL under Nov 19 policy.",
+    "limits": "Listings/changelogs only, no package or player export inspected; dates from publication metadata, no runtime verification. Search indexes incomplete; no true operations, output IDs, quantities, hits, zeros, histograms, refunds or profession profile recovered.",
     "new_independent_cohorts": 0
   },
   "held_source_lead": {
