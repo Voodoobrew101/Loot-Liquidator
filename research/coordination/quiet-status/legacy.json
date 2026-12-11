@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T12:41:01.517Z",
-  "status": "active_verified_retail_rendered_client_profiles_and_brackets_held_yields",
+  "updated_at": "2026-12-11T13:46:49.358Z",
+  "status": "active_verified_wago_hotfix_mode_and_spell_profile_held_yields",
   "task_ids": [
     "T0047",
     "T0052",
@@ -13,9 +13,9 @@
     "T0053"
   ],
   "exact_gaps_targeted": [
-    "T0047/T0052: Warmaul Legplates 24995 and matching BC armor/weapon profiles; exact itemLink and collection build, actual completed casts, output hits/units/zero bins and skill/spec",
-    "T0042/T0022/T0044: Cobalt 36909/Fel Iron 23424 completed prospect operations vs nominal inputs and refunds; per-output hits/units/histograms and profile",
-    "T0053: closed source identity; current client validation outside worker scope"
+    "T0047/T0052: Wago hotfix mode, target spell identity and BC level-31 boundary; current exact itemLink, completed casts, hits, units, zeros and skill/spec still missing.",
+    "T0042/T0022/T0044: Cobalt 36909/Fel Iron 23424 profile and generic Prospecting spell; real operation counts, hits, quantities, refunds and profile still missing.",
+    "T0053: source identity complete; no duplicate work."
   ],
   "newly_verified_fields_cohorts": [
     {
@@ -455,37 +455,163 @@
           "source": "https://wago.tools/db2/SkillLine?build=12.1.7.71401&filter%5BID%5D=exact%3A2523"
         }
       ]
+    },
+    {
+      "kind": "rendered_hotfix_enabled_client_table_comparison",
+      "build": "12.1.7.71401",
+      "locale": "enUS",
+      "measured": false,
+      "rawBinaryAuthenticated": false,
+      "frontendBundle": "https://wago.tools/build/assets/app-CyYaB7ID.js",
+      "queryParameter": "useHotfixes=1",
+      "checkedCheckboxVerified": true,
+      "bracketSource": "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71401&filter%5BExpansionID%5D=exact%3A1&useHotfixes=1",
+      "bracketRowsEqualToUnchecked": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "profileSourceIDs": [
+        24995,
+        25003,
+        25206,
+        36909,
+        23424
+      ],
+      "comparedFields": [
+        "ID",
+        "Display_lang",
+        "ExpansionID",
+        "ItemLevel",
+        "OverallQualityID",
+        "RequiredSkill",
+        "RequiredSkillRank",
+        "ItemSquishEraID",
+        "PlayerLevelToItemLevelCurveID",
+        "ItemLevelOffsetCurveID",
+        "ItemLevelOffsetItemLevel",
+        "Flags_0",
+        "Flags_1",
+        "Flags_2",
+        "Flags_3",
+        "Flags_4"
+      ],
+      "selectedProfileFieldsEqualToUnchecked": true,
+      "hotfixCoverageComplete": null,
+      "notes": "Equality restricted to rendered rows/selected fields; ore RequiredSkill links normalized to visible numeric IDs, not link query strings."
+    },
+    {
+      "kind": "rendered_spell_and_skill_profile",
+      "build": "12.1.7.71401",
+      "hotfixMode": "useHotfixes=1",
+      "measured": false,
+      "spellEffects": [
+        {
+          "SpellID": 13262,
+          "ID": 5880,
+          "Effect": 99,
+          "EffectName": "DISENCHANT",
+          "EffectIndex": 0,
+          "DifficultyID": 0,
+          "EffectBasePointsF": 0,
+          "ImplicitTarget_0": 0,
+          "ImplicitTarget_1": 0,
+          "source": "https://wago.tools/db2/SpellEffect?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1"
+        },
+        {
+          "SpellID": 31252,
+          "ID": 20824,
+          "Effect": 127,
+          "EffectName": "PROSPECTING",
+          "EffectIndex": 0,
+          "DifficultyID": 0,
+          "EffectBasePointsF": 5,
+          "ImplicitTarget_0": 0,
+          "ImplicitTarget_1": 0,
+          "source": "https://wago.tools/db2/SpellEffect?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1"
+        }
+      ],
+      "spellTargetRestrictions": [
+        {
+          "SpellID": 13262,
+          "ID": 524,
+          "Targets": "0x10",
+          "DifficultyID": 0,
+          "MaxTargets": 0,
+          "MaxTargetLevel": 0,
+          "source": "https://wago.tools/db2/SpellTargetRestrictions?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1"
+        },
+        {
+          "SpellID": 31252,
+          "ID": 1523,
+          "Targets": "0x10",
+          "DifficultyID": 0,
+          "MaxTargets": 0,
+          "MaxTargetLevel": 0,
+          "source": "https://wago.tools/db2/SpellTargetRestrictions?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1"
+        }
+      ],
+      "skillLineAbility": {
+        "ID": 7316,
+        "Spell": 13262,
+        "SkillLine": 333,
+        "MinSkillLineRank": 1,
+        "AcquireMethod": 1,
+        "TrivialSkillLineRankHigh": 1,
+        "TrivialSkillLineRankLow": 1,
+        "Flags": "0x40",
+        "NumSkillUps": 1,
+        "source": "https://wago.tools/db2/SkillLineAbility?build=12.1.7.71401&filter%5BSpell%5D=exact%3A13262&useHotfixes=1"
+      },
+      "skillLine": {
+        "ID": 333,
+        "DisplayName_lang": "Enchanting",
+        "CategoryID": 11,
+        "ParentSkillLineID": 0,
+        "SpellBookSpellID": 7411,
+        "source": "https://wago.tools/db2/SkillLine?build=12.1.7.71401&filter%5BID%5D=exact%3A333&useHotfixes=1"
+      },
+      "notes": "Client effect/skill association is not proof of target-specific cast success, skill at observation, or server yields."
     }
   ],
   "source_urls": [
-    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71401&filter%5BExpansionID%5D=exact%3A1",
+    "https://wago.tools/build/assets/app-CyYaB7ID.js",
+    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71401&filter%5BExpansionID%5D=exact%3A1&useHotfixes=1",
     "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A24995",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A24995",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A24995&useHotfixes=1",
     "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25003",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A25003",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A24880",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A24880",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A30363",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A30363",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A30364",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A30364",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25003&useHotfixes=1",
     "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25206",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A25206",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A13866",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A13866",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25206&useHotfixes=1",
     "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A36909",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A36909",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A36909&useHotfixes=1",
     "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A23424",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A23424",
-    "https://wago.tools/db2/SkillLine?build=12.1.7.71401&filter%5BID%5D=exact%3A755",
-    "https://wago.tools/db2/SkillLine?build=12.1.7.71401&filter%5BID%5D=exact%3A2523"
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A23424&useHotfixes=1",
+    "https://wago.tools/db2/SpellEffect?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1",
+    "https://wago.tools/db2/SpellTargetRestrictions?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1",
+    "https://wago.tools/db2/SkillLineAbility?build=12.1.7.71401&filter%5BSpell%5D=exact%3A13262&useHotfixes=1",
+    "https://wago.tools/db2/SpellEquippedItems?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1",
+    "https://wago.tools/db2/SpellEffect?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1",
+    "https://wago.tools/db2/SpellTargetRestrictions?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1",
+    "https://wago.tools/db2/SkillLineAbility?build=12.1.7.71401&filter%5BSpell%5D=exact%3A31252&useHotfixes=1",
+    "https://wago.tools/db2/SpellEquippedItems?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1",
+    "https://wago.tools/db2/SkillLine?build=12.1.7.71401&filter%5BID%5D=exact%3A333&useHotfixes=1",
+    "https://wago.tools/db2/SkillLineAbility?build=12.1.7.71401&filter%5BSpell%5D=exact%3A51005&useHotfixes=1",
+    "https://wago.tools/hotfixes?build=12.1.7.71401"
   ],
-  "numeric_summary": "Nine exact Retail client profile pairs, ten BC rule rows and two skill line identities verified from rendered build-pinned tables; no new empirical output fields or cohorts.",
+  "numeric_summary": "Ten BC bracket rows and five selected target profile field vectors confirmed equal in Wago's explicit hotfix-enabled view; two spell effects, two target restriction rows and Enchanting skill association verified. Zero new empirical yield cohorts.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "d8495afa17e9f575556b29155b784cdfe18eb339",
-  "verified_commit_sha": "d8495afa17e9f575556b29155b784cdfe18eb339",
+  "verified_parent_sha": "cd1f5ced7217993ae18f5b8886e063203e7352e1",
+  "verified_commit_sha": "cd1f5ced7217993ae18f5b8886e063203e7352e1",
   "commit_note": "verified_commit_sha is the immutable instruction revision read; status-write commit and exact blob checked externally to avoid self-reference.",
   "backlog_triage": {
     "admitted": 0,
@@ -497,7 +623,7 @@
   "blockers": [
     "No original operation receipts or exact current Retail itemLink/eligibility; cumulative source aggregate collection build, dates, skill/spec and zero outcomes remain unknown.",
     "24880 and prior 24995 changed cumulative observations require same-lineage, file-qualified correction review, not additive weight.",
-    "Exact Retail 71401 cache inventory and immutable GCS generation metadata recovered; now build-specific rendered Wago client rows also recovered, but binary/cache bytes, independently verified hashes, complete hotfix overlay and server eligibility remain unverified.",
+    "Exact Retail 71401 cache inventory and generation metadata recovered; Wago's rendered hotfix-enabled view matches unchecked BC brackets and selected target fields. Raw binary/cache bytes, independent hashes, exhaustive hotfix coverage and server eligibility remain unverified.",
     "Northrend output-side aggregate direct page blocked; indexed raw count vectors not authenticated as completed operations, per-output hits, total units or independent data.",
     "Historical Looter 2023-05-10 explicitly filters repeated same-item ID loot events, timing/latency and locked input; current collector and server denominator semantics remain unverified. No extrapolation/correction factor.",
     "MoneyLooter output chat entries and summary lack consumed input/cast linkage and zero events; external valuation and heuristic eligibility cannot resolve current Retail target processing.",
@@ -5289,10 +5415,40 @@
       ],
       "disposition": "New exact-build rendered client rows verified; yields and raw/hotfix authentication held",
       "reason": "Recovered nine exact-ID Retail 12.1.7.71401 Wago-rendered ItemSparse/Item profile pairs, two SkillLine identities and all ten displayed ExpansionID=1 ItemDisenchantLoot rows through a new working HTML acquisition route. The BC row values match the earlier 10.0.2/10.1.7 archive; level-31 brackets overlap (armor 63/70, weapons 62/71) if endpoints are inclusive; server boundary/selection semantics unknown. Bloodfist static ilvl32 is within displayed high bracket 63 only; not proof of eligibility. ItemDisenchantLoot page HTML shows unchecked Use Hotfixes checkbox. Raw binary/CSV authentication and exact hotfix overlay remain unverified; CSV fetch failed. Cobalt base 20, era 0, curve fields 0 and item RequiredSkill 755=Jewelcrafting rank 1; Fel Iron base 15, skill 2523=Outland Jewelcrafting rank 1 (parent 755). These item requirement fields are not observed processing skill or a verified casting gate. Cobalt displayed ilvl12 discrepancy remains; no conversion inferred. No original operation receipts, new output identities, casts, hits, quantity, zeros, histograms, refunds, collection skill/spec/build or supported means advanced. No valid v3 static-profile evidence type; retained exact fields in owned status for Master, no JSONL. Recent prospecting/legacy DE searches returned already screened model sources; T0053 remains source-identity complete."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://wago.tools/build/assets/app-CyYaB7ID.js",
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71401&filter%5BExpansionID%5D=exact%3A1&useHotfixes=1",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A24995",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A24995&useHotfixes=1",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25003",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25003&useHotfixes=1",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25206",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25206&useHotfixes=1",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A36909",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A36909&useHotfixes=1",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A23424",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A23424&useHotfixes=1",
+        "https://wago.tools/db2/SpellEffect?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1",
+        "https://wago.tools/db2/SpellTargetRestrictions?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1",
+        "https://wago.tools/db2/SkillLineAbility?build=12.1.7.71401&filter%5BSpell%5D=exact%3A13262&useHotfixes=1",
+        "https://wago.tools/db2/SpellEquippedItems?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1",
+        "https://wago.tools/db2/SpellEffect?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1",
+        "https://wago.tools/db2/SpellTargetRestrictions?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1",
+        "https://wago.tools/db2/SkillLineAbility?build=12.1.7.71401&filter%5BSpell%5D=exact%3A31252&useHotfixes=1",
+        "https://wago.tools/db2/SpellEquippedItems?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1",
+        "https://wago.tools/db2/SkillLine?build=12.1.7.71401&filter%5BID%5D=exact%3A333&useHotfixes=1",
+        "https://wago.tools/db2/SkillLineAbility?build=12.1.7.71401&filter%5BSpell%5D=exact%3A51005&useHotfixes=1",
+        "https://wago.tools/hotfixes?build=12.1.7.71401"
+      ],
+      "disposition": "New explicit Wago hotfix-mode and static spell identity comparison; empirical evidence held",
+      "reason": "Newly verified Wago frontend bundle app-CyYaB7ID.js serializes the actual hotfix switch as useHotfixes=1. Exact 71401 rendered HTML shows checked checkbox and CSV link with useHotfixes=1. All ten BC bracket rows 62–71 match the previously verified unchecked view field-for-field; five target ItemSparse profiles 24995/25003/25206/36909/23424 match the unchecked view for selected named identity, quality, level, expansion, skill/rank, five flags, squish-era and curve/offset fields (ore skill hyperlink URLs differ only by hotfix parameter). This verifies Wago's displayed hotfix-enabled result, NOT exhaustive live server/cache coverage or raw binary authentication. New exact-build client spell rows: 13262 effect 5880=99 DISENCHANT, target restriction 524 Targets=0x10, SkillLineAbility 7316 skill 333 Enchanting minimum rank 1, AcquireMethod 1, TrivialSkillLineRankHigh/Low 1, Flags 0x40, NumSkillUps 1; 31252 effect 20824=127 PROSPECTING, EffectBasePointsF=5, target restriction 1523 Targets=0x10. These are static spell/profile data, not observed skill, completed casts, per-ore eligibility, refunds or yields. Correctly filtered SkillLineAbility for 31252/51005 and SpellEquippedItems for 13262/31252 returned no entries; no inference of absent requirements. Warmaul level-31 boundary semantics and Cobalt base level 20 versus displayed 12 unresolved. Fresh named searches surfaced already screened historical/model or market material, not independent target operation data. T0053 remains source-identity complete. No new output IDs, actual N/H/Q, zero bins, histograms, refunds, operation-time skill/spec/build/hotfix or supported means. No evidence JSONL because no new qualifying v3 yield/recipe evidence; no prices, game operations, code, production, catalogue or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Use exact-build rendered Wago tables to inspect explicit hotfix mode and any item-level adjustment or spell-target mapping relevant to these exact profiles; verify original Retail operation receipt or independent mean before any yield admission. Master to consider static-profile schema and boundary semantics; no gameplay, code or duplicate backlog work.",
+  "next_concrete_step": "Do not repeat confirmed base/hotfix table views. Seek new independent Retail operation logs or supported per-operation means with exact input variants; investigate original current-build spell/item bonus or server selection documentation only if it can resolve the level-31 boundary. Master owns static profile schema and client QA. No gameplay or duplicate catalogue work.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -5301,31 +5457,33 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71401&filter%5BExpansionID%5D=exact%3A1",
+    "https://wago.tools/build/assets/app-CyYaB7ID.js",
+    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71401&filter%5BExpansionID%5D=exact%3A1&useHotfixes=1",
     "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A24995",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A24995",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A24995&useHotfixes=1",
     "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25003",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A25003",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A24880",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A24880",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A30363",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A30363",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A30364",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A30364",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25003&useHotfixes=1",
     "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25206",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A25206",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A13866",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A13866",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A25206&useHotfixes=1",
     "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A36909",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A36909",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A36909&useHotfixes=1",
     "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A23424",
-    "https://wago.tools/db2/Item?build=12.1.7.71401&filter%5BID%5D=exact%3A23424",
-    "https://wago.tools/db2/SkillLine?build=12.1.7.71401&filter%5BID%5D=exact%3A755",
-    "https://wago.tools/db2/SkillLine?build=12.1.7.71401&filter%5BID%5D=exact%3A2523"
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A23424&useHotfixes=1",
+    "https://wago.tools/db2/SpellEffect?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1",
+    "https://wago.tools/db2/SpellTargetRestrictions?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1",
+    "https://wago.tools/db2/SkillLineAbility?build=12.1.7.71401&filter%5BSpell%5D=exact%3A13262&useHotfixes=1",
+    "https://wago.tools/db2/SpellEquippedItems?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A13262&useHotfixes=1",
+    "https://wago.tools/db2/SpellEffect?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1",
+    "https://wago.tools/db2/SpellTargetRestrictions?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1",
+    "https://wago.tools/db2/SkillLineAbility?build=12.1.7.71401&filter%5BSpell%5D=exact%3A31252&useHotfixes=1",
+    "https://wago.tools/db2/SpellEquippedItems?build=12.1.7.71401&filter%5BSpellID%5D=exact%3A31252&useHotfixes=1",
+    "https://wago.tools/db2/SkillLine?build=12.1.7.71401&filter%5BID%5D=exact%3A333&useHotfixes=1",
+    "https://wago.tools/db2/SkillLineAbility?build=12.1.7.71401&filter%5BSpell%5D=exact%3A51005&useHotfixes=1",
+    "https://wago.tools/hotfixes?build=12.1.7.71401"
   ],
   "latest_run_source_date": "2026-12-11",
-  "latest_run": "Recovered nine exact-ID Retail 12.1.7.71401 Wago-rendered ItemSparse/Item profile pairs, two SkillLine identities and all ten displayed ExpansionID=1 ItemDisenchantLoot rows through a new working HTML acquisition route. The BC row values match the earlier 10.0.2/10.1.7 archive; level-31 brackets overlap (armor 63/70, weapons 62/71) if endpoints are inclusive; server boundary/selection semantics unknown. Bloodfist static ilvl32 is within displayed high bracket 63 only; not proof of eligibility. ItemDisenchantLoot page HTML shows unchecked Use Hotfixes checkbox. Raw binary/CSV authentication and exact hotfix overlay remain unverified; CSV fetch failed. Cobalt base 20, era 0, curve fields 0 and item RequiredSkill 755=Jewelcrafting rank 1; Fel Iron base 15, skill 2523=Outland Jewelcrafting rank 1 (parent 755). These item requirement fields are not observed processing skill or a verified casting gate. Cobalt displayed ilvl12 discrepancy remains; no conversion inferred. No original operation receipts, new output identities, casts, hits, quantity, zeros, histograms, refunds, collection skill/spec/build or supported means advanced. No valid v3 static-profile evidence type; retained exact fields in owned status for Master, no JSONL. Recent prospecting/legacy DE searches returned already screened model sources; T0053 remains source-identity complete.",
+  "latest_run": "Newly verified Wago frontend bundle app-CyYaB7ID.js serializes the actual hotfix switch as useHotfixes=1. Exact 71401 rendered HTML shows checked checkbox and CSV link with useHotfixes=1. All ten BC bracket rows 62–71 match the previously verified unchecked view field-for-field; five target ItemSparse profiles 24995/25003/25206/36909/23424 match the unchecked view for selected named identity, quality, level, expansion, skill/rank, five flags, squish-era and curve/offset fields (ore skill hyperlink URLs differ only by hotfix parameter). This verifies Wago's displayed hotfix-enabled result, NOT exhaustive live server/cache coverage or raw binary authentication. New exact-build client spell rows: 13262 effect 5880=99 DISENCHANT, target restriction 524 Targets=0x10, SkillLineAbility 7316 skill 333 Enchanting minimum rank 1, AcquireMethod 1, TrivialSkillLineRankHigh/Low 1, Flags 0x40, NumSkillUps 1; 31252 effect 20824=127 PROSPECTING, EffectBasePointsF=5, target restriction 1523 Targets=0x10. These are static spell/profile data, not observed skill, completed casts, per-ore eligibility, refunds or yields. Correctly filtered SkillLineAbility for 31252/51005 and SpellEquippedItems for 13262/31252 returned no entries; no inference of absent requirements. Warmaul level-31 boundary semantics and Cobalt base level 20 versus displayed 12 unresolved. Fresh named searches surfaced already screened historical/model or market material, not independent target operation data. T0053 remains source-identity complete. No new output IDs, actual N/H/Q, zero bins, histograms, refunds, operation-time skill/spec/build/hotfix or supported means. No evidence JSONL because no new qualifying v3 yield/recipe evidence; no prices, game operations, code, production, catalogue or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Use exact-build rendered Wago tables to inspect explicit hotfix mode and any item-level adjustment or spell-target mapping relevant to these exact profiles; verify original Retail operation receipt or independent mean before any yield admission. Master to consider static-profile schema and boundary semantics; no gameplay, code or duplicate backlog work.",
+  "next": "Do not repeat confirmed base/hotfix table views. Seek new independent Retail operation logs or supported per-operation means with exact input variants; investigate original current-build spell/item bonus or server selection documentation only if it can resolve the level-31 boundary. Master owns static profile schema and client QA. No gameplay or duplicate catalogue work.",
   "previous_run_model_summary": "No new numerical yield model or correction; earlier evidence remains preserved."
 }
