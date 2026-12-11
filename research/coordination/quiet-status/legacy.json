@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T10:38:41.869Z",
-  "status": "active_held_71401_ui_target_context_provenance",
+  "updated_at": "2026-12-11T11:45:59.313Z",
+  "status": "active_held_forever_client_table_source_excluded",
   "task_ids": [
     "T0047",
     "T0052",
@@ -19,48 +19,36 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "client_ui_source_methodology",
+      "kind": "source_scope_exclusion",
       "measured": false,
-      "build": "12.1.7.71401",
-      "commit": "80b603e11a77e36327fa890584004bc3eb3a6f6c",
-      "blob": "b0df85d2c1e221c4bca43f3b68de6abd311c2125",
-      "inputItemIDs": [
-        24995,
-        25003,
-        24880,
-        30363,
-        30364,
-        25206
-      ],
-      "note": "Target context methodology only, not an observed result for any listed ID.",
-      "sources": [
-        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L80-L116",
-        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L181-L242",
-        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L191-L204",
-        "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L370"
-      ]
-    },
-    {
-      "kind": "api_schema_confirmation",
-      "measured": false,
-      "build": "12.1.7.71401",
-      "blob": "2ca379d4976dc3254c1bf24c4754a60f684740e5",
-      "note": "Identical to 71319 API documentation; actual/sparse item level are distinct returns; previewLevel is boolean. No target values."
+      "product": "WoW Forever",
+      "publisherReportedBuild": "1.60.1.70938",
+      "source": "https://x1x.tw/wow/tools/disenchant/",
+      "rawExample": {
+        "ruleID": 5,
+        "itemLevelRange": [
+          16,
+          20
+        ],
+        "qualityLabel": "uncommon",
+        "kind": "armor",
+        "SkillRequired": 0
+      },
+      "note": "Publisher-rendered example only; no target ID, output, skill observation, raw DB2 authentication or Retail applicability; no evidence weight."
     }
   ],
   "source_urls": [
-    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L80-L116",
-    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L181-L242",
-    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L191-L204",
-    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L370"
+    "https://x1x.tw/wow/tools/disenchant/",
+    "https://x1x.tw/wow/about/",
+    "https://github.com/SokratisV/WhatItDrops"
   ],
-  "numeric_summary": "No new measured numerical fields. Build 71401 UI target-context and item-level API provenance verified; exact target eligibility, level mapping, and yield receipts remain held.",
+  "numeric_summary": "No new target numerical fields, independent cohorts or evidence records. Exact non-Retail build and source scope clarified; target Retail receipt and raw DB2 gaps remain.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "017bc8dc76846a4b1cd815c799803675160b4ae3",
-  "verified_commit_sha": "017bc8dc76846a4b1cd815c799803675160b4ae3",
-  "commit_note": "verified_commit_sha denotes the immutable instruction revision read; verified_parent_sha is the pre-write branch head. Resulting status commit and exact blob verified externally.",
+  "verified_parent_sha": "594d94b91c8fef0f9511af3e5aa6554b888c34f6",
+  "verified_commit_sha": "594d94b91c8fef0f9511af3e5aa6554b888c34f6",
+  "commit_note": "verified_commit_sha denotes the immutable instruction revision read; resulting status commit and exact blob are verified externally, avoiding a self-referential hash.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -4825,10 +4813,20 @@
       ],
       "disposition": "New pinned 71401 UI target-context source; no measured target outcome",
       "reason": "Verified original UI-source mirror live commit 80b603e11a77e36327fa890584004bc3eb3a6f6c, dated 2026-12-10, commit message 12.1.7 (71401). Pinned ItemUtil.lua blob b0df85d2c1e221c4bca43f3b68de6abd311c2125 is new to the owned ledger. Lines 80–116 select Enchanting context via C_Spell.TargetSpellIsEnchanting(); lines 181–242 require an existing ItemLocation and return match/mismatch from C_Item.DoesItemMatchTargetEnchantingSpell only in that active context. This is a generic active-spell UI target predicate, not an item-ID-only eligibility or completed DE API; no evidence spell 13262 enters that context for these exact items, nor does the predicate establish server success or material distribution. Pinned 71401 generated ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5 is byte-identical to the previously verified 71319 blob: GetDetailedItemLevelInfo returns actualItemLevel, boolean previewLevel and sparseItemLevel, not a conversion rule. No additional API cohort. The Cobalt 36909 ilvl20 versus ilvl12 discrepancy and target DE eligibility remain unresolved. Recent named Warmaul, Cobalt/Fel Iron searches returned market and non-Retail material, not independent target receipts; previously screened publisher bracket guide not re-catalogued. No actual completed casts, output IDs, hits, quantities, zeros, histograms, refunds, skill/spec or operation build/hotfix advanced; no prices retained. No new JSONL because no qualifying evidence type/measurements."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://x1x.tw/wow/tools/disenchant/",
+        "https://x1x.tw/wow/about/",
+        "https://github.com/SokratisV/WhatItDrops"
+      ],
+      "disposition": "New publisher source explicitly Forever, client-table scope only; no qualifying Retail evidence",
+      "reason": "New-to-owned-ledger source verification: X1X's original publisher disenchant query and source disclosure, both directly opened, identify WoW Forever build 1.60.1.70938 (query lines 43–68; about lines 28–52), with wago.tools as client-table export upstream and QuestieDB as community-data upstream. The displayed illustrative row ID 5, uncommon armor, ilvl16–20, SkillRequired raw 0 is explicitly not interpreted as no skill requirement. Publisher states ItemDisenchantLoot fields are ID/Class/Subclass/Quality/MinLevel/MaxLevel/SkillRequired/ExpansionID, with no material IDs, quantities or odds; client records are not proof of access or successful disenchant. This is neither an authenticated Retail 71401 table nor a target observation; no transfer or reference weight. The newly surfaced WhatItDrops README describes emulator-derived creature/world loot and Retail Encounter Journal item identities rather than processing receipts; not a new disenchant source. Recent exact-name Warmaul Legplates, Cobalt Ore and Fel Iron Ore searches returned existing historical comments and market pages, including a non-Retail MoP Classic Prospecting aggregate; no independent qualifying Retail target receipts. Existing original cohorts and cutoff decisions are not reopened. No target input/output IDs, actual N/H/Q, zeros, positive-stack histograms, refunds, exact held itemLink, skill/spec or collection build/hotfix advanced. T0053 remains identity complete. No new JSONL, price data, game actions, code, schedules, production or catalogue changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Master: use pinned UI context distinction when reviewing eligibility claims; require existing target itemLink and actual/sparse item-level fields plus source-supported processing scope. Obtain original raw ItemSparse/ItemDisenchantLoot rows and independent complete receipts from existing sources only. Do not perform gameplay or infer rates from UI matches. No repeated cutoff catalogue, historical Looter snapshots, or unchanged source screens.",
+  "next_concrete_step": "Use only new original Retail receipts or an accessible exact-build raw ItemSparse/ItemDisenchantLoot/hotfix dataset; request Master schema support for static profile facts. Do not repeat exhausted historical source searches or transfer Forever client rows. Existing same-lineage corrections and issue #97 remain with Master/community owner.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4837,14 +4835,13 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L80-L116",
-    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_FrameXMLUtil/ItemUtil.lua#L181-L242",
-    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L191-L204",
-    "https://github.com/Gethe/wow-ui-source/blob/80b603e11a77e36327fa890584004bc3eb3a6f6c/Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua#L354-L370"
+    "https://x1x.tw/wow/tools/disenchant/",
+    "https://x1x.tw/wow/about/",
+    "https://github.com/SokratisV/WhatItDrops"
   ],
   "latest_run_source_date": "2026-12-11",
-  "latest_run": "Refreshed required five v3 instruction/queue blobs; immutable revision 017bc8dc76846a4b1cd815c799803675160b4ae3. Verified original UI-source mirror live commit 80b603e11a77e36327fa890584004bc3eb3a6f6c, dated 2026-12-10, commit message 12.1.7 (71401). Pinned ItemUtil.lua blob b0df85d2c1e221c4bca43f3b68de6abd311c2125 is new to the owned ledger. Lines 80–116 select Enchanting context via C_Spell.TargetSpellIsEnchanting(); lines 181–242 require an existing ItemLocation and return match/mismatch from C_Item.DoesItemMatchTargetEnchantingSpell only in that active context. This is a generic active-spell UI target predicate, not an item-ID-only eligibility or completed DE API; no evidence spell 13262 enters that context for these exact items, nor does the predicate establish server success or material distribution. Pinned 71401 generated ItemDocumentation.lua blob 2ca379d4976dc3254c1bf24c4754a60f684740e5 is byte-identical to the previously verified 71319 blob: GetDetailedItemLevelInfo returns actualItemLevel, boolean previewLevel and sparseItemLevel, not a conversion rule. No additional API cohort. The Cobalt 36909 ilvl20 versus ilvl12 discrepancy and target DE eligibility remain unresolved. Recent named Warmaul, Cobalt/Fel Iron searches returned market and non-Retail material, not independent target receipts; previously screened publisher bracket guide not re-catalogued. No actual completed casts, output IDs, hits, quantities, zeros, histograms, refunds, skill/spec or operation build/hotfix advanced; no prices retained. No new JSONL because no qualifying evidence type/measurements.",
+  "latest_run": "Refreshed and read all five required v3 files at immutable 594d94b91c8fef0f9511af3e5aa6554b888c34f6. New-to-owned-ledger source verification: X1X's original publisher disenchant query and source disclosure, both directly opened, identify WoW Forever build 1.60.1.70938 (query lines 43–68; about lines 28–52), with wago.tools as client-table export upstream and QuestieDB as community-data upstream. The displayed illustrative row ID 5, uncommon armor, ilvl16–20, SkillRequired raw 0 is explicitly not interpreted as no skill requirement. Publisher states ItemDisenchantLoot fields are ID/Class/Subclass/Quality/MinLevel/MaxLevel/SkillRequired/ExpansionID, with no material IDs, quantities or odds; client records are not proof of access or successful disenchant. This is neither an authenticated Retail 71401 table nor a target observation; no transfer or reference weight. The newly surfaced WhatItDrops README describes emulator-derived creature/world loot and Retail Encounter Journal item identities rather than processing receipts; not a new disenchant source. Recent exact-name Warmaul Legplates, Cobalt Ore and Fel Iron Ore searches returned existing historical comments and market pages, including a non-Retail MoP Classic Prospecting aggregate; no independent qualifying Retail target receipts. Existing original cohorts and cutoff decisions are not reopened. No target input/output IDs, actual N/H/Q, zeros, positive-stack histograms, refunds, exact held itemLink, skill/spec or collection build/hotfix advanced. T0053 remains identity complete. No new JSONL, price data, game actions, code, schedules, production or catalogue changes.",
   "new_evidence_file_this_run": [],
-  "next": "Master: use pinned UI context distinction when reviewing eligibility claims; require existing target itemLink and actual/sparse item-level fields plus source-supported processing scope. Obtain original raw ItemSparse/ItemDisenchantLoot rows and independent complete receipts from existing sources only. Do not perform gameplay or infer rates from UI matches. No repeated cutoff catalogue, historical Looter snapshots, or unchanged source screens.",
-  "previous_run_model_summary": "No new numerical model or correction; previous evidence preserved."
+  "next": "Use only new original Retail receipts or an accessible exact-build raw ItemSparse/ItemDisenchantLoot/hotfix dataset; request Master schema support for static profile facts. Do not repeat exhausted historical source searches or transfer Forever client rows. Existing same-lineage corrections and issue #97 remain with Master/community owner.",
+  "previous_run_model_summary": "No new numeric model or correction; earlier evidence remains preserved."
 }
