@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T21:59:15.498Z",
-  "status": "active_tww_preview_normalization_fail_open_static_path_no_admission",
+  "updated_at": "2026-12-11T23:04:06.460Z",
+  "status": "active_projection_failure_gate_isolated_lua_verified_no_admission",
   "task_ids": [
     "T0010",
     "T0011",
@@ -10,12 +10,12 @@
     "T0040"
   ],
   "exact_gaps_targeted": [
-    "TWW 210802–210807: establish whether unknown baseline normalization rejects or retains preview priors, without changing policy or runtime."
+    "Verify isolated normalization-failure branches and explicit required-normalization gate for retained TWW milling preview candidates; distinguish actual resolver from synthetic control-flow proof."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "preview_only_normalization_fail_open_static_path",
-      "checked_at": "2026-12-11T21:59:15.498Z",
+      "kind": "isolated_lua_projection_failure_gate_fixture",
+      "checked_at": "2026-12-11T23:04:06.460Z",
       "main": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
       "inputs": [
         210802,
@@ -25,45 +25,34 @@
         210806,
         210807
       ],
-      "verified": {
-        "recordsWithNestedPreviewOnly": 6,
-        "recordsWithEmptyReferenceConditions": 6,
-        "recordsWithRequiresSourceNormalizationField": 0,
-        "recordsWithBaselineProfileField": 0,
-        "recordsWithPatchBuildField": 0,
-        "recordsWithTargetBuildField": 0
-      },
-      "finding": "New static control-flow finding: all six shipped candidate records lack explicit requiresSourceNormalization, baselineProfile, patchBuild and targetBuild; each has empty referenceConditions and nested PREVIEW_ONLY. buildSourceModel copies positive modeled fields but not the nested policy. ApplyGeneralProfessionModel uses an assumed zero-skill source when baselineProfile is absent, and if inversion or projection fails returns the original numeric model unless requiresSourceNormalization is true. ApplyProfessionModel returns the original numbers when baselineProfile or patchBuild is absent; ApplyVerifiedMechanics returns them when patchBuild is absent. contextEligible does not reject an unknown baseline solely for that reason. This establishes a fail-open path conditional on matching input/recipe/rank, source settings and other resolver gates, not proof of which branch a real character takes. The six records cannot be made measured by lowering confidence or assuming skill zero. No new numerical admissions or actual runtime result.",
+      "scenarioGroups": 48,
+      "assertions": 144,
+      "fixtureSHA256": "b7a839f021b8af9b38aab372b9d11421934b9e17d6b036707716d940ea2214af",
+      "finding": "New executable control-flow check: manually copied pinned-main ApplyGeneralProfessionModel and contextEligible, with synthetic profile/projection helpers and the six preview-model input/output pairs, E=.5 per 10, P=.5, range 1–1. Across four failure scenarios with/without requiresSourceNormalization, missing required flag preserves numbers and passes the isolated context gate for all cases. With requiresSourceNormalization=true, inversion and projection nil are blocked, but compiled material-ID mismatch and missing profession-profile early returns still pass the isolated gate unchanged. This identifies two additional fail-open branches even when the required flag is set. Fixture is not proof that the actual shipped records encounter these errors, that real resolver selects them, or that any tooltip/valuation is wrong. No new source measurements or coefficients; no changes to runtime or policy.",
+      "validation": "Executed Lua 5.4 through liblua ctypes: 48 scenario groups / 144 assertions PASS; local temporary fixture only, function comments omitted, helper functions and failure conditions deliberately stubbed. Git CLI DNS failure persists; not an actual checkout or complete model selection test.",
+      "newNumericalAdmissions": 0,
       "sourceLinks": [
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L62356-L62585",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L790-L870",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionCalculations.lua#L702-L808",
         "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L747-L775",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionCalculations.lua#L702-L819",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L159-L196",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ConversionEngine.lua#L412-L449"
-      ],
-      "validation": "Pinned source inspection; bounded extraction checked six records for field presence. Git ls-remote failed DNS; no Lua binary found in container. No checkout, runtime fixture, compilation, or actual tooltip test.",
-      "newNumericalAdmissions": 0
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L62356-L62585"
+      ]
     }
   ],
   "source_links": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L62356-L62585",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L790-L870",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionCalculations.lua#L702-L808",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L747-L775",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionCalculations.lua#L702-L819",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L159-L196",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ConversionEngine.lua#L412-L449"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L62356-L62585"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "updated_at": "2026-12-11T21:02:33.340Z",
-    "status": "active_tww_preview_prior_legacy_conflict_static_review_no_admission",
-    "commit": "cc3ea04199a0398b126748f450c07cc38d51bf6e",
-    "blob": "a41a608e3023bcafe3e0ceedd573ef2fc5f6803c"
+    "updated_at": "2026-12-11T21:59:15.498Z",
+    "status": "active_tww_preview_normalization_fail_open_static_path_no_admission",
+    "blob": "bdda96299f2f83fa69ffc7196e573b1d83fba5f4",
+    "read_at_research_head": "ee5606018ae42566e3cb5327772b1790c65443ec"
   },
   "verified_commit_sha": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
-  "verified_commit_sha_scope": "Pinned main record-field extraction and static profession projection/eligibility control-flow inspection only.",
-  "checked_research_branch_head_before_status_write": "78e8c73fb593d879c5c57511121e2a51aaebe36c",
+  "verified_commit_sha_scope": "Pinned main source inspected and manually copied functions executed in a stubbed Lua fixture; no integrated addon test.",
+  "checked_research_branch_head_before_status_write": "ee5606018ae42566e3cb5327772b1790c65443ec",
   "main_head_checked": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -79,46 +68,30 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "instruction_blobs": {
-      "charter": "fb1e9194a23a4af583863d3d4a0c13e38680d2b7",
-      "plan": "d17baaa4bd8a51b99cff29bffb765bd96972d59b",
-      "pass1": "4817cbd15afe1d8d3e673332c5ca64d21d7db911",
-      "readme": "558c8a27ede5cf3d9cebe6301b6bebaa863950e0",
-      "evidence_format": "033f29672c1f9c4244cf045d7657d602fe60a2c1",
-      "mechanics": "e1a705484aef9d867334ba5192d9d5bba02d9900",
-      "strategy": "85ca23973efa7290ed28308e6cf323b8a8405716",
-      "flags": "59a6585412c7a178127a7a2b38fb703d94c4010b",
-      "queue": "c64357b9d70df43822e5f08471f9aa4a8d413b01",
-      "master_role": "043a7f185fc3b09b0044e56cad610671094ef6d7"
+    "fixture": "Executed Lua 5.4 through liblua ctypes: 48 scenario groups / 144 assertions PASS; local temporary fixture only, function comments omitted, helper functions and failure conditions deliberately stubbed. Git CLI DNS failure persists; not an actual checkout or complete model selection test.",
+    "main_push_CI": {
+      "id": 48832375358,
+      "conclusion": "success"
     },
-    "note": "Refreshed pinned charter, plan, pass1, README, evidence format, mechanics, strategy, queue, flags and master-role excerpts; long instructions not reread in full. PR22/23 closed unmerged. Owner catalogue heads unchanged; no recatalogue.",
-    "direct_automation_results_read": 5,
-    "worker_results": "Four worker checkpoints and community result retrieved; no newly admitted cohorts. Issue #97 format-held; no release.",
-    "existing_CI": {
-      "main": {
-        "head": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
-        "run_id": 48832375358,
-        "conclusion": "success"
-      },
-      "research": {
-        "head": "78e8c73fb593d879c5c57511121e2a51aaebe36c",
-        "run_id": 48881203173,
-        "conclusion": "success"
-      },
-      "owner_integration": {
-        "head": "3d667d053db587c91401cfed7ecc56862b8340c9",
-        "run_id": 41484262496,
-        "conclusion": "success"
-      }
+    "research_push_CI": {
+      "id": 48890896407,
+      "head": "ee5606018ae42566e3cb5327772b1790c65443ec",
+      "conclusion": "success"
     },
-    "tests_executed": "Six record field-presence checks and static control-flow inspection only. Git checkout blocked by DNS; no Lua binary detected.",
-    "new_numerical_admissions": 0,
-    "build_executed": false,
-    "production_or_schedule_changes": false
+    "integration_push_runs": 0,
+    "automation_results": "Attempted four known worker/community automation reads; action endpoint returned 404 prior to invocation for each. Read four pinned worker quiet-status files instead; not automation-run receipts.",
+    "worker_statuses": {
+      "midnight": "2026-12-11T22:14:17.060Z active_no_new_independent_cohort",
+      "war_within": "2026-12-11T22:23:35.153Z active_no_new_independent_cohort_preview_normalization_blocker",
+      "dragonflight": "2026-12-11T22:31:09.603Z no new independent cohort",
+      "legacy": "2026-12-11T22:38:41.298Z active_awaiting_new_original_target_receipts"
+    },
+    "catalogue_manifest_status": "CLOSED_VERIFIED_CURRENT_PIPELINE per existing pinned receipt; no recataloguing performed"
   },
   "blockers": [
-    "Full resolver/tooltip fixture still blocked by local GitHub DNS and absent Lua command; compiled baseline availability, actual projection branch and final selection remain unverified.",
-    "Original exact-rank completed receipts unavailable; Issue #97 format-held; quiet-status compaction unresolved."
+    "Actual runtime full resolver and real-character profile selection not verified: checkout fails GitHub DNS, no full local fixture; forced failures in isolated test are not proof of occurrence in production.",
+    "Automation result endpoint returned 404 before invocation; direct repository reports are available but do not establish run delivery.",
+    "No independent measured TWW milling quantity/rank distribution or completed operation counts found in this run."
   ],
   "exhausted_sources": [
     {
@@ -526,7 +499,7 @@
       "reason": "Nov 17 records 022–027 already cover both families. Dec 11 worker-gap reconciliation and current static generated legacy check complete. Do not re-screen same catalog for rank or reweight; reopen on independently sourced native quality or actual scoped consumer/operation evidence."
     }
   ],
-  "next_concrete_step": "Run exact consumer fixture on main in a permitted Lua environment: six shipped inputs, matched rank and source toggles; exercise absent baseline and failed normalization/projection, confirm whether preview-only values influence EV, chance/range and recommendation; retain actual original rank-linked receipts if found. Do not change runtime or open routine PR.",
+  "next_concrete_step": "Do not repeat forced-failure scenarios. Separate code-owner review: add full actual resolver regression using shipped records and actual baseline/profile state, check whether the early-return gates should reject required normalization on missing profile/material mismatch, and verify no preview-only policy reaches economic selection. Research priority remains independent original operation logs or source-stated per-input means with explicit rank/profile; no new game operations.",
   "publication_screen": "Same-provider rank pages corroborate existing records, not independent evidence. No source recatalogue or new numerical admissions.",
   "archive": {
     "purpose": "Lossless status compaction by immutable Git reference; no original evidence or Git history removed. Exact archived entries remain authoritative for dedupe, unresolved tasks, corrections and historic findings.",
@@ -10505,5 +10478,29 @@
     ],
     "validation": "Pinned source inspection; bounded extraction checked six records for field presence. Git ls-remote failed DNS; no Lua binary found in container. No checkout, runtime fixture, compilation, or actual tooltip test.",
     "newNumericalAdmissions": 0
+  },
+  "latest_dec11_tww_projection_failure_gate_fixture": {
+    "kind": "isolated_lua_projection_failure_gate_fixture",
+    "checked_at": "2026-12-11T23:04:06.460Z",
+    "main": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
+    "inputs": [
+      210802,
+      210803,
+      210804,
+      210805,
+      210806,
+      210807
+    ],
+    "scenarioGroups": 48,
+    "assertions": 144,
+    "fixtureSHA256": "b7a839f021b8af9b38aab372b9d11421934b9e17d6b036707716d940ea2214af",
+    "finding": "New executable control-flow check: manually copied pinned-main ApplyGeneralProfessionModel and contextEligible, with synthetic profile/projection helpers and the six preview-model input/output pairs, E=.5 per 10, P=.5, range 1–1. Across four failure scenarios with/without requiresSourceNormalization, missing required flag preserves numbers and passes the isolated context gate for all cases. With requiresSourceNormalization=true, inversion and projection nil are blocked, but compiled material-ID mismatch and missing profession-profile early returns still pass the isolated gate unchanged. This identifies two additional fail-open branches even when the required flag is set. Fixture is not proof that the actual shipped records encounter these errors, that real resolver selects them, or that any tooltip/valuation is wrong. No new source measurements or coefficients; no changes to runtime or policy.",
+    "validation": "Executed Lua 5.4 through liblua ctypes: 48 scenario groups / 144 assertions PASS; local temporary fixture only, function comments omitted, helper functions and failure conditions deliberately stubbed. Git CLI DNS failure persists; not an actual checkout or complete model selection test.",
+    "newNumericalAdmissions": 0,
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionCalculations.lua#L702-L808",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L747-L775",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L62356-L62585"
+    ]
   }
 }
