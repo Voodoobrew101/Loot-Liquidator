@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-11T05:15:17.956Z",
+  "updated_at": "2026-12-11T06:12:12.749Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -12107,14 +12107,11 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/Archydude/Craftonomics/releases/tag/Craftonomics-5.39.0",
-    "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Gone.lua#L570-L625",
-    "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Gone.lua#L653-L660",
-    "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Ledger.lua#L1513-L1560",
-    "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Results.lua#L307-L378",
-    "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Results.lua#L424-L441",
-    "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Prices.lua#L564-L625",
-    "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Procs.lua"
+    "https://www.curseforge.com/wow/addons/kc/files/10175043",
+    "https://www.curseforge.com/wow/addons/kc",
+    "https://www.curseforge.com/wow/addons/kc/files/10175079",
+    "https://goldmaker.org/en/eu/recipes/JW006",
+    "https://goldmaker.org/en/"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -27822,46 +27819,34 @@
         "specialization": null
       },
       "reason": "New immutable code inspection (not another changelog-only review): Gone.lua registers successful player DE spell and reads nonempty loot window within a 3-second attribution window; it chooses a disappearing input only from Ledger.CraftedItems(), based on bag-count decrease. If no loot observed it records the disappearing craft as used, not a zero-output DE operation. Ledger.RecordDisenchant stores one positive craft row per loot material with exact itemID/rank/qty and timestamp; sourceID is only used for cost attribution, with no persistent cast GUID or linked source variant in the output row. Multiple material rows are not multiple casts, same-second events may be ambiguous, and untracked input gear need not have sourceID. Results.lua hooks CraftSalvage start by recipeID and requested count, then listens for TRADE_SKILL_ITEM_CRAFTED_RESULT, not a public dataset of actual completed prospect/mill receipts. Procs.lua learns monetary return ratios, not rank-specific ore refund counts. Prices.lua obtains Retail DE forecasts from TSM/Auctionator; own breakdown is Forever-only. No original player SavedVariables, raw exports or actual observed operation data accessed; no claim that code is a complete processing recorder or that any observed build/eligibility or rate has changed. If consented public exports appear, evaluate source linkage, zero coverage, refunds and per-event identity before admission."
-    }
-  ],
-  "next_concrete_step": "Seek post-cutoff original participant receipt/export or new accepted intake; prioritize 272246 actual at-cast bonus and current eligibility, 237362/237363 rank-specific casts and Diamond 242608/242712 unlock, other ores and milling. Require cast-linked material outputs, refunds, zeros, rank, skill, capstone and build. Revisit collector leads only if new actual public participant data or substantive collection semantics are available; do not use predicted DE prices or positive ledger rows as operation denominators.",
-  "commit_sha": null,
-  "verified_commit_sha": "3ff1cdabfec6a0dd102a24850c284330c01476b6",
-  "commit_note": "Prior immutable checkpoint 3ff1cdabfec6a0dd102a24850c284330c01476b6 exact text matches owned blob 650fe057236f7bacf2861457a2d047b0d396aa3a. A containing commit cannot self-reference; verify this checkpoint by immutable read-back.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://github.com/Archydude/Craftonomics/releases/tag/Craftonomics-5.39.0",
+      "url": "https://www.curseforge.com/wow/addons/kc/files/10175043",
       "related_sources": [
-        "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Gone.lua#L570-L625",
-        "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Gone.lua#L653-L660",
-        "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Ledger.lua#L1513-L1560",
-        "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Results.lua#L307-L378",
-        "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Results.lua#L424-L441",
-        "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Prices.lua#L564-L625",
-        "https://github.com/Archydude/Craftonomics/blob/942efb8796df247a7c87c94ea4a1ded89f6fb5eb/Procs.lua"
+        "https://www.curseforge.com/wow/addons/kc",
+        "https://www.curseforge.com/wow/addons/kc/files/10175079"
       ],
-      "screened_on": "2026-12-11T05:15:17.956Z",
+      "screened_on": "2026-12-11T06:12:12.749Z",
       "task_ids": [
-        "T0026",
-        "T0049",
         "T0005",
         "T0039",
         "T0045"
       ],
-      "disposition": "held_newly_verified_collector_semantics_no_original_participant_cohort",
+      "disposition": "held_post_cutoff_queue_failure_semantics_not_operation_receipt",
       "source_reported": {
-        "release": "Craftonomics-5.39.0",
-        "published": "2026-12-10T17:41:15Z",
-        "source_commit": "942efb8796df247a7c87c94ea4a1ded89f6fb5eb",
-        "source_blobs": {
-          "Gone.lua": "bce001ef3aa6575a6ed6adc2c4b613e9e75c6362",
-          "Ledger.lua": "723970687e9234ed9fcb4b5d362306cf3dbf4505",
-          "Results.lua": "61bd709de469276a00365630917eab690bbe3b57",
-          "Prices.lua": "7c61dc9e3b847aa9be588bdba535c62faa9e57b6",
-          "Procs.lua": "5fb3afeb2bc6c2b9a155714d5f190a4f0a9ca855"
-        },
-        "recorder_attribution_window_seconds": 3,
-        "disenchant_spell_id": 13262,
+        "release": "3.20.6",
+        "published": "2026-12-09",
+        "client_flavor": "Retail",
+        "supported_versions": [
+          "12.2.0",
+          "12.1.7",
+          "12.1.5",
+          "12.1.0",
+          "12.0.7",
+          "12.0.5",
+          "12.0.1",
+          "12.0.0"
+        ],
         "inputItemID": null,
         "outputItemID": null,
         "inputRank": null,
@@ -27876,7 +27861,116 @@
         "skill": null,
         "specialization": null
       },
-      "reason": "New immutable code inspection (not another changelog-only review): Gone.lua registers successful player DE spell and reads nonempty loot window within a 3-second attribution window; it chooses a disappearing input only from Ledger.CraftedItems(), based on bag-count decrease. If no loot observed it records the disappearing craft as used, not a zero-output DE operation. Ledger.RecordDisenchant stores one positive craft row per loot material with exact itemID/rank/qty and timestamp; sourceID is only used for cost attribution, with no persistent cast GUID or linked source variant in the output row. Multiple material rows are not multiple casts, same-second events may be ambiguous, and untracked input gear need not have sourceID. Results.lua hooks CraftSalvage start by recipeID and requested count, then listens for TRADE_SKILL_ITEM_CRAFTED_RESULT, not a public dataset of actual completed prospect/mill receipts. Procs.lua learns monetary return ratios, not rank-specific ore refund counts. Prices.lua obtains Retail DE forecasts from TSM/Auctionator; own breakdown is Forever-only. No original player SavedVariables, raw exports or actual observed operation data accessed; no claim that code is a complete processing recorder or that any observed build/eligibility or rate has changed. If consented public exports appear, evaluate source linkage, zero coverage, refunds and per-event identity before admission."
+      "reason": "New direct publisher changelog lines 166–215 describes an accepted Create All request producing nothing and a stale already-crafting state blocking subsequent requests; new version fixes the addon's retry handling. Retail and Forever now have separate packages. This is evidence of a potential request-versus-completion accounting hazard, not measured zero-output completed processing casts or proof of a specific Midnight prospect/mill defect. No ZIP code, diagnostic payload or participant operation data inspected; no recipe-specific applicability, frequency, patch epoch or rate inference. A requested queue length, resumed remaining count or accepted request cannot substitute for confirmed individual operations."
+    },
+    {
+      "url": "https://goldmaker.org/en/eu/recipes/JW006",
+      "related_sources": [
+        "https://goldmaker.org/en/"
+      ],
+      "screened_on": "2026-12-11T06:12:12.749Z",
+      "task_ids": [
+        "T0003",
+        "T0039"
+      ],
+      "disposition": "excluded_distinct_tin_profit_recipe_no_observed_yields",
+      "source_reported": {
+        "site_recipe_key": "JW006",
+        "inputName": "Umbral Tin Ore",
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Direct recipe page lines 2–25 identifies Umbral Tin by name and a single star graphic, but exposes no linked item ID or documented rank semantics, no output quantities, completed operations or observed material hits. Public methodology uses auction prices and demand. The site key is not a spell/item ID; changing calculated profits or market sales are not processing cohorts. Distinct from previously screened JW004 Silver and INS006 milling. No price inversion, pipeline internals or empirical claim."
+    }
+  ],
+  "next_concrete_step": "Seek genuinely new original participant receipt or accepted intake, not daily market refreshes or unchanged addon descriptions. Prioritize 272246 at-cast bonus/current eligibility, 237362/237363 rank-specific casts and Diamond 242608/242712 unlock, Copper/Silver and milling. Distinguish accepted queue requests from completed casts, preserve gross inputs/refunds, zero coverage and at-cast profile. Revisit screened collector only with new actual data or substantive source changes.",
+  "commit_sha": null,
+  "verified_commit_sha": "bb6759bb04ee5e9bf55f1ae3e04407ed6b31cbfa",
+  "commit_note": "Prior immutable checkpoint bb6759bb04ee5e9bf55f1ae3e04407ed6b31cbfa exact text matches owned blob 6f3cb87d6e840241e6178ed2000ab886ad4cb116. A containing commit cannot self-reference; verify this checkpoint by immutable read-back.",
+  "new_leads_screened": [
+    {
+      "url": "https://www.curseforge.com/wow/addons/kc/files/10175043",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/kc",
+        "https://www.curseforge.com/wow/addons/kc/files/10175079"
+      ],
+      "screened_on": "2026-12-11T06:12:12.749Z",
+      "task_ids": [
+        "T0005",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "held_post_cutoff_queue_failure_semantics_not_operation_receipt",
+      "source_reported": {
+        "release": "3.20.6",
+        "published": "2026-12-09",
+        "client_flavor": "Retail",
+        "supported_versions": [
+          "12.2.0",
+          "12.1.7",
+          "12.1.5",
+          "12.1.0",
+          "12.0.7",
+          "12.0.5",
+          "12.0.1",
+          "12.0.0"
+        ],
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "New direct publisher changelog lines 166–215 describes an accepted Create All request producing nothing and a stale already-crafting state blocking subsequent requests; new version fixes the addon's retry handling. Retail and Forever now have separate packages. This is evidence of a potential request-versus-completion accounting hazard, not measured zero-output completed processing casts or proof of a specific Midnight prospect/mill defect. No ZIP code, diagnostic payload or participant operation data inspected; no recipe-specific applicability, frequency, patch epoch or rate inference. A requested queue length, resumed remaining count or accepted request cannot substitute for confirmed individual operations."
+    },
+    {
+      "url": "https://goldmaker.org/en/eu/recipes/JW006",
+      "related_sources": [
+        "https://goldmaker.org/en/"
+      ],
+      "screened_on": "2026-12-11T06:12:12.749Z",
+      "task_ids": [
+        "T0003",
+        "T0039"
+      ],
+      "disposition": "excluded_distinct_tin_profit_recipe_no_observed_yields",
+      "source_reported": {
+        "site_recipe_key": "JW006",
+        "inputName": "Umbral Tin Ore",
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Direct recipe page lines 2–25 identifies Umbral Tin by name and a single star graphic, but exposes no linked item ID or documented rank semantics, no output quantities, completed operations or observed material hits. Public methodology uses auction prices and demand. The site key is not a spell/item ID; changing calculated profits or market sales are not processing cohorts. Distinct from previously screened JW004 Silver and INS006 milling. No price inversion, pipeline internals or empirical claim."
     }
   ],
   "catalogue_checkpoint": {
@@ -27892,14 +27986,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "3ff1cdabfec6a0dd102a24850c284330c01476b6",
+  "previous_verified_status_commit_sha": "bb6759bb04ee5e9bf55f1ae3e04407ed6b31cbfa",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch ed258472eea0fdb24d82956636b8ec1f56537451; fetched all five required instructions/queue and owned status; exact prior immutable checkpoint verified. No cutoff recataloguing.",
-      "Fresh December search of Reddit, Blizzard forums and addon indexes for original DE/prospecting/milling receipts returned mostly exhausted or non-Retail leads; no new independent participant cohort identified.",
-      "Inspected publisher release 5.39.0 and exact source blobs for Craftonomics; positive DE loot accounting and derived Retail prices are not a complete cast-linked dataset."
+      "Refreshed branch via commits query (observed head 5deb1c5b8ad6718ec7ed73aebbf07cdf73f29bc9), read five required documents and filtered current queue; prior immutable status text matches branch status. No cutoff recataloguing.",
+      "Recent English, French and German sources across Reddit, Blizzard forums, Wowhead, profession guides and addon indexes: familiar JD3K and non-Midnight Runecloth reports excluded without recount; no new original participant cohort. GitHub issue search for December-created issues returned no results (not proof no new comments on older issues).",
+      "New Retail Keep Crafting release documents a request-without-production failure mode; distinct JW006 Tin market page contains no processing receipts."
     ],
-    "result": "Zero new numerical fields or independent cohorts; no evidence JSONL. Actual eligibility, input/output rank, completed-cast denominator, zero outcomes, histogram, skill and specialization remain open.",
-    "new_unique_leads": 1
+    "result": "Zero newly verified numerical fields or independent cohorts. No evidence JSONL; actual at-cast eligibility/variant, completed operations, output ranks, hits, zero distributions, refunds and skill/unlock profiles remain unresolved.",
+    "new_unique_leads": 2
   }
 }
