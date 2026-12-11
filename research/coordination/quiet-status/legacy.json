@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T02:40:53.469Z",
+  "updated_at": "2026-12-11T03:44:30Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -18,29 +18,28 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "documented_profile_export_scope",
+      "kind": "current_client_build_context_only",
       "measured": false,
-      "source": "https://www.curseforge.com/wow/addons/renown-professions-exporter",
-      "note": "On-demand current/max profession skill and recipes, not operation-time skill or processing outcomes."
+      "source": "https://thewowdb.com/news/retail-12-1-7-29168/",
+      "note": "Retail 12.1.7.71401 first detected Dec 10; comparison 71319; not target observation build or eligibility."
     },
     {
-      "kind": "documented_population_sample_scope",
+      "kind": "build_tracker_coverage_limit",
       "measured": false,
-      "source": "https://wowcensus.io/retail/professions",
-      "note": "Retail armory character census, not a processing cohort."
+      "source": "https://cludes.github.io/blizzard-api-tracker/",
+      "note": "Retail 71401 and prior 71368 separately listed; no DB2 diff coverage yet."
     }
   ],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/renown-professions-exporter",
-    "https://www.curseforge.com/wow/addons/renown-professions-exporter/files/9400603",
-    "https://wowcensus.io/retail/professions"
+    "https://thewowdb.com/news/retail-12-1-7-29168/",
+    "https://cludes.github.io/blizzard-api-tracker/"
   ],
-  "numeric_summary": "No newly verified target numeric fields or independent cohorts; skill profile provenance distinguished from operation-linked observations.",
+  "numeric_summary": "New Retail build context only; no new eligible numeric fields, identities or independent target cohorts.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "c8cbb1807d456634efef4f9c3ed99e0e13220762",
-  "verified_commit_sha": "c8cbb1807d456634efef4f9c3ed99e0e13220762",
+  "verified_parent_sha": "0746566072e2342a929c3b736ee1902532bf9552",
+  "verified_commit_sha": "0746566072e2342a929c3b736ee1902532bf9552",
   "commit_note": "verified_commit_sha denotes the inspected pre-write revision; resulting status commit/blob verified externally, not self-referential.",
   "backlog_triage": {
     "admitted": 0,
@@ -4688,10 +4687,19 @@
       ],
       "disposition": "Profile-only export and character census; no operation-linked skill or numerical evidence",
       "reason": "Refreshed and read all five required v3 instruction/queue files at c8cbb1807d456634efef4f9c3ed99e0e13220762. New-to-owned-ledger Renown Professions Exporter v1.0, file 9400603 (Nov 1, 2026, Retail 12.1.5): author documentation describes on-demand current/max skill and known-recipe JSON, not operation-time skill or output receipts. Example schema is documentation, not observed target data. WoWCensus new profession page (direct snapshot Dec 3, 2026) explicitly samples Retail armory characters; population skill averages and character denominators cannot substitute for skill of a specific cast or completed DE/prospect counts. Neither source exposes linked target observations; packages/underlying implementation not inspected. These are source-scope distinctions only, not a reassessment of the owner's cutoff catalogue. Fresh target-specific post-cutoff searches across general index, Reddit, Blizzard and GitHub surfaced already-reviewed historical references and Forever-only buff studies; no new independent target data. No new IDs, N/H/Q, zero bins, conditional histograms, refunds, variant eligibility, skill/spec, collection build/hotfix or supported means. T0053 remains identity complete. No evidence JSONL, prices, game actions, code, catalogue, production or schedule changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://thewowdb.com/news/retail-12-1-7-29168/",
+        "https://cludes.github.io/blizzard-api-tracker/"
+      ],
+      "disposition": "New build context; raw target rows and processing measurements still held",
+      "reason": "Refreshed and read all five required v3 instructions/queue at pinned 0746566072e2342a929c3b736ee1902532bf9552. New concrete build trigger: TheWoWDB direct build report dated Dec 10 (lines 81–143, 145–310) and Blizzard API Tracker (wago.tools-sourced build list) independently display Retail 12.1.7.71401, distinct from PTR 12.2.0.71371. TheWoWDB compares against 12.1.7.71319, while tracker also lists intervening 71368; do not describe as a consecutive-build diff. Direct report has 38 changes including 11 items, 22 spells, 1 achievement and 4 pets; older indexed extract listed 33 item/spell changes. Four displayed changed items and one changed spell are unrelated to legacy processing; page only displays a subset of new records, and no raw ItemDisenchantLoot/target item rows or server yield tables were recovered. Tracker explicitly has no DB2 changes yet because consecutive builds need tracking; this is missing coverage, not proof of unchanged DB2. Neither source gives observation-time build, skill, eligibility or actual cast receipts for 24995/25003/30364, 36909 or 23424. No claim of a rate change or unchanged yields. Fresh named post-cutoff searches and GitHub source search surfaced existing historical cohorts, unrelated mining-object tables, market listings, and non-Retail reports; no new independent target original. Existing Rich Cobalt Deposit mining rows (object 189979) and prior Saronite guide were recognized as already screened, not re-counted. Repo issue query updated >= Dec 10 returned no issues. T0053 identity done. No new target output IDs, N/H/Q, zero bins, conditional histograms, refund accounting or profile; no evidence JSONL, prices, gameplay, catalogue, implementation, production or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek a newly published exact-target Retail receipt or independently reported homogeneous per-operation mean; revisit held cohorts only on a concrete raw-data, variant, profile, or compatible import change. Do not re-screen unchanged sources or generic tracker listings.",
+  "next_concrete_step": "Seek a newly published target-specific original Retail receipt or homogeneous reported per-operation mean; revisit current-build eligibility only on authenticated raw target DB2/variant evidence, or held cohorts on a compatible intake/denominator change. Do not repeat unchanged tracker/guide searches.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4700,13 +4708,12 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/renown-professions-exporter",
-    "https://www.curseforge.com/wow/addons/renown-professions-exporter/files/9400603",
-    "https://wowcensus.io/retail/professions"
+    "https://thewowdb.com/news/retail-12-1-7-29168/",
+    "https://cludes.github.io/blizzard-api-tracker/"
   ],
-  "latest_run_source_date": "2026-12-03",
-  "latest_run": "Refreshed and read all five required v3 instruction/queue files at c8cbb1807d456634efef4f9c3ed99e0e13220762. New-to-owned-ledger Renown Professions Exporter v1.0, file 9400603 (Nov 1, 2026, Retail 12.1.5): author documentation describes on-demand current/max skill and known-recipe JSON, not operation-time skill or output receipts. Example schema is documentation, not observed target data. WoWCensus new profession page (direct snapshot Dec 3, 2026) explicitly samples Retail armory characters; population skill averages and character denominators cannot substitute for skill of a specific cast or completed DE/prospect counts. Neither source exposes linked target observations; packages/underlying implementation not inspected. These are source-scope distinctions only, not a reassessment of the owner's cutoff catalogue. Fresh target-specific post-cutoff searches across general index, Reddit, Blizzard and GitHub surfaced already-reviewed historical references and Forever-only buff studies; no new independent target data. No new IDs, N/H/Q, zero bins, conditional histograms, refunds, variant eligibility, skill/spec, collection build/hotfix or supported means. T0053 remains identity complete. No evidence JSONL, prices, game actions, code, catalogue, production or schedule changes.",
+  "latest_run_source_date": "2026-12-10",
+  "latest_run": "Refreshed and read all five required v3 instructions/queue at pinned 0746566072e2342a929c3b736ee1902532bf9552. New concrete build trigger: TheWoWDB direct build report dated Dec 10 (lines 81–143, 145–310) and Blizzard API Tracker (wago.tools-sourced build list) independently display Retail 12.1.7.71401, distinct from PTR 12.2.0.71371. TheWoWDB compares against 12.1.7.71319, while tracker also lists intervening 71368; do not describe as a consecutive-build diff. Direct report has 38 changes including 11 items, 22 spells, 1 achievement and 4 pets; older indexed extract listed 33 item/spell changes. Four displayed changed items and one changed spell are unrelated to legacy processing; page only displays a subset of new records, and no raw ItemDisenchantLoot/target item rows or server yield tables were recovered. Tracker explicitly has no DB2 changes yet because consecutive builds need tracking; this is missing coverage, not proof of unchanged DB2. Neither source gives observation-time build, skill, eligibility or actual cast receipts for 24995/25003/30364, 36909 or 23424. No claim of a rate change or unchanged yields. Fresh named post-cutoff searches and GitHub source search surfaced existing historical cohorts, unrelated mining-object tables, market listings, and non-Retail reports; no new independent target original. Existing Rich Cobalt Deposit mining rows (object 189979) and prior Saronite guide were recognized as already screened, not re-counted. Repo issue query updated >= Dec 10 returned no issues. T0053 identity done. No new target output IDs, N/H/Q, zero bins, conditional histograms, refund accounting or profile; no evidence JSONL, prices, gameplay, catalogue, implementation, production or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek a newly published exact-target Retail receipt or independently reported homogeneous per-operation mean; revisit held cohorts only on a concrete raw-data, variant, profile, or compatible import change. Do not re-screen unchanged sources or generic tracker listings.",
+  "next": "Seek a newly published target-specific original Retail receipt or homogeneous reported per-operation mean; revisit current-build eligibility only on authenticated raw target DB2/variant evidence, or held cohorts on a compatible intake/denominator change. Do not repeat unchanged tracker/guide searches.",
   "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
 }
