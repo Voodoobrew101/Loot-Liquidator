@@ -1,82 +1,108 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T09:01:09.485Z",
-  "status": "active_two_additional_publisher_build_71401_static_profiles_verified_no_yield_admission",
+  "updated_at": "2026-12-11T10:05:10.866Z",
+  "status": "active_prior_build_squish_curve_recovered_target_scope_held_no_yield_admission",
   "task_ids": [
-    "T0052",
-    "T0047",
     "T0042",
     "T0022",
+    "T0047",
+    "T0052",
     "T0044",
     "T0026",
     "T0049",
     "T0039"
   ],
   "exact_gaps_targeted": [
-    "T0052: Resonating Axe 30364 exact build-reported static profile missing in latest Legacy worker retrieval; T0047/T0052 actual itemLink, completed DE and authenticated native rows still missing.",
-    "T0042/T0022: Cobalt Ore 36909 older publisher build/level discrepancy; distinguish refreshed per-item build metadata from actual processing evidence.",
-    "All processing gaps: original rank/profile-linked completed operations, output quantities, hits, zeros and refund basis."
+    "T0042/T0022: resolve Cobalt static ilvl20 vs displayed ilvl12 without applying an unauthenticated item-era mapping.",
+    "T0047/T0052: exact-build gear variant and actual at-cast DE profile still unknown.",
+    "All processing: real completed-operation ledgers, ranked outputs, zeros and refunds."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "publisher_rendered_static_item_profile",
+      "kind": "prior_build_publisher_generated_squish_curve_reference",
       "measured": false,
-      "reportedBuild": "12.1.7.71401",
-      "itemID": 30364,
-      "name": "Resonating Axe",
-      "itemLevel": 31,
-      "qualityLabel": "Uncommon",
-      "kindOfGear": "weapon",
-      "equipSlot": "One-Hand",
-      "binding": "Binds when picked up",
-      "expansionID": 1,
-      "flags": [
-        0,
-        8192,
-        0,
-        0,
-        0
+      "reportedBuild": "12.1.7.71319",
+      "contentHash": "d88458d58098bdb464dcf739334f9cac",
+      "generatedAt": "2026-12-09T18:42:58.442Z",
+      "eraRows": [
+        {
+          "id": 1,
+          "patch": 0,
+          "curveId": 0
+        },
+        {
+          "id": 2,
+          "patch": 120000,
+          "curveId": 92181
+        }
       ],
-      "source": "https://thewowdb.com/item/resonating-axe-30364/",
-      "note": "Fresh full-page scrape, build header and per-item Quick Facts agree; metadata quality label. No raw DB2 bytes or actual variant."
+      "curve92181FirstKnots": [
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 10,
+          "y": 10
+        },
+        {
+          "x": 342,
+          "y": 70
+        }
+      ],
+      "conditionalIllustration": {
+        "input": 20,
+        "interpolated": 11.80722891566265,
+        "nearestInteger": 12,
+        "note": "Hypothetical only if era 2 curve applies, linear interpolation and nearest rounding are appropriate. No target ItemSquishEraID, bonus state, rounding behavior or applicability to non-equippable Cobalt verified. Not an observed item level or processing model."
+      },
+      "sourceLinks": [
+        "https://www.raidbots.com/static/data/live/metadata.json",
+        "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-squish-era.json",
+        "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-curves.json",
+        "https://www.raidbots.com/developers",
+        "https://gist.github.com/seriallos/1b15ddda52ead945ab58e8140af5ca0a/26a71ea893f0df61d46007f7e3e9af92d65ea845"
+      ]
     },
     {
-      "kind": "publisher_rendered_static_item_profile",
-      "measured": false,
-      "reportedBuild": "12.1.7.71401",
+      "kind": "publisher_metadata_scope_corroboration",
       "itemID": 36909,
-      "name": "Cobalt Ore",
-      "itemLevel": 20,
-      "expansionID": 2,
-      "maxStack": 1000,
-      "flags": [
-        262144,
-        -2147475456,
-        0,
-        0,
-        0
+      "measured": false,
+      "apiAttributedLevel": 20,
+      "tsmDisplayedLevel": 12,
+      "wowheadDisplayedLevel": 12,
+      "sourceLinks": [
+        "https://legacyofwarcraft.com/db/retail/item/36909.html",
+        "https://tradeskillmaster.com/retail/us/items/36909",
+        "https://www.wowhead.com/item=36909/cobalt-ore"
       ],
-      "reportedRequirement": "Jewelcrafting (1)",
-      "source": "https://thewowdb.com/item/cobalt-ore-36909/",
-      "note": "Fresh full-page scrape confirms build header and item Quick Facts; earlier web snapshot explicitly build 69933. Does not resolve cross-provider ilvl12 discrepancy, exact processing requirement or actual yield."
+      "note": "Publisher attribution to Blizzard API is not original API bytes; third-party display agreement does not prove independent underlying data or actual eligibility."
     }
   ],
   "source_links": [
-    "https://thewowdb.com/item/resonating-axe-30364/",
-    "https://thewowdb.com/item/cobalt-ore-36909/",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/4895a71c00655094fdf098b1e43c366e00cae601/research/coordination/quiet-status/legacy.json"
+    "https://www.raidbots.com/static/data/live/metadata.json",
+    "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-squish-era.json",
+    "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-curves.json",
+    "https://www.raidbots.com/developers",
+    "https://gist.github.com/seriallos/1b15ddda52ead945ab58e8140af5ca0a/26a71ea893f0df61d46007f7e3e9af92d65ea845",
+    "https://legacyofwarcraft.com/db/retail/item/36909.html",
+    "https://tradeskillmaster.com/retail/us/items/36909",
+    "https://www.wowhead.com/item=36909/cobalt-ore",
+    "https://www.raidbots.com/static/data/12.1.7.71401/metadata.json",
+    "https://www.raidbots.com/static/data/12.1.7.71401/item-squish-era.json",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0850c01b9319618833b6a481a733f61c8771336a/research/coordination/quiet-status/legacy.json"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "updated_at": "2026-12-11T08:01:44.923Z",
-    "status": "active_immutable_retail_cache_metadata_independently_confirmed_no_numerical_admission",
-    "commit": "dabc1e8f60c4ae4749c3984ee1f3aac051f87fa1",
-    "blob": "7be65e7af5be351c6e9e0cb7f2e25ce0528f3585"
+    "updated_at": "2026-12-11T09:01:09.485Z",
+    "status": "active_two_additional_publisher_build_71401_static_profiles_verified_no_yield_admission",
+    "commit": "e4559e926a7863b02b9192010bf8363932f93694",
+    "blob": "e99f1ea5dd730117b646f75b7601be5c0505257f"
   },
-  "verified_commit_sha": "4895a71c00655094fdf098b1e43c366e00cae601",
-  "verified_commit_sha_scope": "Exact pinned worker state and four-file delta plus independent publisher-reported static item profile retrieval; no raw native data or measurement.",
-  "checked_research_branch_head_before_status_write": "4895a71c00655094fdf098b1e43c366e00cae601",
+  "verified_commit_sha": "0850c01b9319618833b6a481a733f61c8771336a",
+  "verified_commit_sha_scope": "Pinned pre-write research head, worker status, existing CI and generated prior-build reference; resulting coordinator commit must be verified externally after write. No build or live operation.",
+  "checked_research_branch_head_before_status_write": "0850c01b9319618833b6a481a733f61c8771336a",
   "main_head_checked": "b5c3e6aaf561e341367692958550993288cc543a",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -105,23 +131,17 @@
       "worker_role": "2c0470bbab9a5f9651c77f0755411516a89dd2bb"
     },
     "worker_status_blobs": {
-      "midnight": "ed7c59fc914400b33c64e43a51074bc9868ab884",
-      "war_within": "d816727e0a3205ef93fb4e1e6282cef76e1b866f",
-      "dragonflight": "8cca1b71469c7864801f24e942e67ab61d835b9f",
-      "legacy": "cf5bd1d2a9868d26530d5bb846a3ad08e129cae3"
+      "midnight": "aa8374966d9e2ae0560eb29659e659b23cd0f625",
+      "war_within": "64d512b68b23fa57904b9c300849115504105f28",
+      "dragonflight": "1436f01e57b0b52e991a79f238cbfb4fac35e1a6",
+      "legacy": "3fccf2b7146543d52871ae67c7c0bf619aa22bc5"
     },
-    "worker_status_scope": "4895a71c00655094fdf098b1e43c366e00cae601",
+    "worker_status_scope": "0850c01b9319618833b6a481a733f61c8771336a",
     "direct_automation_results_read": 5,
-    "worker_results": "Read all four exact pinned worker reports and actual latest completed result text via private task lookup; community actual Dec 10 result likewise read. No new numeric cohorts. DF reports status >1 MB and requests archival review; preserve owned histories, no other role file changes.",
-    "worker_result_links": {
-      "midnight": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/4895a71c00655094fdf098b1e43c366e00cae601/research/coordination/quiet-status/midnight.json",
-      "war-within": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/4895a71c00655094fdf098b1e43c366e00cae601/research/coordination/quiet-status/war-within.json",
-      "dragonflight": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/4895a71c00655094fdf098b1e43c366e00cae601/research/coordination/quiet-status/dragonflight.json",
-      "legacy": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/4895a71c00655094fdf098b1e43c366e00cae601/research/coordination/quiet-status/legacy.json"
-    },
+    "worker_results": "Four worker and designated community actual completed results retrieved; no numerical advances. Legacy newly reported Cobalt metadata and squish-methodology lead; manager independently retrieved prior-build era and curve reference. DF archival remains role-owned.",
     "research_delta": {
-      "base": "dabc1e8f60c4ae4749c3984ee1f3aac051f87fa1",
-      "head": "4895a71c00655094fdf098b1e43c366e00cae601",
+      "base": "e4559e926a7863b02b9192010bf8363932f93694",
+      "head": "0850c01b9319618833b6a481a733f61c8771336a",
       "ahead": 4,
       "behind": 0,
       "changedPaths": [
@@ -138,33 +158,34 @@
         "conclusion": "success"
       },
       "research": {
-        "head": "4895a71c00655094fdf098b1e43c366e00cae601",
-        "run_id": 48746597595,
+        "head": "0850c01b9319618833b6a481a733f61c8771336a",
+        "run_id": 48756393361,
         "conclusion": "success"
       },
       "owner_integration": {
         "head": "3d667d053db587c91401cfed7ecc56862b8340c9",
-        "run_id": 41484262496,
-        "conclusion": "success",
-        "historical": true
+        "push_runs": 0,
+        "prior_historical_run_id": 41484262496,
+        "prior_historical_conclusion": "success",
+        "historical_not_refreshed": true
       }
     },
     "pipeline_static_read": {
       "review": "e0ae3c25b634bb702af79654b439fdc100b5c3ae",
       "prepare": "7bb3056a15c08ffd1f43eb65a85364e3ed2243c9"
     },
-    "pr22_23": "Both closed; no action. Merge state not rechecked this run.",
-    "issue97": "Open unchanged Nov 28, 1 comment, format-held; community actual latest result confirms no new or edited export and no build or release.",
+    "issue97": "Actual designated intake Dec 10 reports no new/edited export; format-held. No build/release.",
+    "pr22_23": "Prior closed state retained, not rechecked; no action.",
     "new_numerical_admissions": 0,
     "tests_executed": false,
     "build_executed": false,
-    "production_or_schedule_changes": false,
-    "review_scope": "Current heads, full four-path compare, instructions, targeted queue, static pipeline, five actual latest automation results and existing main/research CI. Two fresh publisher item profiles; no native extraction or runtime replay."
+    "production_or_schedule_changes": false
   },
   "blockers": [
-    "Exact native DB2/cache bytes, row-level hotfix provenance, actual at-cast itemLink/eligibility, original operation receipts still missing.",
-    "Cobalt level 20 on publisher build 71401 versus earlier other-provider ilvl12 display remains unresolved; do not infer skill, legality or rate from a base profile.",
-    "Issue #97 remains format-held under designated community intake. DF quiet-status size exceeds 1 MB; archival review should preserve exact historical content under role ownership, not modify another worker's file."
+    "Raidbots live alias still reports 71319; exact 71401 metadata and squish-era endpoints returned 404 NoSuchKey. No authenticated target rows or native DB2/hotfix bytes.",
+    "Cobalt curve interpolation matches display only under unverified assumptions. Need exact item-specific era and non-equippable applicability, rounding, actual prospect eligibility; do not convert to observed level or processing rule.",
+    "No independent new operation-linked receipts or complete ranked outcome denominator; issue #97 still format-held.",
+    "Worker archival remains role-owned; no other status changes."
   ],
   "exhausted_sources": [
     {
@@ -535,8 +556,8 @@
       "reason": "Dec 11 fresh build 71401 publisher static rows checked. Reopen only for authenticated native data, changed relevant profile or original at-cast itemLink/receipt; not repeated market refresh."
     }
   ],
-  "next_concrete_step": "Seek actual distinct original operation-linked receipts or authenticated exact-build native data; do not repeat unchanged cache endpoints or the two static item pages. Reconcile Cobalt actual variant/skill requirement only when primary row or original itemLink available. Keep worker status archival decisions under existing ownership and preserve originals.",
-  "publication_screen": "Targeted fresh searches screened known guides, sources, other-flavor listings, and existing worker findings without duplicate admission. New work is pinned WTL source inspection identifying exact-cache and overlay coverage guards, not measured yields.",
+  "next_concrete_step": "Seek new original completed-operation receipts or exact-build native rows with item era, bonus and eligibility scope; use prior-build curve reference solely as diagnostic. Do not repeat unchanged exact 71401 endpoints until an updated metadata revision or newly available artifact is reported. Do not reopen already reviewed cutoff sources.",
+  "publication_screen": "Fresh targeted searches found known JD3K and market guide; deduped against active and archived coordinator status. Newly recovered prior-build generated era/curve rows, with cross-provider level metadata; not a new yield study.",
   "archive": {
     "purpose": "Lossless status compaction by immutable Git reference; no original evidence or Git history removed. Exact archived entries remain authoritative for dedupe, unresolved tasks, corrections and historic findings.",
     "commit": "b465ac79c170a71c78d4a0b505b705d974d6bccb",
@@ -9165,6 +9186,114 @@
       "rank": null,
       "eligibility": null,
       "raw_db2_hash": null
+    },
+    "newNumericalAdmissions": 0
+  },
+  "latest_dec11_squish_curve_scope": {
+    "checked_at": "2026-12-11T10:05:10.866Z",
+    "priorBuildReference": {
+      "kind": "prior_build_publisher_generated_squish_curve_reference",
+      "measured": false,
+      "reportedBuild": "12.1.7.71319",
+      "contentHash": "d88458d58098bdb464dcf739334f9cac",
+      "generatedAt": "2026-12-09T18:42:58.442Z",
+      "eraRows": [
+        {
+          "id": 1,
+          "patch": 0,
+          "curveId": 0
+        },
+        {
+          "id": 2,
+          "patch": 120000,
+          "curveId": 92181
+        }
+      ],
+      "curve92181FirstKnots": [
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 10,
+          "y": 10
+        },
+        {
+          "x": 342,
+          "y": 70
+        }
+      ],
+      "conditionalIllustration": {
+        "input": 20,
+        "interpolated": 11.80722891566265,
+        "nearestInteger": 12,
+        "note": "Hypothetical only if era 2 curve applies, linear interpolation and nearest rounding are appropriate. No target ItemSquishEraID, bonus state, rounding behavior or applicability to non-equippable Cobalt verified. Not an observed item level or processing model."
+      },
+      "sourceLinks": [
+        "https://www.raidbots.com/static/data/live/metadata.json",
+        "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-squish-era.json",
+        "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-curves.json",
+        "https://www.raidbots.com/developers",
+        "https://gist.github.com/seriallos/1b15ddda52ead945ab58e8140af5ca0a/26a71ea893f0df61d46007f7e3e9af92d65ea845"
+      ]
+    },
+    "sourceLinks": [
+      "https://www.raidbots.com/static/data/live/metadata.json",
+      "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-squish-era.json",
+      "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-curves.json",
+      "https://www.raidbots.com/developers",
+      "https://gist.github.com/seriallos/1b15ddda52ead945ab58e8140af5ca0a/26a71ea893f0df61d46007f7e3e9af92d65ea845",
+      "https://legacyofwarcraft.com/db/retail/item/36909.html",
+      "https://tradeskillmaster.com/retail/us/items/36909",
+      "https://www.wowhead.com/item=36909/cobalt-ore",
+      "https://www.raidbots.com/static/data/12.1.7.71401/metadata.json",
+      "https://www.raidbots.com/static/data/12.1.7.71401/item-squish-era.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0850c01b9319618833b6a481a733f61c8771336a/research/coordination/quiet-status/legacy.json"
+    ],
+    "acquisition": [
+      {
+        "url": "https://www.raidbots.com/static/data/live/metadata.json",
+        "http": 200,
+        "reportedBuild": "12.1.7.71319"
+      },
+      {
+        "url": "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-squish-era.json",
+        "http": 200
+      },
+      {
+        "url": "https://www.raidbots.com/static/data/d88458d58098bdb464dcf739334f9cac/item-curves.json",
+        "http": 200
+      },
+      {
+        "url": "https://www.raidbots.com/static/data/12.1.7.71401/metadata.json",
+        "http": 404,
+        "error": "NoSuchKey"
+      },
+      {
+        "url": "https://www.raidbots.com/static/data/12.1.7.71401/item-squish-era.json",
+        "http": 404,
+        "error": "NoSuchKey"
+      }
+    ],
+    "findings": [
+      "Publisher exact hash URLs expose two era rows and curve knots. Prior build only; no exact-build raw table or curve file SHA256 verified.",
+      "Gist pseudo-code explicitly starts from equippable-items.json and discusses legacy/no-bonus examples; it was tested on PTR/beta. It is not a proven formula for ore or server processing. Pseudocode no-operations branch and no-bonus example do not establish general rounding/application contract.",
+      "Legacy of Warcraft attributes level20 to Blizzard Game Data API; TSM and Wowhead display level12. Distinct providers may share source lineage. No original API bytes or actual item link; no resolution of current build or server eligibility.",
+      "Conditional linear interpolation 10+(20-10)*60/332 = 11.80722891566265, which would be 12 if nearest-integer rounding applies. This is mathematical illustration, not a target model or new measured coefficient.",
+      "No new independent study or numerical admission; no repeats of static item pages, original workbook transcription, or assigned catalogue."
+    ],
+    "unknown": {
+      "targetItemSquishEraID": null,
+      "exact71401Curve": null,
+      "targetRoundingRule": null,
+      "nonEquippableApplicability": null,
+      "actualAtCastItemLevel": null,
+      "actualEligibility": null,
+      "completedOperations": null,
+      "outputUnits": null,
+      "hits": null,
+      "zeros": null,
+      "refunds": null
     },
     "newNumericalAdmissions": 0
   }
