@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T06:43:04.609Z",
-  "status": "active_held_legacy_original_receipts",
+  "updated_at": "2026-12-11T07:47:53.974Z",
+  "status": "active_held_exact_retail_cache_metadata_verified",
   "task_ids": [
     "T0047",
     "T0052",
@@ -18,26 +18,62 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "alternative_client_extraction_provenance",
+      "kind": "publisher_verified_cache_inventory_and_object_metadata",
       "measured": false,
-      "tool": "wow.tools.local",
-      "sourceCommit": "b6f01a7d69676c93fdbc8cb40d83cee7ff714b53",
-      "readmeBlob": "bb4e8ecb4880b6ae2e80b17d0a07b4ea63439ba8",
-      "note": "Cache acquisition route documented, exact Retail cache and raw target records unavailable. No measured fields."
+      "product": "retail",
+      "build": "12.1.7.71401",
+      "locale": "enUS",
+      "region": "NA",
+      "cacheSnapshots": [
+        {
+          "created": "2026-12-11T00:03:42.015Z",
+          "entries": 11312,
+          "pushIds": 132,
+          "object": "DBCache-8oBP11NNUZsAYwaf9KYmup.bin"
+        },
+        {
+          "created": "2026-12-10T23:21:04.421Z",
+          "entries": 10875,
+          "pushIds": 131,
+          "object": "DBCache-qkUaii9RRxeKwb2vsc3LQp.bin"
+        },
+        {
+          "created": "2026-12-10T21:47:23.018Z",
+          "entries": 9874,
+          "pushIds": 130,
+          "object": "DBCache-id4uH9iivBp4oonCcXoJt2.bin"
+        },
+        {
+          "created": "2026-12-10T18:17:15.180Z",
+          "entries": 7693,
+          "pushIds": 129,
+          "object": "DBCache-1XuGgzCTiKFSzHy3oYYg2j.bin"
+        }
+      ],
+      "objectMetadata": {
+        "generation": "1796947421831234",
+        "sizeBytes": 656415,
+        "md5HashBase64": "fdJ0tZ+4J03UQdVeKEYw7Q==",
+        "crc32cBase64": "DptfVg==",
+        "created": "2026-12-11T00:03:41.885Z",
+        "etag": "CMLAiOaGypgDEAE="
+      },
+      "note": "Publisher inventory and GCS object metadata both HTTP 200; publisher verified designation is provenance, not independent validation. Counts are cache metadata, not casts or maximum push ID. Binary not retrieved or hash-verified; target records not inspected."
     }
   ],
   "source_urls": [
-    "https://github.com/Marlamin/wow.tools.local/blob/b6f01a7d69676c93fdbc8cb40d83cee7ff714b53/README.md",
     "https://www.raidbots.com/developers",
-    "https://github.com/herodope/wow-datamine",
-    "https://wow.thepootler.uk/Files"
+    "https://www.raidbots.com/api/dbcache/verified",
+    "https://storage.googleapis.com/storage/v1/b/raidbots-static/o/wow%2F71401%2FenUS%2FDBCache-8oBP11NNUZsAYwaf9KYmup.bin",
+    "https://storage.googleapis.com/download/storage/v1/b/raidbots-static/o/wow%2F71401%2FenUS%2FDBCache-8oBP11NNUZsAYwaf9KYmup.bin?generation=1796947421831234&alt=media",
+    "https://www.raidbots.com/static/data/12.1.7.71401/metadata.json"
   ],
-  "numeric_summary": "No new eligible numeric target fields or independent cohorts. New extraction/cache acquisition provenance only.",
+  "numeric_summary": "Exact-build Retail 71401 cache inventory and storage object generation/size/publisher checksum verified as metadata; no new processing numerical fields or independent cohorts.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "e33f6af062252d242593d6d66307ad25dc1695bb",
-  "verified_commit_sha": "e33f6af062252d242593d6d66307ad25dc1695bb",
+  "verified_parent_sha": "0329cde209c5c42d2f135e15552b8939b35ed3d8",
+  "verified_commit_sha": "0329cde209c5c42d2f135e15552b8939b35ed3d8",
   "commit_note": "verified_commit_sha denotes inspected immutable instruction revision; verified_parent_sha denotes latest pre-write branch read. Resulting status commit/blob verified externally, not self-referential.",
   "backlog_triage": {
     "admitted": 0,
@@ -49,7 +85,7 @@
   "blockers": [
     "No original operation receipts or exact current Retail itemLink/eligibility; cumulative source aggregate collection build, dates, skill/spec and zero outcomes remain unknown.",
     "24880 and prior 24995 changed cumulative observations require same-lineage, file-qualified correction review, not additive weight.",
-    "Current build raw target DB2 rows remain unrecovered; no client tests authorized.",
+    "Exact Retail 71401 verified cache inventory and immutable GCS generation metadata recovered, but raw cache bytes and target DB2 records remain unrecovered; local byte hashes, hotfix coverage and item eligibility unverified; no client tests authorized.",
     "Northrend output-side aggregate direct page blocked; indexed raw count vectors not authenticated as completed operations, per-output hits, total units or independent data.",
     "Historical Looter 2023-05-10 explicitly filters repeated same-item ID loot events, timing/latency and locked input; current collector and server denominator semantics remain unverified. No extrapolation/correction factor.",
     "MoneyLooter output chat entries and summary lack consumed input/cast linkage and zero events; external valuation and heuristic eligibility cannot resolve current Retail target processing.",
@@ -4730,10 +4766,22 @@
       ],
       "disposition": "Alternative extraction provenance only; cache bytes and raw Retail records unavailable",
       "reason": "Refreshed immutable research head e33f6af062252d242593d6d66307ad25dc1695bb; read README, evidence-format, mechanics, worker and queue. New alternative acquisition documentation: WTL README pinned b6f01a7d69676c93fdbc8cb40d83cee7ff714b53, blob bb4e8ecb4880b6ae2e80b17d0a07b4ea63439ba8, supports explicit product/definition/locale settings, DB2 extraction from loaded builds and cached hotfix overlays. It identifies Raidbots as a potential public DBCache acquisition route; direct developer page provided no readable cache metadata or bytes, so exact Retail 71401 availability is not confirmed. WTL \"First detected\" is cache detection time, not server push time. Older-build download depends on Wago, not an independent guaranteed archive. New herodope/wow-datamine indexed original README describes plain versus hotfixed CSV separation, explicit missing/empty/error distinctions, and Forever beta product scope; extracted out/ directory is gitignored, direct repo fetch returned 404, no source pin or actual data inspected. No Retail transfer. Previously screened Pootler library has a newly displayed Dec 9 documentation and comparison export for product wowf 1.60.1.71346, explicitly Forever (file library lines 21–40 and 82–85); all-dataset comparison index is an older cached snapshot, no assertion of exhaustive current Retail coverage. Prior maxdekrieger historical Retail archive is already covered at the same pinned revision, not re-counted. Fresh post-cutoff named Warmaul Legplates/Cobalt Ore/Fel Iron Ore and site-specific Reddit/Blizzard searches produced existing reference/market families and already excluded Forever buff studies, no new independent target receipts. No target exact itemLink, input/output identities, completed N/H/Q, zero bins, conditional histograms, refund, skill/spec, collection build/hotfix or supported mean advanced. T0053 identity complete; no duplicate reward rows. No evidence JSONL, prices, gameplay, code, catalogue, schedules or production changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://www.raidbots.com/developers",
+        "https://www.raidbots.com/api/dbcache/verified",
+        "https://storage.googleapis.com/storage/v1/b/raidbots-static/o/wow%2F71401%2FenUS%2FDBCache-8oBP11NNUZsAYwaf9KYmup.bin",
+        "https://storage.googleapis.com/download/storage/v1/b/raidbots-static/o/wow%2F71401%2FenUS%2FDBCache-8oBP11NNUZsAYwaf9KYmup.bin?generation=1796947421831234&alt=media",
+        "https://www.raidbots.com/static/data/12.1.7.71401/metadata.json"
+      ],
+      "disposition": "Exact-build Retail cache metadata recovered; original cache bytes and processing evidence held",
+      "reason": "Read all five required v3 files at 0329cde209c5c42d2f135e15552b8939b35ed3d8; followed previous exact-build cache lead. Publisher's Raidbots developers page now retrieved directly, identifying verified and unverified inventory endpoints and NA enUS scope. The publisher verified inventory returned HTTP 200 JSON with 100 recent entries; four Retail 71401 snapshots independently distinguished from Forever 71346 and xptr 71371. Latest matching row in inspected response: 2026-12-11T00:03:42.015Z, 11312 entries and pushIds field 132, object DBCache-8oBP11NNUZsAYwaf9KYmup.bin. Earlier matching rows 10875/131 at 23:21:04.421Z, 9874/130 at 21:47:23.018Z and 7693/129 at 18:17:15.180Z Dec 10. GCS exact named object metadata independently returned HTTP 200 JSON with generation 1796947421831234, 656415 bytes, publisher/storage MD5 fdJ0tZ+4J03UQdVeKEYw7Q==, CRC32C DptfVg==, creation 2026-12-11T00:03:41.885Z. These are reported cache metadata, not verified local byte hashes, maximum server push ID, completeness, target hotfix rows or measured casts. Exact generation media fetch failed in web/download tools; runtime DNS also unavailable. Build-pinned Raidbots static metadata inaccessible through web. No raw DB2 or cache bytes, itemLink or target eligibility decoded. Post-cutoff named Warmaul, Cobalt, Fel Iron and Arcane Dust searches yielded historical references, market pages or previously excluded Forever-only reports; no independent current Retail target observations. T0053 remains identity complete. No new target exact IDs, completed N/H/Q, zero bins, conditional histograms, refund, skill/spec, observation build/hotfix or supported means. No evidence JSONL, prices, gameplay, code, catalogue, production or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Master may inspect existing read-only Retail 71401 DB2 and matching DBCache archive or verify the Raidbots cache acquisition path documented by WTL; pin build, product, locale, raw hashes, layout and cache coverage; preserve separate plain/hotfixed records and unresolved overlaps. No new client/game operations authorized. Seek new published input-linked operation receipts rather than repeating unchanged sources; static tables cannot establish server yields. Existing same-lineage corrections remain held for Master.",
+  "next_concrete_step": "Master can use the exact generation-pinned 656415-byte cache media URL recorded above in a network-enabled read-only extraction environment; verify MD5/CRC32C against storage metadata, pin matching Retail 71401 DB2 bytes/layout, decode target ItemSparse and ItemDisenchantLoot plain and hotfixed rows separately; document coverage and unresolved server eligibility. No game operations. Seek new published operation receipts; no repeated aggregate transcriptions or static-table yield inference.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4742,14 +4790,15 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/Marlamin/wow.tools.local/blob/b6f01a7d69676c93fdbc8cb40d83cee7ff714b53/README.md",
     "https://www.raidbots.com/developers",
-    "https://github.com/herodope/wow-datamine",
-    "https://wow.thepootler.uk/Files"
+    "https://www.raidbots.com/api/dbcache/verified",
+    "https://storage.googleapis.com/storage/v1/b/raidbots-static/o/wow%2F71401%2FenUS%2FDBCache-8oBP11NNUZsAYwaf9KYmup.bin",
+    "https://storage.googleapis.com/download/storage/v1/b/raidbots-static/o/wow%2F71401%2FenUS%2FDBCache-8oBP11NNUZsAYwaf9KYmup.bin?generation=1796947421831234&alt=media",
+    "https://www.raidbots.com/static/data/12.1.7.71401/metadata.json"
   ],
-  "latest_run_source_date": "2026-12-10",
-  "latest_run": "Refreshed immutable research head e33f6af062252d242593d6d66307ad25dc1695bb; read README, evidence-format, mechanics, worker and queue. New alternative acquisition documentation: WTL README pinned b6f01a7d69676c93fdbc8cb40d83cee7ff714b53, blob bb4e8ecb4880b6ae2e80b17d0a07b4ea63439ba8, supports explicit product/definition/locale settings, DB2 extraction from loaded builds and cached hotfix overlays. It identifies Raidbots as a potential public DBCache acquisition route; direct developer page provided no readable cache metadata or bytes, so exact Retail 71401 availability is not confirmed. WTL \"First detected\" is cache detection time, not server push time. Older-build download depends on Wago, not an independent guaranteed archive. New herodope/wow-datamine indexed original README describes plain versus hotfixed CSV separation, explicit missing/empty/error distinctions, and Forever beta product scope; extracted out/ directory is gitignored, direct repo fetch returned 404, no source pin or actual data inspected. No Retail transfer. Previously screened Pootler library has a newly displayed Dec 9 documentation and comparison export for product wowf 1.60.1.71346, explicitly Forever (file library lines 21–40 and 82–85); all-dataset comparison index is an older cached snapshot, no assertion of exhaustive current Retail coverage. Prior maxdekrieger historical Retail archive is already covered at the same pinned revision, not re-counted. Fresh post-cutoff named Warmaul Legplates/Cobalt Ore/Fel Iron Ore and site-specific Reddit/Blizzard searches produced existing reference/market families and already excluded Forever buff studies, no new independent target receipts. No target exact itemLink, input/output identities, completed N/H/Q, zero bins, conditional histograms, refund, skill/spec, collection build/hotfix or supported mean advanced. T0053 identity complete; no duplicate reward rows. No evidence JSONL, prices, gameplay, code, catalogue, schedules or production changes.",
+  "latest_run_source_date": "2026-12-11",
+  "latest_run": "Read all five required v3 files at 0329cde209c5c42d2f135e15552b8939b35ed3d8; followed previous exact-build cache lead. Publisher's Raidbots developers page now retrieved directly, identifying verified and unverified inventory endpoints and NA enUS scope. The publisher verified inventory returned HTTP 200 JSON with 100 recent entries; four Retail 71401 snapshots independently distinguished from Forever 71346 and xptr 71371. Latest matching row in inspected response: 2026-12-11T00:03:42.015Z, 11312 entries and pushIds field 132, object DBCache-8oBP11NNUZsAYwaf9KYmup.bin. Earlier matching rows 10875/131 at 23:21:04.421Z, 9874/130 at 21:47:23.018Z and 7693/129 at 18:17:15.180Z Dec 10. GCS exact named object metadata independently returned HTTP 200 JSON with generation 1796947421831234, 656415 bytes, publisher/storage MD5 fdJ0tZ+4J03UQdVeKEYw7Q==, CRC32C DptfVg==, creation 2026-12-11T00:03:41.885Z. These are reported cache metadata, not verified local byte hashes, maximum server push ID, completeness, target hotfix rows or measured casts. Exact generation media fetch failed in web/download tools; runtime DNS also unavailable. Build-pinned Raidbots static metadata inaccessible through web. No raw DB2 or cache bytes, itemLink or target eligibility decoded. Post-cutoff named Warmaul, Cobalt, Fel Iron and Arcane Dust searches yielded historical references, market pages or previously excluded Forever-only reports; no independent current Retail target observations. T0053 remains identity complete. No new target exact IDs, completed N/H/Q, zero bins, conditional histograms, refund, skill/spec, observation build/hotfix or supported means. No evidence JSONL, prices, gameplay, code, catalogue, production or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Master may inspect existing read-only Retail 71401 DB2 and matching DBCache archive or verify the Raidbots cache acquisition path documented by WTL; pin build, product, locale, raw hashes, layout and cache coverage; preserve separate plain/hotfixed records and unresolved overlaps. No new client/game operations authorized. Seek new published input-linked operation receipts rather than repeating unchanged sources; static tables cannot establish server yields. Existing same-lineage corrections remain held for Master.",
+  "next": "Master can use the exact generation-pinned 656415-byte cache media URL recorded above in a network-enabled read-only extraction environment; verify MD5/CRC32C against storage metadata, pin matching Retail 71401 DB2 bytes/layout, decode target ItemSparse and ItemDisenchantLoot plain and hotfixed rows separately; document coverage and unresolved server eligibility. No game operations. Seek new published operation receipts; no repeated aggregate transcriptions or static-table yield inference.",
   "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
 }
