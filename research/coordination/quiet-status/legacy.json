@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-11T03:44:30Z",
+  "updated_at": "2026-12-11T04:41:07.561Z",
   "status": "active_held_legacy_original_receipts",
   "task_ids": [
     "T0047",
@@ -18,29 +18,37 @@
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "current_client_build_context_only",
+      "kind": "retail_build_acquisition_provenance",
       "measured": false,
-      "source": "https://thewowdb.com/news/retail-12-1-7-29168/",
-      "note": "Retail 12.1.7.71401 first detected Dec 10; comparison 71319; not target observation build or eligibility."
-    },
-    {
-      "kind": "build_tracker_coverage_limit",
-      "measured": false,
-      "source": "https://cludes.github.io/blizzard-api-tracker/",
-      "note": "Retail 71401 and prior 71368 separately listed; no DB2 diff coverage yet."
+      "source": "https://blizztrack.com/config/wow/bc/037251508d8175e6ba6d321f82621c3c",
+      "build": "12.1.7.71401",
+      "product": "wow",
+      "buildConfig": "037251508d8175e6ba6d321f82621c3c",
+      "cdnConfig": "32d9571f676c2264ea4925a3d63150a5",
+      "productConfig": "53020d32e1a25648c8e1eafd5771935f",
+      "root": "10769e532d6a7bafc3826660ca1822ea",
+      "encoding": [
+        "a143486a23f18ad8294553b1f3f3ba5f",
+        "03a099dd8f0c9a2aa95f7f01742bb6fe"
+      ],
+      "note": "Publisher config rendering only; official raw config download and target DB2 rows unavailable."
     }
   ],
   "source_urls": [
-    "https://thewowdb.com/news/retail-12-1-7-29168/",
-    "https://cludes.github.io/blizzard-api-tracker/"
+    "https://blizztrack.com/view/wow?type=versions",
+    "https://blizztrack.com/config/wow/bc/037251508d8175e6ba6d321f82621c3c",
+    "https://blizztrack.com/config/wow/cdn/32d9571f676c2264ea4925a3d63150a5",
+    "https://level3.blizzard.com/tpr/wow/config/03/72/037251508d8175e6ba6d321f82621c3c",
+    "https://wago.tools/db2/ItemDisenchantLoot/csv?build=12.1.7.71401",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=24995"
   ],
-  "numeric_summary": "New Retail build context only; no new eligible numeric fields, identities or independent target cohorts.",
+  "numeric_summary": "New build-specific extraction provenance pointers; no new eligible target numerical fields, identities or cohorts.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "0746566072e2342a929c3b736ee1902532bf9552",
-  "verified_commit_sha": "0746566072e2342a929c3b736ee1902532bf9552",
-  "commit_note": "verified_commit_sha denotes the inspected pre-write revision; resulting status commit/blob verified externally, not self-referential.",
+  "verified_parent_sha": "296a2fcead4fb8012fbdffd014fb90f19f6ebd4d",
+  "verified_commit_sha": "296a2fcead4fb8012fbdffd014fb90f19f6ebd4d",
+  "commit_note": "verified_commit_sha denotes inspected immutable instruction revision; verified_parent_sha denotes latest pre-write branch read. Resulting status commit/blob verified externally, not self-referential.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -4696,10 +4704,23 @@
       ],
       "disposition": "New build context; raw target rows and processing measurements still held",
       "reason": "Refreshed and read all five required v3 instructions/queue at pinned 0746566072e2342a929c3b736ee1902532bf9552. New concrete build trigger: TheWoWDB direct build report dated Dec 10 (lines 81–143, 145–310) and Blizzard API Tracker (wago.tools-sourced build list) independently display Retail 12.1.7.71401, distinct from PTR 12.2.0.71371. TheWoWDB compares against 12.1.7.71319, while tracker also lists intervening 71368; do not describe as a consecutive-build diff. Direct report has 38 changes including 11 items, 22 spells, 1 achievement and 4 pets; older indexed extract listed 33 item/spell changes. Four displayed changed items and one changed spell are unrelated to legacy processing; page only displays a subset of new records, and no raw ItemDisenchantLoot/target item rows or server yield tables were recovered. Tracker explicitly has no DB2 changes yet because consecutive builds need tracking; this is missing coverage, not proof of unchanged DB2. Neither source gives observation-time build, skill, eligibility or actual cast receipts for 24995/25003/30364, 36909 or 23424. No claim of a rate change or unchanged yields. Fresh named post-cutoff searches and GitHub source search surfaced existing historical cohorts, unrelated mining-object tables, market listings, and non-Retail reports; no new independent target original. Existing Rich Cobalt Deposit mining rows (object 189979) and prior Saronite guide were recognized as already screened, not re-counted. Repo issue query updated >= Dec 10 returned no issues. T0053 identity done. No new target output IDs, N/H/Q, zero bins, conditional histograms, refund accounting or profile; no evidence JSONL, prices, gameplay, catalogue, implementation, production or schedule changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://blizztrack.com/view/wow?type=versions",
+        "https://blizztrack.com/config/wow/bc/037251508d8175e6ba6d321f82621c3c",
+        "https://blizztrack.com/config/wow/cdn/32d9571f676c2264ea4925a3d63150a5",
+        "https://level3.blizzard.com/tpr/wow/config/03/72/037251508d8175e6ba6d321f82621c3c",
+        "https://wago.tools/db2/ItemDisenchantLoot/csv?build=12.1.7.71401",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=24995"
+      ],
+      "disposition": "New build configuration provenance; raw data unavailable",
+      "reason": "Refreshed and read required README, evidence-format, mechanics, worker and queue at immutable 296a2fcead4fb8012fbdffd014fb90f19f6ebd4d. Followed new build-specific raw-data trigger, not a renewed catalogue assignment. BlizzTrack versions snapshot 4186754 indexed Dec 10 03:14 UTC directly identifies product wow 12.1.7.71401 across listed regions, build config 037251508d8175e6ba6d321f82621c3c, CDN config 32d9571f676c2264ea4925a3d63150a5 and product config 53020d32e1a25648c8e1eafd5771935f. Linked build config lines 19–36 explicitly identifies WOW-71401patch12.1.7_Retail and root 10769e532d6a7bafc3826660ca1822ea, encoding pair a143486a23f18ad8294553b1f3f3ba5f / 03a099dd8f0c9a2aa95f7f01742bb6fe. These are new-to-owned-ledger acquisition provenance pointers, not measured outputs, not hashes of target DB2 files. Linked official level3 config download and Wago exact-build CSV/filtered ItemSparse endpoints inaccessible via available web retrieval; no original raw bytes, CASC extraction, hotfix cache, target row or eligibility interpretation validated. Do not infer unchanged server yields or skill from build metadata. Fresh named target queries returned already screened historical references, mixed-version macros, market pages and a MoP Classic prospecting spell aggregate; no independent Retail receipt or eligible mean recovered; no MoP transfer or repeated transcription. T0053 identity done. No new target exact IDs, N/H/Q, zeros, conditional histograms, refund/skill/spec or collection build. No evidence JSONL, gameplay, prices, catalogue, implementation, production or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek a newly published target-specific original Retail receipt or homogeneous reported per-operation mean; revisit current-build eligibility only on authenticated raw target DB2/variant evidence, or held cohorts on a compatible intake/denominator change. Do not repeat unchanged tracker/guide searches.",
+  "next_concrete_step": "Seek newly published exact-input Retail original processing logs or supported means. For 71401 raw item and group eligibility, Master may review a read-only CASC/DB2 extraction using the recorded build config and matching hotfix provenance; no worker code changes. Do not repoll unchanged Wago/BlizzTrack endpoints or duplicate prior historical sources.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -4708,12 +4729,16 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://thewowdb.com/news/retail-12-1-7-29168/",
-    "https://cludes.github.io/blizzard-api-tracker/"
+    "https://blizztrack.com/view/wow?type=versions",
+    "https://blizztrack.com/config/wow/bc/037251508d8175e6ba6d321f82621c3c",
+    "https://blizztrack.com/config/wow/cdn/32d9571f676c2264ea4925a3d63150a5",
+    "https://level3.blizzard.com/tpr/wow/config/03/72/037251508d8175e6ba6d321f82621c3c",
+    "https://wago.tools/db2/ItemDisenchantLoot/csv?build=12.1.7.71401",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=24995"
   ],
   "latest_run_source_date": "2026-12-10",
-  "latest_run": "Refreshed and read all five required v3 instructions/queue at pinned 0746566072e2342a929c3b736ee1902532bf9552. New concrete build trigger: TheWoWDB direct build report dated Dec 10 (lines 81–143, 145–310) and Blizzard API Tracker (wago.tools-sourced build list) independently display Retail 12.1.7.71401, distinct from PTR 12.2.0.71371. TheWoWDB compares against 12.1.7.71319, while tracker also lists intervening 71368; do not describe as a consecutive-build diff. Direct report has 38 changes including 11 items, 22 spells, 1 achievement and 4 pets; older indexed extract listed 33 item/spell changes. Four displayed changed items and one changed spell are unrelated to legacy processing; page only displays a subset of new records, and no raw ItemDisenchantLoot/target item rows or server yield tables were recovered. Tracker explicitly has no DB2 changes yet because consecutive builds need tracking; this is missing coverage, not proof of unchanged DB2. Neither source gives observation-time build, skill, eligibility or actual cast receipts for 24995/25003/30364, 36909 or 23424. No claim of a rate change or unchanged yields. Fresh named post-cutoff searches and GitHub source search surfaced existing historical cohorts, unrelated mining-object tables, market listings, and non-Retail reports; no new independent target original. Existing Rich Cobalt Deposit mining rows (object 189979) and prior Saronite guide were recognized as already screened, not re-counted. Repo issue query updated >= Dec 10 returned no issues. T0053 identity done. No new target output IDs, N/H/Q, zero bins, conditional histograms, refund accounting or profile; no evidence JSONL, prices, gameplay, catalogue, implementation, production or schedule changes.",
+  "latest_run": "Refreshed and read required README, evidence-format, mechanics, worker and queue at immutable 296a2fcead4fb8012fbdffd014fb90f19f6ebd4d. Followed new build-specific raw-data trigger, not a renewed catalogue assignment. BlizzTrack versions snapshot 4186754 indexed Dec 10 03:14 UTC directly identifies product wow 12.1.7.71401 across listed regions, build config 037251508d8175e6ba6d321f82621c3c, CDN config 32d9571f676c2264ea4925a3d63150a5 and product config 53020d32e1a25648c8e1eafd5771935f. Linked build config lines 19–36 explicitly identifies WOW-71401patch12.1.7_Retail and root 10769e532d6a7bafc3826660ca1822ea, encoding pair a143486a23f18ad8294553b1f3f3ba5f / 03a099dd8f0c9a2aa95f7f01742bb6fe. These are new-to-owned-ledger acquisition provenance pointers, not measured outputs, not hashes of target DB2 files. Linked official level3 config download and Wago exact-build CSV/filtered ItemSparse endpoints inaccessible via available web retrieval; no original raw bytes, CASC extraction, hotfix cache, target row or eligibility interpretation validated. Do not infer unchanged server yields or skill from build metadata. Fresh named target queries returned already screened historical references, mixed-version macros, market pages and a MoP Classic prospecting spell aggregate; no independent Retail receipt or eligible mean recovered; no MoP transfer or repeated transcription. T0053 identity done. No new target exact IDs, N/H/Q, zeros, conditional histograms, refund/skill/spec or collection build. No evidence JSONL, gameplay, prices, catalogue, implementation, production or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek a newly published target-specific original Retail receipt or homogeneous reported per-operation mean; revisit current-build eligibility only on authenticated raw target DB2/variant evidence, or held cohorts on a compatible intake/denominator change. Do not repeat unchanged tracker/guide searches.",
+  "next": "Seek newly published exact-input Retail original processing logs or supported means. For 71401 raw item and group eligibility, Master may review a read-only CASC/DB2 extraction using the recorded build config and matching hotfix provenance; no worker code changes. Do not repoll unchanged Wago/BlizzTrack endpoints or duplicate prior historical sources.",
   "previous_run_model_summary": "No new model or correction admitted; prior evidence preserved."
 }
