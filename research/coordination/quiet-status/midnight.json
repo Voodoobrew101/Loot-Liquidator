@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-12T14:07:15.825Z",
+  "updated_at": "2026-12-12T15:16:17.261Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -12474,6 +12474,50 @@
         "specialization": null,
         "observation_date": null
       }
+    },
+    {
+      "url": "https://github.com/p3lim-wow/Molinari/commit/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+      "related_sources": [
+        "https://github.com/p3lim-wow/Molinari/commit/33eadaeebd6d6a8331c9af369e28cd60e3240c5a",
+        "https://www.curseforge.com/wow/search?categories=enchanting&class=addons&gameSlug=wow&page=1&pageSize=20&sortType=1"
+      ],
+      "screened_on": "2026-12-12T15:16:17.261Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0039",
+        "T0003",
+        "T0002",
+        "T0045"
+      ],
+      "disposition": "screened_new_upstream_source_changes_no_operation_evidence",
+      "source_reported": {
+        "source_commit": "67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+        "source_commit_at": "2026-12-12T10:18:52Z",
+        "saved_variables_before": [
+          "MolinariDB2",
+          "MolinariDB3"
+        ],
+        "saved_variables_after": [
+          "MolinariDB3"
+        ],
+        "skill_api_commit": "33eadaeebd6d6a8331c9af369e28cd60e3240c5a",
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "New Dec 12 upstream diffs verified directly: TOC drops old MolinariDB2 declaration and skill.lua uses C_Spell.GetSpellName directly instead of older fallback; neither diff publishes operation receipts or shows a yield/eligibility change. Current CurseForge search index lists 12.2.0 compatibility; direct file listing returned stale Oct 2025 data, so packaged version/archive not verified. No conclusion about historical data loss or current live build. Do not treat addon metadata, API changes, or downloads as observed casts."
     }
   ],
   "newly_verified_fields_or_cohorts": [],
@@ -12482,7 +12526,9 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/Eleadon/WoW-API-Libraries/blob/5a4bb56115d2ccd6b2750dce805fa50ec459f84b/README.md"
+    "https://github.com/p3lim-wow/Molinari/commit/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+    "https://github.com/p3lim-wow/Molinari/commit/33eadaeebd6d6a8331c9af369e28cd60e3240c5a",
+    "https://www.curseforge.com/wow/search?categories=enchanting&class=addons&gameSlug=wow&page=1&pageSize=20&sortType=1"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -29723,17 +29769,14 @@
         "specialization": null,
         "observation_date": null
       }
-    }
-  ],
-  "next_concrete_step": "Seek genuinely new participant-published completed operation receipts, with item link/bonus at cast and skill/spec. Retain earlier 250019/251204/251202 rank-linked nonadditive field recoveries in triage for Master review. Prioritize 272246 current eligibility/actual ilvl305 link; 237362/237363 and 242608/242712, copper/silver and milling rank-linked yields, hits, zeros and refunds. Do not requery unchanged sources or recatalogue assigned corpus.",
-  "commit_sha": null,
-  "verified_commit_sha": "7e53c435751b2dbc9a464329e3935be9968f06ad",
-  "commit_note": "Prior immutable status checkpoint 7e53c435751b2dbc9a464329e3935be9968f06ad exactly matched refreshed blob 1777a7ba816580c9e6843190810e009ceb708129. Current commit cannot self-reference; verify immutable read-back after write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://github.com/Eleadon/WoW-API-Libraries/blob/5a4bb56115d2ccd6b2750dce805fa50ec459f84b/README.md",
-      "screened_on": "2026-12-12T14:07:15.825Z",
-      "source_commit": "5a4bb56115d2ccd6b2750dce805fa50ec459f84b",
+      "url": "https://github.com/p3lim-wow/Molinari/commit/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+      "related_sources": [
+        "https://github.com/p3lim-wow/Molinari/commit/33eadaeebd6d6a8331c9af369e28cd60e3240c5a",
+        "https://www.curseforge.com/wow/search?categories=enchanting&class=addons&gameSlug=wow&page=1&pageSize=20&sortType=1"
+      ],
+      "screened_on": "2026-12-12T15:16:17.261Z",
       "task_ids": [
         "T0026",
         "T0049",
@@ -29743,9 +29786,18 @@
         "T0002",
         "T0045"
       ],
-      "disposition": "excluded_historical_reference_not_verified_midnight_cohort",
-      "reason": "Newly surfaced repository has one commit, pinned via GitHub. Author describes API cache as patch 6.2.2 and disenchant spreadsheet as estimates derived from Wowhead and submissions. Milling/prospecting sheets described as profitability references. No Retail Midnight dates, item-linked receipts, or independent operation denominators in documentation. Spreadsheet binaries not inspected; no assertion about their exact cell contents or coverage beyond README. Not a re-catalogue of cutoff corpus.",
+      "disposition": "screened_new_upstream_source_changes_no_operation_evidence",
       "source_reported": {
+        "source_commit": "67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+        "source_commit_at": "2026-12-12T10:18:52Z",
+        "saved_variables_before": [
+          "MolinariDB2",
+          "MolinariDB3"
+        ],
+        "saved_variables_after": [
+          "MolinariDB3"
+        ],
+        "skill_api_commit": "33eadaeebd6d6a8331c9af369e28cd60e3240c5a",
         "inputItemID": null,
         "outputItemID": null,
         "inputRank": null,
@@ -29755,11 +29807,62 @@
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
+        "actual_at_cast_ilvl": null,
         "actual_build": null,
         "skill": null,
-        "specialization": null,
-        "observation_date": null
-      }
+        "specialization": null
+      },
+      "reason": "New Dec 12 upstream diffs verified directly: TOC drops old MolinariDB2 declaration and skill.lua uses C_Spell.GetSpellName directly instead of older fallback; neither diff publishes operation receipts or shows a yield/eligibility change. Current CurseForge search index lists 12.2.0 compatibility; direct file listing returned stale Oct 2025 data, so packaged version/archive not verified. No conclusion about historical data loss or current live build. Do not treat addon metadata, API changes, or downloads as observed casts."
+    }
+  ],
+  "next_concrete_step": "Seek a genuinely new participant-published Retail completed-operation export with item/bonus at cast and profession profile; prioritize 272246 and 237362/237363 + 242608/242712, then copper/silver and milling. Reopen previously exhausted leads only on actual new data, retain rank-linked nonadditive holds for Master review.",
+  "commit_sha": null,
+  "verified_commit_sha": "6f7987723f4d521b6343443595c6d6cf0a918f55",
+  "commit_note": "Prior immutable checkpoint 6f7987723f4d521b6343443595c6d6cf0a918f55 exactly matched refreshed blob b67a4f32f31d8d82b2abf02b5cb0668f8cd13bbb; current commit SHA verified after write, cannot self-reference.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/p3lim-wow/Molinari/commit/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+      "related_sources": [
+        "https://github.com/p3lim-wow/Molinari/commit/33eadaeebd6d6a8331c9af369e28cd60e3240c5a",
+        "https://www.curseforge.com/wow/search?categories=enchanting&class=addons&gameSlug=wow&page=1&pageSize=20&sortType=1"
+      ],
+      "screened_on": "2026-12-12T15:16:17.261Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0039",
+        "T0003",
+        "T0002",
+        "T0045"
+      ],
+      "disposition": "screened_new_upstream_source_changes_no_operation_evidence",
+      "source_reported": {
+        "source_commit": "67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+        "source_commit_at": "2026-12-12T10:18:52Z",
+        "saved_variables_before": [
+          "MolinariDB2",
+          "MolinariDB3"
+        ],
+        "saved_variables_after": [
+          "MolinariDB3"
+        ],
+        "skill_api_commit": "33eadaeebd6d6a8331c9af369e28cd60e3240c5a",
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "New Dec 12 upstream diffs verified directly: TOC drops old MolinariDB2 declaration and skill.lua uses C_Spell.GetSpellName directly instead of older fallback; neither diff publishes operation receipts or shows a yield/eligibility change. Current CurseForge search index lists 12.2.0 compatibility; direct file listing returned stale Oct 2025 data, so packaged version/archive not verified. No conclusion about historical data loss or current live build. Do not treat addon metadata, API changes, or downloads as observed casts."
     }
   ],
   "catalogue_checkpoint": {
@@ -29775,14 +29878,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "7e53c435751b2dbc9a464329e3935be9968f06ad",
+  "previous_verified_status_commit_sha": "6f7987723f4d521b6343443595c6d6cf0a918f55",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch at 959f63d0d820bcac1c2f1454a0fdb6e5107782e5; read required README, format, mechanics, role and all 53 queue tasks; prior immutable checkpoint 7e53c435751b2dbc9a464329e3935be9968f06ad exact match.",
-      "Recent English and German/French/Spanish searches for DE, Tin/Diamond, Copper/Silver and milling receipts; results were previously recorded sources, auction listings, non-Retail accounts, or no results. No unchanged source re-transcribed.",
-      "Screened newly surfaced historical Eleadon WoW-API-Libraries documentation and pinned its only commit; spreadsheets not inspected."
+      "Refreshed branch and read README, evidence-format, mechanics, worker role and queue; checked prior immutable status against current blob.",
+      "Recent Retail DE, prospecting and milling searches across Reddit, Blizzard forums, GitHub, Wowhead and addon indexes produced known sources, guide budgets, market data or Classic/Forever results, not newly grounded cohorts. Unchanged JD3K and other recorded leads not re-transcribed.",
+      "Reviewed two new Dec 12 Molinari upstream diffs; direct package listing stale; no player receipt in diffs."
     ],
-    "result": "Zero new independent cohorts, no advanced numerical or identity fields. No evidence JSONL created; prior held rank-linked fields retained unchanged in triage. Current-client eligibility, actual completed operations, skill/spec, ranked outputs, zero distributions and refunds remain unresolved. No shared edits, PRs, releases, schedule changes or gameplay.",
+    "result": "Zero new numerical or identity fields and zero new independent cohorts. No evidence JSONL created. Prior rank-linked holds retained, eligibility and operation/skill/build/zero/refund denominators unresolved. No shared edits, gameplay, PRs, releases or schedule changes.",
     "new_unique_leads": 1
   }
 }
