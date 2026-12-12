@@ -1,26 +1,32 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-12T08:02:33.624Z",
-  "status": "active_new_build_scoped_identity_leads_only",
+  "updated_at": "2026-12-12T09:05:25.877Z",
+  "status": "active_scope_guard_verified_no_new_admissions",
   "task_ids": [
-    "T0026",
-    "T0049"
+    "T0025",
+    "T0026"
   ],
   "exact_gaps_targeted": [
-    "New source delta after cutoff: native disenchant eligibility identity versus source build; verify whether 14 future-build restrictions also exist in current Retail, not duplicate historical catalogue."
+    "New future-build restriction identities versus actual shipped native flags and research proof consumer; no re-catalogue or repeat unchanged Molinari delta."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "checkedAt": "2026-12-12T08:02:33.624Z",
-      "sourceCommit": "ce386e5e38ed212239d794f34e6fe4782093907a",
+      "checkedAt": "2026-12-12T09:05:25.877Z",
+      "kind": "future_build_restriction_scope_consumer_check",
+      "mainRevision": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
+      "sourceBlobSHAs": {
+        "nativeRestrictions": "e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03",
+        "core": "de95d247b43bddc912aac3fc4b0fde68aa191685",
+        "database": "57e504362575f75dbbb8d3799e1ff27c5fdf4fe0",
+        "compiler": "a9327338ab9e4197232c1910064712c0126c8969",
+        "existingTest": "44baeef1c3a9d85570dd822e35ffd6cde9eca9d7"
+      },
       "sourceBuild": "12.2.0.71330",
-      "release": "120107.153-Release",
-      "publishedUTC": "2026-12-12T05:12:41Z",
-      "changedFiles": [
-        "data/Standard/nondisenchantable.lua"
-      ],
-      "addedIDs": [
+      "targetBuild": "12.1.7.71423",
+      "nativeTableBuild": "12.1.7.70493",
+      "nativeListCount": 21061,
+      "candidates": [
         284155,
         284872,
         284873,
@@ -36,32 +42,46 @@
         288779,
         288780
       ],
-      "removedIDs": [],
-      "extractorBlob": "26b2c1dc1e94fb82d21baf38c11b5ba4d059cfa5",
-      "extractorScope": "ItemSparse Flags_0 & 0x8000, excluding deprecated, qualities outside 2–4, non-equippable/shirt and cosmetic flags.",
-      "verified": "All 14 additions checked in exact upstream commit patch; exact extractor read. Current main database/research-v3-baselines.lua blob d8ab3d15302e53579415f448d2183c1792992b96 returned none of these exact numeric identifiers. This is a static file check, not compiled or runtime eligibility.",
-      "disposition": "New build-scoped restriction identity leads, NOT live 12.1.7 facts. Release tag/TOC does not make 12.2.0.71330 extracted rows current live data. Raw ItemSparse source rows and hashes not available; no verified live all-variant restriction, no inferred zero yields. Do not promote to current native hard mask.",
-      "newIndependentCohorts": 0,
-      "newNumericalAdmissions": 0,
+      "nativeIntersection": [],
+      "finding": "The 14 previously identified future-build IDs are absent from the actual shipped native 21,061-entry flag source, not just the research baseline. Compiler retains build-bearing native proof; Core.ExternalDisenchantRestriction checks exact numeric build for research additions. In isolated mocked proof contexts all 14 deny only at matching build 71330, not 71423, 71401, 70493 or missing GetBuildInfo; independent native item 38 remains denied. These are synthetic fixtures, not verified native flags, new drop evidence or live eligibility. Actual matching 71423 ItemSparse row still unavailable; native table build 70493 is older and absence from it is not positive current eligibility. No general version-gate changes warranted.",
+      "test": {
+        "interpreter": "texlua",
+        "scope": "Manually transcribed exact Core.lua restriction helper and ExternalDisenchantRestriction plus Database.lua UnpackItemDBTables; stubbed GetBuildInfo; no entire addon, compiler, renderer or game loaded.",
+        "assertionsPassed": 75,
+        "fixtureCases": [
+          71423,
+          71401,
+          71330,
+          70493,
+          "absent GetBuildInfo"
+        ],
+        "proofs": "Synthetic only; not admitted"
+      },
       "sourceLinks": [
-        "https://github.com/p3lim-wow/Molinari/commit/ce386e5e38ed212239d794f34e6fe4782093907a",
-        "https://github.com/p3lim-wow/Molinari/blob/ce386e5e38ed212239d794f34e6fe4782093907a/scripts/nondisenchantable.py",
-        "https://github.com/p3lim-wow/Molinari/releases/tag/120107.153-Release",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tools/research_v3_no_disenchant.py"
-      ]
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/database/sources/DB2Restrictions.lua",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tools/compile_itemdb.lua#L904-L942",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Core.lua#L1348-L1370",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L528-L549",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tests/test_scoped_disenchant_restrictions.lua",
+        "https://github.com/p3lim-wow/Molinari/commit/ce386e5e38ed212239d794f34e6fe4782093907a"
+      ],
+      "newIndependentCohorts": 0,
+      "newNumericalAdmissions": 0
     }
   ],
   "source_links": [
-    "https://github.com/p3lim-wow/Molinari/commit/ce386e5e38ed212239d794f34e6fe4782093907a",
-    "https://github.com/p3lim-wow/Molinari/blob/ce386e5e38ed212239d794f34e6fe4782093907a/scripts/nondisenchantable.py",
-    "https://github.com/p3lim-wow/Molinari/releases/tag/120107.153-Release",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tools/research_v3_no_disenchant.py"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/database/sources/DB2Restrictions.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tools/compile_itemdb.lua#L904-L942",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Core.lua#L1348-L1370",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L528-L549",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tests/test_scoped_disenchant_restrictions.lua",
+    "https://github.com/p3lim-wow/Molinari/commit/ce386e5e38ed212239d794f34e6fe4782093907a"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "a849b6e44a706b1d561f4210087a96680ab47151",
-  "verified_commit_sha": "ce386e5e38ed212239d794f34e6fe4782093907a",
-  "verified_commit_sha_scope": "Exact upstream Molinari generated-data commit and pinned extractor; not independently authenticated DB2 or live Retail eligibility.",
-  "checked_research_branch_head_before_status_write": "a849b6e44a706b1d561f4210087a96680ab47151",
+  "previous_checkpoint": "dfc60073f9e65bdaa37f066cddd476da237f79f0",
+  "verified_commit_sha": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
+  "verified_commit_sha_scope": "Exact main source blobs and isolated manually transcribed restriction consumer; not current live-game eligibility or full runtime replay.",
+  "checked_research_branch_head_before_status_write": "c81c3c4f167b6efcd27dbe900524686d76828fbc",
   "main_head_checked": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -77,32 +97,60 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "static": "Read charter, plan/pass1 and current v3 instructions, schema, role files, queue, mechanics, strategy, flags and pipeline entry points (bounded excerpts for large documents); pinned worker checkpoints; inspected exact upstream delta and extractor; searched exact IDs in current main baseline. PR22/23 closed unmerged. No runtime tests executed.",
-    "ci": [
+    "newIsolatedAssertions": 75,
+    "newFullAddonTests": 0,
+    "newNumericAdmissions": 0,
+    "CI": [
       {
         "head": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
         "run": 48832375358,
         "conclusion": "success"
       },
       {
-        "head": "a849b6e44a706b1d561f4210087a96680ab47151",
-        "run": 48948449398,
+        "head": "c81c3c4f167b6efcd27dbe900524686d76828fbc",
+        "run": 48953191907,
         "conclusion": "success"
       }
     ],
-    "automationResults": {
-      "community": "Dec 11 no new/edited exports, #97 format-held",
-      "midnight": "completed; result content not returned, pinned 07:09 UTC worker checkpoint reports no new independent cohort",
-      "warWithin": "completed; 0 new numeric fields; Forever-only source excluded",
-      "dragonflight": "completed; rank-1 Khaz'gorite identity corroborated, no independent numeric cohort",
-      "legacy": "completed; historical Cobalt attribution correction, no new numeric cohort"
+    "researchPRs": {
+      "22": "closed unmerged",
+      "23": "closed unmerged"
     },
-    "newTestsExecuted": 0
+    "workerResults": {
+      "midnight": {
+        "completedUTC": "2026-12-12T08:14:46Z",
+        "commit": "8b885f09ca4d23ed2f9cb45e9466a25ed7f1ae53",
+        "newCohorts": 0
+      },
+      "warWithin": {
+        "completedUTC": "2026-12-12T08:25:24Z",
+        "commit": "6989bf8808ccba8c4b974c4977a9a35213fc1f82",
+        "newCohorts": 0
+      },
+      "dragonflight": {
+        "completedUTC": "2026-12-12T08:31:21Z",
+        "commit": "b8db57c1633ced4fdf9393c03713a05413574b5a",
+        "newCohorts": 0
+      },
+      "legacy": {
+        "completedUTC": "2026-12-12T08:37:03Z",
+        "commit": "c81c3c4f167b6efcd27dbe900524686d76828fbc",
+        "newCohorts": 0
+      },
+      "community": {
+        "completedUTC": "2026-12-11T17:05:52Z",
+        "commit": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
+        "result": "No new/edited export; #97 unsupported on main, no build/release."
+      }
+    },
+    "catalogue": "Current research receipt CLOSED_VERIFIED_CURRENT_PIPELINE (731 sources incl six recovered; not independently replayed).",
+    "instructions": "Main charter, three-pass plan/PASS-1, research README, schema, mechanics, queue, strategy, flags, master role, build review and preparation source inspected. Large queue/strategy/flags output reviewed in bounded sections."
   },
   "blockers": [
     "No authenticated current 12.1.7 ItemSparse rows or source hashes for 14 new 12.2.0 restrictions. Current live eligibility and actual runtime impact untested.",
     "No new independent operation ledger; specialization coefficients/version applicability unresolved from prior checkpoint.",
-    "Disenchantry 1.3.7 was already screened; alternate CDN archive attempt failed DNS; not counted as new evidence."
+    "Disenchantry 1.3.7 was already screened; alternate CDN archive attempt failed DNS; not counted as new evidence.",
+    "Exact filtered ItemSparse 284155 at builds 71423 and 71330 and direct live/PTR item pages inaccessible this run. No proof of current-build flags or game-side behavior. Full addon/compiler/tooltip not replayed."
   ],
   "exhausted_sources": [
     {
@@ -523,7 +571,7 @@
       "reason": "Dec 12 exact delta and extractor verified once. Reopen only on authenticated live-build rows for these IDs, actual variant receipts or changed upstream source; do not import 12.2.0 native flags into live 12.1.7 or re-screen unchanged release."
     }
   ],
-  "next_concrete_step": "Seek authenticated current-build ItemSparse row/flags and source hash for the 14 newly surfaced IDs; retain future-build-only scope until then. Prioritize genuinely new completed operation receipts and current-build trait rows, not repeated catalog or release metadata.",
+  "next_concrete_step": "Reopen the 14 identity candidates only upon accessible build-authenticated ItemSparse rows or actual original variant evidence. Seek new independent completed-operation logs and rank/profile context instead of repeating exhausted sources or broadening old native restrictions. Preserve supported measured values. Current guard requires no code change on this evidence.",
   "publication_screen": "No new original numerical Retail source admitted; current dated build trait data access blocked, guide/PTR identities not new numerical evidence. Forever worker cohort excluded.",
   "archive": {
     "purpose": "Lossless status compaction by immutable Git reference; no original evidence or Git history removed. Exact archived entries remain authoritative for dedupe, unresolved tasks, corrections and historic findings.",
@@ -11116,5 +11164,62 @@
       "https://github.com/p3lim-wow/Molinari/releases/tag/120107.153-Release",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tools/research_v3_no_disenchant.py"
     ]
+  },
+  "latest_dec12_future_restriction_consumer_scope": {
+    "checkedAt": "2026-12-12T09:05:25.877Z",
+    "kind": "future_build_restriction_scope_consumer_check",
+    "mainRevision": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
+    "sourceBlobSHAs": {
+      "nativeRestrictions": "e03c7b0c302b1ef718b62b7de9c364e2c0b6ea03",
+      "core": "de95d247b43bddc912aac3fc4b0fde68aa191685",
+      "database": "57e504362575f75dbbb8d3799e1ff27c5fdf4fe0",
+      "compiler": "a9327338ab9e4197232c1910064712c0126c8969",
+      "existingTest": "44baeef1c3a9d85570dd822e35ffd6cde9eca9d7"
+    },
+    "sourceBuild": "12.2.0.71330",
+    "targetBuild": "12.1.7.71423",
+    "nativeTableBuild": "12.1.7.70493",
+    "nativeListCount": 21061,
+    "candidates": [
+      284155,
+      284872,
+      284873,
+      285241,
+      286620,
+      286621,
+      288773,
+      288774,
+      288775,
+      288776,
+      288777,
+      288778,
+      288779,
+      288780
+    ],
+    "nativeIntersection": [],
+    "finding": "The 14 previously identified future-build IDs are absent from the actual shipped native 21,061-entry flag source, not just the research baseline. Compiler retains build-bearing native proof; Core.ExternalDisenchantRestriction checks exact numeric build for research additions. In isolated mocked proof contexts all 14 deny only at matching build 71330, not 71423, 71401, 70493 or missing GetBuildInfo; independent native item 38 remains denied. These are synthetic fixtures, not verified native flags, new drop evidence or live eligibility. Actual matching 71423 ItemSparse row still unavailable; native table build 70493 is older and absence from it is not positive current eligibility. No general version-gate changes warranted.",
+    "test": {
+      "interpreter": "texlua",
+      "scope": "Manually transcribed exact Core.lua restriction helper and ExternalDisenchantRestriction plus Database.lua UnpackItemDBTables; stubbed GetBuildInfo; no entire addon, compiler, renderer or game loaded.",
+      "assertionsPassed": 75,
+      "fixtureCases": [
+        71423,
+        71401,
+        71330,
+        70493,
+        "absent GetBuildInfo"
+      ],
+      "proofs": "Synthetic only; not admitted"
+    },
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/database/sources/DB2Restrictions.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tools/compile_itemdb.lua#L904-L942",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Core.lua#L1348-L1370",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L528-L549",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tests/test_scoped_disenchant_restrictions.lua",
+      "https://github.com/p3lim-wow/Molinari/commit/ce386e5e38ed212239d794f34e6fe4782093907a"
+    ],
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0
   }
 }
