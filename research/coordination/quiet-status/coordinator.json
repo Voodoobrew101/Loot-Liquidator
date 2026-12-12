@@ -1,43 +1,45 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-12T16:13:26.145Z",
-  "status": "active_midnight_snapshot_lineage_and_variant_scope_checked_nonadditive",
+  "updated_at": "2026-12-12T17:04:46.300Z",
+  "status": "active_df_positive_stack_scope_review_nonadditive",
   "task_ids": [
-    "T0026",
-    "T0049"
+    "T0020",
+    "T0018",
+    "T0015"
   ],
   "exact_gaps_targeted": [
-    "New Midnight 264619/264912/277897 ranked source fields: cutoff lineage, mixed item variants, conditional stack means vs completed operation quantities."
+    "Five Dragonflight gear reference vectors: conditional positive stack fields vs unconditional per-operation expected output, source denominator semantics, source-note-only pipeline gap"
   ],
   "newly_verified_fields_cohorts": {
-    "workerSourceRowsReviewed": 13,
-    "conditionalMeansCalculated": 4,
-    "fixedPositiveStackMeans": 9,
-    "sourceIdentityScopeMatches": 1,
-    "independentRawSourceRowsVerified": 0,
-    "newIndependentCohorts": 0,
-    "newNumericalBaselineAdmissions": 0,
-    "measuredCasts": null,
-    "measuredQuantities": null
+    "sourceReferenceRows": 15,
+    "conditionalStackMeansDerived": 9,
+    "fixedPositiveStackEndpoints": 6,
+    "independentCohorts": 0,
+    "newBaselineAdmissions": 0,
+    "overlappingOrNonexclusiveSourceVectors": 3
   },
   "source_links": [
-    "https://www.wowhead.com/item=264619/nethersteel-spellblade",
-    "https://www.wowhead.com/item=264912/void-channelers-spire",
-    "https://www.wowhead.com/item=277897/bloodmark-signet",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/d397bc042c36c2cddd6aa56152a5609afaea4c6b/research/coordination/quiet-status/midnight.json",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/d397bc042c36c2cddd6aa56152a5609afaea4c6b/research/v3/evidence/midnight/2026-11-02T0905-five-new-looter-cohorts.jsonl",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/d397bc042c36c2cddd6aa56152a5609afaea4c6b/research/v3/evidence/master/backlog-catalogue-20261120/final-source-decisions.json"
+    "https://www.wowhead.com/item=197640/shikaar-scout-hauberk",
+    "https://www.wowhead.com/item=197888/geyserwalker-cord",
+    "https://www.wowhead.com/item=200275/geyserwalker-sandals",
+    "https://www.wowhead.com/item=197995/windswept-slippers",
+    "https://www.wowhead.com/item=197686/ohnir-initiate-slippers",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/67dff5a80d5c52e3d7628e23034c89663fdc0b3f/research/v3/evidence/dragonflight/2026-12-12T1632-held-live-de-stack-fields.jsonl",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tools/research_build_review.py",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/tools/research_v3_evidence.py"
   ],
-  "evidence_files": [],
+  "evidence_files": [
+    "research/v3/evidence/dragonflight/2026-12-12T1632-held-live-de-stack-fields.jsonl"
+  ],
   "previous_checkpoint": {
-    "updated_at": "2026-12-12T15:04:26.015Z",
-    "status": "active_dragonflight_positive_stack_means_verified_nonadditive_pending_scope_review",
-    "verified_commit_sha": "83c2ece4f93f75a0611e30a53cbfe1ec6439490c"
+    "updated_at": "2026-12-12T16:13:26.145Z",
+    "status": "active_midnight_snapshot_lineage_and_variant_scope_checked_nonadditive",
+    "verified_commit_sha": "d397bc042c36c2cddd6aa56152a5609afaea4c6b"
   },
-  "verified_commit_sha": "d397bc042c36c2cddd6aa56152a5609afaea4c6b",
-  "verified_commit_sha_scope": "Exact pinned worker report and cutoff evidence/catalogue read; no new evidence file. Status commit SHA verified after writing.",
-  "checked_research_branch_head_before_status_write": "d397bc042c36c2cddd6aa56152a5609afaea4c6b",
+  "verified_commit_sha": "67dff5a80d5c52e3d7628e23034c89663fdc0b3f",
+  "verified_commit_sha_scope": "Exact evidence snapshot reviewed; status commit cannot self-reference",
+  "checked_research_branch_head_before_status_write": "67dff5a80d5c52e3d7628e23034c89663fdc0b3f",
   "main_head_checked": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -55,27 +57,25 @@
     "scope": "Existing owner verified receipt; no re-catalogue or new full build verification this run."
   },
   "validation_this_run": {
-    "mainCI": {
-      "sha": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
+    "arithmeticAndLiteralChecksPassed": 100,
+    "mainExistingCI": {
       "run": 48832375358,
       "conclusion": "success"
     },
-    "researchCI": {
-      "sha": "d397bc042c36c2cddd6aa56152a5609afaea4c6b",
-      "run": 48995685044,
+    "researchExistingCI": {
+      "run": 48999673527,
       "conclusion": "success"
     },
-    "actualAutomationResults": "All five actual latest recorded results read: Midnight 13 new held ranked rows; DF/legacy/TWW no independent cohorts; community Dec 11 no new exports, #97 held unsupported.",
-    "sourceChecks": "Three rendered source pages opened; worker status and exact catalogue/old raw records checked; no independent raw Looter data retrieval.",
-    "assertionsPassed": 39,
-    "addonRuntimeTests": "not performed",
-    "newBaselineAdmissions": 0,
-    "PRs": "not refreshed this run"
+    "workerResultsRetrieved": 5,
+    "pr22": "closed unmerged",
+    "pr23": "closed unmerged",
+    "runtimeTestsExecuted": false,
+    "rawHTMLIndependentlyRetrieved": false
   },
   "blockers": [
-    "Actual at-cast rarity, item link/bonus/ilvl, build, profession and publisher count/outof semantics unverified; no independent denominator or unconditional expected quantity.",
-    "New fields remain held worker report; no independent raw HTML check or exhaustive post-cutoff lineage audit. Two new source-key gaps do not establish independent cohorts. No actual compiled valuation/tooltip execution.",
-    "Community issue #97 remains unsupported per latest actual community report."
+    "Three source vectors exceed their stated denominator by 7, 2, and 2; cannot treat material rows as mutually exclusive outcomes or infer complete operation counts/zeros. Same-epoch variant and collection semantics unknown.",
+    "Current worker JSONL carries literal source values in notes only; typed chance, quantity, bounds and sample fields null. Main reference path preserves but does not establish independent baseline evidence; supported runtime fields lack separate conditional positive-stack mean. Needs scoped field-only source review/typed metadata mapping, not invented casts or per-operation average.",
+    "Raw publisher HTML not independently re-retrieved in this run; no direct runtime/tooltip verification. Community #97 still held per latest completed community report (Dec 11)."
   ],
   "exhausted_sources": [
     {
@@ -518,7 +518,7 @@
       "reason": "Dec 12 worker original fields and independent coordinator check matched all 12 rows; five conditional stack means calculated, seven fixed endpoints. Reopen only for changed source data, operation-level semantics, authenticated variant/profile or actual scoped consumer disposition; do not repeat unchanged tables."
     }
   ],
-  "next_concrete_step": "Retain ranked source fields nonadditively. Obtain primary variant-linked receipts or verified producer scope; reopen only affected catalogue field(s) for 277897 with exact live/PTR identity, never infer old ranks by order. Search new independent original operation logs; do not re-fetch same unchanged tables.",
+  "next_concrete_step": "Preserve existing reference-only rows. Seek independently attributable actual variant-linked operation receipts or authoritative source coverage contract; for these five post-cutoff inputs evaluate typed conditional source-fact admission without assigning per-cast units or extra source weight. Do not re-fetch unchanged aggregates or reopen assigned cutoff corpus.",
   "publication_screen": {
     "date": "2026-12-12",
     "source": "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026",
@@ -11822,5 +11822,264 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/d397bc042c36c2cddd6aa56152a5609afaea4c6b/research/v3/evidence/midnight/2026-11-02T0905-five-new-looter-cohorts.jsonl",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/d397bc042c36c2cddd6aa56152a5609afaea4c6b/research/v3/evidence/master/backlog-catalogue-20261120/final-source-decisions.json"
     ]
+  },
+  "latest_dec12_df_five_vector_conditional_field_review": {
+    "sourceEvidenceRevision": "67dff5a80d5c52e3d7628e23034c89663fdc0b3f",
+    "workerStatusCommit": "7fa6244c01e151e1472d7f2cd9b317fbbfcda93c",
+    "mainPipelineRevision": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
+    "means": [
+      {
+        "recordID": "dragonflight-20261212-1632-01",
+        "input": 197640,
+        "output": 194123,
+        "sourceCount": 91,
+        "sourceOutof": 101,
+        "positiveStack": [
+          1,
+          3
+        ],
+        "sourcePctstack": "{1: 48.3517,2: 47.2527,3: 4.3956}",
+        "meanPerListedPositiveStack": 1.560439,
+        "percentSum": 100
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-02",
+        "input": 197640,
+        "output": 194124,
+        "sourceCount": 7,
+        "sourceOutof": 101,
+        "positiveStack": [
+          1,
+          1
+        ],
+        "sourcePctstack": null,
+        "meanPerListedPositiveStack": 1,
+        "percentSum": null
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-03",
+        "input": 197640,
+        "output": 200113,
+        "sourceCount": 3,
+        "sourceOutof": 101,
+        "positiveStack": [
+          1,
+          1
+        ],
+        "sourcePctstack": null,
+        "meanPerListedPositiveStack": 1,
+        "percentSum": null
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-04",
+        "input": 197888,
+        "output": 194123,
+        "sourceCount": 295,
+        "sourceOutof": 325,
+        "positiveStack": [
+          1,
+          3
+        ],
+        "sourcePctstack": "{1: 46.7797,2: 50.1695,3: 3.05085}",
+        "meanPerListedPositiveStack": 1.5627117,
+        "percentSum": 100.00004999999999
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-05",
+        "input": 197888,
+        "output": 194124,
+        "sourceCount": 27,
+        "sourceOutof": 325,
+        "positiveStack": [
+          1,
+          2
+        ],
+        "sourcePctstack": "{1: 96.2963,2: 3.7037}",
+        "meanPerListedPositiveStack": 1.037037,
+        "percentSum": 100
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-06",
+        "input": 197888,
+        "output": 200113,
+        "sourceCount": 10,
+        "sourceOutof": 325,
+        "positiveStack": [
+          1,
+          1
+        ],
+        "sourcePctstack": null,
+        "meanPerListedPositiveStack": 1,
+        "percentSum": null
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-07",
+        "input": 200275,
+        "output": 194123,
+        "sourceCount": 310,
+        "sourceOutof": 338,
+        "positiveStack": [
+          1,
+          3
+        ],
+        "sourcePctstack": "{1: 46.7742,2: 49.6774,3: 3.54839}",
+        "meanPerListedPositiveStack": 1.5677419,
+        "percentSum": 99.99999
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-08",
+        "input": 200275,
+        "output": 194124,
+        "sourceCount": 28,
+        "sourceOutof": 338,
+        "positiveStack": [
+          1,
+          2
+        ],
+        "sourcePctstack": "{1: 75,2: 25}",
+        "meanPerListedPositiveStack": 1.25,
+        "percentSum": 100
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-09",
+        "input": 200275,
+        "output": 200113,
+        "sourceCount": 2,
+        "sourceOutof": 338,
+        "positiveStack": [
+          1,
+          1
+        ],
+        "sourcePctstack": null,
+        "meanPerListedPositiveStack": 1,
+        "percentSum": null
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-10",
+        "input": 197995,
+        "output": 194123,
+        "sourceCount": 451,
+        "sourceOutof": 502,
+        "positiveStack": [
+          1,
+          3
+        ],
+        "sourcePctstack": "{1: 47.6718,2: 49.6674,3: 2.66075}",
+        "meanPerListedPositiveStack": 1.5498893,
+        "percentSum": 99.99995000000001
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-11",
+        "input": 197995,
+        "output": 194124,
+        "sourceCount": 46,
+        "sourceOutof": 502,
+        "positiveStack": [
+          1,
+          2
+        ],
+        "sourcePctstack": "{1: 84.7826,2: 15.2174}",
+        "meanPerListedPositiveStack": 1.152174,
+        "percentSum": 100
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-12",
+        "input": 197995,
+        "output": 200113,
+        "sourceCount": 7,
+        "sourceOutof": 502,
+        "positiveStack": [
+          1,
+          1
+        ],
+        "sourcePctstack": null,
+        "meanPerListedPositiveStack": 1,
+        "percentSum": null
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-13",
+        "input": 197686,
+        "output": 194123,
+        "sourceCount": 551,
+        "sourceOutof": 620,
+        "positiveStack": [
+          1,
+          3
+        ],
+        "sourcePctstack": "{1: 39.2015,2: 57.5318,3: 3.26679}",
+        "meanPerListedPositiveStack": 1.6406532,
+        "percentSum": 100.00009
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-14",
+        "input": 197686,
+        "output": 194124,
+        "sourceCount": 55,
+        "sourceOutof": 620,
+        "positiveStack": [
+          1,
+          2
+        ],
+        "sourcePctstack": "{1: 94.5455,2: 5.45455}",
+        "meanPerListedPositiveStack": 1.0545455,
+        "percentSum": 100.00005
+      },
+      {
+        "recordID": "dragonflight-20261212-1632-15",
+        "input": 197686,
+        "output": 200113,
+        "sourceCount": 14,
+        "sourceOutof": 620,
+        "positiveStack": [
+          1,
+          1
+        ],
+        "sourcePctstack": null,
+        "meanPerListedPositiveStack": 1,
+        "percentSum": null
+      }
+    ],
+    "groups": [
+      {
+        "input": 197640,
+        "sourceCountSum": 101,
+        "outof": 101,
+        "difference": 0
+      },
+      {
+        "input": 197888,
+        "sourceCountSum": 332,
+        "outof": 325,
+        "difference": 7
+      },
+      {
+        "input": 200275,
+        "sourceCountSum": 340,
+        "outof": 338,
+        "difference": 2
+      },
+      {
+        "input": 197995,
+        "sourceCountSum": 504,
+        "outof": 502,
+        "difference": 2
+      },
+      {
+        "input": 197686,
+        "sourceCountSum": 620,
+        "outof": 620,
+        "difference": 0
+      }
+    ],
+    "checksPassed": 100,
+    "sourceManifestExactKeyMatches": 0,
+    "findings": [
+      "Nine normalized rounded positive-stack distributions and six fixed positive stack ranges agree with worker JSONL; do not infer integer histograms.",
+      "Three material count sums exceed source outof. This rules out mutually exclusive complete partition interpretation; does not prove whether overlap, aggregation or collector semantics caused the excess.",
+      "Main tools/research_v3_evidence.py FIELDS lists only dropChance, expectedQuantity, minQuantity, maxQuantity; row_support requires typed fields and unit basis. tools/research_build_review.py explicitly preserves uncounted reference rows rather than treating them as additional observed casts; no conditional mean field in this support path. Source note text not sufficient for runtime valuation. No build executed.",
+      "Catalogue source index has no exact ID/name match for these five sources; not exhaustive lineage audit. No re-catalogue."
+    ],
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0
   }
 }
