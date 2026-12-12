@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-12T04:38:48.177Z",
+  "updated_at": "2026-12-12T05:41:45.292Z",
   "status": "active_awaiting_new_original_target_receipts",
   "task_ids": [
     "T0047",
@@ -2523,23 +2523,58 @@
         "https://wago.tools/db2/ItemSparse?build=12.1.7.71401&filter%5BID%5D=exact%3A23441&useHotfixes=1"
       ],
       "notes": "Rare item quality (3) is not a crafting-quality rank. ModifiedCraftingReagentItemID=0 is a static field, not proof of rank absence across all systems. Candidate material metadata only; no particular ore-to-gem association, current processing eligibility or measured outcomes inferred."
+    },
+    {
+      "kind": "non_retail_author_reported_group_observation_held",
+      "source": "https://github.com/alexcicioc/desniper/blob/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c/DESniper/Data.lua#L89-L94",
+      "dataDate": "2026-12",
+      "gameFlavor": "Forever",
+      "inputItemIDs": null,
+      "gearGroup": {
+        "quality": "uncommon (table context)",
+        "kind": "wand/bow",
+        "itemLevelRange": [
+          26,
+          27
+        ]
+      },
+      "reportedCompletedDisenchants": 16,
+      "outputs": [
+        {
+          "itemID": 10939,
+          "name": "Greater Magic Essence",
+          "reportedHits": 14,
+          "totalQuantity": null,
+          "histogram": null
+        },
+        {
+          "itemID": 11082,
+          "name": "Greater Astral Essence",
+          "reportedHits": 0,
+          "totalQuantity": null,
+          "histogram": null
+        }
+      ],
+      "skill": null,
+      "specialization": null,
+      "collectionBuild": null,
+      "notes": "Author comment in source; no original operation ledger supplied. No transfer to Retail or melee/armor/other levels. No measured rates derived."
     }
   ],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/bagplanner/files/10217630",
-    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Disenchant.lua#L179-L262",
-    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/DisenchantList.lua#L177-L252",
-    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Core.lua",
-    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10208848",
-    "https://www.curseforge.com/wow/addons/what-to-disenchant"
+    "https://github.com/alexcicioc/desniper/commit/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c",
+    "https://github.com/alexcicioc/desniper/blob/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c/DESniper/Data.lua#L89-L94",
+    "https://github.com/alexcicioc/desniper/blob/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c/DESniper/DESniper.toc",
+    "https://github.com/alexcicioc/desniper/blob/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c/README.md",
+    "https://github.com/ParogDev/BagTriage/commit/68a1b1e9f40d36600f9287e4120f8e1646a0981f"
   ],
-  "numeric_summary": "No new qualifying measured Retail numbers or independent model; changed BagPlanner source paths inspected, derivative valuation and queue-only capture disposition unchanged.",
+  "numeric_summary": "New author-reported Forever-only ilvl 26–27 wand/bow N=16, 10939 H=14, 11082 H=0; unknown input IDs, Q and collection context. No qualifying new Retail numbers.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "6141ff44b6cc6985f31ebb0eb1c248ba71ed0b0d",
-  "verified_commit_sha": "6141ff44b6cc6985f31ebb0eb1c248ba71ed0b0d",
-  "commit_note": "verified_commit_sha identifies immutable checked instruction/queue revision; status-write commit and blob verified separately to avoid self-reference.",
+  "verified_parent_sha": "51139bc1ae93a026ea6be9ffbb9bb514c07af576",
+  "verified_commit_sha": "51139bc1ae93a026ea6be9ffbb9bb514c07af576",
+  "commit_note": "verified_commit_sha identifies the immutable checked instruction/queue revision; status-write commit and blob verified separately to avoid self-reference.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -7613,10 +7648,22 @@
       ],
       "disposition": "New release/source revision trigger; derivative model and queue tracking, no qualifying cohort",
       "reason": "Refreshed and read all five required v3 instruction/queue files at immutable 6141ff44b6cc6985f31ebb0eb1c248ba71ed0b0d. T0053 remains done. New dated source changes, absent from prior owned ledger: BagPlanner v1.6.1 Dec 11 file 10217630 adds mailing of marked gear, tradable-only mode and recipient-name fixes; upstream main pinned 5efaff014747018690f0200f3db755dbe4d635e8. Unlike previous review, Disenchant.lua blob 55a7416cfd3dd8211599fd123a8136b9e630a4c5 and DisenchantList.lua blob 987af525f3b4042571b4f85714bd736b719e434a changed. Inspected relevant paths: Disenchant.lua lines 179–262 still delegates estimates to Auctionator probability tables; comments describe Retail tables covering Warlords onward, so this is neither a new legacy Retail model nor measured target receipt. DisenchantList.lua lines 177–252 checks item GUID disappearance after pending cast, unmarks it, clears pending state, and handles failed/interrupted casts; event registrations do not capture material loot or persist a complete cast/outcome ledger. Core.lua blob 77955042e6d8fd402d651fc4a938e7d311887c4f documents mail transit itemID/link/to/at and 31-day expiry, not observed yields. Do not equate mailed items, mark counts or queue removal with actual measured N/H/Q; no independent study, package equivalence or client execution claimed. What to Disenchant 1.4.2 Dec 11 file 10208848 describes maintenance only; project explicitly labels TSM or Classic-family built-in valuations as estimates. No new raw cohort or changed collection path demonstrated; package not inspected. Fresh name/date-bounded searches for Warmaul Legplates 24995, Cobalt Ore 36909 and Fel Iron Ore 23424, recent r/woweconomy and public processing-export searches returned market pages, prior collector families and non-Retail results, not new qualifying original target receipts. No newly verified target input/output associations, completed N/H/Q, zeros, histogram, actual net inputs/refunds, held itemLink, skill/spec, collection build/hotfix or supported mean. No evidence JSONL, prices, gameplay, catalogue, code, production or schedule changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://github.com/alexcicioc/desniper/commit/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c",
+        "https://github.com/alexcicioc/desniper/blob/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c/DESniper/Data.lua#L89-L94",
+        "https://github.com/alexcicioc/desniper/blob/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c/DESniper/DESniper.toc",
+        "https://github.com/alexcicioc/desniper/blob/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c/README.md",
+        "https://github.com/ParogDev/BagTriage/commit/68a1b1e9f40d36600f9287e4120f8e1646a0981f"
+      ],
+      "disposition": "New original non-Retail cohort held; derivative TSM badge record excluded",
+      "reason": "Refreshed branch and read the five required v3 instruction/queue files at immutable 51139bc1ae93a026ea6be9ffbb9bb514c07af576. Newly located Dec 11 original author observation in DESniper 0.11.1 commit 0b95e0f545e4b12605cdd8d77c85d75524d5ec9c (15:43:51Z), Data.lua blob c18332a910fb01e419bb9a033116dea7d237acdd lines 90–94: author reports 16 disenchanted wands/bows ilvl 26–27 in December 2026, Greater Magic Essence 10939 on 14 occasions, Greater Astral Essence 11082 never; exact input IDs, material units, other hits, per-hit stack histogram, skill/spec and actual collection build are unspecified; melee weapons not observed. Preserve as author-reported grouped N=16/H=14 and explicit H=0 for 11082 in that group ONLY, not measured Retail, no inferred Q or exact input IDs; the AddGreen code priors are separate model values, not measurements. README and TOC explicitly Forever client 1.60.1/interface 16001. No extrapolation to armor, ilvl 28–30, BC 24995 or Retail. New-to-owned-ledger BagTriage Dec 11 commit 68a1b1e9f40d36600f9287e4120f8e1646a0981f (15:57:36Z) records item-keyed TSM dewins win/gain/from/at, not material outcomes or completed disenchants; its test values are synthetic. Named post-cutoff web searches for Warmaul Legplates 24995, Cobalt 36909 and Fel Iron 23424 plus recent processing-export searches returned market-only and previously screened collectors, no independent target receipts. T0053 done. No new qualifying Retail measurement or independent model, no target eligibility, N/H/Q, zero-inclusive histograms, actual inputs/refunds, skill/spec/build/hotfix established. No evidence JSONL, prices, gameplay, code, catalogue, production or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek new original public Retail target event receipts or a genuinely changed collector/export path for 24995/25003/30364 and 36909/23424 with actual held itemLink, completed N or supported mean, H/Q, zero-inclusive and conditional distributions, net inputs/refunds and observed skill/spec/build. Do not repeat unchanged BagPlanner, What to Disenchant, Profit/CompletionRoute or historical mirrors. T0053 complete; issue #97 remains with intake owner.",
+  "next_concrete_step": "Seek new original public Retail target event receipts for 24995/25003/30364 and 36909/23424, including actual held itemLink, completed N or supported mean, H/Q, zero-inclusive/conditional distributions, net inputs/refunds and observed skill/spec/build. Do not re-screen unchanged DESniper, BagTriage or previously exhausted sources. T0053 complete; issue #97 remains with intake owner.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -7625,16 +7672,15 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/bagplanner/files/10217630",
-    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Disenchant.lua#L179-L262",
-    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/DisenchantList.lua#L177-L252",
-    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Core.lua",
-    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10208848",
-    "https://www.curseforge.com/wow/addons/what-to-disenchant"
+    "https://github.com/alexcicioc/desniper/commit/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c",
+    "https://github.com/alexcicioc/desniper/blob/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c/DESniper/Data.lua#L89-L94",
+    "https://github.com/alexcicioc/desniper/blob/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c/DESniper/DESniper.toc",
+    "https://github.com/alexcicioc/desniper/blob/0b95e0f545e4b12605cdd8d77c85d75524d5ec9c/README.md",
+    "https://github.com/ParogDev/BagTriage/commit/68a1b1e9f40d36600f9287e4120f8e1646a0981f"
   ],
   "latest_run_source_date": "2026-12-11",
-  "latest_run": "Refreshed and read all five required v3 instruction/queue files at immutable 6141ff44b6cc6985f31ebb0eb1c248ba71ed0b0d. T0053 remains done. New dated source changes, absent from prior owned ledger: BagPlanner v1.6.1 Dec 11 file 10217630 adds mailing of marked gear, tradable-only mode and recipient-name fixes; upstream main pinned 5efaff014747018690f0200f3db755dbe4d635e8. Unlike previous review, Disenchant.lua blob 55a7416cfd3dd8211599fd123a8136b9e630a4c5 and DisenchantList.lua blob 987af525f3b4042571b4f85714bd736b719e434a changed. Inspected relevant paths: Disenchant.lua lines 179–262 still delegates estimates to Auctionator probability tables; comments describe Retail tables covering Warlords onward, so this is neither a new legacy Retail model nor measured target receipt. DisenchantList.lua lines 177–252 checks item GUID disappearance after pending cast, unmarks it, clears pending state, and handles failed/interrupted casts; event registrations do not capture material loot or persist a complete cast/outcome ledger. Core.lua blob 77955042e6d8fd402d651fc4a938e7d311887c4f documents mail transit itemID/link/to/at and 31-day expiry, not observed yields. Do not equate mailed items, mark counts or queue removal with actual measured N/H/Q; no independent study, package equivalence or client execution claimed. What to Disenchant 1.4.2 Dec 11 file 10208848 describes maintenance only; project explicitly labels TSM or Classic-family built-in valuations as estimates. No new raw cohort or changed collection path demonstrated; package not inspected. Fresh name/date-bounded searches for Warmaul Legplates 24995, Cobalt Ore 36909 and Fel Iron Ore 23424, recent r/woweconomy and public processing-export searches returned market pages, prior collector families and non-Retail results, not new qualifying original target receipts. No newly verified target input/output associations, completed N/H/Q, zeros, histogram, actual net inputs/refunds, held itemLink, skill/spec, collection build/hotfix or supported mean. No evidence JSONL, prices, gameplay, catalogue, code, production or schedule changes.",
+  "latest_run": "Refreshed branch and read the five required v3 instruction/queue files at immutable 51139bc1ae93a026ea6be9ffbb9bb514c07af576. Newly located Dec 11 original author observation in DESniper 0.11.1 commit 0b95e0f545e4b12605cdd8d77c85d75524d5ec9c (15:43:51Z), Data.lua blob c18332a910fb01e419bb9a033116dea7d237acdd lines 90–94: author reports 16 disenchanted wands/bows ilvl 26–27 in December 2026, Greater Magic Essence 10939 on 14 occasions, Greater Astral Essence 11082 never; exact input IDs, material units, other hits, per-hit stack histogram, skill/spec and actual collection build are unspecified; melee weapons not observed. Preserve as author-reported grouped N=16/H=14 and explicit H=0 for 11082 in that group ONLY, not measured Retail, no inferred Q or exact input IDs; the AddGreen code priors are separate model values, not measurements. README and TOC explicitly Forever client 1.60.1/interface 16001. No extrapolation to armor, ilvl 28–30, BC 24995 or Retail. New-to-owned-ledger BagTriage Dec 11 commit 68a1b1e9f40d36600f9287e4120f8e1646a0981f (15:57:36Z) records item-keyed TSM dewins win/gain/from/at, not material outcomes or completed disenchants; its test values are synthetic. Named post-cutoff web searches for Warmaul Legplates 24995, Cobalt 36909 and Fel Iron 23424 plus recent processing-export searches returned market-only and previously screened collectors, no independent target receipts. T0053 done. No new qualifying Retail measurement or independent model, no target eligibility, N/H/Q, zero-inclusive histograms, actual inputs/refunds, skill/spec/build/hotfix established. No evidence JSONL, prices, gameplay, code, catalogue, production or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek new original public Retail target event receipts or a genuinely changed collector/export path for 24995/25003/30364 and 36909/23424 with actual held itemLink, completed N or supported mean, H/Q, zero-inclusive and conditional distributions, net inputs/refunds and observed skill/spec/build. Do not repeat unchanged BagPlanner, What to Disenchant, Profit/CompletionRoute or historical mirrors. T0053 complete; issue #97 remains with intake owner.",
-  "previous_run_model_summary": "No new qualifying Retail study/model; two dated release triggers screened, BagPlanner relevant changed paths inspected."
+  "next": "Seek new original public Retail target event receipts for 24995/25003/30364 and 36909/23424, including actual held itemLink, completed N or supported mean, H/Q, zero-inclusive/conditional distributions, net inputs/refunds and observed skill/spec/build. Do not re-screen unchanged DESniper, BagTriage or previously exhausted sources. T0053 complete; issue #97 remains with intake owner.",
+  "previous_run_model_summary": "New author-reported Forever-only ilvl 26–27 wand/bow N=16, 10939 H=14, 11082 H=0; unknown input IDs, Q and collection context. No qualifying new Retail numbers."
 }
