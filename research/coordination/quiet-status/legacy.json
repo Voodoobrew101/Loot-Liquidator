@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-12T03:40:36.041Z",
+  "updated_at": "2026-12-12T04:38:48.177Z",
   "status": "active_awaiting_new_original_target_receipts",
   "task_ids": [
     "T0047",
@@ -2526,23 +2526,20 @@
     }
   ],
   "source_urls": [
-    "https://github.com/ExcEssIv3/profit/commit/bfcaac7364fb8d3054455091fd3c0d640bcd435e",
-    "https://github.com/ExcEssIv3/profit/blob/bfcaac7364fb8d3054455091fd3c0d640bcd435e/export/recorded.json",
-    "https://github.com/ExcEssIv3/profit/issues/15",
-    "https://github.com/ExcEssIv3/profit/issues/16",
-    "https://github.com/ExcEssIv3/profit/blob/bfcaac7364fb8d3054455091fd3c0d640bcd435e/Record.lua#L159-L227",
-    "https://github.com/ExcEssIv3/profit/blob/bfcaac7364fb8d3054455091fd3c0d640bcd435e/tools/import_recorded.py#L129-L147",
-    "https://github.com/danielalanbates/wow-completionist-guide/commit/4bb0c40a276bb36580261b89b3657fbbb6b0063d",
-    "https://github.com/danielalanbates/wow-completionist-guide/blob/4bb0c40a276bb36580261b89b3657fbbb6b0063d/CompletionRoute/Core/Disenchant.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
+    "https://www.curseforge.com/wow/addons/bagplanner/files/10217630",
+    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Disenchant.lua#L179-L262",
+    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/DisenchantList.lua#L177-L252",
+    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Core.lua",
+    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10208848",
+    "https://www.curseforge.com/wow/addons/what-to-disenchant"
   ],
-  "numeric_summary": "19 newly present item-keyed Forever aggregate entries, no target Retail cohort or independent Retail model; new Forever collector source inspected.",
+  "numeric_summary": "No new qualifying measured Retail numbers or independent model; changed BagPlanner source paths inspected, derivative valuation and queue-only capture disposition unchanged.",
   "evidence_file": [],
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "e2d045e9f7fe025ddf16ff422068549eefbfca2e",
-  "verified_commit_sha": "e2d045e9f7fe025ddf16ff422068549eefbfca2e",
-  "commit_note": "verified_commit_sha identifies the immutable checked instruction/queue source revision; status-write commit and blob verified separately to avoid self-reference.",
+  "verified_parent_sha": "6141ff44b6cc6985f31ebb0eb1c248ba71ed0b0d",
+  "verified_commit_sha": "6141ff44b6cc6985f31ebb0eb1c248ba71ed0b0d",
+  "commit_note": "verified_commit_sha identifies immutable checked instruction/queue revision; status-write commit and blob verified separately to avoid self-reference.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -7603,10 +7600,23 @@
       ],
       "disposition": "New dated actual source export revision; held non-Retail, no target cohort; new collector excluded",
       "reason": "Read all five required v3 files at immutable e2d045e9f7fe025ddf16ff422068549eefbfca2e. New post-cutoff commit-message search for disenchant/export since Dec 9 located actual new public player-export material in Profit, commit bfcaac7364fb8d3054455091fd3c0d640bcd435e dated Dec 11, not the prior one-row export. Pinned recorded.json blob 9bd2fb414d17f9b2dc3ce93c6dc05168ab418f56 contains 20 item-keyed entries versus one in prior 66e4fd7aecd8a11aed6eab4574631d724dd3a353; 5207 unchanged, 19 newly present, no target gear IDs 24995/25003/30364/24880/25206/30363. Source issues 15 and 16 explicitly WoW Forever; issue 15 describes surprise-triggered reporting. Examples of raw non-Retail fields (not measured Retail data): 13011 q=3 il=27 c=4 n=9 build=71139, material 11084 n=9 total=9 min=max=1; 13099 q=3 il=29 c=4 n=12 build=71139, same material n=12 total=12 min=max=1; 3202 q=2 il=24 c=4 n=2 build=71037, 10940 n=1 total=5 min=max=5, 10998 n=1 total=1 min=max=1. Record.lua blob 843354107edb8dc72a010d3daf036f0dd665a8ca increments item count on pending loot callback, material n per loot slot, build/seen overwritten, no per-cast zero bins or variant link stored; importer blob 8244fdc0c76ad0ef0c91647de5560b78033135d5 replaces item record only when incoming n larger, not independent pooling. Do not treat these aggregate counts as authenticated zero-inclusive completed operations, or infer missing outcomes. New CompletionRoute Dec 10 commit 4bb0c40a276bb36580261b89b3657fbbb6b0063d explicitly implements Forever guide, Core/Disenchant.lua blob bd12863cb1f6fdaaa4c2ceb45de5aab7fa731ff2 groups quality/class/10-level band, rejects empty mats, accepts loot chat while pending, stores only sample count and material totals, no per-hit bins or exact item histories. Commit explicitly says hooks tested with synthetic events, not client verified; no public actual Retail receipts. Named GitHub post-cutoff commit searches returned zero Warmaul/Fel Iron matches and unrelated Cobalt matches; fresh named web searches returned old comment/guide families and market pages. Issue #97 unchanged Nov 28 (one comment), remains with intake owner. T0053 done. No new qualifying Retail IDs/associations, completed N/H/Q, zeros, histograms, refund/net inputs, skill/spec, observed build or supported Retail mean. No JSONL, prices, game experiments, catalogue, code, production or schedule changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044",
+      "source": [
+        "https://www.curseforge.com/wow/addons/bagplanner/files/10217630",
+        "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Disenchant.lua#L179-L262",
+        "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/DisenchantList.lua#L177-L252",
+        "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Core.lua",
+        "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10208848",
+        "https://www.curseforge.com/wow/addons/what-to-disenchant"
+      ],
+      "disposition": "New release/source revision trigger; derivative model and queue tracking, no qualifying cohort",
+      "reason": "Refreshed and read all five required v3 instruction/queue files at immutable 6141ff44b6cc6985f31ebb0eb1c248ba71ed0b0d. T0053 remains done. New dated source changes, absent from prior owned ledger: BagPlanner v1.6.1 Dec 11 file 10217630 adds mailing of marked gear, tradable-only mode and recipient-name fixes; upstream main pinned 5efaff014747018690f0200f3db755dbe4d635e8. Unlike previous review, Disenchant.lua blob 55a7416cfd3dd8211599fd123a8136b9e630a4c5 and DisenchantList.lua blob 987af525f3b4042571b4f85714bd736b719e434a changed. Inspected relevant paths: Disenchant.lua lines 179–262 still delegates estimates to Auctionator probability tables; comments describe Retail tables covering Warlords onward, so this is neither a new legacy Retail model nor measured target receipt. DisenchantList.lua lines 177–252 checks item GUID disappearance after pending cast, unmarks it, clears pending state, and handles failed/interrupted casts; event registrations do not capture material loot or persist a complete cast/outcome ledger. Core.lua blob 77955042e6d8fd402d651fc4a938e7d311887c4f documents mail transit itemID/link/to/at and 31-day expiry, not observed yields. Do not equate mailed items, mark counts or queue removal with actual measured N/H/Q; no independent study, package equivalence or client execution claimed. What to Disenchant 1.4.2 Dec 11 file 10208848 describes maintenance only; project explicitly labels TSM or Classic-family built-in valuations as estimates. No new raw cohort or changed collection path demonstrated; package not inspected. Fresh name/date-bounded searches for Warmaul Legplates 24995, Cobalt Ore 36909 and Fel Iron Ore 23424, recent r/woweconomy and public processing-export searches returned market pages, prior collector families and non-Retail results, not new qualifying original target receipts. No newly verified target input/output associations, completed N/H/Q, zeros, histogram, actual net inputs/refunds, held itemLink, skill/spec, collection build/hotfix or supported mean. No evidence JSONL, prices, gameplay, catalogue, code, production or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek new original published Retail target event receipt or genuinely changed Retail collector/export path for 24995/25003/30364 and 36909/23424, actual held itemLink, completed N or supported mean, H/Q, zeros, conditional distributions, net inputs/refunds and observed profile. Do not revisit unchanged Profit/CompletionRoute Forever exports, prior historical mirrors or T0053; issue #97 remains with intake owner.",
+  "next_concrete_step": "Seek new original public Retail target event receipts or a genuinely changed collector/export path for 24995/25003/30364 and 36909/23424 with actual held itemLink, completed N or supported mean, H/Q, zero-inclusive and conditional distributions, net inputs/refunds and observed skill/spec/build. Do not repeat unchanged BagPlanner, What to Disenchant, Profit/CompletionRoute or historical mirrors. T0053 complete; issue #97 remains with intake owner.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -7615,19 +7625,16 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/ExcEssIv3/profit/commit/bfcaac7364fb8d3054455091fd3c0d640bcd435e",
-    "https://github.com/ExcEssIv3/profit/blob/bfcaac7364fb8d3054455091fd3c0d640bcd435e/export/recorded.json",
-    "https://github.com/ExcEssIv3/profit/issues/15",
-    "https://github.com/ExcEssIv3/profit/issues/16",
-    "https://github.com/ExcEssIv3/profit/blob/bfcaac7364fb8d3054455091fd3c0d640bcd435e/Record.lua#L159-L227",
-    "https://github.com/ExcEssIv3/profit/blob/bfcaac7364fb8d3054455091fd3c0d640bcd435e/tools/import_recorded.py#L129-L147",
-    "https://github.com/danielalanbates/wow-completionist-guide/commit/4bb0c40a276bb36580261b89b3657fbbb6b0063d",
-    "https://github.com/danielalanbates/wow-completionist-guide/blob/4bb0c40a276bb36580261b89b3657fbbb6b0063d/CompletionRoute/Core/Disenchant.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97"
+    "https://www.curseforge.com/wow/addons/bagplanner/files/10217630",
+    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Disenchant.lua#L179-L262",
+    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/DisenchantList.lua#L177-L252",
+    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Core.lua",
+    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10208848",
+    "https://www.curseforge.com/wow/addons/what-to-disenchant"
   ],
   "latest_run_source_date": "2026-12-11",
-  "latest_run": "Read all five required v3 files at immutable e2d045e9f7fe025ddf16ff422068549eefbfca2e. New post-cutoff commit-message search for disenchant/export since Dec 9 located actual new public player-export material in Profit, commit bfcaac7364fb8d3054455091fd3c0d640bcd435e dated Dec 11, not the prior one-row export. Pinned recorded.json blob 9bd2fb414d17f9b2dc3ce93c6dc05168ab418f56 contains 20 item-keyed entries versus one in prior 66e4fd7aecd8a11aed6eab4574631d724dd3a353; 5207 unchanged, 19 newly present, no target gear IDs 24995/25003/30364/24880/25206/30363. Source issues 15 and 16 explicitly WoW Forever; issue 15 describes surprise-triggered reporting. Examples of raw non-Retail fields (not measured Retail data): 13011 q=3 il=27 c=4 n=9 build=71139, material 11084 n=9 total=9 min=max=1; 13099 q=3 il=29 c=4 n=12 build=71139, same material n=12 total=12 min=max=1; 3202 q=2 il=24 c=4 n=2 build=71037, 10940 n=1 total=5 min=max=5, 10998 n=1 total=1 min=max=1. Record.lua blob 843354107edb8dc72a010d3daf036f0dd665a8ca increments item count on pending loot callback, material n per loot slot, build/seen overwritten, no per-cast zero bins or variant link stored; importer blob 8244fdc0c76ad0ef0c91647de5560b78033135d5 replaces item record only when incoming n larger, not independent pooling. Do not treat these aggregate counts as authenticated zero-inclusive completed operations, or infer missing outcomes. New CompletionRoute Dec 10 commit 4bb0c40a276bb36580261b89b3657fbbb6b0063d explicitly implements Forever guide, Core/Disenchant.lua blob bd12863cb1f6fdaaa4c2ceb45de5aab7fa731ff2 groups quality/class/10-level band, rejects empty mats, accepts loot chat while pending, stores only sample count and material totals, no per-hit bins or exact item histories. Commit explicitly says hooks tested with synthetic events, not client verified; no public actual Retail receipts. Named GitHub post-cutoff commit searches returned zero Warmaul/Fel Iron matches and unrelated Cobalt matches; fresh named web searches returned old comment/guide families and market pages. Issue #97 unchanged Nov 28 (one comment), remains with intake owner. T0053 done. No new qualifying Retail IDs/associations, completed N/H/Q, zeros, histograms, refund/net inputs, skill/spec, observed build or supported Retail mean. No JSONL, prices, game experiments, catalogue, code, production or schedule changes.",
+  "latest_run": "Refreshed and read all five required v3 instruction/queue files at immutable 6141ff44b6cc6985f31ebb0eb1c248ba71ed0b0d. T0053 remains done. New dated source changes, absent from prior owned ledger: BagPlanner v1.6.1 Dec 11 file 10217630 adds mailing of marked gear, tradable-only mode and recipient-name fixes; upstream main pinned 5efaff014747018690f0200f3db755dbe4d635e8. Unlike previous review, Disenchant.lua blob 55a7416cfd3dd8211599fd123a8136b9e630a4c5 and DisenchantList.lua blob 987af525f3b4042571b4f85714bd736b719e434a changed. Inspected relevant paths: Disenchant.lua lines 179–262 still delegates estimates to Auctionator probability tables; comments describe Retail tables covering Warlords onward, so this is neither a new legacy Retail model nor measured target receipt. DisenchantList.lua lines 177–252 checks item GUID disappearance after pending cast, unmarks it, clears pending state, and handles failed/interrupted casts; event registrations do not capture material loot or persist a complete cast/outcome ledger. Core.lua blob 77955042e6d8fd402d651fc4a938e7d311887c4f documents mail transit itemID/link/to/at and 31-day expiry, not observed yields. Do not equate mailed items, mark counts or queue removal with actual measured N/H/Q; no independent study, package equivalence or client execution claimed. What to Disenchant 1.4.2 Dec 11 file 10208848 describes maintenance only; project explicitly labels TSM or Classic-family built-in valuations as estimates. No new raw cohort or changed collection path demonstrated; package not inspected. Fresh name/date-bounded searches for Warmaul Legplates 24995, Cobalt Ore 36909 and Fel Iron Ore 23424, recent r/woweconomy and public processing-export searches returned market pages, prior collector families and non-Retail results, not new qualifying original target receipts. No newly verified target input/output associations, completed N/H/Q, zeros, histogram, actual net inputs/refunds, held itemLink, skill/spec, collection build/hotfix or supported mean. No evidence JSONL, prices, gameplay, catalogue, code, production or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek new original published Retail target event receipt or genuinely changed Retail collector/export path for 24995/25003/30364 and 36909/23424, actual held itemLink, completed N or supported mean, H/Q, zeros, conditional distributions, net inputs/refunds and observed profile. Do not revisit unchanged Profit/CompletionRoute Forever exports, prior historical mirrors or T0053; issue #97 remains with intake owner.",
-  "previous_run_model_summary": "No new qualifying Retail study/model; Forever aggregate and collector screened."
+  "next": "Seek new original public Retail target event receipts or a genuinely changed collector/export path for 24995/25003/30364 and 36909/23424 with actual held itemLink, completed N or supported mean, H/Q, zero-inclusive and conditional distributions, net inputs/refunds and observed skill/spec/build. Do not repeat unchanged BagPlanner, What to Disenchant, Profit/CompletionRoute or historical mirrors. T0053 complete; issue #97 remains with intake owner.",
+  "previous_run_model_summary": "No new qualifying Retail study/model; two dated release triggers screened, BagPlanner relevant changed paths inspected."
 }
