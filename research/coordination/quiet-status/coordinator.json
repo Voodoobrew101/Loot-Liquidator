@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-12T21:01:36.335Z",
-  "status": "active_new_epoch_flavour_screen_no_independent_cohort",
+  "updated_at": "2026-12-12T21:59:50.688Z",
+  "status": "active_no_new_independent_cohort_source_delta_checked",
   "task_ids": [
     "T0026",
     "T0047",
@@ -11,21 +11,21 @@
     "T0039"
   ],
   "exact_gaps_targeted": [
-    "Determine whether newly dated crafted-raid disenchant rule is Retail or Forever; avoid cross-flavour contamination of current eligibility and zero-yield fields.",
-    "Seek genuinely new operation-linked receipts; skip known ProspectMate, ProfitProphet, EasyDisenchant, DFCN, and Disenchantry releases already screened."
+    "T0026/T0039/T0003: new original exact rank-linked operation receipts and zero-inclusive counts; screen newly released Tradewright 1.7.2 for changes to producer and data, not market displays.",
+    "T0047/T0052: exact Retail itemLink/eligibility and observed completed N/H/Q remain missing."
   ],
   "newly_verified_fields_cohorts": [],
   "source_links": [
-    "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-11-2026",
-    "https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-11-2026/",
-    "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026",
-    "https://www.bluetracker.gg/wow/topic/us-en/2437078-world-of-warcraft-midnight-hotfixes-december-11/"
+    "https://github.com/ukon1990/Tradewright/compare/12f6296fbeb40226a38ca7079c8fe76b09453a55...936b761fd1f0c41230f67c1e35fac592ee736b64",
+    "https://github.com/ukon1990/Tradewright/releases/tag/v1.7.2",
+    "https://github.com/ukon1990/Tradewright/compare/f91e237acc38627fad18ef7297f90dfb8cf7411c...936b761fd1f0c41230f67c1e35fac592ee736b64",
+    "https://www.curseforge.com/wow/addons/tradewright/files/10230947"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "e074006eabec1d53bb34a97a170911fb9c47ab06",
-  "verified_commit_sha": "49e79fe1d6bc892cdf5a3a81384306c0cca20561",
-  "verified_commit_sha_scope": "Research head checked before status-only write; official indexed text and accessible publisher-post mirror scoped, not observed processing outcomes.",
-  "checked_research_branch_head_before_status_write": "49e79fe1d6bc892cdf5a3a81384306c0cca20561",
+  "previous_checkpoint": "0c6e8843a0fea67394c2bd11d75c75c9919b0472",
+  "verified_commit_sha": "659d8d5ee675a79cbd2cb4bdaafb1a75c9199248",
+  "verified_commit_sha_scope": "Pre-write research branch head; actual external source revisions and unchanged Git blob identities compared, not game measurements. Resulting coordinator commit verified separately.",
+  "checked_research_branch_head_before_status_write": "659d8d5ee675a79cbd2cb4bdaafb1a75c9199248",
   "main_head_checked": "ba0104cc7932f518ade226f018a8895c51242533",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -43,14 +43,14 @@
     "scope": "Existing owner verified receipt; no re-catalogue or new full build verification this run."
   },
   "validation_this_run": {
-    "priorCoordinatorUpdatedAt": "2026-12-12T19:58:49.836Z",
     "mainCI": {
+      "head": "ba0104cc7932f518ade226f018a8895c51242533",
       "run": 49001579382,
       "conclusion": "success"
     },
     "researchCI": {
-      "head": "49e79fe1d6bc892cdf5a3a81384306c0cca20561",
-      "run": 49023824870,
+      "head": "659d8d5ee675a79cbd2cb4bdaafb1a75c9199248",
+      "run": 49030327752,
       "conclusion": "success"
     },
     "prs": {
@@ -59,21 +59,35 @@
       "82": "closed merged"
     },
     "actualWorkerResults": {
-      "midnight": "bff40608db0f1bb1ee9fec3d319317112370d74a",
-      "dragonflight": "7b74dd45a6b9c04e5897ff9ddc6ec9bd6f45a421",
-      "warWithin": "e6472ae25bd91b41c799c4fe743123edff7be976",
-      "legacy": "49e79fe1d6bc892cdf5a3a81384306c0cca20561",
-      "community": "ba0104cc7932f518ade226f018a8895c51242533"
+      "midnight": {
+        "commit": "36d6d41dae3bea655ec4c06b39b8addb014bfe4c",
+        "result": "Keep Crafting Forever only; no new cohort"
+      },
+      "warWithin": {
+        "commit": "bffb865d91709f0df327900c688954b1930d67d7",
+        "result": "No new cohort; status over 256 KiB"
+      },
+      "dragonflight": {
+        "result": "Latest run explicitly incomplete: no refresh, source verification or status update. Prior report at 20:32:47Z; awaiting next successful report."
+      },
+      "legacy": {
+        "commit": "659d8d5ee675a79cbd2cb4bdaafb1a75c9199248",
+        "result": "DE Sniper cumulative Forever-only, no Retail cohort"
+      },
+      "community": {
+        "commit": "ba0104cc7932f518ade226f018a8895c51242533",
+        "result": "No new exports; issue 97 held unsupported format; CurseForge approval pending"
+      }
     },
-    "pipeline": "Read current build review/catalogue path; existing positive-event EV gate retained. No new full build, runtime test or catalogue re-review.",
+    "pipeline": "Inspected main prepare_build_research.py and research_build_review.py; exact source mean exception and compiled catalogue checks retained. No build executed.",
     "newIndependentCohorts": 0,
     "newBaselineAdmissions": 0
   },
   "blockers": [
-    "No new independently sourced Retail processing cohort; rank-linked completed-operation receipts and profile/eligibility evidence still missing.",
-    "Direct official article open failed; accessible Blizzard-post mirror and indexed official excerpts agree. No Retail changes inferred from Forever rule.",
-    "Community issue #97 still held for unsupported export format per actual community result. No new export or release.",
-    "No local/runtime validation or new catalogue build executed."
+    "No newly sourced qualifying Retail completed-operation receipt, exact rank/profile or unconditional mean.",
+    "Dragonflight latest worker run did not complete repository/source verification; prior status remains, awaiting next successful report.",
+    "Issue #97 unsupported format, unchanged per community worker; no new export.",
+    "Tradewright 1.7.2 unchanged capture/data blobs compared with 1.6.0; no populated original player export. Package execution and runtime not tested."
   ],
   "exhausted_sources": [
     {
@@ -527,9 +541,13 @@
     {
       "url": "https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-11-2026/",
       "reason": "December 11 2026 crafted raid DE hotfix is Forever-only; no Retail evidence. Reopen only on separately documented Retail rule."
+    },
+    {
+      "url": "https://github.com/ukon1990/Tradewright/compare/12f6296fbeb40226a38ca7079c8fe76b09453a55...936b761fd1f0c41230f67c1e35fac592ee736b64",
+      "reason": "Dec 12 exact nontruncated recursive Git tree comparison: salvage capture/log logic, shipped salvage data, community/personal data and no-disenchant tables unchanged from screened 1.6.0. Latest release delta is pricing/ledger caching and UI/performance, not new observations. Reopen on populated source-linked Retail receipt or changed capture/data blob."
     }
   ],
-  "next_concrete_step": "Seek new original ranked completed-operation exports or exact source identity/profile corrections; do not revisit December 11 Forever raid DE change or previously screened software listings without a material scope or data change.",
+  "next_concrete_step": "Seek distinct original exact-item/rank completed-operation receipts, explicit profile/skill or defensible reported means; avoid unchanged Tradewright blobs and previously screened sources. Await successful Dragonflight worker refresh; no schedule or branch change.",
   "publication_screen": {
     "date": "2026-12-12",
     "source": "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026",
@@ -12787,5 +12805,26 @@
     "sourceAccess": "Indexed official text matched accessible Blue Tracker reproduction of Blizzard's post, date heading and exact profession section lines 29,57-90. Direct official open failed; not a raw publisher HTML verification.",
     "newIndependentCohorts": 0,
     "newBaselineAdmissions": 0
+  },
+  "latest_dec12_tradewright_172_tree_delta": {
+    "release": "v1.7.2",
+    "published_utc": "2026-12-12T20:39:33Z",
+    "old_revision": "12f6296fbeb40226a38ca7079c8fe76b09453a55",
+    "new_revision": "936b761fd1f0c41230f67c1e35fac592ee736b64",
+    "old_tree_entries": 852,
+    "new_tree_entries": 875,
+    "truncated": false,
+    "unchanged_blobs": {
+      "salvage_log": "01d2d760c53ec0d68a8421af360ae6b2e10971d2",
+      "salvage_log_logic": "398b85e99b842e28663e0575836d8a83994f65e3",
+      "salvage_sightings": "6b4d3374563b8876bff3d53b1a58ae291138e103",
+      "salvage_data": "37a5990e1c6e42cfc47f87c38ee37d827b461da1",
+      "community": "565ed9e474357c3662494c9c706449ac28c4797f",
+      "personal": "245420a6a846ebb53853e93ae1c3349eec7da4dd",
+      "no_disenchant": "71c38b63c5ae2d08c5e8f67840edfce78f0a8cef"
+    },
+    "latest_delta_files": 109,
+    "latest_delta_commits": 2,
+    "disposition": "Source-specific identity/dedupe screen: no new yield evidence; ledger price summaries count priced transactions, not actual zero-inclusive processing operations. No source package or in-game test. Only relevant file names and selected patches inspected, not exhaustive repository code review."
   }
 }
