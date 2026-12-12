@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-12T03:03:18.828Z",
-  "status": "active_dedicated_gem_replacement_dispatch_static_gap_no_admission",
+  "updated_at": "2026-12-12T03:59:27.457Z",
+  "status": "active_tww_gem_replacement_version_scope_isolated_gate_verified_no_admission",
   "task_ids": [
     "T0032",
     "T0007",
@@ -11,75 +11,60 @@
     "T0040"
   ],
   "exact_gaps_targeted": [
-    "T0032: check existing compiled native Gem Finding rules and their actual dispatch gates rather than treating trait identities as absent.",
-    "T0007/T0008/T0009/T0040: distinguish missing specialization transformation from missing measured mean, protect historical and exact-profile results."
+    "T0032: distinguish exact-client-version rule exclusion from manual-only dispatch in recipe 434018.",
+    "T0007/T0008/T0009/T0040: preserve exact output means and profile scope; no new independently observed cohort."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "static_dedicated_gem_replacement_dispatch_gap",
-      "nativeNodeIDs": [
+      "kind": "isolated_current_client_version_gate_for_four_tww_gem_replacement_rules",
+      "recipeID": 434018,
+      "expansionID": 10,
+      "nodeIDs": [
         98659,
         98660,
         98661,
         98662
       ],
-      "recipeID": 434018,
-      "expansionID": 10,
       "ruleClientVersion": "12.1.5",
-      "minimumRuleBuild": 70783,
-      "milestoneBuild": 70961,
-      "donorItemID": 212498,
-      "targetItemIDs": [
-        212508,
-        212495,
-        212511,
-        212505
-      ],
-      "nativeDedicatedPointEntries": [
-        121928,
-        121934,
-        121940,
-        121946
-      ],
-      "nativeDedicatedMilestoneEntries": [
-        121926,
-        121924,
-        121932,
-        121930,
-        121938,
-        121936,
-        121944,
-        121942
-      ],
-      "nativeDedicatedEffectCount": 12,
-      "existingRuleCount": 4,
-      "ruleSemantics": "Existing compiled dedicated rules already encode a shared original Amber reservoir with 0.01 per point, +0.02 at 5 and +0.03 at 15 on applicable builds. These are existing declared modeled descriptors, not independently measured rates.",
-      "dispatchGap": "ProfessionCalculations.lua:378-379 returns early for every dedicatedHandler. ProfessionModels.lua:730,934 only runs ApplySpecializationEffects for nonstale manual-simulation contexts. ConversionEngine.lua:282,298-306,359 sets live/offline separately even when verified invested points exist. Database.lua:2080-2091 uses that context or its projected copy. Thus the identified dedicated route cannot apply its replacement transformation to ordinary non-simulated live/offline contexts; existing source-specific quantities may still carry specialization effects and must not be adjusted twice. This is static route verification, not proof of a wrong final value on any real character.",
-      "conditionalConflict": "ProfessionModels.lua:1004-1008 rejects donor replacement if ANY selected target at the matching donor rank still has conditionalRequirement or conditionalExpectedQuantity. This can suppress otherwise compatible selected colors as a group; verify exact model selection before changing it. Preserve conditional unknown and supported means.",
-      "next": "Regression on actual resolver for recipe 434018 with verified live and fresh offline invested points, manual controls, source-profile matching/inverse projection, unknown and stale profiles, conditional target coexistence and donor conservation. Do not blindly turn manual-only rules on for all contexts or zero all colored gems; independently measured profile-matched results must be unchanged.",
-      "newNumericalAdmissions": 0,
+      "minimumBuild": 70783,
+      "declaredMilestoneBuild": 70961,
+      "comparisonClientVersion": "12.1.7",
+      "comparisonBuild": 71401,
       "sourceBlobSHAs": {
-        "runtime": "90f4ac39bfa9f843476269b1f7ddd50df89ba44d",
         "professionModels": "d47d782960da1b3110c3d92ba180db5e92a8db63",
-        "professionCalculations": "931435be6cc752354fcd423bd02af4d1f518f438",
-        "conversionEngine": "a8ae4a824343dadcd7b0b2c0ba05f89325c61428"
-      }
+        "runtime": "90f4ac39bfa9f843476269b1f7ddd50df89ba44d"
+      },
+      "result": "All four existing generated rules require exact clientVersion 12.1.5. ProfessionRuleMatchesBuild rejects 12.1.7 even when the build is higher than both thresholds. Thus simply enabling the manual-only dispatch for live profiles would still leave all four out of scope in a 12.1.7/71401 context. Exact-version matching is a deliberate safeguard, not itself proof the rule must be broadened. PTR 12.1.7 indexed Sapphire and Onyx descriptions independently show the same declared 1% per point Amber replacement semantics; they do not establish server-side rates, current live milestones, all four effects, or at-cast eligibility. Wago exact node filtered 71401 request inaccessible.",
+      "test": {
+        "interpreter": "texlua, isolated manually transcribed exact finite and ProfessionRuleMatchesBuild functions; GetBuildInfo stub, four actual rule IDs and build/version metadata",
+        "assertionsPassed": 28,
+        "cases": [
+          "12.1.5/70782 reject",
+          "12.1.5/70783 accept",
+          "12.1.5/70961 accept",
+          "12.1.7/71401 reject",
+          "12.1.7/70961 reject",
+          "12.1.5/71401 accept",
+          "missing GetBuildInfo reject"
+        ],
+        "limitations": "No full addon resolver/valuation/tooltip execution, no client test, no new measured coefficients or probabilities."
+      },
+      "newNumericalAdmissions": 0
     }
   ],
   "source_links": [
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L31-L45",
     "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L65917-L65929",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionCalculations.lua#L375-L380",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L730-L731",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L934-L1037",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ConversionEngine.lua#L282-L306",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ConversionEngine.lua#L359-L361",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L2080-L2091"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L696-L713",
+    "https://www.wowhead.com/ptr/profession-trait/sapphire-98659",
+    "https://www.wowhead.com/ptr/profession-trait/onyx-98661",
+    "https://wago.tools/db2/TraitNode?build=12.1.7.71401&filter%5BID%5D=exact%3A98659&useHotfixes=1"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "c3e674404f6cae2243deefe2bfbbd80a89b15fac",
+  "previous_checkpoint": "4e374856d46d742acf60856ef83730e7ed0ec3c3",
   "verified_commit_sha": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
-  "verified_commit_sha_scope": "Pinned main static source and generated metadata inspection only; no new Lua execution, actual valuation, or live-client QA.",
-  "checked_research_branch_head_before_status_write": "774d8a9e72df64c64916450e226f088a4d34a434",
+  "verified_commit_sha_scope": "Pinned source + isolated Lua build-gate execution only, not full runtime or in-game validation",
+  "checked_research_branch_head_before_status_write": "2c9827dba65961d87c71e30f43cc8edf055b4acd",
   "main_head_checked": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -95,7 +80,7 @@
     "path": "research/coordination/backlog-catalogue-20261120.json"
   },
   "validation_this_run": {
-    "static": "Read charter, three-pass plan and pass 1, research instructions, evidence schema, mechanics, queue, strategy, flags and role; inspected pinned generated rules and all four native node effect blocks, typed dispatch and resolver call sites; refreshed PR22/23 (both closed) and existing CI. Read actual latest five worker/community results. No new runtime tests.",
+    "static": "Charter/plan/pass1, current queue, schema, role, flags, strategy and mechanics read; PR22/23 closed unmerged; four generated rule scopes and gate inspected. Existing CI read; actual five worker/community outcomes read.",
     "ci": [
       {
         "head": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
@@ -103,24 +88,24 @@
         "conclusion": "success"
       },
       {
-        "head": "774d8a9e72df64c64916450e226f088a4d34a434",
-        "run": 48920316086,
+        "head": "2c9827dba65961d87c71e30f43cc8edf055b4acd",
+        "run": 48926451459,
         "conclusion": "success"
       }
     ],
     "workerResults": {
-      "midnight": "3d82c854 EU inventory discrepancy; no new cohort",
-      "warWithin": "c9f2b08f no new cohort",
-      "dragonflight": "04990dbc no new cohort",
-      "legacy": "774d8a9e historical identity corroboration, no new cohort",
-      "community": "Dec 11 no new or edited exports; Issue 97 held, format unsupported on main; no build/release"
+      "midnight": "6cf7bbe7 BagPlanner 1.6.1 no independent cohort",
+      "warWithin": "abbf7ad0 no cohort; recorded dispatch gap",
+      "dragonflight": "e2d045e9 no independent cohort",
+      "legacy": "2c9827db 19 Forever-only records, no Retail admission",
+      "community": "Dec 11 no new/edited exports; issue 97 held, no build or release"
     },
-    "newTestsExecuted": 0
+    "newTestsExecuted": 28
   },
   "blockers": [
-    "Actual resolver and final valuation under live/offline/manual and exact-source profiles not executed. No assertion of current-client behavior or numerical rate changes.",
-    "No new independent completed-operation cohort. Existing compiled dedicated rules must not be duplicated or relabeled measured.",
-    "Issue 97 held per actual community result; no publication authorization inferred."
+    "Git CLI checkout failed DNS resolution; full source-to-tooltip resolver test not executed.",
+    "12.1.7 native filtered node request inaccessible; PTR indexed descriptions alone do not authorize extending rules to current live builds.",
+    "No new independent complete-operation cohort. Issue 97 remains held."
   ],
   "exhausted_sources": [
     {
@@ -528,7 +513,7 @@
       "reason": "Nov 17 records 022–027 already cover both families. Dec 11 worker-gap reconciliation and current static generated legacy check complete. Do not re-screen same catalog for rank or reweight; reopen on independently sourced native quality or actual scoped consumer/operation evidence."
     }
   ],
-  "next_concrete_step": "Regression on actual resolver for recipe 434018 with verified live and fresh offline invested points, manual controls, source-profile matching/inverse projection, unknown and stale profiles, conditional target coexistence and donor conservation. Do not blindly turn manual-only rules on for all contexts or zero all colored gems; independently measured profile-matched results must be unchanged.",
+  "next_concrete_step": "Obtain build-pinned native trait-entry/effect data for all four 12.1.7 gem replacement nodes and 5/15 milestones (and any actual live scope evidence); compare with existing 12.1.5 rule provenance before requesting separate code review. Then replay actual resolver on live/offline/manual and source-profile cases without double adjustment. Do not relax exact-version gate globally or duplicate existing studies.",
   "publication_screen": "No new external publication or cohort admitted this run; scope analysis uses current shipped generated records, not recataloguing assigned sources.",
   "archive": {
     "purpose": "Lossless status compaction by immutable Git reference; no original evidence or Git history removed. Exact archived entries remain authoritative for dedupe, unresolved tasks, corrections and historic findings.",
@@ -10791,5 +10776,53 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ConversionEngine.lua#L359-L361",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/Database.lua#L2080-L2091"
     ]
+  },
+  "latest_dec12_gem_replacement_client_version_gate": {
+    "updated_at": "2026-12-12T03:59:27.457Z",
+    "finding": {
+      "kind": "isolated_current_client_version_gate_for_four_tww_gem_replacement_rules",
+      "recipeID": 434018,
+      "expansionID": 10,
+      "nodeIDs": [
+        98659,
+        98660,
+        98661,
+        98662
+      ],
+      "ruleClientVersion": "12.1.5",
+      "minimumBuild": 70783,
+      "declaredMilestoneBuild": 70961,
+      "comparisonClientVersion": "12.1.7",
+      "comparisonBuild": 71401,
+      "sourceBlobSHAs": {
+        "professionModels": "d47d782960da1b3110c3d92ba180db5e92a8db63",
+        "runtime": "90f4ac39bfa9f843476269b1f7ddd50df89ba44d"
+      },
+      "result": "All four existing generated rules require exact clientVersion 12.1.5. ProfessionRuleMatchesBuild rejects 12.1.7 even when the build is higher than both thresholds. Thus simply enabling the manual-only dispatch for live profiles would still leave all four out of scope in a 12.1.7/71401 context. Exact-version matching is a deliberate safeguard, not itself proof the rule must be broadened. PTR 12.1.7 indexed Sapphire and Onyx descriptions independently show the same declared 1% per point Amber replacement semantics; they do not establish server-side rates, current live milestones, all four effects, or at-cast eligibility. Wago exact node filtered 71401 request inaccessible.",
+      "test": {
+        "interpreter": "texlua, isolated manually transcribed exact finite and ProfessionRuleMatchesBuild functions; GetBuildInfo stub, four actual rule IDs and build/version metadata",
+        "assertionsPassed": 28,
+        "cases": [
+          "12.1.5/70782 reject",
+          "12.1.5/70783 accept",
+          "12.1.5/70961 accept",
+          "12.1.7/71401 reject",
+          "12.1.7/70961 reject",
+          "12.1.5/71401 accept",
+          "missing GetBuildInfo reject"
+        ],
+        "limitations": "No full addon resolver/valuation/tooltip execution, no client test, no new measured coefficients or probabilities."
+      },
+      "newNumericalAdmissions": 0
+    },
+    "source_links": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L31-L45",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ItemDBRuntime.lua#L65917-L65929",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/LootLiquidator/ProfessionModels.lua#L696-L713",
+      "https://www.wowhead.com/ptr/profession-trait/sapphire-98659",
+      "https://www.wowhead.com/ptr/profession-trait/onyx-98661",
+      "https://wago.tools/db2/TraitNode?build=12.1.7.71401&filter%5BID%5D=exact%3A98659&useHotfixes=1"
+    ],
+    "next": "Obtain build-pinned native trait-entry/effect data for all four 12.1.7 gem replacement nodes and 5/15 milestones (and any actual live scope evidence); compare with existing 12.1.5 rule provenance before requesting separate code review. Then replay actual resolver on live/offline/manual and source-profile cases without double adjustment. Do not relax exact-version gate globally or duplicate existing studies."
   }
 }
