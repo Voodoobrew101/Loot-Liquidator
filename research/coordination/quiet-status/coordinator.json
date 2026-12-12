@@ -1,8 +1,8 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-12T10:01:24.798Z",
-  "status": "active_new_capture_retention_scope_no_new_admissions",
+  "updated_at": "2026-12-12T11:03:44.915Z",
+  "status": "active_order_export_scope_screen_no_new_admissions",
   "task_ids": [
     "T0026",
     "T0039",
@@ -10,41 +10,38 @@
     "T0040"
   ],
   "exact_gaps_targeted": [
-    "Original complete-operation ledgers: determine retained raw salvage record coverage versus lifetime counts; no duplicate catalogue transcription."
+    "Original complete-operation ledgers with processing N, output Q/H and zero coverage, independent of order fulfillment and requested/delivered quality."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "sourceCommit": "e8e8b1f04f390fe4cfcf69aa1f2db50d1a50708c",
-      "retentionBlob": "5ff1232317aa7f7daa3faca211b897df6a8f3325",
-      "release": "1.3.1, 2026-11-25, file 9817224 (post-cutoff)",
-      "priorEvidence": [
-        "midnight-20261115-2314-001",
-        "midnight-20261119-1319-001"
-      ],
-      "finding": "Newly identified retention limitation relative to the inspected earlier records: Retention.Run drops expired salvage and order craft rows without folding them into the ordinary recipe aggregate. The raw crafts table is therefore a retention-window sample, not lifetime coverage. This is in the pinned public repository head; not independently verified in installed 1.3.1 package. Earlier Disenchant/CraftTracker/Salvage blobs are unchanged from the November 15 evidence, so no new capture cohort or repeat claim. Release 1.3.1 adds Journalator vendor correction and Forever character merge, not new Retail yield observations. Do not mix game flavours or infer full lifetime N, hit rates, rank variants or exact operation counts from a future aggregate. A genuine raw receipt within its verified window could still support a scoped source-reported mean subject to earlier capture/identity constraints. No new numerical admissions.",
+      "sourceCommit": "42fe5c36c2cf90c1814de26c005f98d7a001e0a3",
+      "version": "4.4.0; Interface 120107 in pinned TOC; installed package not verified",
+      "ledgerBlob": "fd2600352872b06054cd9eff85e78f4e6c00f386",
+      "craftedBlob": "c913f1cf4199160dde877e6de3d9eb8c64cff1ea",
+      "exportBlob": "0cd81c4c69761d719a60635ff2a656d49ee08222",
+      "csvColumns": 19,
+      "finding": "New candidate source screen: TrustCrafter ExportCSV joins placed and crafted order records, retaining side and order ID, item ID and requested/delivered quality. It omits processing spell/recipe ID, input identity/rank/count, produced units, material stacks, refunds, processing attempts and zero outcomes; exports include OPEN orders and the crafted ledger omits patron/NPC orders. Customer-order quality fulfillment is not processing outcome probability, and placed/crafted records must not be presumed independent across users. Order item_id identifies the requested/output item, not destroyed input. Private notes are explicitly included in export; do not solicit or ingest personal notes or names. Source static inspection only; no actual populated original export. No supported processing yield field or sample count gained.",
       "sourceLinks": [
-        "https://github.com/xLN1995/goblinomics/blob/e8e8b1f04f390fe4cfcf69aa1f2db50d1a50708c/Modules/Workshop/Retention.lua#L27-L47",
-        "https://www.curseforge.com/wow/addons/goblinomics-gold-economy-suite-and-tracker/files/9817224",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/database/research/v3-snapshot/research/v3/evidence/midnight/2026-11-15T2314-goblinomics-raw-capture-constraints.jsonl",
-        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/database/research/v3-snapshot/research/v3/evidence/midnight/2026-11-19T1319-goblinomics-v130-release-cohort-check.jsonl",
-        "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026"
+        "https://github.com/VaughanT31/TrustCrafter/blob/42fe5c36c2cf90c1814de26c005f98d7a001e0a3/TrustCrafter/Data/Ledger.lua#L130-L187",
+        "https://github.com/VaughanT31/TrustCrafter/blob/42fe5c36c2cf90c1814de26c005f98d7a001e0a3/TrustCrafter/Data/Crafted.lua#L6-L24",
+        "https://github.com/VaughanT31/TrustCrafter/blob/42fe5c36c2cf90c1814de26c005f98d7a001e0a3/TrustCrafter/TrustCrafter.toc",
+        "https://www.curseforge.com/wow/addons/trust-crafter/files/9931786"
       ],
       "newNumericalAdmissions": 0,
       "newIndependentCohorts": 0
     }
   ],
   "source_links": [
-    "https://github.com/xLN1995/goblinomics/blob/e8e8b1f04f390fe4cfcf69aa1f2db50d1a50708c/Modules/Workshop/Retention.lua#L27-L47",
-    "https://www.curseforge.com/wow/addons/goblinomics-gold-economy-suite-and-tracker/files/9817224",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/database/research/v3-snapshot/research/v3/evidence/midnight/2026-11-15T2314-goblinomics-raw-capture-constraints.jsonl",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/database/research/v3-snapshot/research/v3/evidence/midnight/2026-11-19T1319-goblinomics-v130-release-cohort-check.jsonl",
-    "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026"
+    "https://github.com/VaughanT31/TrustCrafter/blob/42fe5c36c2cf90c1814de26c005f98d7a001e0a3/TrustCrafter/Data/Ledger.lua#L130-L187",
+    "https://github.com/VaughanT31/TrustCrafter/blob/42fe5c36c2cf90c1814de26c005f98d7a001e0a3/TrustCrafter/Data/Crafted.lua#L6-L24",
+    "https://github.com/VaughanT31/TrustCrafter/blob/42fe5c36c2cf90c1814de26c005f98d7a001e0a3/TrustCrafter/TrustCrafter.toc",
+    "https://www.curseforge.com/wow/addons/trust-crafter/files/9931786"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "5068f0d9a1c4e571c87c0bf4b75c482357e6083b",
-  "verified_commit_sha": "e8e8b1f04f390fe4cfcf69aa1f2db50d1a50708c",
-  "verified_commit_sha_scope": "Pinned external public source, static inspection only; no installed package, live character, new numerical data or runtime test.",
-  "checked_research_branch_head_before_status_write": "ea8da6746bcafc9005fb5f50a410b8b35db99833",
+  "previous_checkpoint": "5a1b0daa58473c83bee207b61e1cecaad48fd9f5",
+  "verified_commit_sha": "42fe5c36c2cf90c1814de26c005f98d7a001e0a3",
+  "verified_commit_sha_scope": "Pinned external public source, static CSV and capture contract inspection only; no player data, installed package or runtime test.",
+  "checked_research_branch_head_before_status_write": "029865aeff96fa3ed72b701470e02726c6938253",
   "main_head_checked": "46f297c2d0da479b72a603d21ce36e0f8054b91a",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -70,36 +67,31 @@
         "conclusion": "success"
       },
       {
-        "head": "ea8da6746bcafc9005fb5f50a410b8b35db99833",
-        "run": 48959172039,
+        "head": "029865aeff96fa3ed72b701470e02726c6938253",
+        "run": 48964345887,
         "conclusion": "success"
       }
     ],
-    "researchPRs": {
-      "22": "closed unmerged",
-      "23": "closed unmerged"
-    },
     "workerResults": {
       "midnight": {
-        "completedUTC": "2026-12-12T09:11:27.743712Z",
-        "commit": "b342e1bc253d2aeaa4192ad2e5311e174eed8c00",
+        "completedUTC": "2026-12-12T10:11:30.460352Z",
+        "commit": "e8689f113298454005f84128a25facc821e9484d",
         "newCohorts": 0
       },
       "warWithin": {
-        "completedUTC": "2026-12-12T09:25:30.381512Z",
-        "commit": "045deb3ae5bc014084005af7735b4b5f1766c033",
+        "completedUTC": "2026-12-12T10:24:00.022771Z",
+        "commit": "9ec57e6628e6a8a4b74534ee06b5be90f6815d36",
         "newCohorts": 0
       },
       "dragonflight": {
-        "completedUTC": "2026-12-12T09:36:26.074971Z",
-        "commit": "8156bc739db1c8618d3c4d92dc2c2cbed982fcd6",
+        "completedUTC": "2026-12-12T10:30:43.139622Z",
+        "commit": "22ba0301d742ece3afbf788df3d411dd67031d34",
         "newCohorts": 0
       },
       "legacy": {
-        "completedUTC": "2026-12-12T09:42:47.057191Z",
-        "commit": "ea8da6746bcafc9005fb5f50a410b8b35db99833",
-        "newCohorts": 0,
-        "result": "Tradebook 1431 reported disenchants across 36 gear groups excluded as Forever-only with incomplete zero coverage; worker report, not independent replay"
+        "completedUTC": "2026-12-12T10:39:54.154899Z",
+        "commit": "029865aeff96fa3ed72b701470e02726c6938253",
+        "newCohorts": 0
       },
       "community": {
         "completedUTC": "2026-12-11T17:05:52.984954Z",
@@ -107,14 +99,15 @@
         "result": "No new/edited exports; #97 unsupported on main; no release."
       }
     },
-    "instructions": "Read main charter and integration plan/PASS-1 in bounded excerpts, current research README, evidence format, mechanics, role, queue, strategy/flags excerpts, current coordinator and build pipeline code excerpts. Compared changes since last coordinator commit: only four worker status files changed. No new evidence spot-check possible."
+    "instructions": "Read bounded excerpts of charter, pass plan, PASS-1, current README, evidence format, mechanics, queue, strategy, flags, master role and build pipeline. All five actual worker results retrieved; no new cohort to spot-check. Catalogue branches and PR statuses not independently refreshed this run; prior receipt retained unchanged."
   },
   "blockers": [
     "No authenticated current 12.1.7 ItemSparse rows or source hashes for 14 new 12.2.0 restrictions. Current live eligibility and actual runtime impact untested.",
     "No new independent operation ledger; specialization coefficients/version applicability unresolved from prior checkpoint.",
     "Disenchantry 1.3.7 was already screened; alternate CDN archive attempt failed DNS; not counted as new evidence.",
     "Exact filtered ItemSparse 284155 at builds 71423 and 71330 and direct live/PTR item pages inaccessible this run. No proof of current-build flags or game-side behavior. Full addon/compiler/tooltip not replayed.",
-    "No populated Goblinomics raw player data; prior capture censoring and newly identified expiry of raw salvage rows prevent assuming lifetime denominator. Installed 1.3.1 package not inspected. No new independent Retail completed-operation dataset found; broad web search non-exhaustive."
+    "No populated Goblinomics raw player data; prior capture censoring and newly identified expiry of raw salvage rows prevent assuming lifetime denominator. Installed 1.3.1 package not inspected. No new independent Retail completed-operation dataset found; broad web search non-exhaustive.",
+    "2026-12-12: TrustCrafter source exposes order fulfillment quality, not completed processing attempts or yields; no populated independent original receipt. Status file remains >256 KiB; no destructive compaction or unrelated changes."
   ],
   "exhausted_sources": [
     {
@@ -537,9 +530,14 @@
     {
       "url": "https://www.curseforge.com/wow/addons/goblinomics-gold-economy-suite-and-tracker/files/9817224",
       "reason": "2026-12-12 v1.3.1 post-cutoff release metadata inspected; existing capture source blobs match Nov 15 evidence. Reopen only on genuine new scoped raw player receipt or materially changed capture/retention contract, not same UI aggregates."
+    },
+    {
+      "url": "https://github.com/VaughanT31/TrustCrafter/blob/42fe5c36c2cf90c1814de26c005f98d7a001e0a3/TrustCrafter/Data/Ledger.lua#L130-L187",
+      "commit": "42fe5c36c2cf90c1814de26c005f98d7a001e0a3",
+      "reason": "19-column CSV and crafted ledger scoped; no processing denominators or produced material units. Reopen only with materially changed processing capture or genuine original processing receipt, not ordinary order quality rates."
     }
   ],
-  "next_concrete_step": "Seek genuinely new original Retail raw processing receipts with explicit capture interval, input variant/rank, completed operations and refunds; use archived Goblinomics raw rows only if available and source coverage known. Do not re-screen unchanged v1.3.1, older capture source or Forever Tradebook. Keep earlier native build/applicability blockers open until primary rows available.",
+  "next_concrete_step": "Seek genuinely new original Retail processing receipts with exact input variants, completed operations, material output stacks, refunds and capture coverage. Do not reuse crafting order quality statistics, expired salvage aggregates or unchanged Forever tables. Preserve unresolved exact-build native applicability and issue #97 adapter blocker; no new engineering outside assigned scope.",
   "publication_screen": {
     "date": "2026-12-12",
     "source": "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026",
@@ -11209,6 +11207,23 @@
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/database/research/v3-snapshot/research/v3/evidence/midnight/2026-11-15T2314-goblinomics-raw-capture-constraints.jsonl",
       "https://github.com/Voodoobrew101/Loot-Liquidator/blob/46f297c2d0da479b72a603d21ce36e0f8054b91a/database/research/v3-snapshot/research/v3/evidence/midnight/2026-11-19T1319-goblinomics-v130-release-cohort-check.jsonl",
       "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026"
+    ],
+    "newNumericalAdmissions": 0,
+    "newIndependentCohorts": 0
+  },
+  "latest_dec12_trustcrafter_order_export_scope": {
+    "sourceCommit": "42fe5c36c2cf90c1814de26c005f98d7a001e0a3",
+    "version": "4.4.0; Interface 120107 in pinned TOC; installed package not verified",
+    "ledgerBlob": "fd2600352872b06054cd9eff85e78f4e6c00f386",
+    "craftedBlob": "c913f1cf4199160dde877e6de3d9eb8c64cff1ea",
+    "exportBlob": "0cd81c4c69761d719a60635ff2a656d49ee08222",
+    "csvColumns": 19,
+    "finding": "New candidate source screen: TrustCrafter ExportCSV joins placed and crafted order records, retaining side and order ID, item ID and requested/delivered quality. It omits processing spell/recipe ID, input identity/rank/count, produced units, material stacks, refunds, processing attempts and zero outcomes; exports include OPEN orders and the crafted ledger omits patron/NPC orders. Customer-order quality fulfillment is not processing outcome probability, and placed/crafted records must not be presumed independent across users. Order item_id identifies the requested/output item, not destroyed input. Private notes are explicitly included in export; do not solicit or ingest personal notes or names. Source static inspection only; no actual populated original export. No supported processing yield field or sample count gained.",
+    "sourceLinks": [
+      "https://github.com/VaughanT31/TrustCrafter/blob/42fe5c36c2cf90c1814de26c005f98d7a001e0a3/TrustCrafter/Data/Ledger.lua#L130-L187",
+      "https://github.com/VaughanT31/TrustCrafter/blob/42fe5c36c2cf90c1814de26c005f98d7a001e0a3/TrustCrafter/Data/Crafted.lua#L6-L24",
+      "https://github.com/VaughanT31/TrustCrafter/blob/42fe5c36c2cf90c1814de26c005f98d7a001e0a3/TrustCrafter/TrustCrafter.toc",
+      "https://www.curseforge.com/wow/addons/trust-crafter/files/9931786"
     ],
     "newNumericalAdmissions": 0,
     "newIndependentCohorts": 0
