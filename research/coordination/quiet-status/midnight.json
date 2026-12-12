@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-12T02:16:00.833Z",
+  "updated_at": "2026-12-12T03:15:53.553Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -12107,7 +12107,8 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://eu.forums.blizzard.com/en/wow/t/loot-bugging-out/649398?page=2"
+    "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/CHANGELOG.md",
+    "https://eu.forums.blizzard.com/en/wow/t/can-i-disenchant-pvp-items/650183"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -28476,30 +28477,22 @@
         "specialization": null
       },
       "reason": "Direct official forum thread lines 83–88, Linxy post 36 on Dec 9, explicitly identifies EU affected players, a fix being worked on that night, and expected reappearance of items after freeing backpack space and relogging/reloading. Lines 21–28 include a separate mining/engineering weekly reward report, not a processing cohort. This newly retrieved statement narrows the previously known bag-observation integrity concern; does not confirm actual fix deployment, permanent loss, specific DE/prospect/mill effects or altered loot rates. Page 3 of this thread and page 6 of the related support thread failed direct retrieval. Do not label temporarily absent bag items as measured zeros; require reconciled operation receipts and actual event region/build/time where relevant."
-    }
-  ],
-  "next_concrete_step": "Seek new public original operation exports with actual 272246 item instance/bonus/ilvl and DE eligibility; then exact rank-specific 237362/237363 prospecting with 242608/242712 unlock, completed operations, per-output hits/totals/zeros, refunds, skill/spec/build; then Copper 237359/237361, Silver 237364/237365 and ten-herb milling. Revisit prior collectors only if an actual public payload changes; unknowns stay null.",
-  "commit_sha": null,
-  "verified_commit_sha": "937e7cc86f605cce300ab4fe27bb249548807aa1",
-  "commit_note": "Prior immutable checkpoint 937e7cc86f605cce300ab4fe27bb249548807aa1 matched current status blob 646a415276f395764e8104605600a28d7e76ddb1 exactly. A commit cannot contain its own SHA; verify this checkpoint by immutable read-back.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://eu.forums.blizzard.com/en/wow/t/loot-bugging-out/649398?page=2",
-      "screened_on": "2026-12-12T02:16:00.833Z",
+      "url": "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/CHANGELOG.md",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/bagplanner",
+        "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Disenchant.lua",
+        "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/DisenchantList.lua",
+        "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Core.lua"
+      ],
+      "screened_on": "2026-12-12T03:15:53.553Z",
       "task_ids": [
         "T0026",
-        "T0049",
-        "T0039",
-        "T0005",
-        "T0045"
+        "T0049"
       ],
-      "disposition": "verified_official_observation_integrity_context_not_processing_cohort",
+      "disposition": "excluded_new_release_delta_derived_values_and_mail_workflow_no_original_cohort",
       "source_reported": {
-        "published": "2026-12-09",
-        "official_post": 36,
-        "displayed_post_time": "7:09pm",
-        "region": "EU",
-        "fix_completed": null,
         "inputItemID": null,
         "outputItemID": null,
         "completed_casts": null,
@@ -28510,9 +28503,114 @@
         "actual_at_cast_ilvl": null,
         "actual_build": null,
         "skill": null,
-        "specialization": null
+        "specialization": null,
+        "release": "v1.6.1",
+        "published": "2026-12-11",
+        "source_commit": "5efaff014747018690f0200f3db755dbe4d635e8",
+        "previous_source_commit": "c1eb4a4e323d6fb210af566d87ffea50c363e90a",
+        "source_blobs": {
+          "Disenchant.lua": "55a7416cfd3dd8211599fd123a8136b9e630a4c5",
+          "DisenchantList.lua": "987af525f3b4042571b4f85714bd736b719e434a",
+          "Core.lua": "77955042e6d8fd402d651fc4a938e7d311887c4f",
+          "CHANGELOG.md": "8ead269a963fb4688e5cec50e3361e1a1022610d"
+        }
       },
-      "reason": "Direct official forum thread lines 83–88, Linxy post 36 on Dec 9, explicitly identifies EU affected players, a fix being worked on that night, and expected reappearance of items after freeing backpack space and relogging/reloading. Lines 21–28 include a separate mining/engineering weekly reward report, not a processing cohort. This newly retrieved statement narrows the previously known bag-observation integrity concern; does not confirm actual fix deployment, permanent loss, specific DE/prospect/mill effects or altered loot rates. Page 3 of this thread and page 6 of the related support thread failed direct retrieval. Do not label temporarily absent bag items as measured zeros; require reconciled operation receipts and actual event region/build/time where relevant."
+      "reason": "New Dec 11 versions 1.6.0/1.6.1 add mail-to-enchanter planning, tradability settings and Forever name handling. Compared current pinned source blobs to previously screened 1.5.0. Changed DE code still uses Auctionator DE_TABLE for Retail; cast/target tracking remains transient for marks and failures, not documented material receipts. No independent observed cohort in inspected files. Search index advertises 1.6.1; direct CurseForge cached description still 1.5.0, so release identity is established via pinned GitHub commit and changelog, not the cached project page. No participant SavedVariables inspected; example percentages and ranges are not measured."
+    },
+    {
+      "url": "https://eu.forums.blizzard.com/en/wow/t/can-i-disenchant-pvp-items/650183",
+      "screened_on": "2026-12-12T03:15:53.553Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_forever_only_question_no_observations",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "published": "2026-12-11",
+        "client": "Forever"
+      },
+      "reason": "Direct forum page lines 1–16 identifies Forever and asks whether PvP gear can be disenchanted; no answer or processing event, no item ID or numbers. Not Retail eligibility or yield evidence."
+    }
+  ],
+  "next_concrete_step": "Seek new public original operation exports with actual 272246 item instance/bonus/ilvl and DE eligibility; then exact rank-specific 237362/237363 prospecting with 242608/242712 unlock, completed operations, per-output hits/totals/zeros, refunds, skill/spec/build; then Copper 237359/237361, Silver 237364/237365 and ten-herb milling. Revisit prior collectors only if an actual public payload changes; unknowns stay null.",
+  "commit_sha": null,
+  "verified_commit_sha": "3d82c85429aa0e43e12820fcbeb9eccb7b848178",
+  "commit_note": "Prior immutable checkpoint 3d82c85429aa0e43e12820fcbeb9eccb7b848178 matched current status blob aaa2818143d1cd2233952cd9c1fdd7332f5a5970 exactly. A commit cannot contain its own SHA; verify the new checkpoint by immutable read-back.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/CHANGELOG.md",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/bagplanner",
+        "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Disenchant.lua",
+        "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/DisenchantList.lua",
+        "https://github.com/MiauwWare/BagPlanner/blob/5efaff014747018690f0200f3db755dbe4d635e8/Core.lua"
+      ],
+      "screened_on": "2026-12-12T03:15:53.553Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_release_delta_derived_values_and_mail_workflow_no_original_cohort",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "release": "v1.6.1",
+        "published": "2026-12-11",
+        "source_commit": "5efaff014747018690f0200f3db755dbe4d635e8",
+        "previous_source_commit": "c1eb4a4e323d6fb210af566d87ffea50c363e90a",
+        "source_blobs": {
+          "Disenchant.lua": "55a7416cfd3dd8211599fd123a8136b9e630a4c5",
+          "DisenchantList.lua": "987af525f3b4042571b4f85714bd736b719e434a",
+          "Core.lua": "77955042e6d8fd402d651fc4a938e7d311887c4f",
+          "CHANGELOG.md": "8ead269a963fb4688e5cec50e3361e1a1022610d"
+        }
+      },
+      "reason": "New Dec 11 versions 1.6.0/1.6.1 add mail-to-enchanter planning, tradability settings and Forever name handling. Compared current pinned source blobs to previously screened 1.5.0. Changed DE code still uses Auctionator DE_TABLE for Retail; cast/target tracking remains transient for marks and failures, not documented material receipts. No independent observed cohort in inspected files. Search index advertises 1.6.1; direct CurseForge cached description still 1.5.0, so release identity is established via pinned GitHub commit and changelog, not the cached project page. No participant SavedVariables inspected; example percentages and ranges are not measured."
+    },
+    {
+      "url": "https://eu.forums.blizzard.com/en/wow/t/can-i-disenchant-pvp-items/650183",
+      "screened_on": "2026-12-12T03:15:53.553Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_forever_only_question_no_observations",
+      "source_reported": {
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "published": "2026-12-11",
+        "client": "Forever"
+      },
+      "reason": "Direct forum page lines 1–16 identifies Forever and asks whether PvP gear can be disenchanted; no answer or processing event, no item ID or numbers. Not Retail eligibility or yield evidence."
     }
   ],
   "catalogue_checkpoint": {
@@ -28528,14 +28626,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "937e7cc86f605cce300ab4fe27bb249548807aa1",
+  "previous_verified_status_commit_sha": "3d82c85429aa0e43e12820fcbeb9eccb7b848178",
   "current_search_delta": {
     "channels": [
-      "Refreshed current research README, evidence format, mechanics, worker role and queue; prior immutable status matched.",
-      "Fresh searches by item and material name for current DE, ore prospecting, Diamond unlock and milling receipts across search indexes, player forums, Reddit, GitHub and video indexes, including Chinese-language queries. No post-cutoff original operation payload surfaced. Cardinalai/JD3K and existing market guides not re-transcribed.",
-      "New direct official EU forum statement on bag observation integrity; later pages inaccessible."
+      "Refreshed branch and read current README, evidence format, mechanics, worker role and queue; owner status matched previous immutable checkpoint.",
+      "Fresh post-cutoff searches by item/material name for DE, both Tin ranks, Diamond, Copper, Silver and milling, across broad web, Wowhead, Reddit, forum and addon/repository indexes. Cardinalai/JD3K, mutable spell aggregates and existing leveling/market guides not retranscribed.",
+      "Screened changed BagPlanner 1.6.1 source files at pinned SHA against already reviewed 1.5.0; newly indexed Forever PvP eligibility question directly inspected."
     ],
-    "result": "Zero new independent numerical cohorts or newly resolved at-cast item identities. Official EU bag issue context only, no verified fix deployment or processing-specific effect. No evidence JSONL, shared edit, catalogue duplication, release or schedule change.",
-    "new_unique_leads": 1
+    "result": "Zero new independent Retail numeric cohorts or resolved at-cast identities. BagPlanner changes are mail/mark workflow and derived Auctionator values; Forever question contains no observations. Direct CurseForge project view was stale relative to index; pinned source confirms release date/version. No original evidence JSONL, shared edits, recataloguing, release, or schedule changes.",
+    "new_unique_leads": 2
   }
 }
