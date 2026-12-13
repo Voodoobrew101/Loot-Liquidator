@@ -1,48 +1,41 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-13T14:01:32.104Z",
-  "status": "active_incremental_source_delta_no_new_retail_cohort",
+  "updated_at": "2026-12-13T15:02:00.703Z",
+  "status": "active_new_receipt_denominator_and_mask_traceability_gap",
   "task_ids": [
     "T0039",
+    "T0040",
+    "T0041",
+    "T0042",
     "T0045",
-    "T0022",
-    "T0044",
+    "T0048",
     "T0049"
   ],
   "exact_gaps_targeted": [
-    "T0039/T0045: obtain actual ranked output quantities, completed casts/zeros and refund basis; screen only changed source paths for new original receipts.",
-    "T0022/T0044/T0049: distinguish static availability/eligibility and UI state from observed operations and verified current variant."
+    "Source-to-compiled receipt attribution for explicitly scoped shared reported denominators and reviewed field masks; do not assign missing casts to unqualified quantities.",
+    "Original ranked, zero-inclusive completed processing receipts remain missing; no recataloguing."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "type": "incremental_source_delta_scope",
-      "source": "Molinari",
-      "revision": "67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
-      "commitsCompared": 6,
-      "changedFiles": [
-        ".luacheckrc",
-        "CHANGELOG.md",
-        "Molinari.toc",
-        "addon.lua",
-        "api/skill.lua"
-      ],
-      "newNumericalFields": 0,
-      "newRetailCohorts": 0
+      "type": "static_pipeline_receipt_traceability",
+      "newNumericFields": 0,
+      "newIndependentCohorts": 0,
+      "staticAssertions": 7,
+      "detailsKey": "latest_dec13_shared_denominator_and_mask_receipt_scope"
     }
   ],
   "source_links": [
-    "https://github.com/p3lim-wow/Molinari/compare/ce386e5e38ed212239d794f34e6fe4782093907a...67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
-    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/Molinari.toc",
-    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/addon.lua",
-    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/api/skill.lua",
-    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/CHANGELOG.md"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/ba0104cc7932f518ade226f018a8895c51242533/tools/research_build_review.py",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/ba0104cc7932f518ade226f018a8895c51242533/tools/research_v3_evidence.py",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/ba0104cc7932f518ade226f018a8895c51242533/tools/research_v3_to_baselines.py",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/ba0104cc7932f518ade226f018a8895c51242533/tools/reviewed_source_catalogue.py"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "ddf7769d0dfbdd3acf56d57a5b72edaf62fc3ac3",
-  "verified_commit_sha": "ea5b0a8874d57c789722d338a7f5c09eb43eabea",
-  "verified_commit_sha_scope": "Immutable pre-write research head; resulting status commit verified after update.",
-  "checked_research_branch_head_before_status_write": "ea5b0a8874d57c789722d338a7f5c09eb43eabea",
+  "previous_checkpoint": "07e5657e78a14c86c1e3d1359e9a4e553dc302fa",
+  "verified_commit_sha": "c7f913c89c8ac81e79a07e4d3df4b18d281caa74",
+  "verified_commit_sha_scope": "Immutable pre-write research head; resulting coordinator-only commit verified by exact read-back.",
+  "checked_research_branch_head_before_status_write": "c7f913c89c8ac81e79a07e4d3df4b18d281caa74",
   "main_head_checked": "ba0104cc7932f518ade226f018a8895c51242533",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -66,53 +59,54 @@
       "conclusion": "success"
     },
     "researchCI": {
-      "head": "ea5b0a8874d57c789722d338a7f5c09eb43eabea",
-      "run": 49116950506,
-      "conclusion": "success"
+      "head": "c7f913c89c8ac81e79a07e4d3df4b18d281caa74",
+      "run": 49123075588,
+      "conclusion": "success",
+      "scope": "Existing exact head, not rerun"
     },
     "integrationCI": {
       "head": "3d667d053db587c91401cfed7ecc56862b8340c9",
       "run": 41484262496,
-      "conclusion": "success",
-      "scope": "Existing run, not rerun"
+      "conclusion": "success"
     },
     "prs": {
       "22": {
-        "state": "closed"
+        "state": "closed",
+        "merged": false
       },
       "23": {
-        "state": "closed"
+        "state": "closed",
+        "merged": false
       }
     },
     "actualWorkerResults": {
       "midnight": {
-        "updated_at": "2026-12-13T13:08:19.734Z",
-        "statusBlob": "a765c328b6bf47a1c8035fc0f639f63fde4d25e5",
-        "result": "active_no_new_measured_cohort"
+        "updated_at": "2026-12-13T14:08:00.940Z",
+        "blob": "fc3f58b688bb85ea9a12b31132acbea141619db0",
+        "result": "Direct GoldGoblin item-link cross-expansion conflict corroborated, no new cohort"
       },
       "warWithin": {
-        "updated_at": "2026-12-13T13:24:17.317Z",
-        "statusBlob": "848b939b12392aac7a8142d358c78e45ecb05e2b",
-        "result": "active_no_new_independent_cohort"
+        "blob": "06421b2ca94143b40a6db3797430198ace4e1202",
+        "result": "No new original ranked receipt"
       },
       "dragonflight": {
-        "updated_at": "2026-12-13T13:35:00.852Z",
-        "statusBlob": "db7859e893a15df11b5a756ca872e27dff6e40ce",
-        "result": "No new independent processing observations"
+        "updated_at": "2026-12-13T14:26:33.320Z",
+        "blob": "bc98c592c5a4b2703c3623fe8d0c23f479f5074c",
+        "result": "No new independent observations"
       },
       "legacy": {
-        "updated_at": "2026-12-13T13:42:56.732Z",
-        "statusBlob": "a71e310939d921f28e7cb920b206a89effd73477",
-        "result": "active_awaiting_new_original_target_receipts"
+        "updated_at": "2026-12-13T14:42:17.282Z",
+        "blob": "711bc3ff1985ff0b1281b0b0b9f156d5c41b63b8",
+        "result": "No qualifying new numeric or identity fields"
       },
       "community": {
-        "commit": "ba0104cc7932f518ade226f018a8895c51242533",
+        "stateBlob": "cf705250a9760c465ca9192d712d1eda2c139460",
         "lastCompletedReview": "2026-12-12T17:05:42.611Z",
-        "result": "Read actual durable state; no new review claimed. Issue 97 remains transfer-format held."
+        "newIssueUpdatesSincePreviousCheckpoint": 0
       }
     },
-    "newTestsExecuted": 0,
-    "staticSourceInspection": true,
+    "staticSourceAssertions": 7,
+    "newNativeTestsExecuted": 0,
     "productionChanged": false,
     "scheduleChanged": false
   },
@@ -121,7 +115,8 @@
     "Previously identified rank-alternative receipt order issue remains unquantified; the 168-row raw screen does not exercise actual compiled receipts or all corrected rows.",
     "Original complete processing operation ledgers remain unavailable; existing issue 97 transport hold not bypassed.",
     "Coordinator size exceeds target; prior entries and archive preserved without compaction.",
-    "No genuinely new original operation data located in recent search or incremental Molinari source delta; no primary DB2 retrieval or runtime verification this run."
+    "No genuinely new original operation data located in recent search or incremental Molinari source delta; no primary DB2 retrieval or runtime verification this run.",
+    "New receipt/producer shared-denominator and field-mask mismatch is statically verified; actual affected corrected records and runtime impact unquantified. No new original operation logs in recent issue delta or targeted publication search."
   ],
   "exhausted_sources": [
     {
@@ -641,11 +636,11 @@
       "reason": "Six-commit incremental comparison inspected; only UI, skill name lookup, manifest and documentation changed. Reopen only on distinct processing data/extraction/capture revision or original receipt."
     }
   ],
-  "next_concrete_step": "Seek new original, independently attributable Retail operation-linked receipts or primary build-pinned rows; avoid unchanged market guides, Classic/Forever mirrors, and Molinari UI-only revisions unless a new receipt/eligibility or numerical data change appears. Existing source holds and separate engineering defects remain intact.",
+  "next_concrete_step": "Prioritize new original Retail operation receipts and exact primary build rows. Separate implementation review should run a pinned producer-vs-receipt fixture for unique and conflicting shared reported denominators and masked/unmasked fields, then quantify actual affected post-cutoff records without overriding terminal owner catalogue decisions. No code changes here.",
   "publication_screen": {
-    "date": "2026-12-12",
-    "source": "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026",
-    "finding": "December 11 Retail hotfix visible sections concern Talebound; no supported processing change found in retrieved excerpts. Separate Forever fixes not Retail evidence; no rate-change entry added. Not proof of absence of undocumented changes."
+    "checked_at": "2026-12-13T15:02:00.703Z",
+    "scope": "Recent December Retail processing-result queries and addon release discovery; known Disenchantry, Easy Disenchant, Sintezza and Forever sources already screened; no new independently attributable numeric source. No archive retrieval attempted.",
+    "newCohorts": 0
   },
   "archive": {
     "purpose": "Lossless status compaction by immutable Git reference; no original evidence or Git history removed. Exact archived entries remain authoritative for dedupe, unresolved tasks, corrections and historic findings.",
@@ -13950,5 +13945,50 @@
     "newIndependentCohorts": 0,
     "newBaselineAdmissions": 0,
     "limitations": "Static source delta only. No raw saved-variable files or primary DB2 rows retrieved, no live or offline runtime tests executed. Search not exhaustive."
+  },
+  "latest_dec13_shared_denominator_and_mask_receipt_scope": {
+    "checked_at": "2026-12-13T15:02:00.703Z",
+    "taskIDs": [
+      "T0039",
+      "T0040",
+      "T0041",
+      "T0042",
+      "T0045",
+      "T0048",
+      "T0049"
+    ],
+    "main": "ba0104cc7932f518ade226f018a8895c51242533",
+    "sourceBlobs": {
+      "tools/research_build_review.py": "e0ae3c25b634bb702af79654b439fdc100b5c3ae",
+      "tools/research_v3_evidence.py": "26e8cb596df6ff9eae63d4647795c5f5a7c0d2e5",
+      "tools/research_v3_to_baselines.py": "597fef07d1f604fa293ca863745fea6fa52d9759",
+      "tools/reviewed_source_catalogue.py": "a64ee5eceb1b68c2eed7830b2950355be2da4c35"
+    },
+    "sourceLinks": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/ba0104cc7932f518ade226f018a8895c51242533/tools/research_build_review.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/ba0104cc7932f518ade226f018a8895c51242533/tools/research_v3_evidence.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/ba0104cc7932f518ade226f018a8895c51242533/tools/research_v3_to_baselines.py",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/ba0104cc7932f518ade226f018a8895c51242533/tools/reviewed_source_catalogue.py"
+    ],
+    "findings": [
+      "New static receipt/producer mismatch: tools/research_v3_evidence.py lines 352–362 recovers a unique explicitly reported cohort denominator within the same eligible method/input/output/batch grouping; row_support at lines 136–154 accepts shared_casts for a row with reported basis and missing casts. tools/research_build_review.py lines 215–217 invokes row_support without that denominator. A valid shared-denominator contribution can therefore be classified as unresolved by the automatic receipt even when compiled; no assertion of cross-output denominator propagation.",
+      "Second mismatch: producer tools/research_v3_to_baselines.py build calls apply_reviewed_field_replacements; evidence aggregation ignores masked fields at lines 363–365. Automatic review builds its effective row set before that masking and calls raw row_support, so it can attribute a compiled field to a masked source row. Terminal catalogue receipts may supersede the automatic disposition; this is a traceability risk, not demonstrated gold or runtime loss.",
+      "Targeted screen of seven already existing post-cutoff source files (168 raw rows) found 102 rows with missing casts but physical quantities (80 Semicollin and 22 Goldsmith), all lacking a reported castsBasis. The remaining 66 had no missing-casts/quantity-or-hit candidates. These 102 are not eligible for the shared-denominator path solely on this screen; do not assign them inferred operations or hits. Actual affected corrected cohorts remain unquantified."
+    ],
+    "screen": {
+      "rawRows": 168,
+      "files": 7,
+      "missingCastsWithQuantitiesOrHits": 102,
+      "reportedBasisPresent": 0,
+      "newIndependentCohorts": 0,
+      "newNumericalAdmissions": 0
+    },
+    "validation": {
+      "staticSourceAssertions": 7,
+      "passed": true,
+      "nativePipelineExecuted": false,
+      "actualAffectedRowsVerified": false
+    },
+    "limitations": "Static read-only checks and scoped raw-row scan; no native build, runtime test, complete corrected-row census or actual receipt diff executed. No claim of scientific admission, production defect impact or new samples. Need isolated exact snapshot regression with shared denominator (unique and conflicting), masked field and surviving independent field, catalogue overrides and operation scope."
   }
 }
