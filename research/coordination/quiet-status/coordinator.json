@@ -1,83 +1,64 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-13T04:01:58.233Z",
-  "status": "active_changed_reference_table_non_retail_no_numeric_admission",
+  "updated_at": "2026-12-13T04:57:01.072Z",
+  "status": "active_new_source_reagent_membership_not_processing_evidence",
   "task_ids": [
-    "T0042",
-    "T0047",
-    "T0050",
-    "T0052"
+    "T0016",
+    "T0022",
+    "T0021",
+    "T0044",
+    "T0036",
+    "T0045"
   ],
   "exact_gaps_targeted": [
-    "Screen actual changed upstream table revision, not prior unchanged source; separate material identity, pricing normalization, reference probabilities and Retail applicability.",
-    "Seek new original complete processing logs; avoid duplicating cutoff catalogue or worker-held indexed leads."
+    "Determine if new Retail reagent membership source supplies actual conversion identity, rank-specific skill windows or numerical output evidence; distinguish absent membership from processing ineligibility.",
+    "Seek post-cutoff operation-linked logs; no recatalogue or reweighting of historical sources."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "external_reference_scope_delta",
-      "sourceRevision": "936539f136aa8c1092c99217b565ebfc5ef571b4",
-      "previousScreenedRevision": "eaf84f05df67a04513344ff6129df852a18a17eb",
-      "sourceBlobs": {
-        "previousData": "56b89f6a80ac64dfeb3ec06e83014fb7091a936b",
-        "data": "2b5c2d6ec29486198900e919a51f8dc2b0698b5e",
-        "disenchant": "a60a86403028dd37c25ca19d2d50196854720820",
-        "readme": "7ea6850b918d8a2bfa2050a5c1bfaee6092366d1",
-        "toc": "09564f60233db1a960d5aae729140eb1d669ce42"
+      "kind": "new_external_reagent_metadata_scope",
+      "sourceRevision": "b34661070c650ba2efc1fe1cea83d9fba139d3d7",
+      "sourceBuild": "12.1.5.70961",
+      "retailDataBlob": "da8ce49ffaa080e62a3985d535fece6bad42105a",
+      "retailTocBlob": "79d13cc2733c2ac251f5a4077e6c1dce1031b654",
+      "foreverTocBlob": "6f3b4eec6b4ef58d7a40d55febe91568efb9fa72",
+      "coreBlob": "8de6c558aed4b5c07f1620cc5d66a08b4a097ff0",
+      "sourceLinks": [
+        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/ProfessionReagents.toc",
+        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/ProfessionReagents_Camelot.toc",
+        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Data/Retail/Reagents.lua",
+        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Core/ProfessionReagents.lua",
+        "https://www.curseforge.com/wow/addons/profession-reagents"
+      ],
+      "parsedCounts": {
+        "distinctReagentIDs": 3051,
+        "professionAssociations": 7089,
+        "skillLines": 131,
+        "malformedAssociations": 0,
+        "unknownSkillLines": 0,
+        "duplicateItemIDs": 0,
+        "unknownRangeSentinels": 305,
+        "modernAssociations": 3713,
+        "modernNonzeroRanges": 3645
       },
-      "delta": {
-        "commits": 9,
-        "oldArmorBrackets": 8,
-        "newArmorBrackets": 8,
-        "newExplicitWeaponBrackets": 8,
-        "changedArmorBrackets": [
-          "31_35",
-          "41_45",
-          "51_55",
-          "56_60",
-          "61_65"
-        ],
-        "sourceClaimedForeverBuild": "1.60.1.70755",
-        "highBracketArmorProbabilities": [
-          75,
-          22,
-          3
-        ],
-        "highBracketWeaponProbabilities": [
-          22,
-          75,
-          3
-        ],
-        "readmeGenericArmor": [
-          75,
-          20,
-          5
-        ],
-        "readmeGenericWeapon": [
-          20,
-          75,
-          5
-        ],
-        "weapon26_30Essence": "greater_magic (not greater_astral)"
-      },
-      "scope": "Retail tag in listing is not evidence applicability. README explicitly targets Forever and Classic Era, table comments explicitly name Forever build. No source casts or observed histogram established. New numerical table fields are reference coefficients, not Retail observations. Three upper brackets contradict generic README probability split. For lesser essences coeff is normalized to greater-equivalent units, displayAvg is physical lesser units; never use the same coefficient with a lesser unit price or count both. Bag delta recorder has time window, positive-delta guard, mailbox and combine/split mitigation; no verified complete input-ranked zero-inclusive cohort from source code alone.",
+      "finding": "Retail TOC loads only reagent-use data; Forever TOC loads separate Enchanting and gathering tables. Retail data collapses item->profession:min:max, has no exact recipe, output ID/count, operation batch or observed cohort. Source API treats max=0 as unknown, not zero skill. README says modern recipes lack ranges, but 3645 of 3713 Dragon Isles/Khaz Algar/Midnight associations have nonzero displayed range; cannot treat displayed intervals as verified recipe skill-up windows or scaling coefficients. Two Midnight copper IDs 237359/237361 have identical Jewelcrafting 1–45 use ranges, not rank-specific prospecting output evidence. Saxifrage 191465 lists Alchemy/Cooking but no Inscription, so missing membership cannot exclude milling; Cobalt/Titanium show Mining membership without smelt identity. Source corroborates general profession use only, not new processing legality or numerical baseline. Forever DE values are Wowhead-derived per publisher, not independent cohorts. No package execution or original DB2 generator verification.",
       "newIndependentCohorts": 0,
       "newBaselineAdmissions": 0
     }
   ],
   "source_links": [
-    "https://github.com/Skyrider31/SalvageSniper/compare/eaf84f05df67a04513344ff6129df852a18a17eb...936539f136aa8c1092c99217b565ebfc5ef571b4",
-    "https://github.com/Skyrider31/SalvageSniper/blob/936539f136aa8c1092c99217b565ebfc5ef571b4/Data.lua#L195-L379",
-    "https://github.com/Skyrider31/SalvageSniper/blob/936539f136aa8c1092c99217b565ebfc5ef571b4/README.md#L3-L39",
-    "https://github.com/Skyrider31/SalvageSniper/blob/936539f136aa8c1092c99217b565ebfc5ef571b4/Disenchant.lua#L741-L812",
-    "https://github.com/Skyrider31/SalvageSniper/blob/936539f136aa8c1092c99217b565ebfc5ef571b4/SalvageSniper.toc",
-    "https://www.curseforge.com/wow/search?class=addons&page=1&pageSize=20&sortBy=creation+date&version=1.15.5"
+    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/ProfessionReagents.toc",
+    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/ProfessionReagents_Camelot.toc",
+    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Data/Retail/Reagents.lua",
+    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Core/ProfessionReagents.lua",
+    "https://www.curseforge.com/wow/addons/profession-reagents"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "c146dc2751783dd805131052000000760ac605d3",
-  "verified_commit_sha": "f84c967b0b52d3961b846664c266ebba96ac3d18",
-  "verified_commit_sha_scope": "Research head read immediately before status write, not new scientific or runtime validation.",
-  "checked_research_branch_head_before_status_write": "f84c967b0b52d3961b846664c266ebba96ac3d18",
+  "previous_checkpoint": "3ac7d022d2b53d650f2b49a7adced79c8c08c960",
+  "verified_commit_sha": "c10eedb401f51c6dde6be4f1fd03c9a8ee998199",
+  "verified_commit_sha_scope": "Research head checked before status write; no scientific or runtime validation implied.",
+  "checked_research_branch_head_before_status_write": "c10eedb401f51c6dde6be4f1fd03c9a8ee998199",
   "main_head_checked": "ba0104cc7932f518ade226f018a8895c51242533",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -101,9 +82,10 @@
       "conclusion": "success"
     },
     "researchCI": {
-      "head": "f84c967b0b52d3961b846664c266ebba96ac3d18",
-      "run": 49062902297,
-      "conclusion": "success"
+      "head": "c10eedb401f51c6dde6be4f1fd03c9a8ee998199",
+      "run": 49068014581,
+      "conclusion": "success",
+      "scope": "checked earlier research head"
     },
     "integrationCI": {
       "head": "3d667d053db587c91401cfed7ecc56862b8340c9",
@@ -122,34 +104,33 @@
     },
     "actualWorkerResults": {
       "midnight": {
-        "commit": "41d0c1a74b5512d58ed0dd4198768f3f11b49b7d",
-        "result": "No new numerical cohorts; corroborated prior battlefield-crate rule."
+        "commit": "94a8cb5f538b1a0f8c399f6d543b61e5b0180751",
+        "result": "Builds 71401/71423 share ItemDisenchantLoot schema; actual rows inaccessible; no new cohort."
       },
       "warWithin": {
-        "commit": "a92b8282967dfed386a7699ba7b0d1594eaf5927",
-        "result": "Two held index leads 237123,224744; no verified ranked outputs or denominator."
+        "commit": "9381ed6dd5f072779783915d5b8d7b0922dececc",
+        "result": "Eight searches, no new cohorts; 301 archived triage entries preserved; runtime and format blockers."
       },
       "dragonflight": {
-        "commit": "55231af6a2d5ae58fe02705e8bd0dd7110eb7a56",
-        "result": "No new independent cohorts; Turkish language search."
+        "commit": "81aea1232fda49c5ebcf29b8dd6662037de40548",
+        "result": "488 search-history entries preserved; no original operation logs."
       },
       "legacy": {
-        "commit": "f84c967b0b52d3961b846664c266ebba96ac3d18",
-        "result": "Three Forever-only collectors, no qualifying Retail measurements."
+        "commit": "c10eedb401f51c6dde6be4f1fd03c9a8ee998199",
+        "result": "Disenchantrix 1.3.0 Forever only; archive access unresolved."
       },
       "community": {
         "commit": "ba0104cc7932f518ade226f018a8895c51242533",
-        "result": "No changed export; #97 still unsupported format; publication approval pending."
+        "result": "No changed exports; #97 unsupported; approval pending."
       }
     },
-    "pipeline": "Current main build review and preparation tools read; existing 731-source CLOSED_VERIFIED_CURRENT_PIPELINE receipt observed, not replayed. No runtime or build tests executed.",
+    "pipeline": "Current main preparation/review code and current catalogue closure receipt retrieved; no build or runtime rerun.",
     "newIndependentCohorts": 0,
     "newBaselineAdmissions": 0
   },
   "blockers": [
-    "No original Retail cast receipts or new unconditional means located by new publication search.",
-    "SalvageSniper changed upstream numerical table explicitly scoped to Forever/Classic Era; no Retail applicability or independent original denominator established. No package or live runtime test.",
-    "War Within index-only leads remain held; worker requested no repeat without original ranked tables. #97 format blocker per community report."
+    "New Retail membership dataset lacks exact recipes, quantities, batch and observed outputs; generator/primary DB2 not independently verified. No package or live test.",
+    "No new operation-linked complete receipts surfaced; worker export-format blocker #97 remains."
   ],
   "exhausted_sources": [
     {
@@ -619,9 +600,13 @@
     {
       "url": "https://playfulls.com/market/disenchant/",
       "reason": "Dec 12 calculator explicitly WoW Forever; not Retail, no pricing or yield transfer."
+    },
+    {
+      "url": "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Data/Retail/Reagents.lua",
+      "reason": "Pinned 1.03 source parsed 3051 item rows/7089 profession associations; not operation identities or verified skill windows; Forever yield tables segregated. Reopen only for exact source recipe/processing metadata or original Retail operation data."
     }
   ],
-  "next_concrete_step": "Seek new original published Retail operation-linked receipts, exact input/output ranks and zero-inclusive denominator or explicit unconditional mean. Reopen SalvageSniper only on genuinely Retail-specific source with original cohort and capture provenance; do not import changed Forever table or repeatedly screen unchanged code.",
+  "next_concrete_step": "Seek newly published Retail operation-linked receipts with exact item/recipe and input/output rank, denominators or explicit unconditional means. Do not repeat reagent-membership scan; resolve documented producer or data change before reopening.",
   "publication_screen": {
     "date": "2026-12-12",
     "source": "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026",
@@ -13471,6 +13456,36 @@
       "weapon26_30Essence": "greater_magic (not greater_astral)"
     },
     "scope": "Retail tag in listing is not evidence applicability. README explicitly targets Forever and Classic Era, table comments explicitly name Forever build. No source casts or observed histogram established. New numerical table fields are reference coefficients, not Retail observations. Three upper brackets contradict generic README probability split. For lesser essences coeff is normalized to greater-equivalent units, displayAvg is physical lesser units; never use the same coefficient with a lesser unit price or count both. Bag delta recorder has time window, positive-delta guard, mailbox and combine/split mitigation; no verified complete input-ranked zero-inclusive cohort from source code alone.",
+    "newIndependentCohorts": 0,
+    "newBaselineAdmissions": 0
+  },
+  "latest_dec13_professionreagents_membership_scope": {
+    "kind": "new_external_reagent_metadata_scope",
+    "sourceRevision": "b34661070c650ba2efc1fe1cea83d9fba139d3d7",
+    "sourceBuild": "12.1.5.70961",
+    "retailDataBlob": "da8ce49ffaa080e62a3985d535fece6bad42105a",
+    "retailTocBlob": "79d13cc2733c2ac251f5a4077e6c1dce1031b654",
+    "foreverTocBlob": "6f3b4eec6b4ef58d7a40d55febe91568efb9fa72",
+    "coreBlob": "8de6c558aed4b5c07f1620cc5d66a08b4a097ff0",
+    "sourceLinks": [
+      "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/ProfessionReagents.toc",
+      "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/ProfessionReagents_Camelot.toc",
+      "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Data/Retail/Reagents.lua",
+      "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Core/ProfessionReagents.lua",
+      "https://www.curseforge.com/wow/addons/profession-reagents"
+    ],
+    "parsedCounts": {
+      "distinctReagentIDs": 3051,
+      "professionAssociations": 7089,
+      "skillLines": 131,
+      "malformedAssociations": 0,
+      "unknownSkillLines": 0,
+      "duplicateItemIDs": 0,
+      "unknownRangeSentinels": 305,
+      "modernAssociations": 3713,
+      "modernNonzeroRanges": 3645
+    },
+    "finding": "Retail TOC loads only reagent-use data; Forever TOC loads separate Enchanting and gathering tables. Retail data collapses item->profession:min:max, has no exact recipe, output ID/count, operation batch or observed cohort. Source API treats max=0 as unknown, not zero skill. README says modern recipes lack ranges, but 3645 of 3713 Dragon Isles/Khaz Algar/Midnight associations have nonzero displayed range; cannot treat displayed intervals as verified recipe skill-up windows or scaling coefficients. Two Midnight copper IDs 237359/237361 have identical Jewelcrafting 1–45 use ranges, not rank-specific prospecting output evidence. Saxifrage 191465 lists Alchemy/Cooking but no Inscription, so missing membership cannot exclude milling; Cobalt/Titanium show Mining membership without smelt identity. Source corroborates general profession use only, not new processing legality or numerical baseline. Forever DE values are Wowhead-derived per publisher, not independent cohorts. No package execution or original DB2 generator verification.",
     "newIndependentCohorts": 0,
     "newBaselineAdmissions": 0
   }
