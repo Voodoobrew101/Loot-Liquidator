@@ -1,50 +1,48 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-13T12:59:47.579Z",
-  "status": "active_new_source_scope_screen_no_qualifying_retail_cohort",
+  "updated_at": "2026-12-13T14:01:32.104Z",
+  "status": "active_incremental_source_delta_no_new_retail_cohort",
   "task_ids": [
+    "T0039",
+    "T0045",
     "T0022",
     "T0044",
-    "T0045",
-    "T0039"
+    "T0049"
   ],
   "exact_gaps_targeted": [
-    "T0022/T0044: original Retail prospecting operations, exact output units and refunds; distinguish bag counts and Classic action lists from completed operations.",
-    "T0045/T0039: original ranked milling/prospecting receipts, actual operation/input denominator, skill and observed output allocation; do not transfer Classic batch size."
+    "T0039/T0045: obtain actual ranked output quantities, completed casts/zeros and refund basis; screen only changed source paths for new original receipts.",
+    "T0022/T0044/T0049: distinguish static availability/eligibility and UI state from observed operations and verified current variant."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "type": "new_source_scope_exclusions",
-      "projects": [
-        {
-          "name": "ProspectHelper",
-          "revision": "04a4a23f00cc2339f78b4104cb49107d3d9d9bc1",
-          "coreBlob": "49986eb5bc0efa395767048dadcf165359ff46b9"
-        },
-        {
-          "name": "MillHelper",
-          "revision": "95cc12fbbbcbedbbcd30ca2d9e266eb53a0b93ef",
-          "coreBlob": "16e17aa8089b836b0c51575cfb45ade5f7e1e4f0"
-        }
+      "type": "incremental_source_delta_scope",
+      "source": "Molinari",
+      "revision": "67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+      "commitsCompared": 6,
+      "changedFiles": [
+        ".luacheckrc",
+        "CHANGELOG.md",
+        "Molinari.toc",
+        "addon.lua",
+        "api/skill.lua"
       ],
-      "newRetailCohorts": 0,
-      "newNumericalFields": 0
+      "newNumericalFields": 0,
+      "newRetailCohorts": 0
     }
   ],
   "source_links": [
-    "https://github.com/Pirson-s-Addons/ProspectHelper/blob/04a4a23f00cc2339f78b4104cb49107d3d9d9bc1/README.md",
-    "https://github.com/Pirson-s-Addons/ProspectHelper/blob/04a4a23f00cc2339f78b4104cb49107d3d9d9bc1/ProspectHelper.toc",
-    "https://github.com/Pirson-s-Addons/ProspectHelper/blob/04a4a23f00cc2339f78b4104cb49107d3d9d9bc1/Core/ProspectHelper.lua",
-    "https://github.com/Pirson-s-Addons/MillHelper/blob/95cc12fbbbcbedbbcd30ca2d9e266eb53a0b93ef/README.md",
-    "https://github.com/Pirson-s-Addons/MillHelper/blob/95cc12fbbbcbedbbcd30ca2d9e266eb53a0b93ef/MillHelper.toc",
-    "https://github.com/Pirson-s-Addons/MillHelper/blob/95cc12fbbbcbedbbcd30ca2d9e266eb53a0b93ef/Core/MillHelper.lua"
+    "https://github.com/p3lim-wow/Molinari/compare/ce386e5e38ed212239d794f34e6fe4782093907a...67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/Molinari.toc",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/addon.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/api/skill.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/CHANGELOG.md"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "a0d5b7407d6e49eaf224e9f428db5a72dc497e27",
-  "verified_commit_sha": "619a0612a7616c8454c932bf0f3c883d94073fe8",
-  "verified_commit_sha_scope": "Immutable pre-write head inspected; resulting coordinator commit verified separately.",
-  "checked_research_branch_head_before_status_write": "619a0612a7616c8454c932bf0f3c883d94073fe8",
+  "previous_checkpoint": "ddf7769d0dfbdd3acf56d57a5b72edaf62fc3ac3",
+  "verified_commit_sha": "ea5b0a8874d57c789722d338a7f5c09eb43eabea",
+  "verified_commit_sha_scope": "Immutable pre-write research head; resulting status commit verified after update.",
+  "checked_research_branch_head_before_status_write": "ea5b0a8874d57c789722d338a7f5c09eb43eabea",
   "main_head_checked": "ba0104cc7932f518ade226f018a8895c51242533",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -68,50 +66,49 @@
       "conclusion": "success"
     },
     "researchCI": {
-      "head": "619a0612a7616c8454c932bf0f3c883d94073fe8",
-      "run": 49110480969,
+      "head": "ea5b0a8874d57c789722d338a7f5c09eb43eabea",
+      "run": 49116950506,
       "conclusion": "success"
     },
     "integrationCI": {
       "head": "3d667d053db587c91401cfed7ecc56862b8340c9",
       "run": 41484262496,
       "conclusion": "success",
-      "scope": "Existing pull_request run; not rerun"
+      "scope": "Existing run, not rerun"
     },
     "prs": {
       "22": {
-        "state": "closed",
-        "merged": false
+        "state": "closed"
       },
       "23": {
-        "state": "closed",
-        "merged": false
+        "state": "closed"
       }
     },
     "actualWorkerResults": {
       "midnight": {
-        "updated_at": "2026-12-13T12:08:38.555Z",
-        "statusBlob": "1eabb9083c4bf55c0bd458f6cb47c5723a344841",
-        "result": "No new measured cohort"
+        "updated_at": "2026-12-13T13:08:19.734Z",
+        "statusBlob": "a765c328b6bf47a1c8035fc0f639f63fde4d25e5",
+        "result": "active_no_new_measured_cohort"
       },
       "warWithin": {
-        "updated_at": "2026-12-13T12:25:13.268Z",
-        "statusBlob": "fa72d5afd783ec0228f7068f77fdc97926954dd6",
-        "result": "No new independent cohort"
+        "updated_at": "2026-12-13T13:24:17.317Z",
+        "statusBlob": "848b939b12392aac7a8142d358c78e45ecb05e2b",
+        "result": "active_no_new_independent_cohort"
       },
       "dragonflight": {
-        "updated_at": "2026-12-13T12:28:59.009Z",
-        "statusBlob": "842c5dd69d145c3e9240c4e70da97caf08a3aa14",
-        "result": "No new independent processing evidence; duplicate gear vector"
+        "updated_at": "2026-12-13T13:35:00.852Z",
+        "statusBlob": "db7859e893a15df11b5a756ca872e27dff6e40ce",
+        "result": "No new independent processing observations"
       },
       "legacy": {
-        "updated_at": "2026-12-13T12:37:58.111Z",
-        "statusBlob": "1027cbf4d3c6247fc88f39722031b140242f87ee",
-        "result": "Awaiting new exact target receipts"
+        "updated_at": "2026-12-13T13:42:56.732Z",
+        "statusBlob": "a71e310939d921f28e7cb920b206a89effd73477",
+        "result": "active_awaiting_new_original_target_receipts"
       },
       "community": {
         "commit": "ba0104cc7932f518ade226f018a8895c51242533",
-        "result": "Dec 12 durable daily-state read; no new publication authorization or intake disposition claimed"
+        "lastCompletedReview": "2026-12-12T17:05:42.611Z",
+        "result": "Read actual durable state; no new review claimed. Issue 97 remains transfer-format held."
       }
     },
     "newTestsExecuted": 0,
@@ -123,8 +120,8 @@
     "Mana Lily primary DB2 rows/generation provenance and actual output allocation/skill threshold remain unverified; generated VoidProf catalogue corroborates existing ordered identity only.",
     "Previously identified rank-alternative receipt order issue remains unquantified; the 168-row raw screen does not exercise actual compiled receipts or all corrected rows.",
     "Original complete processing operation ledgers remain unavailable; existing issue 97 transport hold not bypassed.",
-    "Newly screened Classic-only helper projects supply no Retail operation ledger; no new qualifying player receipts located.",
-    "Coordinator size exceeds target; prior entries and archive preserved without compaction."
+    "Coordinator size exceeds target; prior entries and archive preserved without compaction.",
+    "No genuinely new original operation data located in recent search or incremental Molinari source delta; no primary DB2 retrieval or runtime verification this run."
   ],
   "exhausted_sources": [
     {
@@ -638,9 +635,13 @@
     {
       "url": "https://github.com/Pirson-s-Addons/MillHelper/tree/95cc12fbbbcbedbbcd30ca2d9e266eb53a0b93ef",
       "reason": "1.12 Classic-only manifests and core bag-selection paths; no outcome ledger in inspected core. Reopen only with distinct Retail capture and original outcomes."
+    },
+    {
+      "url": "https://github.com/p3lim-wow/Molinari/compare/ce386e5e38ed212239d794f34e6fe4782093907a...67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+      "reason": "Six-commit incremental comparison inspected; only UI, skill name lookup, manifest and documentation changed. Reopen only on distinct processing data/extraction/capture revision or original receipt."
     }
   ],
-  "next_concrete_step": "Seek genuinely new original Retail operation exports or build-pinned primary quality rows via an accessible new route; require actual target/output identities and explicitly reported denominators or supported means. Existing ranked receipt defect remains separate engineering scope; do not repeat synthetic fixtures or reopen the owner cutoff catalogue. Do not revisit Classic helpers unless a distinct Retail client capture and original outcome data appears.",
+  "next_concrete_step": "Seek new original, independently attributable Retail operation-linked receipts or primary build-pinned rows; avoid unchanged market guides, Classic/Forever mirrors, and Molinari UI-only revisions unless a new receipt/eligibility or numerical data change appears. Existing source holds and separate engineering defects remain intact.",
   "publication_screen": {
     "date": "2026-12-12",
     "source": "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026",
@@ -13906,5 +13907,48 @@
     "newIndependentCohorts": 0,
     "newBaselineAdmissions": 0,
     "limitations": "Static source inspection only; did not execute either addon, inspect packaged archives, or verify every auxiliary module. Search of manifest and archived/current coordinator text is a scoped dedupe check, not exhaustive worker evidence search."
+  },
+  "latest_dec13_molinari_storage_ui_delta": {
+    "checkedAt": "2026-12-13T14:01:32.104Z",
+    "taskIDs": [
+      "T0039",
+      "T0045",
+      "T0022",
+      "T0044",
+      "T0049"
+    ],
+    "scope": "Incremental source revision inspection, not re-review of unchanged Molinari extraction or owner cutoff corpus.",
+    "sourceBase": "ce386e5e38ed212239d794f34e6fe4782093907a",
+    "sourceHead": "67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+    "commitsAhead": 6,
+    "changedFiles": [
+      ".luacheckrc",
+      "CHANGELOG.md",
+      "Molinari.toc",
+      "addon.lua",
+      "api/skill.lua"
+    ],
+    "sourceBlobs": {
+      "toc": "c82c374fdc58055ebe9eb319c1f5e937e9ad5e79",
+      "addon": "20979acaf2c66044e9857a82c6e0b8f3b795b7f3",
+      "skill": "ea67737b6494ea53c9ad5833c4ef431dd467ee44",
+      "changelog": "d586211583237d3ce6aedd737b93a38ce8a3af0d"
+    },
+    "findings": [
+      "Exact compare reports six new commits and no changed data or extraction files. Prior 12.2.0.71330 14-ID restriction evidence remains unchanged and not promoted to current Retail eligibility.",
+      "Manifest drops MolinariDB2 from declared SavedVariables, retaining MolinariDB3. This is a storage declaration change, not evidence of any observed operation count or loss of specific historical observations.",
+      "Inspected changed addon.lua lines concern action button/glow/visibility/attributes; skill API changes replace old spell-name fallback with C_Spell.GetSpellName. No new processing yield or completed-operation ledger in the inspected changes. No game execution or full auxiliary module audit.",
+      "Recent published-source searches surfaced already documented market guides and Forever-only reports; exact URL slugs checked against current and archived coordinator and not counted as new studies. Search of changed issues since Dec 12 returned none. No new original numerical cohort located."
+    ],
+    "sourceLinks": [
+      "https://github.com/p3lim-wow/Molinari/compare/ce386e5e38ed212239d794f34e6fe4782093907a...67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+      "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/Molinari.toc",
+      "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/addon.lua",
+      "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/api/skill.lua",
+      "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/CHANGELOG.md"
+    ],
+    "newIndependentCohorts": 0,
+    "newBaselineAdmissions": 0,
+    "limitations": "Static source delta only. No raw saved-variable files or primary DB2 rows retrieved, no live or offline runtime tests executed. Search not exhaustive."
   }
 }
