@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-13T01:42:07.114Z",
+  "updated_at": "2026-12-13T02:37:46.566Z",
   "status": "active_awaiting_new_original_target_receipts",
   "task_ids": [
     "T0047",
@@ -20,23 +20,22 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/craftonomics/files/10252086",
+    "https://github.com/FallenShard/PrettyTooltip/commit/052482d64871c0fe954ff238e1b9912fa4baa861",
+    "https://github.com/FallenShard/PrettyTooltip/blob/052482d64871c0fe954ff238e1b9912fa4baa861/Data/Disenchant.lua",
+    "https://github.com/FallenShard/PrettyTooltip/issues/79",
+    "https://github.com/FallenShard/PrettyTooltip/issues/79#issuecomment-7664503147",
+    "https://github.com/mwdennis/SuffixSniper/commit/cd369967c84aeca96510670a88ed9d1735c217d6",
+    "https://github.com/robpaolella/bureaucracy-forever-addon/commit/9e93123dbfea5eae19dc9d8e6ff0017202b04005",
     "https://github.com/Archydude/Craftonomics/commit/f3e8d0d9a0eeca1ce1c537410356b4214a826241",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Ledger.lua",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/SessionLog.lua",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Gone.lua",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/LedgerWindow.lua",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Results.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-13T00%3A42%3A37Z"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-13T01%3A42%3A07Z"
   ],
-  "numeric_summary": "No new qualifying Retail numerical fields. Craftonomics 5.42.0 adds a potentially useful Retail processing recorder, but timing-derived zeros, omitted persistent operationID, bounded session coverage and incomplete DE input linkage require receipt-level review.",
+  "numeric_summary": "No new qualifying Retail numeric fields. PrettyTooltip 1.5.5 corrects a Forever-only static tooltip reference to align with Auctionator, without observed N/H/Q. No independent source cohort.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Eight named Northrend inputs × two raw publisher counts with matching displayed denominators; held, not authenticated casts/hits/quantities or independent cohorts. No admitted evidence changed.",
-  "verified_parent_sha": "e20adaa08878cd089cc3e6111f24e341605da5da",
-  "verified_commit_sha": "247f946d9d23734cf1139ff065fd16fc63c561f9",
-  "commit_note": "Previous owned status commit 247f946d read back with same blob at refreshed head; this run's commit verification is external to its own content.",
+  "verified_parent_sha": "b32611d8d15300dee6d1d1ac122889392352b629",
+  "verified_commit_sha": "1c6dbd479c3687da962917a7e1c394a027c93c53",
+  "commit_note": "Previous owned status commit 1c6dbd4 verified changed only legacy.json and same blob at refreshed head. This run's commit verification is external to its own content.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -5370,10 +5369,25 @@
       ],
       "disposition": "New Retail processing recorder source audited; acquisition lead only, no original target observations",
       "reason": "Refreshed immutable head e20adaa08878cd089cc3e6111f24e341605da5da and read all five v3 files; T0053 remains done. New post-cutoff acquisition lead, not a measurement: Craftonomics 5.42.0 released Dec 12, file 10252086 (Retail 12.1.7/Forever 1.60.1), pinned original commit f3e8d0d9a0eeca1ce1c537410356b4214a826241. Processing.lua blob 2607354628010796da06d884c82f370022ff1197 groups result packets by positive operationID, creates synthetic keys when absent, captures salvage input ID/link and schematic quantity, subtracts returned reagent units, groups output IDs/ranks/units, and records a purported empty operation 0.60 seconds after matching spell success if no packet marked received; packet flush 0.35s and FIFO recipe-only matching mean delayed packets or multiple packets could create false zeros or split operations. Not independently live-tested. The finalized op does not persist the original operationID, raw packets, exact collection skill/spec/build/hotfix. Ledger.lua a2a817ffa22fc96d7afa8baf8d917f4da62a2b66 lines 1661–1720 persists process rows (nominal row cast count 1, net input IDs/quantities, output ID/rank/quantity, primary input ID) but omits raw refund vector and full link; duplicated craft accounting rows must not count as more observations. SessionLog.lua 93439ab2800d98e041698150ed00aebc223da1ef stores inputs, outputs and returned units in chronological records, bounded at 500 across all operation types and reset on fresh login/manual reset; no persistent unique operationID. DE still uses Gone.lua bce001ef3aa6575a6ed6adc2c4b613e9e75c6362 tracked crafted-item bag decrease and loot window correlation; Ledger.RecordDisenchant rejects empty loot (line 1729), and session DE sourceID can be absent for looted gear. Thus arbitrary Warmaul/Bloodfist/Resonating variants and zero-inclusive DE not established. Processing CSV exists but raw SavedVariables/session receipt with complete coverage and provenance preferable. No actual target cohort or source export found; both owner issue delta since 00:42:37Z and Craftonomics issue search returned empty. Fresh named target/collector searches returned market pages, known collectors, or this release; no repeated weighting or prices retained. No new qualifying target IDs, N/H/Q, zeros, histograms, net inputs/refunds, exact itemLink or skill/spec/build/hotfix. Disenchantry archive still unexamined; no repeated download. No evidence JSONL, game actions, code, catalogue, production or schedule changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://github.com/FallenShard/PrettyTooltip/commit/052482d64871c0fe954ff238e1b9912fa4baa861",
+        "https://github.com/FallenShard/PrettyTooltip/blob/052482d64871c0fe954ff238e1b9912fa4baa861/Data/Disenchant.lua",
+        "https://github.com/FallenShard/PrettyTooltip/issues/79",
+        "https://github.com/FallenShard/PrettyTooltip/issues/79#issuecomment-7664503147",
+        "https://github.com/mwdennis/SuffixSniper/commit/cd369967c84aeca96510670a88ed9d1735c217d6",
+        "https://github.com/robpaolella/bureaucracy-forever-addon/commit/9e93123dbfea5eae19dc9d8e6ff0017202b04005",
+        "https://github.com/Archydude/Craftonomics/commit/f3e8d0d9a0eeca1ce1c537410356b4214a826241",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-13T01%3A42%3A07Z"
+      ],
+      "disposition": "New Forever-only static reference correction and accounting/raid changes; no qualifying Retail target receipt",
+      "reason": "Refreshed immutable instruction/queue head b32611d8d15300dee6d1d1ac122889392352b629; fetched all five required v3 documents. T0053 remains done. New original upstream delta PrettyTooltip 1.5.5 commit 052482d64871c0fe954ff238e1b9912fa4baa861 (Dec 13 00:55:12Z), Data/Disenchant.lua blob 515c17a2f45307d5a1c8c5f3f18f53f486d88ab5, explicitly Forever-only and excluded by Retail TOC. Issue 79 compares two tooltip estimates for Greater Astral Essence 11082 versus Greater Magic Essence 10939, not observed drops. Author confirms alignment toward Auctionator at 02:36:27Z, not empirical correction. Static level 26–30 uncommon weapon reference now has 10939 stack 1 or 2 at 37.5% each, 11083 stack 1 or 2 at 10% each, 11084 stack 1 at 5%; no source cast denominator or observed histogram, test fixtures synthetic, no Retail or TBC target applicability. No transfer of these coefficients. SuffixSniper 0.1.44 cd369967 only changes combined vendored/disenchanted accounting display; not loot tracking. Bureaucracy Forever 9e93123d awards loot to designated disenchant/bank recipient; award is not a completed disenchant. Craftonomics upstream still at previously screened f3e8d0d9 and no new issue receipts. Owner issue delta since 01:42:07Z empty. Fresh date-bounded named target and collector searches across Wowhead, Reddit, Blizzard, CurseForge and GitHub yielded markets, historical references, previous collector families or non-Retail data; no new independent target receipt. Disenchantry archive remains uninspected; no repeated download. No new qualifying 24995/25003/30364/36909/23424/36910/13866 input/output mappings, completed N, H/Q, zero-inclusive outcomes, conditional histograms, net inputs/refunds, held itemLink or collection skill/spec/build/hotfix. No evidence JSONL, game actions, prices, code, catalogue, production or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek independently published Craftonomics 5.42.0+ raw Retail processing/session receipts for Cobalt 36909 and Fel Iron 23424 with actual operation linkage, complete coverage, net inputs/refunds and output stacks; verify zero and multi-packet timing, distinguish ledger process rows from derivative craft rows, do not treat bounded session log as full history. Continue independent exact-itemLink Warmaul 24995 and matching gear receipts. Disenchantry only if genuinely new binary route. T0053 done; no duplicate catalogue or exhausted aggregate work.",
+  "next_concrete_step": "Seek new independent Retail exact-itemLink DE receipts for Warmaul 24995 and matching gear; prioritize raw Craftonomics 5.42.0+ processing/session exports for Cobalt 36909 and Fel Iron 23424 with operation linkage, complete coverage, net inputs/refunds and output stacks, validate timing-derived zero flags and exclude derivative craft accounting. Only revisit Disenchantry if a genuinely new archive route or raw observation appears. T0053 done; do not duplicate catalogue or aggregate cohorts.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -5382,19 +5396,18 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/craftonomics/files/10252086",
+    "https://github.com/FallenShard/PrettyTooltip/commit/052482d64871c0fe954ff238e1b9912fa4baa861",
+    "https://github.com/FallenShard/PrettyTooltip/blob/052482d64871c0fe954ff238e1b9912fa4baa861/Data/Disenchant.lua",
+    "https://github.com/FallenShard/PrettyTooltip/issues/79",
+    "https://github.com/FallenShard/PrettyTooltip/issues/79#issuecomment-7664503147",
+    "https://github.com/mwdennis/SuffixSniper/commit/cd369967c84aeca96510670a88ed9d1735c217d6",
+    "https://github.com/robpaolella/bureaucracy-forever-addon/commit/9e93123dbfea5eae19dc9d8e6ff0017202b04005",
     "https://github.com/Archydude/Craftonomics/commit/f3e8d0d9a0eeca1ce1c537410356b4214a826241",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Ledger.lua",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/SessionLog.lua",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Gone.lua",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/LedgerWindow.lua",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Results.lua",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-13T00%3A42%3A37Z"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-13T01%3A42%3A07Z"
   ],
-  "latest_run_source_date": "2026-12-12",
-  "latest_run": "Refreshed immutable head e20adaa08878cd089cc3e6111f24e341605da5da and read all five v3 files; T0053 remains done. New post-cutoff acquisition lead, not a measurement: Craftonomics 5.42.0 released Dec 12, file 10252086 (Retail 12.1.7/Forever 1.60.1), pinned original commit f3e8d0d9a0eeca1ce1c537410356b4214a826241. Processing.lua blob 2607354628010796da06d884c82f370022ff1197 groups result packets by positive operationID, creates synthetic keys when absent, captures salvage input ID/link and schematic quantity, subtracts returned reagent units, groups output IDs/ranks/units, and records a purported empty operation 0.60 seconds after matching spell success if no packet marked received; packet flush 0.35s and FIFO recipe-only matching mean delayed packets or multiple packets could create false zeros or split operations. Not independently live-tested. The finalized op does not persist the original operationID, raw packets, exact collection skill/spec/build/hotfix. Ledger.lua a2a817ffa22fc96d7afa8baf8d917f4da62a2b66 lines 1661–1720 persists process rows (nominal row cast count 1, net input IDs/quantities, output ID/rank/quantity, primary input ID) but omits raw refund vector and full link; duplicated craft accounting rows must not count as more observations. SessionLog.lua 93439ab2800d98e041698150ed00aebc223da1ef stores inputs, outputs and returned units in chronological records, bounded at 500 across all operation types and reset on fresh login/manual reset; no persistent unique operationID. DE still uses Gone.lua bce001ef3aa6575a6ed6adc2c4b613e9e75c6362 tracked crafted-item bag decrease and loot window correlation; Ledger.RecordDisenchant rejects empty loot (line 1729), and session DE sourceID can be absent for looted gear. Thus arbitrary Warmaul/Bloodfist/Resonating variants and zero-inclusive DE not established. Processing CSV exists but raw SavedVariables/session receipt with complete coverage and provenance preferable. No actual target cohort or source export found; both owner issue delta since 00:42:37Z and Craftonomics issue search returned empty. Fresh named target/collector searches returned market pages, known collectors, or this release; no repeated weighting or prices retained. No new qualifying target IDs, N/H/Q, zeros, histograms, net inputs/refunds, exact itemLink or skill/spec/build/hotfix. Disenchantry archive still unexamined; no repeated download. No evidence JSONL, game actions, code, catalogue, production or schedule changes.",
+  "latest_run_source_date": "2026-12-13",
+  "latest_run": "Refreshed immutable instruction/queue head b32611d8d15300dee6d1d1ac122889392352b629; fetched all five required v3 documents. T0053 remains done. New original upstream delta PrettyTooltip 1.5.5 commit 052482d64871c0fe954ff238e1b9912fa4baa861 (Dec 13 00:55:12Z), Data/Disenchant.lua blob 515c17a2f45307d5a1c8c5f3f18f53f486d88ab5, explicitly Forever-only and excluded by Retail TOC. Issue 79 compares two tooltip estimates for Greater Astral Essence 11082 versus Greater Magic Essence 10939, not observed drops. Author confirms alignment toward Auctionator at 02:36:27Z, not empirical correction. Static level 26–30 uncommon weapon reference now has 10939 stack 1 or 2 at 37.5% each, 11083 stack 1 or 2 at 10% each, 11084 stack 1 at 5%; no source cast denominator or observed histogram, test fixtures synthetic, no Retail or TBC target applicability. No transfer of these coefficients. SuffixSniper 0.1.44 cd369967 only changes combined vendored/disenchanted accounting display; not loot tracking. Bureaucracy Forever 9e93123d awards loot to designated disenchant/bank recipient; award is not a completed disenchant. Craftonomics upstream still at previously screened f3e8d0d9 and no new issue receipts. Owner issue delta since 01:42:07Z empty. Fresh date-bounded named target and collector searches across Wowhead, Reddit, Blizzard, CurseForge and GitHub yielded markets, historical references, previous collector families or non-Retail data; no new independent target receipt. Disenchantry archive remains uninspected; no repeated download. No new qualifying 24995/25003/30364/36909/23424/36910/13866 input/output mappings, completed N, H/Q, zero-inclusive outcomes, conditional histograms, net inputs/refunds, held itemLink or collection skill/spec/build/hotfix. No evidence JSONL, game actions, prices, code, catalogue, production or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek independently published Craftonomics 5.42.0+ raw Retail processing/session receipts for Cobalt 36909 and Fel Iron 23424 with actual operation linkage, complete coverage, net inputs/refunds and output stacks; verify zero and multi-packet timing, distinguish ledger process rows from derivative craft rows, do not treat bounded session log as full history. Continue independent exact-itemLink Warmaul 24995 and matching gear receipts. Disenchantry only if genuinely new binary route. T0053 done; no duplicate catalogue or exhausted aggregate work.",
+  "next": "Seek new independent Retail exact-itemLink DE receipts for Warmaul 24995 and matching gear; prioritize raw Craftonomics 5.42.0+ processing/session exports for Cobalt 36909 and Fel Iron 23424 with operation linkage, complete coverage, net inputs/refunds and output stacks, validate timing-derived zero flags and exclude derivative craft accounting. Only revisit Disenchantry if a genuinely new archive route or raw observation appears. T0053 done; do not duplicate catalogue or aggregate cohorts.",
   "previous_run_model_summary": "New author-reported Forever-only ilvl 26–27 wand/bow N=16, 10939 H=14, 11082 H=0; unknown input IDs, Q and collection context. No qualifying new Retail numbers."
 }
