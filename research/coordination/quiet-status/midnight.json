@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-13T07:15:09.483Z",
-  "status": "active_new_processing_collector_semantics_verified_no_participant_cohort",
+  "updated_at": "2026-12-13T08:12:23.100Z",
+  "status": "active_new_build_pinned_item_level_source_identified_no_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -13138,16 +13138,13 @@
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "type": "collector_semantics_not_measurement",
-      "source": "https://www.curseforge.com/wow/addons/craftonomics/files/10252086",
-      "upstream_commit": "f3e8d0d9a0eeca1ce1c537410356b4214a826241",
+      "type": "client_derived_identity_source_not_measurement",
+      "source": "https://github.com/TradeSkillMaster/LibBonusId/blob/7d952a1718ac3dd325a4e6f0046fb9e5517af4fb/Data.lua",
+      "itemID": 272246,
       "verified_fields": [
-        "operationID packet grouping, synthetic fallback key",
-        "net input quantities vs separate session returned quantities",
-        "output IDs/ranks/quantities",
-        "zero-output timer heuristic",
-        "CSV omits exact input IDs/ranks/refunds and operationID",
-        "DE positive loot only; session activity capped"
+        "Retail generated data header build 12.1.7.71423",
+        "five non-target single-bonus fixtures 12841 expected level 336; fixture build unknown",
+        "no exact 272246 link in retrieved link fixture"
       ],
       "numeric_measurements_added": 0
     }
@@ -13157,12 +13154,12 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/craftonomics/files/10252086",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua#L245-L380",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua#L488-L585",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Ledger.lua#L1661-L1798",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/LedgerWindow.lua#L1733-L1757",
-    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/SessionLog.lua#L241-L277"
+    "https://github.com/TradeSkillMaster/LibBonusId/blob/7d952a1718ac3dd325a4e6f0046fb9e5517af4fb/Data.lua",
+    "https://github.com/TradeSkillMaster/LibBonusId/blob/7d952a1718ac3dd325a4e6f0046fb9e5517af4fb/README.md",
+    "https://github.com/TradeSkillMaster/BonusIdTool/blob/42410b66cb812f6dfd3dfce61126337de862c205/test/data/single_bonus_id.txt",
+    "https://github.com/TradeSkillMaster/BonusIdTool/blob/42410b66cb812f6dfd3dfce61126337de862c205/test/data/links.txt",
+    "https://github.com/TradeSkillMaster/BonusIdTool/blob/42410b66cb812f6dfd3dfce61126337de862c205/test/test.py",
+    "https://www.raidbots.com/developers"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -31195,58 +31192,122 @@
         "specialization": null
       },
       "reason": "New December 12 publisher release introduces Retail prospect/mill processing ledger. Direct immutable main code inspection: Processing.lua groups positive result packets by operationID, synthesizes key for missing ID, uses current cast context or transaction fallback, subtracts returned resources from base input, excludes firstCraftReward, groups outputs by exact ID/rank, and emits a provisional dud after matching UNIT_SPELLCAST_SUCCEEDED and 0.60 s without a result. Final op omits original operationID, cast GUID, build and profession skill/spec. The 0.60 s heuristic and synthetic key need event-sequence validation before treating records as complete or independent. Ledger.RecordProcess stores one cast per emitted op, net input ID/qty and output ID/rank/qty, but not explicit refunds or operationID; output stacks are also copied to crafts, not independent receipts. SessionLog preserves separate returned reagent IDs/qty and detailed activity but drops old rows above 500; do not assume it represents the full grouped session. CSV exports display item names and output ranks, minute timestamps and casts, not input IDs, input ranks, individual refund fields or operationID. DE path remains positive loot only (RecordDisenchant exits for empty loot), source ID optional and no at-cast item level/bonus/profile. Source-code analysis, not live validation, and package byte equivalence not checked. No participant data in release/code or fresh targeted searches; do not convert collector fields, timer constants, export examples or prices into numerical yield cohorts. Request existing original raw process ledger plus unsummarized activity/provenance only if actually published; no new game experiment."
-    }
-  ],
-  "next_concrete_step": "Seek existing Craftonomics 5.42.0 participant raw process ledger plus corresponding unsummarized session activity, cohort date/build, skill/spec, unlock and overlap metadata; validate event grouping/zero timer before numerical use. Continue only genuinely new receipts for 272246, 237362/237363, 242608/242712, 237359/237361, 237364/237365 and Midnight milling; primary client rank/eligibility and build delta remain unresolved. No new in-game operations.",
-  "commit_sha": null,
-  "verified_commit_sha": "7db6338e18b7576771d103305fa8acf233787112",
-  "commit_note": "Prior immutable checkpoint 7db6338e18b7576771d103305fa8acf233787112 matched current owned file before update; verify current commit by immutable read-back after write (self SHA cannot be embedded).",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://www.curseforge.com/wow/addons/craftonomics/files/10252086",
+      "url": "https://github.com/TradeSkillMaster/LibBonusId/blob/7d952a1718ac3dd325a4e6f0046fb9e5517af4fb/Data.lua",
       "related_sources": [
-        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua#L245-L380",
-        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua#L488-L585",
-        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Ledger.lua#L1661-L1798",
-        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/LedgerWindow.lua#L1733-L1757",
-        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/SessionLog.lua#L241-L277"
+        "https://github.com/TradeSkillMaster/LibBonusId/blob/7d952a1718ac3dd325a4e6f0046fb9e5517af4fb/README.md",
+        "https://github.com/TradeSkillMaster/BonusIdTool/blob/42410b66cb812f6dfd3dfce61126337de862c205/test/data/single_bonus_id.txt",
+        "https://github.com/TradeSkillMaster/BonusIdTool/blob/42410b66cb812f6dfd3dfce61126337de862c205/test/data/links.txt",
+        "https://github.com/TradeSkillMaster/BonusIdTool/blob/42410b66cb812f6dfd3dfce61126337de862c205/test/test.py",
+        "https://www.raidbots.com/developers"
       ],
-      "screened_on": "2026-12-13T07:15:09.483Z",
+      "screened_on": "2026-12-13T08:12:23.100Z",
       "task_ids": [
         "T0026",
-        "T0049",
-        "T0005",
-        "T0001",
-        "T0039",
-        "T0003",
-        "T0004",
-        "T0002",
-        "T0006",
-        "T0045"
+        "T0049"
       ],
-      "disposition": "held_new_original_collector_code_no_participant_cohort",
+      "disposition": "reviewable_new_build_pinned_item_level_data_lead_not_cast_evidence",
       "source_reported": {
-        "release": "5.42.0",
-        "release_date": "2026-12-12",
-        "supported_retail_version": "12.1.7",
-        "upstream_commit": "f3e8d0d9a0eeca1ce1c537410356b4214a826241",
-        "processing_blob_sha": "2607354628010796da06d884c82f370022ff1197",
-        "ledger_blob_sha": "a2a817ffa22fc96d7afa8baf8d917f4da62a2b66",
-        "session_blob_sha": "93439ab2800d98e041698150ed00aebc223da1ef",
-        "dud_grace_seconds": 0.6,
-        "session_activity_cap": 500,
-        "inputItemID": null,
-        "outputItemID": null,
+        "inputItemID": 272246,
+        "retail_data_build": "12.1.7.71423",
+        "data_version": 3,
+        "data_product": "wow",
+        "data_commit": "7d952a1718ac3dd325a4e6f0046fb9e5517af4fb",
+        "data_blob": "bd322ec6a9db77025b0a8e92b54b383066444837",
+        "fixture_commit": "42410b66cb812f6dfd3dfce61126337de862c205",
+        "single_bonus_fixture_blob": "8d425bf5c52d56adede03d91667f3e5faedf510a",
+        "fixture_bonus_id": 12841,
+        "fixture_expected_item_level": 336,
+        "fixture_source_itemIDs": [
+          217130,
+          267641,
+          4050,
+          60211,
+          60211
+        ],
+        "fixture_lines": [
+          4474,
+          9213,
+          13909,
+          18541,
+          23152
+        ],
+        "fixture_observation_build": null,
+        "link_fixture_blob": "23d17830718b9666735f00bd064118811a7c9f4a",
+        "exact_target_link_matches": 0,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonus": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "actual_build": null,
         "skill": null,
         "specialization": null
       },
-      "reason": "New December 12 publisher release introduces Retail prospect/mill processing ledger. Direct immutable main code inspection: Processing.lua groups positive result packets by operationID, synthesizes key for missing ID, uses current cast context or transaction fallback, subtracts returned resources from base input, excludes firstCraftReward, groups outputs by exact ID/rank, and emits a provisional dud after matching UNIT_SPELLCAST_SUCCEEDED and 0.60 s without a result. Final op omits original operationID, cast GUID, build and profession skill/spec. The 0.60 s heuristic and synthetic key need event-sequence validation before treating records as complete or independent. Ledger.RecordProcess stores one cast per emitted op, net input ID/qty and output ID/rank/qty, but not explicit refunds or operationID; output stacks are also copied to crafts, not independent receipts. SessionLog preserves separate returned reagent IDs/qty and detailed activity but drops old rows above 500; do not assume it represents the full grouped session. CSV exports display item names and output ranks, minute timestamps and casts, not input IDs, input ranks, individual refund fields or operationID. DE path remains positive loot only (RecordDisenchant exits for empty loot), source ID optional and no at-cast item level/bonus/profile. Source-code analysis, not live validation, and package byte equivalence not checked. No participant data in release/code or fresh targeted searches; do not convert collector fields, timer constants, export examples or prices into numerical yield cohorts. Request existing original raw process ledger plus unsummarized activity/provenance only if actually published; no new game experiment."
+      "reason": "New source path not in prior exhausted status. Direct immutable GitHub Data.lua header declares Retail wow data version 3 for exact build 12.1.7.71423; publisher README describes compressed preprocessed DB2 item-level data and black-box reconstruction, not ItemDisenchantLoot or material yields. Companion BonusIdTool README describes wago-sourced DB2 generation and game-extracted tests. Five single-bonus fixtures list 12841 -> 336 on OTHER items (four distinct item IDs), not 272246; exact 272246 item link absent from retrieved 31,174-line links.txt, and fixture observation build is not established. This cannot override historical Armory ilvl305 variants or build70783 observed casts, or show bonus 12841 alone explains those variants. Full link modifiers/drop level/content tuning, historical versioned data and original cast item link still needed. Compressed payload not decoded or algorithm executed. Raidbots documents build-specific JSON and DBCache availability; attempted exact-build 71423 metadata/bonuses and 12.1.7.70783 metadata endpoints failed (historical full build label unverified), so no actual Raidbots rows retrieved. No new measurement or inferred eligibility; refer Master to this source only if exact historical variant/link and appropriate build become available."
+    }
+  ],
+  "next_concrete_step": "For 272246, seek the original build70783 full item link with modifiers and profession context; only then compare build-matched client item-level data (LibBonusId or Raidbots) without treating a simulated link as an observed cast or current DE eligibility. Continue seeking original, publicly posted processing receipts for the six ore ranks, Eversong Diamond unlock and Midnight milling; use existing collector lead only when actual participant data is available. Do not repeat exhausted aggregate or inaccessible endpoint searches absent changed evidence.",
+  "commit_sha": null,
+  "verified_commit_sha": "59b1e356ffbe3b02ad360ca736a5d5adf7e6b8bd",
+  "commit_note": "Prior immutable checkpoint matched current owned status byte-for-byte before update; verify current commit by immutable read-back (self SHA cannot be embedded).",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/TradeSkillMaster/LibBonusId/blob/7d952a1718ac3dd325a4e6f0046fb9e5517af4fb/Data.lua",
+      "related_sources": [
+        "https://github.com/TradeSkillMaster/LibBonusId/blob/7d952a1718ac3dd325a4e6f0046fb9e5517af4fb/README.md",
+        "https://github.com/TradeSkillMaster/BonusIdTool/blob/42410b66cb812f6dfd3dfce61126337de862c205/test/data/single_bonus_id.txt",
+        "https://github.com/TradeSkillMaster/BonusIdTool/blob/42410b66cb812f6dfd3dfce61126337de862c205/test/data/links.txt",
+        "https://github.com/TradeSkillMaster/BonusIdTool/blob/42410b66cb812f6dfd3dfce61126337de862c205/test/test.py",
+        "https://www.raidbots.com/developers"
+      ],
+      "screened_on": "2026-12-13T08:12:23.100Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "reviewable_new_build_pinned_item_level_data_lead_not_cast_evidence",
+      "source_reported": {
+        "inputItemID": 272246,
+        "retail_data_build": "12.1.7.71423",
+        "data_version": 3,
+        "data_product": "wow",
+        "data_commit": "7d952a1718ac3dd325a4e6f0046fb9e5517af4fb",
+        "data_blob": "bd322ec6a9db77025b0a8e92b54b383066444837",
+        "fixture_commit": "42410b66cb812f6dfd3dfce61126337de862c205",
+        "single_bonus_fixture_blob": "8d425bf5c52d56adede03d91667f3e5faedf510a",
+        "fixture_bonus_id": 12841,
+        "fixture_expected_item_level": 336,
+        "fixture_source_itemIDs": [
+          217130,
+          267641,
+          4050,
+          60211,
+          60211
+        ],
+        "fixture_lines": [
+          4474,
+          9213,
+          13909,
+          18541,
+          23152
+        ],
+        "fixture_observation_build": null,
+        "link_fixture_blob": "23d17830718b9666735f00bd064118811a7c9f4a",
+        "exact_target_link_matches": 0,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonus": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "New source path not in prior exhausted status. Direct immutable GitHub Data.lua header declares Retail wow data version 3 for exact build 12.1.7.71423; publisher README describes compressed preprocessed DB2 item-level data and black-box reconstruction, not ItemDisenchantLoot or material yields. Companion BonusIdTool README describes wago-sourced DB2 generation and game-extracted tests. Five single-bonus fixtures list 12841 -> 336 on OTHER items (four distinct item IDs), not 272246; exact 272246 item link absent from retrieved 31,174-line links.txt, and fixture observation build is not established. This cannot override historical Armory ilvl305 variants or build70783 observed casts, or show bonus 12841 alone explains those variants. Full link modifiers/drop level/content tuning, historical versioned data and original cast item link still needed. Compressed payload not decoded or algorithm executed. Raidbots documents build-specific JSON and DBCache availability; attempted exact-build 71423 metadata/bonuses and 12.1.7.70783 metadata endpoints failed (historical full build label unverified), so no actual Raidbots rows retrieved. No new measurement or inferred eligibility; refer Master to this source only if exact historical variant/link and appropriate build become available."
     }
   ],
   "catalogue_checkpoint": {
@@ -31262,15 +31323,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "7db6338e18b7576771d103305fa8acf233787112",
+  "previous_verified_status_commit_sha": "59b1e356ffbe3b02ad360ca736a5d5adf7e6b8bd",
   "current_search_delta": {
     "channels": [
-      "Refreshed required branch instructions/queue and previous owned status.",
-      "Fresh name/date-filtered searches for DE, ore and milling returned previous studies and market data.",
-      "New Dec 12 Craftonomics 5.42.0 processing release: inspected immutable upstream source and output/export semantics, including separate DE path.",
-      "Targeted search for public participant processing receipts yielded publisher release only."
+      "Read required branch instructions and queue at 76f5b2ac6bbd3af4d89a6485b50457b9553a3025.",
+      "Fresh current and multilingual searches returned known cohorts, auction scans or wrong-flavor sources; excluded duplicates.",
+      "Investigated previously unexamined Raidbots / TSM item-level reconstruction sources, directly read exact-build generated data header, game-test fixture files and test harness."
     ],
-    "result": "New collector capability and limitations verified in source; no original participant receipts, no independent measured numerical fields/cohorts. No evidence file, other edits, PR, release or schedule change.",
+    "result": "New identity research route and non-target fixture provenance established; no actual cast variant, current eligibility or independent numerical cohort verified. No evidence file, PR, release, code or schedule changes.",
     "new_unique_leads": 1
   }
 }
