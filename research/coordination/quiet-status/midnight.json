@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-13T22:11:21.332Z",
-  "status": "active_profile_requirement_identity_advanced_no_independent_cohort",
+  "updated_at": "2026-12-13T23:09:50.036Z",
+  "status": "active_named_trait_profile_identity_advanced_no_independent_cohort",
   "task_ids": [
     "T0049",
     "T0026",
@@ -10,11 +10,12 @@
     "T0039",
     "T0003",
     "T0002",
-    "T0045"
+    "T0045",
+    "T0030"
   ],
   "exact_gaps_targeted": [
-    "Original post-cutoff Retail item/variant-linked disenchant logs, 272246 and 243599/243600/243602/243603/243605/243606 with completed operations, actual skill/spec, build and zeros.",
-    "Original rank-specific 237362/237363, 237359/237361, 237364/237365, Diamond 242608/242712 and Midnight 10-herb milling output/cast/refund/zero/profile receipts."
+    "Ore-specific named specialization path and one-point Diamond perk IDs distinct from parent gate; capstone conditional gem effect",
+    "Disenchant uncommon/rare/epic 20/30-point specialization effects and exact node IDs; actual cast receipts"
   ],
   "triage": [
     {
@@ -14392,29 +14393,428 @@
         "disenchantry_file_id": 10238611
       },
       "reason": "Distinct follow-up to previously screened release metadata: constructed candidate CDN archive paths from publisher file IDs and filenames, attempted both via HTTPS, failed at DNS resolution in local environment; web retrieval also returned inaccessible. No ZIP bytes, package contents, private participant receipts or collection semantics inspected. Candidate URLs not independently verified as actual package locations. Do not count this as new source or conclude packages do not exist. Current public searches surfaced prior duplicate Cardinalai, guide budgets, market scans and non-Retail releases only; no independent numerical cohort. A pinned Wise source-file retrieval for a previously screened code-only lead returned 404, so no source inference."
+    },
+    {
+      "url": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitcurrencysource.csv",
+      "related_sources": [
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitcost.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/proftraittreehighlight.csv",
+        "https://github.com/adavak/wow_db_csv_diff/commit/449cc50e160bff23877d8cfadfb9ed5b10a7cc35"
+      ],
+      "screened_on": "2026-12-13T22:11:21.332Z",
+      "task_ids": [
+        "T0049",
+        "T0026",
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0002"
+      ],
+      "disposition": "reviewable_new_versioned_profile_requirement_identifiers_not_empirical_yield",
+      "source_reported": {
+        "source_commit": "449cc50e160bff23877d8cfadfb9ed5b10a7cc35",
+        "source_commit_date": "2026-12-03T00:23:16Z",
+        "source_build_label": "12.1.7.71263",
+        "blobs": {
+          "traitcurrencysource": "531a3146afc2a362508351b9a6fc3c313a6e1ec3",
+          "traitcost": "70618402c4c318378e399b9bd91948c6d1248292",
+          "proftraittreehighlight": "4f8fc9c4df0e1f4ab671a12732b16c39f8f98967"
+        },
+        "prospecting_pro": {
+          "currency": 4017,
+          "child_unlock_cost_id": 4218,
+          "child_unlock_cost_currency_units": 1,
+          "columns": [
+            "sourceID",
+            "stated_parent_points_required",
+            "traitNodeEntryID",
+            "orderIndex"
+          ],
+          "rows": [
+            [
+              36536,
+              null,
+              131822,
+              0
+            ],
+            [
+              36537,
+              10,
+              131820,
+              1
+            ],
+            [
+              36538,
+              20,
+              131818,
+              2
+            ],
+            [
+              36539,
+              30,
+              131816,
+              3
+            ]
+          ],
+          "first_requirement": "upon specializing in Prospecting Pro"
+        },
+        "disenchanting_delegate": {
+          "currency": 4064,
+          "child_unlock_cost_id": 4257,
+          "child_unlock_cost_currency_units": 1,
+          "columns": [
+            "sourceID",
+            "stated_parent_points_required",
+            "traitNodeEntryID",
+            "orderIndex"
+          ],
+          "rows": [
+            [
+              36581,
+              5,
+              132960,
+              0
+            ],
+            [
+              36582,
+              15,
+              132958,
+              1
+            ],
+            [
+              36583,
+              25,
+              132956,
+              2
+            ]
+          ]
+        },
+        "enchanting_tab_unlocks": {
+          "currency": 4055,
+          "cost_id": 4258,
+          "columns": [
+            "sourceID",
+            "stated_profession_level",
+            "achievementID"
+          ],
+          "rows": [
+            [
+              36577,
+              25,
+              42140
+            ],
+            [
+              36578,
+              50,
+              42145
+            ],
+            [
+              36579,
+              60,
+              42146
+            ],
+            [
+              36580,
+              75,
+              42147
+            ]
+          ]
+        },
+        "highlight_rows": [
+          {
+            "id": 668,
+            "tree": 410,
+            "order": 2,
+            "description": "Unlock the ability to sometimes extract magical essences when disenchanting Epic items."
+          },
+          {
+            "id": 669,
+            "tree": 410,
+            "order": 1,
+            "description": "Increase the quantity of Eversinging Dust and Radiant Shards you can receive when disenchanting."
+          },
+          {
+            "id": 670,
+            "tree": 410,
+            "order": 0,
+            "description": "Increase the quality of enchanting reagents created through disenchanting."
+          }
+        ],
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Direct pinned CSV reads with named column headers verify exact parent-path unlock requirements and currency/source/entry identifiers. These entries identify progression gates, not individual ore unlock node IDs, actual allocations, one-point ore knowledge cost, capstone effect magnitude, or drop coefficients. Currency cost 1 is a child-unlock currency unit, not a verified knowledge-point allocation. Build is the dump commit label, not a live operation build. No ore-specific child-name-to-node join established. Tree-highlight strings are qualitative; no magical-essence item identity or quantity inferred. Attempt to read a guessed proftraittree.csv path returned 404; further joins not done. No new independent measured cohort, no re-catalogue."
+    },
+    {
+      "url": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv",
+      "related_sources": [
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodeentry.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodextraitnodeentry.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitperknode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitpathnode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodegroupxtraitnode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitdefinitioneffectpoints.csv"
+      ],
+      "screened_on": "2026-12-13T23:09:50.036Z",
+      "task_ids": [
+        "T0026",
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0002",
+        "T0030"
+      ],
+      "disposition": "reviewable_new_versioned_named_trait_and_perk_identity_join_not_empirical_yield",
+      "source_reported": {
+        "source_commit": "449cc50e160bff23877d8cfadfb9ed5b10a7cc35",
+        "source_build_label": "12.1.7.71263",
+        "blobs": {
+          "traitdefinition": "a0a80c41d0ec43f49502b3b7b287912eaa3d0763",
+          "traitnodeentry": "14b32a45357310c473a36e8806232007a9acced1",
+          "traitnodextraitnodeentry": "cd56bf6d9b7cd47fc2e9cf288e489b47af087a82",
+          "traitnode": "d207eba61b51ec0f820c82b77b7e57fdd4cf6ff9",
+          "proftraitperknode": "6718ef634e8e58516d0634f8fa381207948cd346",
+          "proftraitpathnode": "4c49bdfcc3ef01ddfb12dda79710c892ddc3be8a",
+          "traitnodegroupxtraitnode": "9c8e073eda1cc8011b0275d0f6fa5bd587285d27",
+          "traitdefinitioneffectpoints": "c24ff4291b8afcfb04c42b083432263996f667a2"
+        },
+        "ore_columns": [
+          "ore",
+          "input_rank_ids",
+          "named_path_definition",
+          "named_path_entry",
+          "named_path_node",
+          "path_currency",
+          "path_right_group",
+          "perk_definition",
+          "perk_entry",
+          "perk_node",
+          "perk_row",
+          "required_points",
+          "perk_group",
+          "source_effect"
+        ],
+        "ore_rows": [
+          [
+            "Dazzling Thorium",
+            null,
+            136592,
+            131791,
+            106978,
+            4013,
+            11946,
+            136585,
+            131784,
+            106932,
+            15397,
+            1,
+            11946,
+            "increased Diamond chance; text does not say first unlock"
+          ],
+          [
+            "Brilliant Silver",
+            [
+              237364,
+              237365
+            ],
+            136600,
+            131799,
+            106979,
+            4014,
+            11948,
+            136593,
+            131792,
+            106939,
+            15404,
+            1,
+            11948,
+            "very rare Diamond chance"
+          ],
+          [
+            "Umbral Tin",
+            [
+              237362,
+              237363
+            ],
+            136608,
+            131807,
+            106980,
+            4015,
+            11950,
+            136601,
+            131800,
+            106946,
+            15411,
+            1,
+            11950,
+            "very rare Diamond chance"
+          ],
+          [
+            "Refulgent Copper",
+            [
+              237359,
+              237361
+            ],
+            136616,
+            131815,
+            106981,
+            4016,
+            11952,
+            136609,
+            131808,
+            106953,
+            15418,
+            1,
+            11952,
+            "extremely rare Diamond chance"
+          ]
+        ],
+        "diamond_item_ids": [
+          242608,
+          242712
+        ],
+        "diamond_rank_chance_split": null,
+        "prospecting_capstone": {
+          "definition": 136617,
+          "entry": 131816,
+          "node": 106960,
+          "perk_row": 15425,
+          "required_points": 30,
+          "group": 11954,
+          "parent_definition": 136624,
+          "parent_entry": 131823,
+          "parent_node": 106982,
+          "parent_currency": 4017,
+          "parent_max_ranks": 30,
+          "effect": "chance of an extra gem conditional on finding a gem; no magnitude stated",
+          "probability": null
+        },
+        "disenchant_columns": [
+          "rarity",
+          "path_name",
+          "path_definition",
+          "path_entry",
+          "path_node",
+          "currency",
+          "max_ranks",
+          "20_point_definition",
+          "20_point_entry",
+          "20_point_node",
+          "20_point_perk_row",
+          "30_point_definition",
+          "30_point_entry",
+          "30_point_node",
+          "30_point_perk_row",
+          "qualitative_effect"
+        ],
+        "disenchant_rows": [
+          [
+            "Epic",
+            "Crystal Collector",
+            137724,
+            132938,
+            107646,
+            4061,
+            30,
+            137719,
+            132933,
+            107620,
+            15660,
+            137717,
+            132931,
+            107618,
+            15658,
+            "chance of native magical essences at 20; increased chance at 30"
+          ],
+          [
+            "Rare",
+            "Shard Supplier",
+            137732,
+            132946,
+            107647,
+            4062,
+            30,
+            137727,
+            132941,
+            107627,
+            15667,
+            137725,
+            132939,
+            107625,
+            15665,
+            "additional Radiant Shards at 20; chance of additional materials at 30"
+          ],
+          [
+            "Uncommon",
+            "Dust Deliverer",
+            137740,
+            132954,
+            107648,
+            4063,
+            30,
+            137735,
+            132949,
+            107634,
+            15674,
+            137733,
+            132947,
+            107632,
+            15672,
+            "additional Eversinging Dust at 20; increased chance at 30"
+          ]
+        ],
+        "disenchant_parent": {
+          "definition": 137748,
+          "entry": 132962,
+          "node": 107649,
+          "currency": 4064,
+          "max_ranks": 30
+        },
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null,
+        "actual_at_cast_build": null
+      },
+      "reason": "Direct pinned joins across named trait definitions, entry IDs, node IDs, path currency, group membership and required-point rows resolve the ore-specific one-point perks separately from parent child-unlock currency. The Thorium text says increased chance, not explicit first unlock; do not invent its baseline gate. DE 20/30-point effects are rarity-specific qualitative modifiers, not measured coefficients. Static effect-point table did not yield matching numeric curves; no quantitative proc rates, essence output IDs, rank split or actual player allocation inferred. No new measured cohort. IDs for paired ore/material ranks retained from previously verified static mapping; not at-cast identification."
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "static_profile_requirement_identity",
-      "source": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitcurrencysource.csv",
-      "build": "12.1.7.71263 (dump label only)",
-      "prospecting_parent_gate_points": [
-        null,
-        10,
-        20,
-        30
+      "kind": "static_named_trait_identity_and_threshold",
+      "build": "12.1.7.71263 (dump label)",
+      "source": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv",
+      "ore_one_point_perk_nodes": [
+        106932,
+        106939,
+        106946,
+        106953
       ],
-      "disenchant_parent_gate_points": [
-        5,
-        15,
-        25
+      "prospecting_capstone_node": 106960,
+      "disenchant_20_point_nodes": [
+        107620,
+        107627,
+        107634
       ],
-      "enchanting_tab_unlock_levels": [
-        25,
-        50,
-        60,
-        75
+      "disenchant_30_point_nodes": [
+        107618,
+        107625,
+        107632
       ],
       "measured_cohorts": 0
     }
@@ -14423,17 +14823,21 @@
   "numeric_fields_advanced": [
     {
       "kind": "non_yield_client_profile_requirements",
-      "source": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitcurrencysource.csv",
-      "fields": "7 child unlock requirement records, 4 Enchanting specialization tab requirements; exact IDs and units in new_leads_screened; no measured rate/quantity fields"
+      "fields": "4 ore-specific one-point perk IDs and 1 capstone 30-point requirement; 6 DE rarity-specific 20/30-point perk requirements; named path/entry/node/currency joins; no measured drop quantities or probabilities",
+      "source": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv"
     }
   ],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitcurrencysource.csv",
-    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitcost.csv",
-    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/proftraittreehighlight.csv",
-    "https://github.com/adavak/wow_db_csv_diff/commit/449cc50e160bff23877d8cfadfb9ed5b10a7cc35"
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodeentry.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodextraitnodeentry.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnode.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitperknode.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitpathnode.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodegroupxtraitnode.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitdefinitioneffectpoints.csv"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -14489,7 +14893,8 @@
     "272246 direct source demonstrates exact same five source rows and outof 151 on displayed ilvl 206, 305 and 321; actual historical variants, per-build/hotfix dates, skill/spec and complete operation/zero ledger unavailable. Snapshot overlap prohibits additive admission. Ore and pigment source pages returned no processing tab even in raw HTML.",
     "TheWoWDB Companion Retail 0.20.3 file 9781573 documents opt-in local DE recording, not a public measured cohort; package/collection semantics and participant data not retrieved. Dec 13 file 10268510 is Forever. No new item/rank-specific hits, actual completed casts, at-cast profile, zero outcomes, or ore/milling refunds established.",
     "Archive follow-up: two candidate CDN paths could not be fetched (local DNS failure and web access failure). Actual archive contents, event attribution and participant original receipts remain uninspected. This is an access limitation, not evidence of missing data. No new measurements.",
-    "Profile requirement rows do not map named ore child nodes to exact allocated traits, identify actual player profile, or establish observed outcomes. Direct parent-tree file path attempted returned 404; no node/definition join claimed."
+    "Profile requirement rows do not map named ore child nodes to exact allocated traits, identify actual player profile, or establish observed outcomes. Direct parent-tree file path attempted returned 404; no node/definition join claimed.",
+    "Named ore perk and DE rarity-specific specialization identifiers resolved in pinned 71263 data; need original player allocations and at-cast receipts to associate rates; Thorium first-unlock semantics unclear from increased-chance wording, no numeric coefficients, exact essence ID or rank split. 272246 and all completed-operation/zero/refund/profile gaps remain."
   ],
   "exhausted_sources": [
     {
@@ -34230,173 +34635,276 @@
         "specialization": null
       },
       "reason": "Direct article lines 143–149 and 179–190 distinguishes client bracket keys from rolled quantities, and explicitly states that break-even units are not observed yields. Static bracket statements corroborate the previously verified nine Midnight client rows but do not prove equal server outcomes across ilvl, skill or spec. Article's stronger generalization about skill and rarity is not independent empirical evidence. Pre-cutoff article not re-catalogued; no price inversion or numerical-model admission."
+    },
+    {
+      "url": "https://wowauctionhouse.com/guides/midnight-jewelcrafting-gems-and-prospecting/",
+      "related_sources": [
+        "https://wowauctionhouse.com/guides/midnight-enchanting-shards-and-enchants/"
+      ],
+      "screened_on": "2026-12-13T23:09:50.036Z",
+      "task_ids": [
+        "T0026",
+        "T0039"
+      ],
+      "disposition": "excluded_market_scan_not_processing_study",
+      "reason": "Dec 2 2026 editor articles indexed with live Dec 13 commodity market scans, not operation counts or quantities. Known Cardinalai and JD3K reports surfaced again; not new independent evidence."
     }
   ],
-  "next_concrete_step": "Seek a versioned named trait node/definition mapping for the four ore-specific child unlocks and actual new player operation receipts; retain parent gate requirements separately from ore knowledge investment and empirical yields. No repeated unchanged collector/guide screening. Prioritize actual item-link and operation receipts for 272246 and rank-linked prospect/mill logs with refunds and zeros.",
+  "next_concrete_step": "Seek original rank-linked operation receipts with the now-exact named path/perk node allocations; distinguish Tin 106980/106946, Copper 106981/106953, Silver 106979/106939, Thorium 106978/106932 and 30-point capstone 106960, plus DE rarity 20/30-point allocation. Seek primary source identifying epic essence outputs and any Thorium first-unlock clarification without deriving rates from text. Do not repeat unchanged market/collector searches.",
   "commit_sha": null,
-  "verified_commit_sha": "3bb26d2a660031417fad20177f77a51f56b04b31",
-  "commit_note": "Prior immutable status exact-byte matched branch before this content-SHA-guarded write; current commit cannot self-reference. Verify immutable/current branch read-back after write.",
+  "verified_commit_sha": "6ff411d0f49c0d99cda67a458191094201f50d78",
+  "commit_note": "Prior immutable status exact-byte matched branch before content-SHA-guarded write; current commit cannot self-reference. Verify immutable/current branch read-back after write.",
   "new_leads_screened": [
     {
-      "url": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitcurrencysource.csv",
+      "url": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv",
       "related_sources": [
-        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitcost.csv",
-        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/proftraittreehighlight.csv",
-        "https://github.com/adavak/wow_db_csv_diff/commit/449cc50e160bff23877d8cfadfb9ed5b10a7cc35"
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodeentry.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodextraitnodeentry.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitperknode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitpathnode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodegroupxtraitnode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitdefinitioneffectpoints.csv"
       ],
-      "screened_on": "2026-12-13T22:11:21.332Z",
+      "screened_on": "2026-12-13T23:09:50.036Z",
       "task_ids": [
-        "T0049",
         "T0026",
         "T0005",
         "T0001",
         "T0039",
         "T0003",
-        "T0002"
+        "T0002",
+        "T0030"
       ],
-      "disposition": "reviewable_new_versioned_profile_requirement_identifiers_not_empirical_yield",
+      "disposition": "reviewable_new_versioned_named_trait_and_perk_identity_join_not_empirical_yield",
       "source_reported": {
         "source_commit": "449cc50e160bff23877d8cfadfb9ed5b10a7cc35",
-        "source_commit_date": "2026-12-03T00:23:16Z",
         "source_build_label": "12.1.7.71263",
         "blobs": {
-          "traitcurrencysource": "531a3146afc2a362508351b9a6fc3c313a6e1ec3",
-          "traitcost": "70618402c4c318378e399b9bd91948c6d1248292",
-          "proftraittreehighlight": "4f8fc9c4df0e1f4ab671a12732b16c39f8f98967"
+          "traitdefinition": "a0a80c41d0ec43f49502b3b7b287912eaa3d0763",
+          "traitnodeentry": "14b32a45357310c473a36e8806232007a9acced1",
+          "traitnodextraitnodeentry": "cd56bf6d9b7cd47fc2e9cf288e489b47af087a82",
+          "traitnode": "d207eba61b51ec0f820c82b77b7e57fdd4cf6ff9",
+          "proftraitperknode": "6718ef634e8e58516d0634f8fa381207948cd346",
+          "proftraitpathnode": "4c49bdfcc3ef01ddfb12dda79710c892ddc3be8a",
+          "traitnodegroupxtraitnode": "9c8e073eda1cc8011b0275d0f6fa5bd587285d27",
+          "traitdefinitioneffectpoints": "c24ff4291b8afcfb04c42b083432263996f667a2"
         },
-        "prospecting_pro": {
-          "currency": 4017,
-          "child_unlock_cost_id": 4218,
-          "child_unlock_cost_currency_units": 1,
-          "columns": [
-            "sourceID",
-            "stated_parent_points_required",
-            "traitNodeEntryID",
-            "orderIndex"
-          ],
-          "rows": [
-            [
-              36536,
-              null,
-              131822,
-              0
-            ],
-            [
-              36537,
-              10,
-              131820,
-              1
-            ],
-            [
-              36538,
-              20,
-              131818,
-              2
-            ],
-            [
-              36539,
-              30,
-              131816,
-              3
-            ]
-          ],
-          "first_requirement": "upon specializing in Prospecting Pro"
-        },
-        "disenchanting_delegate": {
-          "currency": 4064,
-          "child_unlock_cost_id": 4257,
-          "child_unlock_cost_currency_units": 1,
-          "columns": [
-            "sourceID",
-            "stated_parent_points_required",
-            "traitNodeEntryID",
-            "orderIndex"
-          ],
-          "rows": [
-            [
-              36581,
-              5,
-              132960,
-              0
-            ],
-            [
-              36582,
-              15,
-              132958,
-              1
-            ],
-            [
-              36583,
-              25,
-              132956,
-              2
-            ]
-          ]
-        },
-        "enchanting_tab_unlocks": {
-          "currency": 4055,
-          "cost_id": 4258,
-          "columns": [
-            "sourceID",
-            "stated_profession_level",
-            "achievementID"
-          ],
-          "rows": [
-            [
-              36577,
-              25,
-              42140
-            ],
-            [
-              36578,
-              50,
-              42145
-            ],
-            [
-              36579,
-              60,
-              42146
-            ],
-            [
-              36580,
-              75,
-              42147
-            ]
-          ]
-        },
-        "highlight_rows": [
-          {
-            "id": 668,
-            "tree": 410,
-            "order": 2,
-            "description": "Unlock the ability to sometimes extract magical essences when disenchanting Epic items."
-          },
-          {
-            "id": 669,
-            "tree": 410,
-            "order": 1,
-            "description": "Increase the quantity of Eversinging Dust and Radiant Shards you can receive when disenchanting."
-          },
-          {
-            "id": 670,
-            "tree": 410,
-            "order": 0,
-            "description": "Increase the quality of enchanting reagents created through disenchanting."
-          }
+        "ore_columns": [
+          "ore",
+          "input_rank_ids",
+          "named_path_definition",
+          "named_path_entry",
+          "named_path_node",
+          "path_currency",
+          "path_right_group",
+          "perk_definition",
+          "perk_entry",
+          "perk_node",
+          "perk_row",
+          "required_points",
+          "perk_group",
+          "source_effect"
         ],
-        "inputItemID": null,
-        "outputItemID": null,
+        "ore_rows": [
+          [
+            "Dazzling Thorium",
+            null,
+            136592,
+            131791,
+            106978,
+            4013,
+            11946,
+            136585,
+            131784,
+            106932,
+            15397,
+            1,
+            11946,
+            "increased Diamond chance; text does not say first unlock"
+          ],
+          [
+            "Brilliant Silver",
+            [
+              237364,
+              237365
+            ],
+            136600,
+            131799,
+            106979,
+            4014,
+            11948,
+            136593,
+            131792,
+            106939,
+            15404,
+            1,
+            11948,
+            "very rare Diamond chance"
+          ],
+          [
+            "Umbral Tin",
+            [
+              237362,
+              237363
+            ],
+            136608,
+            131807,
+            106980,
+            4015,
+            11950,
+            136601,
+            131800,
+            106946,
+            15411,
+            1,
+            11950,
+            "very rare Diamond chance"
+          ],
+          [
+            "Refulgent Copper",
+            [
+              237359,
+              237361
+            ],
+            136616,
+            131815,
+            106981,
+            4016,
+            11952,
+            136609,
+            131808,
+            106953,
+            15418,
+            1,
+            11952,
+            "extremely rare Diamond chance"
+          ]
+        ],
+        "diamond_item_ids": [
+          242608,
+          242712
+        ],
+        "diamond_rank_chance_split": null,
+        "prospecting_capstone": {
+          "definition": 136617,
+          "entry": 131816,
+          "node": 106960,
+          "perk_row": 15425,
+          "required_points": 30,
+          "group": 11954,
+          "parent_definition": 136624,
+          "parent_entry": 131823,
+          "parent_node": 106982,
+          "parent_currency": 4017,
+          "parent_max_ranks": 30,
+          "effect": "chance of an extra gem conditional on finding a gem; no magnitude stated",
+          "probability": null
+        },
+        "disenchant_columns": [
+          "rarity",
+          "path_name",
+          "path_definition",
+          "path_entry",
+          "path_node",
+          "currency",
+          "max_ranks",
+          "20_point_definition",
+          "20_point_entry",
+          "20_point_node",
+          "20_point_perk_row",
+          "30_point_definition",
+          "30_point_entry",
+          "30_point_node",
+          "30_point_perk_row",
+          "qualitative_effect"
+        ],
+        "disenchant_rows": [
+          [
+            "Epic",
+            "Crystal Collector",
+            137724,
+            132938,
+            107646,
+            4061,
+            30,
+            137719,
+            132933,
+            107620,
+            15660,
+            137717,
+            132931,
+            107618,
+            15658,
+            "chance of native magical essences at 20; increased chance at 30"
+          ],
+          [
+            "Rare",
+            "Shard Supplier",
+            137732,
+            132946,
+            107647,
+            4062,
+            30,
+            137727,
+            132941,
+            107627,
+            15667,
+            137725,
+            132939,
+            107625,
+            15665,
+            "additional Radiant Shards at 20; chance of additional materials at 30"
+          ],
+          [
+            "Uncommon",
+            "Dust Deliverer",
+            137740,
+            132954,
+            107648,
+            4063,
+            30,
+            137735,
+            132949,
+            107634,
+            15674,
+            137733,
+            132947,
+            107632,
+            15672,
+            "additional Eversinging Dust at 20; increased chance at 30"
+          ]
+        ],
+        "disenchant_parent": {
+          "definition": 137748,
+          "entry": 132962,
+          "node": 107649,
+          "currency": 4064,
+          "max_ranks": 30
+        },
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "actual_at_cast_ilvl": null,
-        "actual_at_cast_build": null,
         "skill": null,
-        "specialization": null
+        "specialization": null,
+        "actual_at_cast_build": null
       },
-      "reason": "Direct pinned CSV reads with named column headers verify exact parent-path unlock requirements and currency/source/entry identifiers. These entries identify progression gates, not individual ore unlock node IDs, actual allocations, one-point ore knowledge cost, capstone effect magnitude, or drop coefficients. Currency cost 1 is a child-unlock currency unit, not a verified knowledge-point allocation. Build is the dump commit label, not a live operation build. No ore-specific child-name-to-node join established. Tree-highlight strings are qualitative; no magical-essence item identity or quantity inferred. Attempt to read a guessed proftraittree.csv path returned 404; further joins not done. No new independent measured cohort, no re-catalogue."
+      "reason": "Direct pinned joins across named trait definitions, entry IDs, node IDs, path currency, group membership and required-point rows resolve the ore-specific one-point perks separately from parent child-unlock currency. The Thorium text says increased chance, not explicit first unlock; do not invent its baseline gate. DE 20/30-point effects are rarity-specific qualitative modifiers, not measured coefficients. Static effect-point table did not yield matching numeric curves; no quantitative proc rates, essence output IDs, rank split or actual player allocation inferred. No new measured cohort. IDs for paired ore/material ranks retained from previously verified static mapping; not at-cast identification."
+    },
+    {
+      "url": "https://wowauctionhouse.com/guides/midnight-jewelcrafting-gems-and-prospecting/",
+      "related_sources": [
+        "https://wowauctionhouse.com/guides/midnight-enchanting-shards-and-enchants/"
+      ],
+      "screened_on": "2026-12-13T23:09:50.036Z",
+      "task_ids": [
+        "T0026",
+        "T0039"
+      ],
+      "disposition": "excluded_market_scan_not_processing_study",
+      "reason": "Dec 2 2026 editor articles indexed with live Dec 13 commodity market scans, not operation counts or quantities. Known Cardinalai and JD3K reports surfaced again; not new independent evidence."
     }
   ],
   "catalogue_checkpoint": {
@@ -34412,16 +34920,15 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "3bb26d2a660031417fad20177f77a51f56b04b31",
+  "previous_verified_status_commit_sha": "6ff411d0f49c0d99cda67a458191094201f50d78",
   "current_search_delta": {
     "channels": [
-      "Refreshed repository and read all five required documents/queue. Prior immutable status matched current branch.",
-      "Recent web searches across DE, prospecting, milling, and forums returned known market/guide/collector duplicates or unrelated Forever content.",
-      "New GitHub code search surfaced pinned post-cutoff versioned trait currency requirements and highlight tables; direct CSV reads verified fields. Other indexed sources are existing references/code or unrelated, not new receipts."
+      "Refreshed branch and read required instructions and queue.",
+      "Pinned named trait definitions joined against node entries, node mapping, path currency, group membership and exact perk-point rows.",
+      "Fresh December DE, prospect and milling searches yielded market articles and duplicate reports only."
     ],
-    "result": "New exact static profession profile requirement IDs and thresholds; no independent measured cohort or measured yield fields. No evidence JSONL.",
-    "new_unique_leads": 1,
-    "new_raw_linked_rows": 11,
+    "result": "New exact static profile IDs and thresholds, no independent measured cohorts. No evidence JSONL.",
+    "new_unique_leads": 2,
     "new_independent_cohorts": 0
   }
 }
