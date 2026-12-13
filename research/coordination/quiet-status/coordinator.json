@@ -1,64 +1,62 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-13T04:57:01.072Z",
-  "status": "active_new_source_reagent_membership_not_processing_evidence",
+  "updated_at": "2026-12-13T05:57:27.551Z",
+  "status": "active_new_profile_snapshot_scope_no_numeric_admission",
   "task_ids": [
-    "T0016",
-    "T0022",
-    "T0021",
-    "T0044",
-    "T0036",
-    "T0045"
+    "T0037",
+    "T0039",
+    "T0040",
+    "T0041",
+    "T0035",
+    "T0046"
   ],
   "exact_gaps_targeted": [
-    "Determine if new Retail reagent membership source supplies actual conversion identity, rank-specific skill windows or numerical output evidence; distinguish absent membership from processing ineligibility.",
-    "Seek post-cutoff operation-linked logs; no recatalogue or reweighting of historical sources."
+    "Assess whether a new cross-flavor profession snapshot can establish Retail expansion-line skill, learned-recipe and selected reagent rank at operation time; avoid conflating combat spec with profession allocation or a nominal reagent slot with consumed target.",
+    "Seek new original linked operation receipts; do not duplicate cutoff catalogue or existing worker searches."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "new_external_reagent_metadata_scope",
-      "sourceRevision": "b34661070c650ba2efc1fe1cea83d9fba139d3d7",
-      "sourceBuild": "12.1.5.70961",
-      "retailDataBlob": "da8ce49ffaa080e62a3985d535fece6bad42105a",
-      "retailTocBlob": "79d13cc2733c2ac251f5a4077e6c1dce1031b654",
-      "foreverTocBlob": "6f3b4eec6b4ef58d7a40d55febe91568efb9fa72",
-      "coreBlob": "8de6c558aed4b5c07f1620cc5d66a08b4a097ff0",
-      "sourceLinks": [
-        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/ProfessionReagents.toc",
-        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/ProfessionReagents_Camelot.toc",
-        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Data/Retail/Reagents.lua",
-        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Core/ProfessionReagents.lua",
-        "https://www.curseforge.com/wow/addons/profession-reagents"
-      ],
-      "parsedCounts": {
-        "distinctReagentIDs": 3051,
-        "professionAssociations": 7089,
-        "skillLines": 131,
-        "malformedAssociations": 0,
-        "unknownSkillLines": 0,
-        "duplicateItemIDs": 0,
-        "unknownRangeSentinels": 305,
-        "modernAssociations": 3713,
-        "modernNonzeroRanges": 3645
+      "kind": "new_release_profile_and_recipe_identity_scope",
+      "sourceRevision": "35642e685e9fb433bd2b889cb368969f56d5eca1",
+      "release": "Ultimate Profession Master 1.16.1, 2026-12-12",
+      "sourceBlobs": {
+        "changelog": "c209f217d55d30f0da574076c66ab7abce49692e",
+        "scanner": "22bdbe599310c3432f09e2796bcd202a7d4e3122",
+        "api": "d12a8b5aac93e018080523a0c4acb3c9ce967c7d",
+        "craftingEngine": "87c49ea123594d51ca10aa3dedf4b72348f66cfb",
+        "hashManager": "d5a0f4c3496d0d8c3efc6e0c873b19afcbb0406b"
       },
-      "finding": "Retail TOC loads only reagent-use data; Forever TOC loads separate Enchanting and gathering tables. Retail data collapses item->profession:min:max, has no exact recipe, output ID/count, operation batch or observed cohort. Source API treats max=0 as unknown, not zero skill. README says modern recipes lack ranges, but 3645 of 3713 Dragon Isles/Khaz Algar/Midnight associations have nonzero displayed range; cannot treat displayed intervals as verified recipe skill-up windows or scaling coefficients. Two Midnight copper IDs 237359/237361 have identical Jewelcrafting 1–45 use ranges, not rank-specific prospecting output evidence. Saxifrage 191465 lists Alchemy/Cooking but no Inscription, so missing membership cannot exclude milling; Cobalt/Titanium show Mining membership without smelt identity. Source corroborates general profession use only, not new processing legality or numerical baseline. Forever DE values are Wowhead-derived per publisher, not independent cohorts. No package execution or original DB2 generator verification.",
+      "sourceLinks": [
+        "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/CHANGELOG.md#L9-L53",
+        "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Modules/HashManager.lua#L126-L194",
+        "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Modules/API.lua#L99-L128",
+        "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Scanner.lua#L1585-L1673",
+        "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Modules/Crafting/CraftingEngine.lua#L814-L840",
+        "https://www.curseforge.com/wow/addons/togprofessionmaster"
+      ],
+      "findings": [
+        "Retail owner-minted profession leaf carries optional expansion-line rank/max (l), distinct from parent rank/max. Public GetProfessions returns only parent rank/max, defaults missing values to zero, and GetSpec reads combat talent specialization, not profession knowledge allocation. Neither establishes at-cast effective skill or unlock state. Parent rank can refer to an unverified expansion line, so do not use it to set Midnight or Dragonflight skill-dependent yields.",
+        "Modern recipe scan tracks learned spell IDs and covered expansion lines. Empty scans are not merged, unplaced recipes may remain, and full API coverage is unverified; absence is not negative eligibility evidence. GetReagents selects only the first reagent alternative from each required basic slot; need is nominal schematic quantity, not observed input consumption, selected rank, or salvage target. Do not treat this as an exhaustive ranked processing map or infer refund-adjusted denominators.",
+        "New 1.16.1 revision addresses combat window restoration and guild-sync hash/version gates. Replica snapshots and sync message counts are not independent operations. No original populated processing receipt or linked historical profile found; release notes and five pinned source blobs read, no package execution."
+      ],
       "newIndependentCohorts": 0,
       "newBaselineAdmissions": 0
     }
   ],
   "source_links": [
-    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/ProfessionReagents.toc",
-    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/ProfessionReagents_Camelot.toc",
-    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Data/Retail/Reagents.lua",
-    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Core/ProfessionReagents.lua",
-    "https://www.curseforge.com/wow/addons/profession-reagents"
+    "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/CHANGELOG.md#L9-L53",
+    "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Modules/HashManager.lua#L126-L194",
+    "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Modules/API.lua#L99-L128",
+    "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Scanner.lua#L1585-L1673",
+    "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Modules/Crafting/CraftingEngine.lua#L814-L840",
+    "https://www.curseforge.com/wow/addons/togprofessionmaster"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "3ac7d022d2b53d650f2b49a7adced79c8c08c960",
-  "verified_commit_sha": "c10eedb401f51c6dde6be4f1fd03c9a8ee998199",
-  "verified_commit_sha_scope": "Research head checked before status write; no scientific or runtime validation implied.",
-  "checked_research_branch_head_before_status_write": "c10eedb401f51c6dde6be4f1fd03c9a8ee998199",
+  "previous_checkpoint": "dde90198667474d548732d91227f4638dabc2461",
+  "verified_commit_sha": "c792b96b685bc2b013c94c69d2a1e6a293af1e2c",
+  "verified_commit_sha_scope": "Research head whose CI and worker result were retrieved; coordinator commit read-back verified separately after write.",
+  "checked_research_branch_head_before_status_write": "c792b96b685bc2b013c94c69d2a1e6a293af1e2c",
   "main_head_checked": "ba0104cc7932f518ade226f018a8895c51242533",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -82,55 +80,57 @@
       "conclusion": "success"
     },
     "researchCI": {
-      "head": "c10eedb401f51c6dde6be4f1fd03c9a8ee998199",
-      "run": 49068014581,
-      "conclusion": "success",
-      "scope": "checked earlier research head"
+      "head": "c792b96b685bc2b013c94c69d2a1e6a293af1e2c",
+      "run": 49073192491,
+      "conclusion": "success"
     },
     "integrationCI": {
       "head": "3d667d053db587c91401cfed7ecc56862b8340c9",
       "run": 41484262496,
-      "conclusion": "success"
+      "conclusion": "success",
+      "scope": "existing PR run, not newly executed"
     },
     "prs": {
       "22": {
         "state": "closed",
-        "merged": false
+        "merged": false,
+        "head": "c8163166f111111a8f4e042c65752656a6287527"
       },
       "23": {
         "state": "closed",
-        "merged": false
+        "merged": false,
+        "head": "b0fcb1a000db242248ff4262f2bd1c1dcfa10fca"
       }
     },
     "actualWorkerResults": {
       "midnight": {
-        "commit": "94a8cb5f538b1a0f8c399f6d543b61e5b0180751",
-        "result": "Builds 71401/71423 share ItemDisenchantLoot schema; actual rows inaccessible; no new cohort."
+        "commit": "c7899331ca8349fe75e3efde3d5230238521c2d3",
+        "result": "Historical DB2 archive lacks Midnight builds; no new cohort."
       },
       "warWithin": {
-        "commit": "9381ed6dd5f072779783915d5b8d7b0922dececc",
-        "result": "Eight searches, no new cohorts; 301 archived triage entries preserved; runtime and format blockers."
+        "commit": "bb9ecf7e4a5240726c0058960b2525bb839e2697",
+        "result": "No new cohort or field; 301 triage records preserved; status >256 KiB."
       },
       "dragonflight": {
-        "commit": "81aea1232fda49c5ebcf29b8dd6662037de40548",
-        "result": "488 search-history entries preserved; no original operation logs."
+        "commit": "175f75abe4bfce90bcb14adb9085f532be9c0f5b",
+        "result": "No new original player data; 489 search entries retained."
       },
       "legacy": {
-        "commit": "c10eedb401f51c6dde6be4f1fd03c9a8ee998199",
-        "result": "Disenchantrix 1.3.0 Forever only; archive access unresolved."
+        "commit": "c792b96b685bc2b013c94c69d2a1e6a293af1e2c",
+        "result": "SKTools update PvP scope; archive uninspected; no cohort."
       },
       "community": {
         "commit": "ba0104cc7932f518ade226f018a8895c51242533",
-        "result": "No changed exports; #97 unsupported; approval pending."
+        "result": "No new/edited exports; #97 still held; publication approval pending."
       }
     },
-    "pipeline": "Current main preparation/review code and current catalogue closure receipt retrieved; no build or runtime rerun.",
+    "pipeline": "Fetched current main review and preparation source, current queue, charter, role, mechanics, strategy, flags, three-pass plan and pass 1; read existing catalogue receipt (731 sources, CLOSED_VERIFIED_CURRENT_PIPELINE). No new build or runtime suite.",
     "newIndependentCohorts": 0,
     "newBaselineAdmissions": 0
   },
   "blockers": [
-    "New Retail membership dataset lacks exact recipes, quantities, batch and observed outputs; generator/primary DB2 not independently verified. No package or live test.",
-    "No new operation-linked complete receipts surfaced; worker export-format blocker #97 remains."
+    "No original UPM processing receipt, at-cast profession trait allocation, selected target rank or complete cohort; profile snapshot alone cannot establish scaling. Source archive and runtime not executed.",
+    "No new operation-linked complete receipt surfaced; #97 export-format hold remains per community review."
   ],
   "exhausted_sources": [
     {
@@ -604,9 +604,13 @@
     {
       "url": "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/b34661070c650ba2efc1fe1cea83d9fba139d3d7/Data/Retail/Reagents.lua",
       "reason": "Pinned 1.03 source parsed 3051 item rows/7089 profession associations; not operation identities or verified skill windows; Forever yield tables segregated. Reopen only for exact source recipe/processing metadata or original Retail operation data."
+    },
+    {
+      "url": "https://github.com/Pimptasty/TOGProfessionMaster/tree/35642e685e9fb433bd2b889cb368969f56d5eca1",
+      "reason": "Dec 12 release 1.16.1 source profile and nominal reagent contract reviewed. Reopen only on actual linked operation receipt or changed capture semantics, not sync traffic or same snapshot."
     }
   ],
-  "next_concrete_step": "Seek newly published Retail operation-linked receipts with exact item/recipe and input/output rank, denominators or explicit unconditional means. Do not repeat reagent-membership scan; resolve documented producer or data change before reopening.",
+  "next_concrete_step": "Seek a distinct published original Retail processing receipt with stable operation IDs, exact target/rank, actual consumed/refunded units, outputs and at-cast profile. A contemporaneous expansion-line snapshot can supplement eligibility only after explicit linkage; do not reinterpret combat talents or first schematic reagent as profession allocation/selected rank. Reopen UPM only on new capture/profile contract or actual linked receipt.",
   "publication_screen": {
     "date": "2026-12-12",
     "source": "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-11-2026",
@@ -13486,6 +13490,33 @@
       "modernNonzeroRanges": 3645
     },
     "finding": "Retail TOC loads only reagent-use data; Forever TOC loads separate Enchanting and gathering tables. Retail data collapses item->profession:min:max, has no exact recipe, output ID/count, operation batch or observed cohort. Source API treats max=0 as unknown, not zero skill. README says modern recipes lack ranges, but 3645 of 3713 Dragon Isles/Khaz Algar/Midnight associations have nonzero displayed range; cannot treat displayed intervals as verified recipe skill-up windows or scaling coefficients. Two Midnight copper IDs 237359/237361 have identical Jewelcrafting 1–45 use ranges, not rank-specific prospecting output evidence. Saxifrage 191465 lists Alchemy/Cooking but no Inscription, so missing membership cannot exclude milling; Cobalt/Titanium show Mining membership without smelt identity. Source corroborates general profession use only, not new processing legality or numerical baseline. Forever DE values are Wowhead-derived per publisher, not independent cohorts. No package execution or original DB2 generator verification.",
+    "newIndependentCohorts": 0,
+    "newBaselineAdmissions": 0
+  },
+  "latest_dec13_upm_profile_snapshot_scope": {
+    "kind": "new_release_profile_and_recipe_identity_scope",
+    "sourceRevision": "35642e685e9fb433bd2b889cb368969f56d5eca1",
+    "release": "Ultimate Profession Master 1.16.1, 2026-12-12",
+    "sourceBlobs": {
+      "changelog": "c209f217d55d30f0da574076c66ab7abce49692e",
+      "scanner": "22bdbe599310c3432f09e2796bcd202a7d4e3122",
+      "api": "d12a8b5aac93e018080523a0c4acb3c9ce967c7d",
+      "craftingEngine": "87c49ea123594d51ca10aa3dedf4b72348f66cfb",
+      "hashManager": "d5a0f4c3496d0d8c3efc6e0c873b19afcbb0406b"
+    },
+    "sourceLinks": [
+      "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/CHANGELOG.md#L9-L53",
+      "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Modules/HashManager.lua#L126-L194",
+      "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Modules/API.lua#L99-L128",
+      "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Scanner.lua#L1585-L1673",
+      "https://github.com/Pimptasty/TOGProfessionMaster/blob/35642e685e9fb433bd2b889cb368969f56d5eca1/Modules/Crafting/CraftingEngine.lua#L814-L840",
+      "https://www.curseforge.com/wow/addons/togprofessionmaster"
+    ],
+    "findings": [
+      "Retail owner-minted profession leaf carries optional expansion-line rank/max (l), distinct from parent rank/max. Public GetProfessions returns only parent rank/max, defaults missing values to zero, and GetSpec reads combat talent specialization, not profession knowledge allocation. Neither establishes at-cast effective skill or unlock state. Parent rank can refer to an unverified expansion line, so do not use it to set Midnight or Dragonflight skill-dependent yields.",
+      "Modern recipe scan tracks learned spell IDs and covered expansion lines. Empty scans are not merged, unplaced recipes may remain, and full API coverage is unverified; absence is not negative eligibility evidence. GetReagents selects only the first reagent alternative from each required basic slot; need is nominal schematic quantity, not observed input consumption, selected rank, or salvage target. Do not treat this as an exhaustive ranked processing map or infer refund-adjusted denominators.",
+      "New 1.16.1 revision addresses combat window restoration and guild-sync hash/version gates. Replica snapshots and sync message counts are not independent operations. No original populated processing receipt or linked historical profile found; release notes and five pinned source blobs read, no package execution."
+    ],
     "newIndependentCohorts": 0,
     "newBaselineAdmissions": 0
   }
