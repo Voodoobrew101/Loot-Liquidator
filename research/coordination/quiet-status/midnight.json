@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-13T04:09:15.372Z",
+  "updated_at": "2026-12-13T05:09:53.114Z",
   "status": "active_no_new_independent_processing_cohort",
   "task_ids": [
     "T0026",
@@ -13138,14 +13138,10 @@
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "type": "client_schema_context_only",
-      "source": "https://github.com/wowdev/WoWDBDefs/blob/master/definitions/ItemDisenchantLoot.dbd",
-      "definition_blob_sha": "ae266e7007347e3212ca770ac9ceb66880840fdc",
-      "layout": "5845A4AA",
-      "builds": [
-        "12.1.7.71401",
-        "12.1.7.71423"
-      ],
+      "type": "archive_coverage_negative",
+      "source": "https://github.com/maxdekrieger/wow-csv-from-db2s",
+      "listed_versions": 35,
+      "target_builds_present": false,
       "numeric_measurements_added": 0
     }
   ],
@@ -13154,10 +13150,9 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/wowdev/WoWDBDefs/blob/master/definitions/ItemDisenchantLoot.dbd",
-    "https://wago.tools/db2/ItemDisenchantLoot/csv?build=12.1.7.71423&locale=enUS",
-    "https://wago.tools/db2/ItemDisenchantLoot/csv?build=12.1.7.71401&locale=enUS",
-    "https://github.com/VoxCore84/wago-db2/blob/master/wago_db2_downloader.py"
+    "https://github.com/maxdekrieger/wow-csv-from-db2s",
+    "https://api.github.com/repos/maxdekrieger/wow-csv-from-db2s/contents/versions",
+    "https://archive.wow.tools/"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -31033,45 +31028,28 @@
         "specialization": null
       },
       "reason": "Direct GitHub file read confirms both builds are listed in the same ItemDisenchantLoot definition layout, with class/subclass/quality/level range/skill requirement/expansion fields and no output item or yield fields. This verifies a potential client-side bracket comparison schema only, not actual rows, unchanged eligibility or server drop rates. Both build-specific Wago CSV requests and the index were inaccessible via web retrieval. Do not retry identical endpoints absent availability change; obtain exact versioned rows from accessible archive or owner-provided client export, without new game operations. No numerical cohort."
-    }
-  ],
-  "next_concrete_step": "Prioritize new participant receipts for 272246 at-cast variant/skill and 237362/237363 complete ranked output/diamond unlock operations, then copper/silver and milling. For build 71423 eligibility, seek accessible archived ItemDisenchantLoot and relevant ItemSparse/bonus data for 71401 versus 71423; schema equality alone is not row equality and cannot supply server yield. Reopen failed CSV route only on changed availability; no re-screening known guides or cutoff sources.",
-  "commit_sha": null,
-  "verified_commit_sha": "41d0c1a74b5512d58ed0dd4198768f3f11b49b7d",
-  "commit_note": "Previous immutable status commit 41d0c1a74b5512d58ed0dd4198768f3f11b49b7d matched current owned status byte-for-byte before write. Self commit SHA cannot be embedded in its own file; verify immutable read-back after write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://github.com/wowdev/WoWDBDefs/blob/master/definitions/ItemDisenchantLoot.dbd",
+      "url": "https://github.com/maxdekrieger/wow-csv-from-db2s",
       "related_sources": [
-        "https://wago.tools/db2/ItemDisenchantLoot/csv?build=12.1.7.71423&locale=enUS",
-        "https://wago.tools/db2/ItemDisenchantLoot/csv?build=12.1.7.71401&locale=enUS",
-        "https://github.com/VoxCore84/wago-db2/blob/master/wago_db2_downloader.py"
+        "https://api.github.com/repos/maxdekrieger/wow-csv-from-db2s/contents/versions",
+        "https://archive.wow.tools/"
       ],
-      "screened_on": "2026-12-13T04:09:15.372Z",
+      "screened_on": "2026-12-13T05:09:53.114Z",
       "task_ids": [
         "T0026",
         "T0049"
       ],
-      "disposition": "verified_client_schema_only_build_rows_unavailable",
+      "disposition": "excluded_candidate_archive_no_midnight_builds",
       "source_reported": {
-        "definition_blob_sha": "ae266e7007347e3212ca770ac9ceb66880840fdc",
-        "layout": "5845A4AA",
-        "builds": [
+        "listed_version_count": 35,
+        "first_listed": "10.0.2.46741",
+        "last_listed": "10.1.7.51485",
+        "target_builds": [
           "12.1.7.71401",
           "12.1.7.71423"
         ],
-        "build_line": 131,
-        "columns": [
-          "ID",
-          "Subclass",
-          "Quality",
-          "MinLevel",
-          "MaxLevel",
-          "SkillRequired",
-          "ExpansionID",
-          "Class"
-        ],
-        "actual_row_delta": null,
+        "target_build_rows": null,
         "inputItemID": 272246,
         "actual_at_cast_ilvl": null,
         "completed_casts": null,
@@ -31082,7 +31060,46 @@
         "skill": null,
         "specialization": null
       },
-      "reason": "Direct GitHub file read confirms both builds are listed in the same ItemDisenchantLoot definition layout, with class/subclass/quality/level range/skill requirement/expansion fields and no output item or yield fields. This verifies a potential client-side bracket comparison schema only, not actual rows, unchanged eligibility or server drop rates. Both build-specific Wago CSV requests and the index were inaccessible via web retrieval. Do not retry identical endpoints absent availability change; obtain exact versioned rows from accessible archive or owner-provided client export, without new game operations. No numerical cohort."
+      "reason": "Read original archive versions directory via GitHub API: 35 listed directories, all 10.x, from 10.0.2.46741 to 10.1.7.51485. Neither target 12.1.7 build is present in this default-branch directory. No current Retail eligibility or yields follow. WoW.tools archive documents raw CDN files rather than a ready CSV; exact target build availability and extraction unverified. No raw archives or binaries downloaded. Do not revisit the 10.x directory unless it acquires target builds."
+    }
+  ],
+  "next_concrete_step": "Seek original new participant receipts for 272246 and ranked 237362/237363, copper/silver and milling; for 71401/71423 client eligibility obtain exact versioned ItemDisenchantLoot plus relevant ItemSparse/bonus rows from a current archive or existing owner-provided export. Raw CDN extraction not verified; no new game operations. Do not recycle old sources or infer yield from client eligibility.",
+  "commit_sha": null,
+  "verified_commit_sha": "94a8cb5f538b1a0f8c399f6d543b61e5b0180751",
+  "commit_note": "Previous immutable status commit 94a8cb5f538b1a0f8c399f6d543b61e5b0180751 matched current owned status byte-for-byte before write. Self commit SHA cannot be embedded in its own file; verify immutable read-back after write.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/maxdekrieger/wow-csv-from-db2s",
+      "related_sources": [
+        "https://api.github.com/repos/maxdekrieger/wow-csv-from-db2s/contents/versions",
+        "https://archive.wow.tools/"
+      ],
+      "screened_on": "2026-12-13T05:09:53.114Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_candidate_archive_no_midnight_builds",
+      "source_reported": {
+        "listed_version_count": 35,
+        "first_listed": "10.0.2.46741",
+        "last_listed": "10.1.7.51485",
+        "target_builds": [
+          "12.1.7.71401",
+          "12.1.7.71423"
+        ],
+        "target_build_rows": null,
+        "inputItemID": 272246,
+        "actual_at_cast_ilvl": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Read original archive versions directory via GitHub API: 35 listed directories, all 10.x, from 10.0.2.46741 to 10.1.7.51485. Neither target 12.1.7 build is present in this default-branch directory. No current Retail eligibility or yields follow. WoW.tools archive documents raw CDN files rather than a ready CSV; exact target build availability and extraction unverified. No raw archives or binaries downloaded. Do not revisit the 10.x directory unless it acquires target builds."
     }
   ],
   "catalogue_checkpoint": {
@@ -31098,14 +31115,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "41d0c1a74b5512d58ed0dd4198768f3f11b49b7d",
+  "previous_verified_status_commit_sha": "94a8cb5f538b1a0f8c399f6d543b61e5b0180751",
   "current_search_delta": {
     "channels": [
-      "Refreshed required branch instructions/queue and checked owned immutable previous status.",
-      "Fresh name/date-filtered DE, Tin/Diamond, Copper/Silver and milling searches including multilingual queries returned previously recorded JD3K/Cardinalai studies, equipment previews, guides, and market/Forever material; no new processing receipts.",
-      "Direct current WoWDBDefs ItemDisenchantLoot file confirms common 71401/71423 layout; attempted exact CSVs for both builds but inaccessible. No raw row diff or measured output data."
+      "Refreshed repository instructions, queue and owned status, verified prior immutable checkpoint.",
+      "Fresh name/date-filtered disenchant, prospecting and milling searches returned already catalogued JD3K/Cardinalai and market sources; no new original cohort.",
+      "Investigated alternative client archive; directly enumerated version directories and excluded it for current target builds. Raw CDN archive documented, not extracted."
     ],
-    "result": "Zero new measured numerical fields or independent cohorts. New client definition context only. No evidence file, no other branch, PR, release or schedule changes.",
+    "result": "Zero new measured numerical fields or independent cohorts. No evidence file, no other branch, PR, release or schedule changes.",
     "new_unique_leads": 1
   }
 }
