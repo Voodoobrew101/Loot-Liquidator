@@ -1,71 +1,41 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-13T18:00:54.118Z",
-  "status": "active_new_variant_context_no_new_cohort",
+  "updated_at": "2026-12-13T19:05:47.339Z",
+  "status": "active_worker_client_identity_reconciliation_no_new_cohort",
   "task_ids": [
-    "T0049"
+    "T0049",
+    "T0026",
+    "T0039",
+    "T0003"
   ],
   "exact_gaps_targeted": [
-    "Distinguish 272246 base versus actual equipped/alternative level and bonus variants; historical operation variant and current eligibility conflict remain unresolved."
+    "Reconcile reported build-specific 272246 flags and bracket with original Retail capture contexts; exact material rank/family alternatives and actual scope of legacy map gaps."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "inputItemID": 272246,
-      "kind": "dated_source_variant_context",
-      "sourceBlob": "435fd28020ba3f0e0134f00581872b3665a8a6c8",
-      "sourceCommit": "c791e4e0b94f84d78dfaaa1353bc55858113a52f",
-      "sourceDate": "2026-11-21 15:33 (export timestamp, timezone unstated)",
-      "build": "12.1.5.70961",
-      "reportedItemLevel": 295,
-      "bonusIDs": [
-        12834,
-        6652,
-        13695,
-        13662
-      ],
-      "contentTuning": 6015,
-      "sourceLines": [
-        82,
-        83
-      ],
-      "sourceRole": "commented alternate equipment entry, NOT equipped line or operation receipt",
-      "sameSourceEquippedVariant": {
-        "reportedItemLevel": 305,
-        "bonusIDs": [
-          12841,
-          41,
-          13695,
-          13662
-        ],
-        "contentTuning": 6015,
-        "sourceLines": [
-          35,
-          36
-        ]
-      },
-      "newNumericalFields": 0
-    },
-    {
-      "inputItemID": 272246,
-      "kind": "corroborating_official_armory_item_level_context",
-      "reportedItemLevel": 311,
-      "source": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/nathrezim/mistwarner/",
-      "scope": "Armory displays item name and equipped level; does not expose the exact item-link/bonus or processing receipt in retrieved text.",
-      "newNumericalFields": 0
+      "kind": "worker_report_reconciled_metadata",
+      "workerCommit": "6c61bed0abfef691b68de0ff888499844cd70a70",
+      "groups": 25,
+      "uniqueIDs": 42,
+      "completeRankPairs": 17,
+      "independentCohorts": 0,
+      "admittedNumericFields": 0
     }
   ],
   "source_links": [
-    "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/profiles/monk.simc#L82-L83",
-    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/nathrezim/mistwarner/",
-    "https://www.wowhead.com/item%3D272246/miststalkers-wristbands",
-    "https://www.wowdb.com/items/272246-miststalkers-wristbands"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/6c61bed0abfef691b68de0ff888499844cd70a70/research/coordination/quiet-status/midnight.json",
+    "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=exact:272246",
+    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
+    "https://wago.tools/db2/CraftingQuality?build=12.1.7.71423",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/29c176ed3e3933a408caedc353a0d0200f25dc6b/database/research/rank-families.json",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/29c176ed3e3933a408caedc353a0d0200f25dc6b/database/research/v3-snapshot/research/v3/evidence/master/2026-11-13T0710-midnight-272246-retail-capture-eligibility-reconciliation.md"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "ff2eec1eb7b7963f0622a830981ae5d569138c71",
-  "verified_commit_sha": "6a68fe36ea21ec93fd8ca25aaa91fd0c830398f4",
-  "verified_commit_sha_scope": "Pre-write research head; new coordinator-only commit separately checked by immutable readback.",
-  "checked_research_branch_head_before_status_write": "6a68fe36ea21ec93fd8ca25aaa91fd0c830398f4",
+  "previous_checkpoint": "49aa0ecabd806731e1d92cdfff988c9b5143a6d9",
+  "verified_commit_sha": "00141199e37e1d5530abb97f3945ad7fbfb69fbf",
+  "verified_commit_sha_scope": "Pre-write research head; verify new coordinator-only commit by immutable readback.",
+  "checked_research_branch_head_before_status_write": "00141199e37e1d5530abb97f3945ad7fbfb69fbf",
   "main_head_checked": "29c176ed3e3933a408caedc353a0d0200f25dc6b",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -83,12 +53,10 @@
     "scope": "Existing owner verified receipt; no re-catalogue or new full build verification this run."
   },
   "validation_this_run": {
-    "existingCI": 49141851706,
+    "staticAssertions": 9,
+    "existingResearchCI": 49147960199,
+    "CIHead": "00141199e37e1d5530abb97f3945ad7fbfb69fbf",
     "existingCIConclusion": "success",
-    "CIHead": "6a68fe36ea21ec93fd8ca25aaa91fd0c830398f4",
-    "mainExistingCI": 49138082419,
-    "mainExistingCIConclusion": "success",
-    "staticSourceAssertions": 4,
     "nativePipelineExecuted": false,
     "runtimeTests": false,
     "newNumericalAdmissions": 0
@@ -99,7 +67,8 @@
     "Original complete processing operation ledgers remain unavailable; existing issue 97 transport hold not bypassed.",
     "Coordinator size exceeds target; prior entries and archive preserved without compaction.",
     "No genuinely new original operation data located in recent search or incremental Molinari source delta; no primary DB2 retrieval or runtime verification this run.",
-    "New receipt/producer shared-denominator and field-mask mismatch is statically verified; actual affected corrected records and runtime impact unquantified. No new original operation logs in recent issue delta or targeted publication search."
+    "New receipt/producer shared-denominator and field-mask mismatch is statically verified; actual affected corrected records and runtime impact unquantified. No new original operation logs in recent issue delta or targeted publication search.",
+    "Worker reports primary rendered DB2 identity reads succeeded; manager direct Wago retrieval failed. No independent raw binary or server eligibility verification; actual compiled effect remains unknown. Prior Mana Lily primary-identity gap narrowed by worker report, not independently reproduced."
   ],
   "exhausted_sources": [
     {
@@ -619,7 +588,7 @@
       "reason": "Six-commit incremental comparison inspected; only UI, skill name lookup, manifest and documentation changed. Reopen only on distinct processing data/extraction/capture revision or original receipt."
     }
   ],
-  "next_concrete_step": "For T0049 seek a build-pinned primary ItemSparse/bonus eligibility source or previously published item-at-disenchant exact link with successful operation and all outputs. Do not infer eligibility from equipped/alternate inventory context or use base level as cast level. Seek new actual receipts for the other workers' assigned queue; no repeated unchanged source screens.",
+  "next_concrete_step": "Use reported current build family/tier identities to check actual held named-output rows and their existing native/catalogue adapters only where a real unresolved identity exists; seek complete original operation receipts and exact at-cast context; no repeated unchanged static searches or additive Looter snapshots.",
   "publication_screen": {
     "checked_at": "2026-12-13T15:02:00.703Z",
     "scope": "Recent December Retail processing-result queries and addon release discovery; known Disenchantry, Easy Disenchant, Sintezza and Forever sources already screened; no new independently attributable numeric source. No archive retrieval attempted.",
@@ -14257,5 +14226,475 @@
       "scope": "existing CI, not execution of new build or runtime validation"
     },
     "limitations": "Only owned coordinator checkpoint modified. No new in-game operations, build or tooltip tests, catalogue changes, PR or schedule edits. Prior history retained despite file size."
+  },
+  "latest_dec13_worker_native_rank_bracket_reconciliation": {
+    "researchPin": "00141199e37e1d5530abb97f3945ad7fbfb69fbf",
+    "workerReportCommit": "6c61bed0abfef691b68de0ff888499844cd70a70",
+    "workerReport": "https://github.com/Voodoobrew101/Loot-Liquidator/blob/6c61bed0abfef691b68de0ff888499844cd70a70/research/coordination/quiet-status/midnight.json",
+    "mainPin": "29c176ed3e3933a408caedc353a0d0200f25dc6b",
+    "legacyMapBlob": "5577910f4fdfc7e0237708269cb5816f8d8f8082",
+    "sourceScope": "Worker reports direct Wago rendered client table reads for builds 70783 and 71423. Manager independently compared committed transcription against pinned main family map and historical captures, not the raw DB2 binary; direct Wago browser opens failed. Not independent primary verification.",
+    "coverage": [
+      {
+        "family": "549",
+        "rows": [
+          [
+            236761,
+            1
+          ],
+          [
+            236767,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "550",
+        "rows": [
+          [
+            236770,
+            1
+          ],
+          [
+            236771,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "551",
+        "rows": [
+          [
+            236776,
+            1
+          ],
+          [
+            236777,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "553",
+        "rows": [
+          [
+            236778,
+            1
+          ],
+          [
+            236779,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "554",
+        "rows": [
+          [
+            237359,
+            1
+          ],
+          [
+            237361,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "555",
+        "rows": [
+          [
+            237362,
+            1
+          ],
+          [
+            237363,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "556",
+        "rows": [
+          [
+            237364,
+            1
+          ],
+          [
+            237365,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "580",
+        "rows": [
+          [
+            243599,
+            1
+          ],
+          [
+            243600,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "581",
+        "rows": [
+          [
+            243602,
+            1
+          ],
+          [
+            243603,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "582",
+        "rows": [
+          [
+            243605,
+            1
+          ],
+          [
+            243606,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "584",
+        "rows": [
+          [
+            242554,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": [
+          {
+            "name": "Amani Lapis",
+            "ids": [
+              242554,
+              242722
+            ],
+            "unobservedIDs": [
+              242722
+            ]
+          }
+        ]
+      },
+      {
+        "family": "585",
+        "rows": [
+          [
+            242612,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": [
+          {
+            "name": "Flawless Amani Lapis",
+            "ids": [
+              242612,
+              242727
+            ],
+            "unobservedIDs": [
+              242727
+            ]
+          }
+        ]
+      },
+      {
+        "family": "586",
+        "rows": [
+          [
+            242608,
+            1
+          ],
+          [
+            242712,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "587",
+        "rows": [
+          [
+            242610,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": [
+          {
+            "name": "Flawless Harandar Peridot",
+            "ids": [
+              242610,
+              242726
+            ],
+            "unobservedIDs": [
+              242726
+            ]
+          }
+        ]
+      },
+      {
+        "family": "588",
+        "rows": [
+          [
+            242607,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": [
+          {
+            "name": "Harandar Peridot",
+            "ids": [
+              242607,
+              242720
+            ],
+            "unobservedIDs": [
+              242720
+            ]
+          }
+        ]
+      },
+      {
+        "family": "589",
+        "rows": [
+          [
+            242611,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": [
+          {
+            "name": "Flawless Tenebrous Amethyst",
+            "ids": [
+              242611,
+              242725
+            ],
+            "unobservedIDs": [
+              242725
+            ]
+          }
+        ]
+      },
+      {
+        "family": "590",
+        "rows": [
+          [
+            242606,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": [
+          {
+            "name": "Tenebrous Amethyst",
+            "ids": [
+              242606,
+              242721
+            ],
+            "unobservedIDs": [
+              242721
+            ]
+          }
+        ]
+      },
+      {
+        "family": "591",
+        "rows": [
+          [
+            242613,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": [
+          {
+            "name": "Flawless Sanguine Garnet",
+            "ids": [
+              242613,
+              242724
+            ],
+            "unobservedIDs": [
+              242724
+            ]
+          }
+        ]
+      },
+      {
+        "family": "592",
+        "rows": [
+          [
+            242553,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": [
+          {
+            "name": "Sanguine Garnet",
+            "ids": [
+              242553,
+              242723
+            ],
+            "unobservedIDs": [
+              242723
+            ]
+          }
+        ]
+      },
+      {
+        "family": "593",
+        "rows": [
+          [
+            242786,
+            2
+          ],
+          [
+            242787,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": [
+          {
+            "name": "Crystalline Glass",
+            "ids": [
+              242786,
+              242787
+            ],
+            "unobservedIDs": []
+          }
+        ]
+      },
+      {
+        "family": "594",
+        "rows": [
+          [
+            242788,
+            1
+          ],
+          [
+            242789,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": [
+          {
+            "name": "Dusk-Shrouded Stone",
+            "ids": [
+              242788,
+              242789
+            ],
+            "unobservedIDs": []
+          }
+        ]
+      },
+      {
+        "family": "625",
+        "rows": [
+          [
+            245866,
+            2
+          ],
+          [
+            245867,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "626",
+        "rows": [
+          [
+            245864,
+            2
+          ],
+          [
+            245865,
+            1
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "627",
+        "rows": [
+          [
+            245807,
+            1
+          ],
+          [
+            245808,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      },
+      {
+        "family": "628",
+        "rows": [
+          [
+            245803,
+            1
+          ],
+          [
+            245804,
+            2
+          ]
+        ],
+        "matchingLegacyFamilies": []
+      }
+    ],
+    "findings": [
+      "42 unique item IDs, 25 family IDs, 17 two-tier pairs, eight one-tier partial families. Ten groups overlap old rank-families.json; two complete pairs match, eight partial rows have uninspected R2 alternatives in map. Fifteen groups lack overlap in that specific older map (including input-only families); absence does not establish missing runtime coverage because native and catalogue adapters also exist. No name-based guesses or family sum of alternative quality outcomes.",
+      "Mana Lily 245867 tier1, 245866 tier2 family625 worker primary-table transcription now corroborates earlier generated recipe record. Crystalline Glass 242787 tier1/242786 tier2 family593 confirms descending ID order and resolves stated older map order uncertainty at this reported build. No independent quality-allocation/yield evidence.",
+      "272246 reported Flags_0 0x1000 & mask 0x8000 == 0; row331 class4 quality4 expansion11 level1–999 also covers static206 and captured292/305 levels. Compare existing original two successful Retail build70783 captures in prior manager note, not new independent casts. Static negative bit and broad bracket do not authenticate live eligibility, server rules, at-cast bonuses or material distribution. Do not lift hold on 140/141 same-lineage Looter aggregate; no complete zero-inclusive operation denominator/profile."
+    ],
+    "sourceLinks": [
+      "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=exact:272246",
+      "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
+      "https://wago.tools/db2/CraftingQuality?build=12.1.7.71423",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/29c176ed3e3933a408caedc353a0d0200f25dc6b/database/research/rank-families.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/29c176ed3e3933a408caedc353a0d0200f25dc6b/database/research/v3-snapshot/research/v3/evidence/master/2026-11-13T0710-midnight-272246-retail-capture-eligibility-reconciliation.md"
+    ],
+    "assertionsPassed": 9,
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
+    "actualAutomationReports": {
+      "midnight": "6c61bed0 completed 18:18 UTC; client metadata only",
+      "warWithin": "3a7305a6 completed 18:22 UTC; issue97 unsupported export",
+      "dragonflight": "b4d7bac5 completed 18:31 UTC; no new evidence",
+      "legacy": "00141199 completed 18:37 UTC; no new qualifying evidence",
+      "watch": "enabled, no run/result returned by peek; awaiting report"
+    },
+    "ci": {
+      "main": {
+        "run": 49138082419,
+        "conclusion": "success"
+      },
+      "research": {
+        "run": 49147960199,
+        "head": "00141199e37e1d5530abb97f3945ad7fbfb69fbf",
+        "conclusion": "success"
+      },
+      "integration": "no push run returned; no new tests executed"
+    },
+    "pr22and23": "Both closed unmerged on read; no action taken",
+    "limitations": "Static arithmetic and exact JSON comparison only, not full native pipeline/tooltip tests; no source binary/hotfix hash; no actual affected compiled field or gold delta verified. Existing worker metadata is not a fresh independent cohort."
   }
 }
