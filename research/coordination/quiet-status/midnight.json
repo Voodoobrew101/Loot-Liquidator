@@ -1,17 +1,17 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-13T15:13:07.712Z",
-  "status": "active_rank_linked_original_rows_recovered_no_new_independent_cohort",
+  "updated_at": "2026-12-13T16:15:16.159Z",
+  "status": "active_versioned_static_context_verified_no_new_measured_cohort",
   "task_ids": [
     "T0026",
     "T0049",
-    "T0005",
     "T0001",
-    "T0039",
-    "T0003",
-    "T0004",
+    "T0005",
     "T0002",
     "T0006",
+    "T0003",
+    "T0004",
+    "T0039",
     "T0045"
   ],
   "exact_gaps_targeted": [
@@ -13369,164 +13369,151 @@
         "observation_date": null
       },
       "reason": "Raw Listview itemdisenchanted_format, _totalCount, count/outof and stack endpoints directly recovered, plus linked item metadata qualityTier 1/2. Prior indexed records already in owned evidence/triage. Do not add differences to sample N, derive exact completed casts, or infer zero outcomes. Master scoped nonadditive field/snapshot review required."
+    },
+    {
+      "url": "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/nondisenchantable.lua",
+      "related_sources": [
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/api/items.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/addon.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/disenchantable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/prospectable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/millable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/prospectable.py",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/millable.py",
+        "https://github.com/p3lim-wow/Molinari/commit/ce386e5e38ed212239d794f34e6fe4782093907a",
+        "https://github.com/p3lim-wow/Molinari/blob/062653a5f4eb00eb20765af13d6506828dd5c147/data/Standard/nondisenchantable.lua",
+        "https://www.curseforge.com/wow/addons/molinari/files/10238419"
+      ],
+      "screened_on": "2026-12-13T16:15:16.159Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0001",
+        "T0005",
+        "T0002",
+        "T0006",
+        "T0003",
+        "T0004",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "new_versioned_static_source_context_only_not_a_measured_cohort",
+      "source_reported": {
+        "inputItemID": 272246,
+        "latest_source_data_commit": "ce386e5e38ed212239d794f34e6fe4782093907a",
+        "declared_data_build": "12.2.0.71330",
+        "data_build_context": "PTR, not current live 12.1.7.71423",
+        "source_head": "67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+        "nondisenchantable_blob": "e352d1c5e2a1716d23d67ecb7b91764077cc39ae",
+        "nondisenchantable_exact_id_present": false,
+        "disenchantable_special_list_exact_id_present": false,
+        "older_source_comparison": [
+          {
+            "commit": "062653a5f4eb00eb20765af13d6506828dd5c147",
+            "declared_data_build": "12.1.7.70424",
+            "exact_id_present": false
+          },
+          {
+            "commit": "08b3056aff679167c46b0304c01fb96bdee24337",
+            "declared_data_build": "12.1.0.69587",
+            "exact_id_present": false
+          }
+        ],
+        "prospect_recipe": {
+          "spellID": 1231127,
+          "inputsPerCast": 5,
+          "inputItemIDs": [
+            237359,
+            237361,
+            237362,
+            237363,
+            237364,
+            237365
+          ]
+        },
+        "mill_recipe": {
+          "spellID": 1269575,
+          "inputsPerCast": 10,
+          "inputItemIDs": [
+            236761,
+            236767,
+            236770,
+            236771,
+            236776,
+            236777,
+            236778,
+            236779
+          ]
+        },
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "outputItemID": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "New Dec 12 version-specific release now directly available (10238419), and complete static source at pinned head inspected. Upstream path history explicitly dates latest exclusion data to 12.2.0.71330, not the live 71423 build; do not confuse packaged multi-version support with table provenance. Exact 272246 absent from complete 6665-line generated exclusion table and special inclusion list. Older two versions also lack it, a comparison only (absence previously reported). Generator filters ItemSparse Flags_0 0x8000, deprecated flag, quality 2–4, equippability/shirts and cosmetic flag. Code additionally checks known spell, quality, class, shirt/cosmetic and optionally skill; absence from filtered list is not raw flag proof or actual cast eligibility. Source recipe tables corroborate already known 6 ore and 8 herb mappings; generator joins salvage reagent spell effects, not results. No ranked yields, counts, independent events, raw DB2 rows or actual client operation obtained. No archive inspection; no runtime change recommended solely from these files."
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "type": "raw_ranked_source_rows_recovered",
-      "taskID": "T0026",
-      "inputItemID": 250020,
-      "inputName": "Bindings of the Luminous Bloom",
-      "url": "https://www.wowhead.com/item=250020/bindings-of-the-luminous-bloom",
-      "related_sources": [
-        "https://www.wowhead.com/item=250020/bindings-of-the-luminous-bloom?bonus=12785"
-      ],
-      "prior_indexed_outof": 5,
-      "prior_anonymous_counts": [
-        2,
-        2
-      ],
-      "source_outof": 6,
-      "source_rows": [
-        {
-          "outputItemID": 243605,
-          "outputName": "Dawn Crystal",
-          "outputRank": 1,
-          "count": 2,
-          "outof": 6,
-          "stack": [
-            1,
-            1
-          ]
-        },
-        {
-          "outputItemID": 243606,
-          "outputName": "Dawn Crystal",
-          "outputRank": 2,
-          "count": 3,
-          "outof": 6,
-          "stack": [
-            1,
-            1
-          ]
-        }
-      ],
-      "notes": "Direct raw HTML on selected and generic live URLs has identical Listview rows. Generic preview 44; indexed selected Champion 1/6 246 is not at-cast data. One missing displayed occurrence cannot be labeled a zero.",
-      "new_independent_cohorts": 0,
-      "admitted_numeric_fields": 0
+      "inputItemID": 272246,
+      "source_data_build": "12.2.0.71330",
+      "source_context": "PTR not live",
+      "exact_id_in_filtered_exclusions": false,
+      "meaning": "static upstream context, not actual variant eligibility or a new measured field"
     },
     {
-      "type": "raw_ranked_source_rows_recovered",
-      "taskID": "T0026",
-      "inputItemID": 260370,
-      "inputName": "Visage of Unseen Truths",
-      "url": "https://www.wowhead.com/item=260370/visage-of-unseen-truths",
-      "related_sources": [
-        "https://www.wowhead.com/ptr-2/item=260370/visage-of-unseen-truths"
+      "recipeSpellID": 1231127,
+      "inputsPerCast": 5,
+      "inputItemIDs": [
+        237359,
+        237361,
+        237362,
+        237363,
+        237364,
+        237365
       ],
-      "prior_indexed_outof": 8,
-      "prior_anonymous_counts": [
-        6,
-        2
+      "meaning": "corroboration only"
+    },
+    {
+      "recipeSpellID": 1269575,
+      "inputsPerCast": 10,
+      "inputItemIDs": [
+        236761,
+        236767,
+        236770,
+        236771,
+        236776,
+        236777,
+        236778,
+        236779
       ],
-      "source_outof": 10,
-      "source_rows": [
-        {
-          "outputItemID": 243605,
-          "outputName": "Dawn Crystal",
-          "outputRank": 1,
-          "count": 8,
-          "outof": 10,
-          "stack": [
-            1,
-            1
-          ]
-        },
-        {
-          "outputItemID": 243606,
-          "outputName": "Dawn Crystal",
-          "outputRank": 2,
-          "count": 2,
-          "outof": 10,
-          "stack": [
-            1,
-            1
-          ]
-        }
-      ],
-      "notes": "Direct live raw HTML supplies ranked Listview rows; indexed PTR 8 aggregate differs. Base preview 44, not at-cast item level. Neither snapshot establishes independent operations.",
-      "new_independent_cohorts": 0,
-      "admitted_numeric_fields": 0
+      "meaning": "corroboration only"
     }
   ],
   "newly_verified_cohorts": [],
-  "numeric_fields_advanced": [
-    {
-      "inputItemID": 250020,
-      "source_reported_outof": 6,
-      "linked_rows": [
-        {
-          "outputItemID": 243605,
-          "outputName": "Dawn Crystal",
-          "outputRank": 1,
-          "count": 2,
-          "outof": 6,
-          "stack": [
-            1,
-            1
-          ]
-        },
-        {
-          "outputItemID": 243606,
-          "outputName": "Dawn Crystal",
-          "outputRank": 2,
-          "count": 3,
-          "outof": 6,
-          "stack": [
-            1,
-            1
-          ]
-        }
-      ],
-      "scope": "source snapshot only; not admitted measured operation fields"
-    },
-    {
-      "inputItemID": 260370,
-      "source_reported_outof": 10,
-      "linked_rows": [
-        {
-          "outputItemID": 243605,
-          "outputName": "Dawn Crystal",
-          "outputRank": 1,
-          "count": 8,
-          "outof": 10,
-          "stack": [
-            1,
-            1
-          ]
-        },
-        {
-          "outputItemID": 243606,
-          "outputName": "Dawn Crystal",
-          "outputRank": 2,
-          "count": 2,
-          "outof": 10,
-          "stack": [
-            1,
-            1
-          ]
-        }
-      ],
-      "scope": "source snapshot only; not admitted measured operation fields"
-    }
-  ],
+  "numeric_fields_advanced": [],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.wowhead.com/item=250020/bindings-of-the-luminous-bloom",
-    "https://www.wowhead.com/item=250020/bindings-of-the-luminous-bloom?bonus=12785",
-    "https://www.wowhead.com/item=260370/visage-of-unseen-truths",
-    "https://www.wowhead.com/ptr-2/item=260370/visage-of-unseen-truths"
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/nondisenchantable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/api/items.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/addon.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/disenchantable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/prospectable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/millable.lua",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/prospectable.py",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/millable.py",
+    "https://github.com/p3lim-wow/Molinari/commit/ce386e5e38ed212239d794f34e6fe4782093907a",
+    "https://github.com/p3lim-wow/Molinari/blob/062653a5f4eb00eb20765af13d6506828dd5c147/data/Standard/nondisenchantable.lua",
+    "https://www.curseforge.com/wow/addons/molinari/files/10238419"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -13575,7 +13562,8 @@
     "December 11 official published section now directly retrieved through Blizzard News: no announced target processing change. Undocumented hotfixes and build 71423 raw processing-table differences remain unverified; no inference of stable rates.",
     "T0039 historical 237362 rank-2 queue wording conflicts with direct six-item TheWoWDB source-reported ranks (237362/237363 = 1/2); primary exact versioned quality mapping and actual cohort rank remain separate verification tasks. Master owns queue and pipeline reconciliation; no worker override.",
     "Craftonomics 5.42.0: no public original participant processing receipt; raw process ledger stores net quantities and output IDs/ranks but lacks persisted original operationID/refunds/profile; session activity preserves refunds but is capped and can overlap ledger. CSV loses exact IDs and refund basis. Verify zero-output heuristic and missing-ID packet behavior; DE path is positive-only. No actual cohort, cast-level build, skill or unlock verified.",
-    "250020/260370: four newly recovered original rank-linked Dawn Crystal rows with [1,1] positive stack endpoints. Prior 5/8 aggregate snapshots overlap or have unknown epoch; new live reported totals 6/10 are not independent counts. Actual operation receipts, at-cast variant/build/profile and known zeros missing. Master scoped nonadditive review required; no admission."
+    "250020/260370: four newly recovered original rank-linked Dawn Crystal rows with [1,1] positive stack endpoints. Prior 5/8 aggregate snapshots overlap or have unknown epoch; new live reported totals 6/10 are not independent counts. Actual operation receipts, at-cast variant/build/profile and known zeros missing. Master scoped nonadditive review required; no admission.",
+    "272246: Dec 12 Molinari generated table is explicitly sourced from PTR 12.2.0.71330 and excludes neither by explicit ID nor special inclusion; this is not live 71423 flag/eligibility proof. Need actual versioned ItemSparse row, item instance link from original 70783 operation, at-cast profession profile, and source-defined complete operation ledger. Already known ore/mill batch mappings only corroborated; outputs and denominators remain unknown."
   ],
   "exhausted_sources": [
     {
@@ -32204,136 +32192,190 @@
         "observation_date": null
       },
       "reason": "Raw Listview itemdisenchanted_format, _totalCount, count/outof and stack endpoints directly recovered, plus linked item metadata qualityTier 1/2. Prior indexed records already in owned evidence/triage. Do not add differences to sample N, derive exact completed casts, or infer zero outcomes. Master scoped nonadditive field/snapshot review required."
-    }
-  ],
-  "next_concrete_step": "Seek new post-cutoff original participant operation receipts, ranked exports or full logs: 272246 historical cast link/build/profile, 237362/237363 completed operations and refund/diamond unlock ledger, copper/silver and mills. For 250020/260370, no more repeated index snapshots; request Master scoped review of recovered source fields rather than independent pooling.",
-  "commit_sha": null,
-  "verified_commit_sha": "f022e07137a6a18d4f66ea496055f57d88e63eb5",
-  "commit_note": "Previous immutable checkpoint verified exact bytes; current status cannot embed its own commit SHA. Verify current commit and immutable file read-back externally.",
-  "new_leads_screened": [
-    {
-      "url": "https://www.wowhead.com/item=250020/bindings-of-the-luminous-bloom",
-      "related_sources": [
-        "https://www.wowhead.com/item=250020/bindings-of-the-luminous-bloom?bonus=12785"
-      ],
-      "screened_on": "2026-12-13T15:13:07.712Z",
-      "task_ids": [
-        "T0026",
-        "T0049"
-      ],
-      "disposition": "held_original_ranked_rows_recovered_overlapping_snapshot_no_additive_admission",
-      "source_reported": {
-        "inputItemID": 250020,
-        "inputName": "Bindings of the Luminous Bloom",
-        "url": "https://www.wowhead.com/item=250020/bindings-of-the-luminous-bloom",
-        "related_sources": [
-          "https://www.wowhead.com/item=250020/bindings-of-the-luminous-bloom?bonus=12785"
-        ],
-        "prior_indexed_outof": 5,
-        "prior_anonymous_counts": [
-          2,
-          2
-        ],
-        "source_outof": 6,
-        "source_rows": [
-          {
-            "outputItemID": 243605,
-            "outputName": "Dawn Crystal",
-            "outputRank": 1,
-            "count": 2,
-            "outof": 6,
-            "stack": [
-              1,
-              1
-            ]
-          },
-          {
-            "outputItemID": 243606,
-            "outputName": "Dawn Crystal",
-            "outputRank": 2,
-            "count": 3,
-            "outof": 6,
-            "stack": [
-              1,
-              1
-            ]
-          }
-        ],
-        "notes": "Direct raw HTML on selected and generic live URLs has identical Listview rows. Generic preview 44; indexed selected Champion 1/6 246 is not at-cast data. One missing displayed occurrence cannot be labeled a zero.",
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "actual_at_cast_ilvl": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null,
-        "observation_date": null
-      },
-      "reason": "Raw Listview itemdisenchanted_format, _totalCount, count/outof and stack endpoints directly recovered, plus linked item metadata qualityTier 1/2. Prior indexed records already in owned evidence/triage. Do not add differences to sample N, derive exact completed casts, or infer zero outcomes. Master scoped nonadditive field/snapshot review required."
     },
     {
-      "url": "https://www.wowhead.com/item=260370/visage-of-unseen-truths",
+      "url": "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/nondisenchantable.lua",
       "related_sources": [
-        "https://www.wowhead.com/ptr-2/item=260370/visage-of-unseen-truths"
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/api/items.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/addon.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/disenchantable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/prospectable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/millable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/prospectable.py",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/millable.py",
+        "https://github.com/p3lim-wow/Molinari/commit/ce386e5e38ed212239d794f34e6fe4782093907a",
+        "https://github.com/p3lim-wow/Molinari/blob/062653a5f4eb00eb20765af13d6506828dd5c147/data/Standard/nondisenchantable.lua",
+        "https://www.curseforge.com/wow/addons/molinari/files/10238419"
       ],
-      "screened_on": "2026-12-13T15:13:07.712Z",
+      "screened_on": "2026-12-13T16:15:16.159Z",
       "task_ids": [
         "T0026",
-        "T0049"
+        "T0049",
+        "T0001",
+        "T0005",
+        "T0002",
+        "T0006",
+        "T0003",
+        "T0004",
+        "T0039",
+        "T0045"
       ],
-      "disposition": "held_original_ranked_rows_recovered_overlapping_snapshot_no_additive_admission",
+      "disposition": "new_versioned_static_source_context_only_not_a_measured_cohort",
       "source_reported": {
-        "inputItemID": 260370,
-        "inputName": "Visage of Unseen Truths",
-        "url": "https://www.wowhead.com/item=260370/visage-of-unseen-truths",
-        "related_sources": [
-          "https://www.wowhead.com/ptr-2/item=260370/visage-of-unseen-truths"
-        ],
-        "prior_indexed_outof": 8,
-        "prior_anonymous_counts": [
-          6,
-          2
-        ],
-        "source_outof": 10,
-        "source_rows": [
+        "inputItemID": 272246,
+        "latest_source_data_commit": "ce386e5e38ed212239d794f34e6fe4782093907a",
+        "declared_data_build": "12.2.0.71330",
+        "data_build_context": "PTR, not current live 12.1.7.71423",
+        "source_head": "67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+        "nondisenchantable_blob": "e352d1c5e2a1716d23d67ecb7b91764077cc39ae",
+        "nondisenchantable_exact_id_present": false,
+        "disenchantable_special_list_exact_id_present": false,
+        "older_source_comparison": [
           {
-            "outputItemID": 243605,
-            "outputName": "Dawn Crystal",
-            "outputRank": 1,
-            "count": 8,
-            "outof": 10,
-            "stack": [
-              1,
-              1
-            ]
+            "commit": "062653a5f4eb00eb20765af13d6506828dd5c147",
+            "declared_data_build": "12.1.7.70424",
+            "exact_id_present": false
           },
           {
-            "outputItemID": 243606,
-            "outputName": "Dawn Crystal",
-            "outputRank": 2,
-            "count": 2,
-            "outof": 10,
-            "stack": [
-              1,
-              1
-            ]
+            "commit": "08b3056aff679167c46b0304c01fb96bdee24337",
+            "declared_data_build": "12.1.0.69587",
+            "exact_id_present": false
           }
         ],
-        "notes": "Direct live raw HTML supplies ranked Listview rows; indexed PTR 8 aggregate differs. Base preview 44, not at-cast item level. Neither snapshot establishes independent operations.",
+        "prospect_recipe": {
+          "spellID": 1231127,
+          "inputsPerCast": 5,
+          "inputItemIDs": [
+            237359,
+            237361,
+            237362,
+            237363,
+            237364,
+            237365
+          ]
+        },
+        "mill_recipe": {
+          "spellID": 1269575,
+          "inputsPerCast": 10,
+          "inputItemIDs": [
+            236761,
+            236767,
+            236770,
+            236771,
+            236776,
+            236777,
+            236778,
+            236779
+          ]
+        },
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
+        "outputItemID": null,
         "actual_at_cast_ilvl": null,
         "actual_build": null,
         "skill": null,
-        "specialization": null,
-        "observation_date": null
+        "specialization": null
       },
-      "reason": "Raw Listview itemdisenchanted_format, _totalCount, count/outof and stack endpoints directly recovered, plus linked item metadata qualityTier 1/2. Prior indexed records already in owned evidence/triage. Do not add differences to sample N, derive exact completed casts, or infer zero outcomes. Master scoped nonadditive field/snapshot review required."
+      "reason": "New Dec 12 version-specific release now directly available (10238419), and complete static source at pinned head inspected. Upstream path history explicitly dates latest exclusion data to 12.2.0.71330, not the live 71423 build; do not confuse packaged multi-version support with table provenance. Exact 272246 absent from complete 6665-line generated exclusion table and special inclusion list. Older two versions also lack it, a comparison only (absence previously reported). Generator filters ItemSparse Flags_0 0x8000, deprecated flag, quality 2–4, equippability/shirts and cosmetic flag. Code additionally checks known spell, quality, class, shirt/cosmetic and optionally skill; absence from filtered list is not raw flag proof or actual cast eligibility. Source recipe tables corroborate already known 6 ore and 8 herb mappings; generator joins salvage reagent spell effects, not results. No ranked yields, counts, independent events, raw DB2 rows or actual client operation obtained. No archive inspection; no runtime change recommended solely from these files."
+    }
+  ],
+  "next_concrete_step": "Seek new original participant operation receipts or dated rank-linked exports across DE, tin/diamond, copper/silver and mills. For 272246 seek raw current/historical versioned ItemSparse record and original successful operation's bonus link; do not re-read unchanged static exclusion lists. Preserve overlap holds for Master scoped field review.",
+  "commit_sha": null,
+  "verified_commit_sha": "6a52eb8bb6f69aec8bcd0917f81cb114527e8379",
+  "commit_note": "Previous immutable checkpoint verified exact bytes; current status cannot embed its own commit SHA. Current commit and exact immutable read-back verified externally after successful write.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/nondisenchantable.lua",
+      "related_sources": [
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/api/items.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/addon.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/disenchantable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/prospectable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/data/Standard/millable.lua",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/prospectable.py",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/millable.py",
+        "https://github.com/p3lim-wow/Molinari/commit/ce386e5e38ed212239d794f34e6fe4782093907a",
+        "https://github.com/p3lim-wow/Molinari/blob/062653a5f4eb00eb20765af13d6506828dd5c147/data/Standard/nondisenchantable.lua",
+        "https://www.curseforge.com/wow/addons/molinari/files/10238419"
+      ],
+      "screened_on": "2026-12-13T16:15:16.159Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0001",
+        "T0005",
+        "T0002",
+        "T0006",
+        "T0003",
+        "T0004",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "new_versioned_static_source_context_only_not_a_measured_cohort",
+      "source_reported": {
+        "inputItemID": 272246,
+        "latest_source_data_commit": "ce386e5e38ed212239d794f34e6fe4782093907a",
+        "declared_data_build": "12.2.0.71330",
+        "data_build_context": "PTR, not current live 12.1.7.71423",
+        "source_head": "67ef78358580bbc9fd4964f5eb6cddf80f37a6cc",
+        "nondisenchantable_blob": "e352d1c5e2a1716d23d67ecb7b91764077cc39ae",
+        "nondisenchantable_exact_id_present": false,
+        "disenchantable_special_list_exact_id_present": false,
+        "older_source_comparison": [
+          {
+            "commit": "062653a5f4eb00eb20765af13d6506828dd5c147",
+            "declared_data_build": "12.1.7.70424",
+            "exact_id_present": false
+          },
+          {
+            "commit": "08b3056aff679167c46b0304c01fb96bdee24337",
+            "declared_data_build": "12.1.0.69587",
+            "exact_id_present": false
+          }
+        ],
+        "prospect_recipe": {
+          "spellID": 1231127,
+          "inputsPerCast": 5,
+          "inputItemIDs": [
+            237359,
+            237361,
+            237362,
+            237363,
+            237364,
+            237365
+          ]
+        },
+        "mill_recipe": {
+          "spellID": 1269575,
+          "inputsPerCast": 10,
+          "inputItemIDs": [
+            236761,
+            236767,
+            236770,
+            236771,
+            236776,
+            236777,
+            236778,
+            236779
+          ]
+        },
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "outputItemID": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "New Dec 12 version-specific release now directly available (10238419), and complete static source at pinned head inspected. Upstream path history explicitly dates latest exclusion data to 12.2.0.71330, not the live 71423 build; do not confuse packaged multi-version support with table provenance. Exact 272246 absent from complete 6665-line generated exclusion table and special inclusion list. Older two versions also lack it, a comparison only (absence previously reported). Generator filters ItemSparse Flags_0 0x8000, deprecated flag, quality 2–4, equippability/shirts and cosmetic flag. Code additionally checks known spell, quality, class, shirt/cosmetic and optionally skill; absence from filtered list is not raw flag proof or actual cast eligibility. Source recipe tables corroborate already known 6 ore and 8 herb mappings; generator joins salvage reagent spell effects, not results. No ranked yields, counts, independent events, raw DB2 rows or actual client operation obtained. No archive inspection; no runtime change recommended solely from these files."
     }
   ],
   "catalogue_checkpoint": {
@@ -32349,16 +32391,16 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "f022e07137a6a18d4f66ea496055f57d88e63eb5",
+  "previous_verified_status_commit_sha": "6a52eb8bb6f69aec8bcd0917f81cb114527e8379",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch f218a76e9d9c0bc9c436ea9460b2ed07d43dab99; read README, evidence-format, mechanics, worker role and current 53-task queue; previous owned status matches immutable f022e071 byte-for-byte.",
-      "Recent English and multilingual prospecting/disenchant/milling searches returned already recorded Cardinalai, JD3K, existing addons, guide knowledge items, unrelated historical milling data and market pages; no independent participant receipt.",
-      "New indexed 250020 live bonus12785 snapshot led to raw HTML recovery of 250020 selected/generic and 260370 live. Four linked material count/outof/stack rows verified; direct readable pages omit these tables. No source-defined complete operations, zero bins, at-cast build or profile."
+      "Refreshed branch 09271d2d9da9caf2e6e63a3c22ea37f42bdc595d; read current README, evidence-format, mechanics, worker role and full queue; owned status matches immutable 6a52eb8bb6f69aec8bcd0917f81cb114527e8379 byte-for-byte.",
+      "Fresh December searches for independent DE, prospecting and milling receipts returned existing studies, market pages and addon documentation, no new participant data. Wise code lookup 404; no inference from unavailable code.",
+      "Direct version-specific Molinari release page and pinned GitHub source/data history newly establish provenance of latest generated retail table as 12.2.0.71330 PTR, not live. Exact ID lookup and recipe tables reviewed; prior static absence already known. Disenchantry 1.3.8 release previously screened; not counted again."
     ],
-    "result": "Four newly recovered source-level linked numeric rows, no new independent measured cohort. No evidence JSONL created; preserve prior records and status decisions.",
-    "new_unique_leads": 0,
-    "new_raw_linked_rows": 4,
+    "result": "New versioned static provenance only, 0 new independent measured cohorts or numerical operation fields; no evidence JSONL. Retain earlier held rows and all source decisions.",
+    "new_unique_leads": 1,
+    "new_raw_linked_rows": 0,
     "new_independent_cohorts": 0
   }
 }
