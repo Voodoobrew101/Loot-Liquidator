@@ -1,50 +1,72 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-13T17:00:39.601Z",
-  "status": "active_incremental_publication_flavour_screen_no_new_cohort",
+  "updated_at": "2026-12-13T18:00:54.118Z",
+  "status": "active_new_variant_context_no_new_cohort",
   "task_ids": [
-    "T0047",
-    "T0048",
-    "T0049",
-    "T0050",
-    "T0052"
+    "T0049"
   ],
   "exact_gaps_targeted": [
-    "New December 13 release flavour provenance and actual original completed-operation evidence for held Retail DE gaps; avoid recycling unchanged source tables."
+    "Distinguish 272246 base versus actual equipped/alternative level and bonus variants; historical operation variant and current eligibility conflict remain unresolved."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "publication_flavour_provenance",
-      "source": "TheWoWDB Companion",
-      "versions": [
-        "0.20.107",
-        "0.20.108"
+      "inputItemID": 272246,
+      "kind": "dated_source_variant_context",
+      "sourceBlob": "435fd28020ba3f0e0134f00581872b3665a8a6c8",
+      "sourceCommit": "c791e4e0b94f84d78dfaaa1353bc55858113a52f",
+      "sourceDate": "2026-11-21 15:33 (export timestamp, timezone unstated)",
+      "build": "12.1.5.70961",
+      "reportedItemLevel": 295,
+      "bonusIDs": [
+        12834,
+        6652,
+        13695,
+        13662
       ],
-      "client": "Forever 1.60.1",
-      "retailListedVersion": "0.20.3",
+      "contentTuning": 6015,
+      "sourceLines": [
+        82,
+        83
+      ],
+      "sourceRole": "commented alternate equipment entry, NOT equipped line or operation receipt",
+      "sameSourceEquippedVariant": {
+        "reportedItemLevel": 305,
+        "bonusIDs": [
+          12841,
+          41,
+          13695,
+          13662
+        ],
+        "contentTuning": 6015,
+        "sourceLines": [
+          35,
+          36
+        ]
+      },
       "newNumericalFields": 0
     },
     {
-      "kind": "release_scope",
-      "source": "What to Disenchant 1.4.4",
-      "fileID": 10268004,
-      "mixedFlavours": true,
+      "inputItemID": 272246,
+      "kind": "corroborating_official_armory_item_level_context",
+      "reportedItemLevel": 311,
+      "source": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/nathrezim/mistwarner/",
+      "scope": "Armory displays item name and equipped level; does not expose the exact item-link/bonus or processing receipt in retrieved text.",
       "newNumericalFields": 0
     }
   ],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10268004",
-    "https://www.curseforge.com/wow/addons/thewowdb-companion/files/10268510",
-    "https://www.curseforge.com/wow/addons/thewowdb-companion/files/10265710",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/compare/09271d2d9da9caf2e6e63a3c22ea37f42bdc595d...63d9ea3e991467915df2d0d25dc17f3420121980"
+    "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/profiles/monk.simc#L82-L83",
+    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/nathrezim/mistwarner/",
+    "https://www.wowhead.com/item%3D272246/miststalkers-wristbands",
+    "https://www.wowdb.com/items/272246-miststalkers-wristbands"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "09271d2d9da9caf2e6e63a3c22ea37f42bdc595d",
-  "verified_commit_sha": "63d9ea3e991467915df2d0d25dc17f3420121980",
-  "verified_commit_sha_scope": "Verified pre-write branch head; resulting coordinator-only commit verified by exact immutable read-back externally.",
-  "checked_research_branch_head_before_status_write": "63d9ea3e991467915df2d0d25dc17f3420121980",
-  "main_head_checked": "ba0104cc7932f518ade226f018a8895c51242533",
+  "previous_checkpoint": "ff2eec1eb7b7963f0622a830981ae5d569138c71",
+  "verified_commit_sha": "6a68fe36ea21ec93fd8ca25aaa91fd0c830398f4",
+  "verified_commit_sha_scope": "Pre-write research head; new coordinator-only commit separately checked by immutable readback.",
+  "checked_research_branch_head_before_status_write": "6a68fe36ea21ec93fd8ca25aaa91fd0c830398f4",
+  "main_head_checked": "29c176ed3e3933a408caedc353a0d0200f25dc6b",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
   "owner_catalogue_pipeline_branch_checked": "a23e65d784f0c36833df0ad903d817d10d2f2ae3",
@@ -61,9 +83,12 @@
     "scope": "Existing owner verified receipt; no re-catalogue or new full build verification this run."
   },
   "validation_this_run": {
-    "existingCI": 49136018194,
+    "existingCI": 49141851706,
     "existingCIConclusion": "success",
-    "CIHead": "63d9ea3e991467915df2d0d25dc17f3420121980",
+    "CIHead": "6a68fe36ea21ec93fd8ca25aaa91fd0c830398f4",
+    "mainExistingCI": 49138082419,
+    "mainExistingCIConclusion": "success",
+    "staticSourceAssertions": 4,
     "nativePipelineExecuted": false,
     "runtimeTests": false,
     "newNumericalAdmissions": 0
@@ -594,7 +619,7 @@
       "reason": "Six-commit incremental comparison inspected; only UI, skill name lookup, manifest and documentation changed. Reopen only on distinct processing data/extraction/capture revision or original receipt."
     }
   ],
-  "next_concrete_step": "Seek a genuinely new original complete operation export with exact target/itemLink, build, profile, nominal and refunded units and zero coverage; do not reopen unchanged collector releases or Forever-only tables. Preserve unresolved ranked source receipts and existing Issue 97 hold.",
+  "next_concrete_step": "For T0049 seek a build-pinned primary ItemSparse/bonus eligibility source or previously published item-at-disenchant exact link with successful operation and all outputs. Do not infer eligibility from equipped/alternate inventory context or use base level as cast level. Seek new actual receipts for the other workers' assigned queue; no repeated unchanged source screens.",
   "publication_screen": {
     "checked_at": "2026-12-13T15:02:00.703Z",
     "scope": "Recent December Retail processing-result queries and addon release discovery; known Disenchantry, Easy Disenchant, Sintezza and Forever sources already screened; no new independently attributable numeric source. No archive retrieval attempted.",
@@ -14129,5 +14154,108 @@
       "scope": "existing push CI only"
     },
     "limitations": "No archive binaries, primary DB2, original participant receipts, full pipeline or runtime tests retrieved/executed. No changes to worker status, dashboard, schedules, runtime, catalogue or evidence originals. Prior coordinator history retained despite size."
+  },
+  "latest_dec13_272246_same_export_alternate_variant_scope": {
+    "checked_at": "2026-12-13T18:00:54.118Z",
+    "taskIDs": [
+      "T0049"
+    ],
+    "findings": [
+      {
+        "inputItemID": 272246,
+        "kind": "dated_source_variant_context",
+        "sourceBlob": "435fd28020ba3f0e0134f00581872b3665a8a6c8",
+        "sourceCommit": "c791e4e0b94f84d78dfaaa1353bc55858113a52f",
+        "sourceDate": "2026-11-21 15:33 (export timestamp, timezone unstated)",
+        "build": "12.1.5.70961",
+        "reportedItemLevel": 295,
+        "bonusIDs": [
+          12834,
+          6652,
+          13695,
+          13662
+        ],
+        "contentTuning": 6015,
+        "sourceLines": [
+          82,
+          83
+        ],
+        "sourceRole": "commented alternate equipment entry, NOT equipped line or operation receipt",
+        "sameSourceEquippedVariant": {
+          "reportedItemLevel": 305,
+          "bonusIDs": [
+            12841,
+            41,
+            13695,
+            13662
+          ],
+          "contentTuning": 6015,
+          "sourceLines": [
+            35,
+            36
+          ]
+        },
+        "newNumericalFields": 0
+      },
+      {
+        "inputItemID": 272246,
+        "kind": "corroborating_official_armory_item_level_context",
+        "reportedItemLevel": 311,
+        "source": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/nathrezim/mistwarner/",
+        "scope": "Armory displays item name and equipped level; does not expose the exact item-link/bonus or processing receipt in retrieved text.",
+        "newNumericalFields": 0
+      }
+    ],
+    "sourceLinks": [
+      "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/profiles/monk.simc#L82-L83",
+      "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/nathrezim/mistwarner/",
+      "https://www.wowhead.com/item%3D272246/miststalkers-wristbands",
+      "https://www.wowdb.com/items/272246-miststalkers-wristbands"
+    ],
+    "disposition": "New source-specific variant context, not new independent cohort. 295 alternative and 305 equipped entry come from same export. Official armory 311 name/level is separate context only. Do not assign any to historical 140 operations, infer current flags or a level eligibility threshold, invent chance or units, or override existing hold. No primary ItemSparse or operation-level loot receipt obtained. Generic December searches returned already reviewed release/guide sources; do not duplicate.",
+    "sourceAssertionsPassed": 4,
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
+    "workerReports": {
+      "midnight": {
+        "at": "2026-12-13T17:14:21.663643Z",
+        "commit": "3168d40812c03b14bca0c87a1ff33496ee9bf3a2",
+        "result": "305 equipped variant source context; zero new measured cohorts"
+      },
+      "warWithin": {
+        "at": "2026-12-13T17:25:33.472899Z",
+        "commit": "88a4689e4a6b9047388bb9bdd6de832b6cbd0808",
+        "result": "zero independent numerical cohorts"
+      },
+      "dragonflight": {
+        "at": "2026-12-13T17:30:08.753201Z",
+        "commit": "9666c3df560555882e14314ba093d1069bd570cf",
+        "result": "zero independent numerical cohorts"
+      },
+      "legacy": {
+        "at": "2026-12-13T17:39:59.785987Z",
+        "commit": "6a68fe36ea21ec93fd8ca25aaa91fd0c830398f4",
+        "result": "Grimlight v0.13.0 Forever only; zero new Retail cohorts"
+      },
+      "watch": {
+        "at": null,
+        "result": "enabled; actual task lookup returned no last run or latest result; repository status path 404; awaiting report"
+      }
+    },
+    "actualAutomationResults": "Four completed task results retrieved using read-only task peek and corroborated by pinned repository role files; Watch task enabled but no result available.",
+    "ci": {
+      "main": {
+        "head": "29c176ed3e3933a408caedc353a0d0200f25dc6b",
+        "run": 49138082419,
+        "conclusion": "success"
+      },
+      "research": {
+        "head": "6a68fe36ea21ec93fd8ca25aaa91fd0c830398f4",
+        "run": 49141851706,
+        "conclusion": "success"
+      },
+      "scope": "existing CI, not execution of new build or runtime validation"
+    },
+    "limitations": "Only owned coordinator checkpoint modified. No new in-game operations, build or tooltip tests, catalogue changes, PR or schedule edits. Prior history retained despite file size."
   }
 }
