@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-13T06:10:15.834Z",
-  "status": "active_rank_identity_corroboration_no_new_independent_processing_cohort",
+  "updated_at": "2026-12-13T07:15:09.483Z",
+  "status": "active_new_processing_collector_semantics_verified_no_participant_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -13138,36 +13138,17 @@
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "type": "catalogue_rank_corroboration_not_measurement",
-      "source": "https://thewowdb.com/item/umbral-tin-ore-237362/",
-      "source_reported_rank_mapping": [
-        {
-          "itemID": 237362,
-          "rank": 1
-        },
-        {
-          "itemID": 237363,
-          "rank": 2
-        },
-        {
-          "itemID": 237359,
-          "rank": 1
-        },
-        {
-          "itemID": 237361,
-          "rank": 2
-        },
-        {
-          "itemID": 237364,
-          "rank": 1
-        },
-        {
-          "itemID": 237365,
-          "rank": 2
-        }
+      "type": "collector_semantics_not_measurement",
+      "source": "https://www.curseforge.com/wow/addons/craftonomics/files/10252086",
+      "upstream_commit": "f3e8d0d9a0eeca1ce1c537410356b4214a826241",
+      "verified_fields": [
+        "operationID packet grouping, synthetic fallback key",
+        "net input quantities vs separate session returned quantities",
+        "output IDs/ranks/quantities",
+        "zero-output timer heuristic",
+        "CSV omits exact input IDs/ranks/refunds and operationID",
+        "DE positive loot only; session activity capped"
       ],
-      "queue_conflict": "T0039 historical rank-2 label for 237362",
-      "raw_primary_verification": false,
       "numeric_measurements_added": 0
     }
   ],
@@ -13176,14 +13157,12 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://thewowdb.com/item/umbral-tin-ore-237362/",
-    "https://thewowdb.com/item/umbral-tin-ore-237363/",
-    "https://thewowdb.com/item/refulgent-copper-ore-237359/",
-    "https://thewowdb.com/item/refulgent-copper-ore-237361/",
-    "https://thewowdb.com/item/brilliant-silver-ore-237364/",
-    "https://thewowdb.com/item/brilliant-silver-ore-237365/",
-    "https://wowgoldfarms.com/guides/retail/mining-gold-midnight/",
-    "https://ahledger.com/data"
+    "https://www.curseforge.com/wow/addons/craftonomics/files/10252086",
+    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua#L245-L380",
+    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua#L488-L585",
+    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Ledger.lua#L1661-L1798",
+    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/LedgerWindow.lua#L1733-L1757",
+    "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/SessionLog.lua#L241-L277"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -13230,7 +13209,8 @@
     "264619/264912: no matching item-source keys in 731-source assigned registry or final decisions; post-cutoff and broader-source overlap, source-defined operation basis and actual at-cast profile still unknown. 277897: exact two prior PTR scope numerical-use rejections confirmed; current live ranked stack fields require nonadditive scoped review; no additive cohort.",
     "264619/264912: no exact token in full cutoff final decisions text, no match in the one reported added owned evidence file; underlying broader study and participant overlap, source count/outof semantics, eligibility and actual at-cast profile still unresolved. 277897 remains nonadditive PTR/live field-only review. No source-defined completed-cast denominator.",
     "December 11 official published section now directly retrieved through Blizzard News: no announced target processing change. Undocumented hotfixes and build 71423 raw processing-table differences remain unverified; no inference of stable rates.",
-    "T0039 historical 237362 rank-2 queue wording conflicts with direct six-item TheWoWDB source-reported ranks (237362/237363 = 1/2); primary exact versioned quality mapping and actual cohort rank remain separate verification tasks. Master owns queue and pipeline reconciliation; no worker override."
+    "T0039 historical 237362 rank-2 queue wording conflicts with direct six-item TheWoWDB source-reported ranks (237362/237363 = 1/2); primary exact versioned quality mapping and actual cohort rank remain separate verification tasks. Master owns queue and pipeline reconciliation; no worker override.",
+    "Craftonomics 5.42.0: no public original participant processing receipt; raw process ledger stores net quantities and output IDs/ranks but lacks persisted original operationID/refunds/profile; session activity preserves refunds but is capped and can overlap ledger. CSV loses exact IDs and refund basis. Verify zero-output heuristic and missing-ID packet behavior; DE path is positive-only. No actual cohort, cast-level build, skill or unlock verified."
   ],
   "exhausted_sources": [
     {
@@ -31169,88 +31149,104 @@
         "totalQuantity": null
       },
       "reason": "Direct publisher lines 159–173 explicitly scope open data and client catalog to WoW Forever. Described observations aggregate loot windows, vendors, quests and fishing, not demonstrated Retail processing receipts. Underlying raw files not inspected. No transfer of quantities or market data to Midnight."
-    }
-  ],
-  "next_concrete_step": "Seek original new participant receipts for 272246, ranked 237362/237363, Copper/Silver and milling. Master should compare T0039's historical rank label with authoritative crafting-quality item mapping; do not relabel historical cohorts from third-party current catalogue alone. Obtain versioned 71401/71423 ItemDisenchantLoot/ItemSparse/bonus and rank records from accessible archive or existing owner export; no new game operations.",
-  "commit_sha": null,
-  "verified_commit_sha": "c7899331ca8349fe75e3efde3d5230238521c2d3",
-  "commit_note": "Prior immutable status commit c7899331ca8349fe75e3efde3d5230238521c2d3 matched current owned status exactly before write. Self commit SHA cannot be embedded in its own file; verify immutable read-back after write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://thewowdb.com/item/umbral-tin-ore-237362/",
+      "url": "https://www.curseforge.com/wow/addons/craftonomics/files/10252086",
       "related_sources": [
-        "https://thewowdb.com/item/umbral-tin-ore-237363/",
-        "https://thewowdb.com/item/refulgent-copper-ore-237359/",
-        "https://thewowdb.com/item/refulgent-copper-ore-237361/",
-        "https://thewowdb.com/item/brilliant-silver-ore-237364/",
-        "https://thewowdb.com/item/brilliant-silver-ore-237365/",
-        "https://wowgoldfarms.com/guides/retail/mining-gold-midnight/"
+        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua#L245-L380",
+        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua#L488-L585",
+        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Ledger.lua#L1661-L1798",
+        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/LedgerWindow.lua#L1733-L1757",
+        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/SessionLog.lua#L241-L277"
       ],
-      "screened_on": "2026-12-13T06:10:15.834Z",
+      "screened_on": "2026-12-13T07:15:09.483Z",
       "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0001",
         "T0039",
         "T0003",
-        "T0005"
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045"
       ],
-      "disposition": "corroborated_catalogue_rank_mapping_stale_queue_label_conflict_no_new_cohort",
+      "disposition": "held_new_original_collector_code_no_participant_cohort",
       "source_reported": {
-        "site_client_build": "12.1.7.71319",
-        "rank_mappings": [
-          {
-            "itemID": 237362,
-            "rank": 1
-          },
-          {
-            "itemID": 237363,
-            "rank": 2
-          },
-          {
-            "itemID": 237359,
-            "rank": 1
-          },
-          {
-            "itemID": 237361,
-            "rank": 2
-          },
-          {
-            "itemID": 237364,
-            "rank": 1
-          },
-          {
-            "itemID": 237365,
-            "rank": 2
-          }
-        ],
-        "raw_client_rows": null,
+        "release": "5.42.0",
+        "release_date": "2026-12-12",
+        "supported_retail_version": "12.1.7",
+        "upstream_commit": "f3e8d0d9a0eeca1ce1c537410356b4214a826241",
+        "processing_blob_sha": "2607354628010796da06d884c82f370022ff1197",
+        "ledger_blob_sha": "a2a817ffa22fc96d7afa8baf8d917f4da62a2b66",
+        "session_blob_sha": "93439ab2800d98e041698150ed00aebc223da1ef",
+        "dud_grace_seconds": 0.6,
+        "session_activity_cap": 500,
+        "inputItemID": null,
+        "outputItemID": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "actual_at_cast_rank": null,
+        "actual_build": null,
         "skill": null,
         "specialization": null
       },
-      "reason": "Direct TheWoWDB six item pages' reciprocal Quality Ranks sections (Tin lines 268–275 and 265–272; Copper 266–273 both; Silver 263–270 and 260–267) explicitly identify the six item/rank pairs. Linked Nov 25 mining guide labels those pairs Silver/Gold respectively. This is source-reported client-derived catalogue metadata, not independently extracted primary DB2 or proof of actual cohort input quality. The old T0039 Nov 1 text calls 237362 rank 2, conflicting with these pages; README says older queue wording is historical. Manager should reconcile exact IDs and authoritative current rank map before any model/profile change. No reclassification of Cardinalai or JD3K, no measured yield or price copied, no shared file changes."
-    },
+      "reason": "New December 12 publisher release introduces Retail prospect/mill processing ledger. Direct immutable main code inspection: Processing.lua groups positive result packets by operationID, synthesizes key for missing ID, uses current cast context or transaction fallback, subtracts returned resources from base input, excludes firstCraftReward, groups outputs by exact ID/rank, and emits a provisional dud after matching UNIT_SPELLCAST_SUCCEEDED and 0.60 s without a result. Final op omits original operationID, cast GUID, build and profession skill/spec. The 0.60 s heuristic and synthetic key need event-sequence validation before treating records as complete or independent. Ledger.RecordProcess stores one cast per emitted op, net input ID/qty and output ID/rank/qty, but not explicit refunds or operationID; output stacks are also copied to crafts, not independent receipts. SessionLog preserves separate returned reagent IDs/qty and detailed activity but drops old rows above 500; do not assume it represents the full grouped session. CSV exports display item names and output ranks, minute timestamps and casts, not input IDs, input ranks, individual refund fields or operationID. DE path remains positive loot only (RecordDisenchant exits for empty loot), source ID optional and no at-cast item level/bonus/profile. Source-code analysis, not live validation, and package byte equivalence not checked. No participant data in release/code or fresh targeted searches; do not convert collector fields, timer constants, export examples or prices into numerical yield cohorts. Request existing original raw process ledger plus unsummarized activity/provenance only if actually published; no new game experiment."
+    }
+  ],
+  "next_concrete_step": "Seek existing Craftonomics 5.42.0 participant raw process ledger plus corresponding unsummarized session activity, cohort date/build, skill/spec, unlock and overlap metadata; validate event grouping/zero timer before numerical use. Continue only genuinely new receipts for 272246, 237362/237363, 242608/242712, 237359/237361, 237364/237365 and Midnight milling; primary client rank/eligibility and build delta remain unresolved. No new in-game operations.",
+  "commit_sha": null,
+  "verified_commit_sha": "7db6338e18b7576771d103305fa8acf233787112",
+  "commit_note": "Prior immutable checkpoint 7db6338e18b7576771d103305fa8acf233787112 matched current owned file before update; verify current commit by immutable read-back after write (self SHA cannot be embedded).",
+  "new_leads_screened": [
     {
-      "url": "https://ahledger.com/data",
-      "screened_on": "2026-12-13T06:10:15.834Z",
+      "url": "https://www.curseforge.com/wow/addons/craftonomics/files/10252086",
+      "related_sources": [
+        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua#L245-L380",
+        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Processing.lua#L488-L585",
+        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/Ledger.lua#L1661-L1798",
+        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/LedgerWindow.lua#L1733-L1757",
+        "https://github.com/Archydude/Craftonomics/blob/f3e8d0d9a0eeca1ce1c537410356b4214a826241/SessionLog.lua#L241-L277"
+      ],
+      "screened_on": "2026-12-13T07:15:09.483Z",
       "task_ids": [
         "T0026",
         "T0049",
-        "T0039"
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045"
       ],
-      "disposition": "excluded_wrong_game_flavor_open_dataset",
+      "disposition": "held_new_original_collector_code_no_participant_cohort",
       "source_reported": {
-        "game_flavor": "Forever",
-        "client_build": "1.60.1.71346",
-        "build_import_date": "2026-12-09",
+        "release": "5.42.0",
+        "release_date": "2026-12-12",
+        "supported_retail_version": "12.1.7",
+        "upstream_commit": "f3e8d0d9a0eeca1ce1c537410356b4214a826241",
+        "processing_blob_sha": "2607354628010796da06d884c82f370022ff1197",
+        "ledger_blob_sha": "a2a817ffa22fc96d7afa8baf8d917f4da62a2b66",
+        "session_blob_sha": "93439ab2800d98e041698150ed00aebc223da1ef",
+        "dud_grace_seconds": 0.6,
+        "session_activity_cap": 500,
+        "inputItemID": null,
+        "outputItemID": null,
         "completed_casts": null,
         "castsWithDrop": null,
-        "totalQuantity": null
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
       },
-      "reason": "Direct publisher lines 159–173 explicitly scope open data and client catalog to WoW Forever. Described observations aggregate loot windows, vendors, quests and fishing, not demonstrated Retail processing receipts. Underlying raw files not inspected. No transfer of quantities or market data to Midnight."
+      "reason": "New December 12 publisher release introduces Retail prospect/mill processing ledger. Direct immutable main code inspection: Processing.lua groups positive result packets by operationID, synthesizes key for missing ID, uses current cast context or transaction fallback, subtracts returned resources from base input, excludes firstCraftReward, groups outputs by exact ID/rank, and emits a provisional dud after matching UNIT_SPELLCAST_SUCCEEDED and 0.60 s without a result. Final op omits original operationID, cast GUID, build and profession skill/spec. The 0.60 s heuristic and synthetic key need event-sequence validation before treating records as complete or independent. Ledger.RecordProcess stores one cast per emitted op, net input ID/qty and output ID/rank/qty, but not explicit refunds or operationID; output stacks are also copied to crafts, not independent receipts. SessionLog preserves separate returned reagent IDs/qty and detailed activity but drops old rows above 500; do not assume it represents the full grouped session. CSV exports display item names and output ranks, minute timestamps and casts, not input IDs, input ranks, individual refund fields or operationID. DE path remains positive loot only (RecordDisenchant exits for empty loot), source ID optional and no at-cast item level/bonus/profile. Source-code analysis, not live validation, and package byte equivalence not checked. No participant data in release/code or fresh targeted searches; do not convert collector fields, timer constants, export examples or prices into numerical yield cohorts. Request existing original raw process ledger plus unsummarized activity/provenance only if actually published; no new game experiment."
     }
   ],
   "catalogue_checkpoint": {
@@ -31266,15 +31262,15 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "c7899331ca8349fe75e3efde3d5230238521c2d3",
+  "previous_verified_status_commit_sha": "7db6338e18b7576771d103305fa8acf233787112",
   "current_search_delta": {
     "channels": [
-      "Refreshed required instructions/queue and owned status; verified prior immutable checkpoint.",
-      "Name/date-filtered English and multilingual searches for DE, tin/copper/silver and milling surfaced already catalogued studies and market/guide data; no independent operation receipt.",
-      "Followed Nov 25 guide links and checked six explicit reciprocal ore Quality Ranks sections; historical T0039 label conflict recorded, not a raw-client or at-cast proof.",
-      "Screened previously unlisted AHledger open dataset: explicitly Forever."
+      "Refreshed required branch instructions/queue and previous owned status.",
+      "Fresh name/date-filtered searches for DE, ore and milling returned previous studies and market data.",
+      "New Dec 12 Craftonomics 5.42.0 processing release: inspected immutable upstream source and output/export semantics, including separate DE path.",
+      "Targeted search for public participant processing receipts yielded publisher release only."
     ],
-    "result": "Six source-reported rank mappings corroborated, zero new measured numeric fields or independent cohorts. No new evidence file, shared edit, PR, release or schedule change.",
-    "new_unique_leads": 2
+    "result": "New collector capability and limitations verified in source; no original participant receipts, no independent measured numerical fields/cohorts. No evidence file, other edits, PR, release or schedule change.",
+    "new_unique_leads": 1
   }
 }
