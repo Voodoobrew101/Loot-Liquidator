@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-13T17:14:12.193Z",
-  "status": "active_dated_305_variant_export_verified_no_new_measured_cohort",
+  "updated_at": "2026-12-13T18:18:17.990Z",
+  "status": "active_versioned_client_flags_brackets_and_rank_identity_verified_no_new_measured_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -15,8 +15,8 @@
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "272246 historical instance item level 305 versus base 206, exact bonus/tuning context, raw eligibility flag, source-defined completed operation and profession profile.",
-    "237362/237363, 242608/242712, 237359/237361, 237364/237365, 236761/245807/245808 rank-linked operation counts, output quantities, hits, zeros, refunds, specialization and builds."
+    "272246 raw ItemSparse flag, static base item level versus actual historical instance, armor/epic class, versioned disenchant bracket and current eligibility.",
+    "Current rank/family identity for six ores, both Eversong Diamond IDs, other ore outputs, DE materials and herbs/pigments; actual completed operations, hits, quantities, zeros, refunds, profession profiles and build context still required."
   ],
   "triage": [
     {
@@ -13586,23 +13586,1053 @@
         "specialization": null
       },
       "reason": "Original pinned files explicitly exclude downloaded artifacts from git and list only Classic-family builds. Tool can request other versions but does not supply target Retail records in the inspected cache. Direct Wago ItemSparse filtered page and CSV request for 71423 inaccessible via web; no raw flags obtained."
+    },
+    {
+      "url": "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=exact:272246",
+      "related_sources": [
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=272246",
+        "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=exact:272246",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:272246",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py"
+      ],
+      "screened_on": "2026-12-13T18:18:17.990Z",
+      "task_ids": [
+        "T0049",
+        "T0026"
+      ],
+      "disposition": "reviewable_build_pinned_client_identity_and_negative_flag_bit_not_live_eligibility",
+      "source_reported": {
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "inputItemID": 272246,
+        "inputName": "Miststalker's Wristbands",
+        "ItemLevel": 206,
+        "ExpansionID": 11,
+        "OverallQualityID": 4,
+        "ClassID": 4,
+        "SubclassID": 2,
+        "InventoryType": 9,
+        "RequiredLevel": 78,
+        "Flags_0": "0x1000",
+        "Flags_1": "0x2000",
+        "Flags_2": "0x0",
+        "Flags_3": "0x0",
+        "Flags_4": "0x0",
+        "ContentTuningID": 0,
+        "ItemSquishEraID": 2,
+        "RequiredSkill": 0,
+        "RequiredSkillRank": 0,
+        "checked_flag_mask": "0x8000",
+        "flag_mask_source": "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
+        "mask_result": "0x0",
+        "hotfix_checkbox_state": null,
+        "actual_at_cast_item_link": null,
+        "actual_at_cast_ilvl": null,
+        "live_operation_eligibility": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Both Wago DB2 versioned ItemSparse rows (HTTP 200, selected named builds) show identical relevant values. Item table confirms armor class 4/leather subclass 2/wrist 9. Molinari generator labels Flags_0 bit 0x8000 as No Disenchant; bit is absent from the reported 0x1000 in both snapshots. This is actual client-table row evidence through a third-party datamining service, not an in-game eligibility test. Wago page labels Use Hotfixes but control state not established from markdown. Base 206 is a static field and not the captured historical instance ilvl305; prior build70783 successful events and dated equipped export remain separate facts. No inference of current success, exact instance bonus, rates or server-side conditions."
+    },
+    {
+      "url": "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
+      "related_sources": [
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71423&filter[ExpansionID]=exact:11"
+      ],
+      "screened_on": "2026-12-13T18:18:17.990Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "reviewable_build_pinned_client_bracket_rows_not_measured_yields",
+      "source_reported": {
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "rows": [
+          {
+            "ID": 326,
+            "Class": 2,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 327,
+            "Class": 2,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 328,
+            "Class": 2,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 329,
+            "Class": 4,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 330,
+            "Class": 4,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 331,
+            "Class": 4,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 332,
+            "Class": 19,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 333,
+            "Class": 19,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 334,
+            "Class": 19,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          }
+        ],
+        "hotfix_checkbox_state": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Both expansion-11 filtered ItemDisenchantLoot tables directly return the same nine rows. ID331 is class4 quality4, wildcard subclass -1, MinLevel1 MaxLevel999, SkillRequired0; same broad range for weapon and profession equipment classes and uncommon/rare qualities. These are client lookup brackets/fields only: no material IDs, yields, drop probabilities, empirical profession threshold, or guarantee that all variants in range can be disenchanted. Do not assume rates unchanged across builds or pool classes."
+    },
+    {
+      "url": "https://wago.tools/db2/CraftingQuality?build=12.1.7.71423",
+      "related_sources": [
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:237359",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242608",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242712",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:242789",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24359",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+      ],
+      "screened_on": "2026-12-13T18:18:17.990Z",
+      "task_ids": [
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045",
+        "T0026"
+      ],
+      "disposition": "reviewable_primary_client_quality_tier_and_material_family_join_not_processing_cohort",
+      "source_reported": {
+        "build": "12.1.7.71423",
+        "CraftingQuality": [
+          {
+            "ID": 13,
+            "QualityTier": 1,
+            "CraftingQualityAtlasSetID": 6
+          },
+          {
+            "ID": 14,
+            "QualityTier": 2,
+            "CraftingQualityAtlasSetID": 7
+          }
+        ],
+        "columns": [
+          "itemID",
+          "ModifiedCraftingReagentItemID",
+          "CraftingQualityID",
+          "QualityTier",
+          "source"
+        ],
+        "rows": [
+          {
+            "itemID": 237359,
+            "ModifiedCraftingReagentItemID": 554,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:237359"
+          },
+          {
+            "itemID": 237361,
+            "ModifiedCraftingReagentItemID": 554,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237362,
+            "ModifiedCraftingReagentItemID": 555,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237363,
+            "ModifiedCraftingReagentItemID": 555,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237364,
+            "ModifiedCraftingReagentItemID": 556,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237365,
+            "ModifiedCraftingReagentItemID": 556,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 242608,
+            "ModifiedCraftingReagentItemID": 586,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242608"
+          },
+          {
+            "itemID": 242712,
+            "ModifiedCraftingReagentItemID": 586,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242712"
+          },
+          {
+            "itemID": 242786,
+            "ModifiedCraftingReagentItemID": 593,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242787,
+            "ModifiedCraftingReagentItemID": 593,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242788,
+            "ModifiedCraftingReagentItemID": 594,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242789,
+            "ModifiedCraftingReagentItemID": 594,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:242789"
+          },
+          {
+            "itemID": 243599,
+            "ModifiedCraftingReagentItemID": 580,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24359"
+          },
+          {
+            "itemID": 243600,
+            "ModifiedCraftingReagentItemID": 580,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243602,
+            "ModifiedCraftingReagentItemID": 581,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243603,
+            "ModifiedCraftingReagentItemID": 581,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243605,
+            "ModifiedCraftingReagentItemID": 582,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243606,
+            "ModifiedCraftingReagentItemID": 582,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 245803,
+            "ModifiedCraftingReagentItemID": 628,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245804,
+            "ModifiedCraftingReagentItemID": 628,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245807,
+            "ModifiedCraftingReagentItemID": 627,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245808,
+            "ModifiedCraftingReagentItemID": 627,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245864,
+            "ModifiedCraftingReagentItemID": 626,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245865,
+            "ModifiedCraftingReagentItemID": 626,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245866,
+            "ModifiedCraftingReagentItemID": 625,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245867,
+            "ModifiedCraftingReagentItemID": 625,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 236761,
+            "ModifiedCraftingReagentItemID": 549,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676"
+          },
+          {
+            "itemID": 236767,
+            "ModifiedCraftingReagentItemID": 549,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676"
+          },
+          {
+            "itemID": 236770,
+            "ModifiedCraftingReagentItemID": 550,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236771,
+            "ModifiedCraftingReagentItemID": 550,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236776,
+            "ModifiedCraftingReagentItemID": 551,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236777,
+            "ModifiedCraftingReagentItemID": 551,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236778,
+            "ModifiedCraftingReagentItemID": 553,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236779,
+            "ModifiedCraftingReagentItemID": 553,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 242606,
+            "ModifiedCraftingReagentItemID": 590,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260"
+          },
+          {
+            "itemID": 242607,
+            "ModifiedCraftingReagentItemID": 588,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260"
+          },
+          {
+            "itemID": 242610,
+            "ModifiedCraftingReagentItemID": 587,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242611,
+            "ModifiedCraftingReagentItemID": 589,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242612,
+            "ModifiedCraftingReagentItemID": 585,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242613,
+            "ModifiedCraftingReagentItemID": 591,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242553,
+            "ModifiedCraftingReagentItemID": 592,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+          },
+          {
+            "itemID": 242554,
+            "ModifiedCraftingReagentItemID": 584,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+          }
+        ],
+        "hotfix_checkbox_state": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Direct named build Wago Item rows joined by explicit CraftingQualityID to CraftingQuality table. This directly verifies static rank identity including Umbral 237362 rank1 versus 237363 rank2, Eversong Diamond 242608/242712 rank1/2, reversed glass and pigment IDs, current gem rows and distinct family IDs. These rows do not attach historical anonymous outputs to a rank or establish at-cast output rank, yield, unlock or operation denominator. Rank field correction in shared queue/pipeline belongs to Master; no worker override."
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "inputItemID": 272246,
-      "source_reported_equipped_ilvl": 305,
-      "bonusIDs": [
-        12841,
-        41,
-        13695,
-        13662
+      "source": "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=exact:272246",
+      "related_sources": [
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=272246",
+        "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=exact:272246",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:272246",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py"
       ],
-      "content_tuning": 6015,
-      "export_reported_build": "12.1.5.70961",
-      "export_timestamp": "2026-11-21 15:33",
-      "source": "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/profiles/monk.simc",
-      "meaning": "Dated independent equipment context only; not the historical disenchant instance or eligibility."
+      "disposition": "reviewable_build_pinned_client_identity_and_negative_flag_bit_not_live_eligibility",
+      "source_reported": {
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "inputItemID": 272246,
+        "inputName": "Miststalker's Wristbands",
+        "ItemLevel": 206,
+        "ExpansionID": 11,
+        "OverallQualityID": 4,
+        "ClassID": 4,
+        "SubclassID": 2,
+        "InventoryType": 9,
+        "RequiredLevel": 78,
+        "Flags_0": "0x1000",
+        "Flags_1": "0x2000",
+        "Flags_2": "0x0",
+        "Flags_3": "0x0",
+        "Flags_4": "0x0",
+        "ContentTuningID": 0,
+        "ItemSquishEraID": 2,
+        "RequiredSkill": 0,
+        "RequiredSkillRank": 0,
+        "checked_flag_mask": "0x8000",
+        "flag_mask_source": "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
+        "mask_result": "0x0",
+        "hotfix_checkbox_state": null,
+        "actual_at_cast_item_link": null,
+        "actual_at_cast_ilvl": null,
+        "live_operation_eligibility": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "source": "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
+      "related_sources": [
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71423&filter[ExpansionID]=exact:11"
+      ],
+      "disposition": "reviewable_build_pinned_client_bracket_rows_not_measured_yields",
+      "source_reported": {
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "rows": [
+          {
+            "ID": 326,
+            "Class": 2,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 327,
+            "Class": 2,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 328,
+            "Class": 2,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 329,
+            "Class": 4,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 330,
+            "Class": 4,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 331,
+            "Class": 4,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 332,
+            "Class": 19,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 333,
+            "Class": 19,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 334,
+            "Class": 19,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          }
+        ],
+        "hotfix_checkbox_state": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "skill": null,
+        "specialization": null
+      }
+    },
+    {
+      "source": "https://wago.tools/db2/CraftingQuality?build=12.1.7.71423",
+      "related_sources": [
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:237359",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242608",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242712",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:242789",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24359",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+      ],
+      "disposition": "reviewable_primary_client_quality_tier_and_material_family_join_not_processing_cohort",
+      "source_reported": {
+        "build": "12.1.7.71423",
+        "CraftingQuality": [
+          {
+            "ID": 13,
+            "QualityTier": 1,
+            "CraftingQualityAtlasSetID": 6
+          },
+          {
+            "ID": 14,
+            "QualityTier": 2,
+            "CraftingQualityAtlasSetID": 7
+          }
+        ],
+        "columns": [
+          "itemID",
+          "ModifiedCraftingReagentItemID",
+          "CraftingQualityID",
+          "QualityTier",
+          "source"
+        ],
+        "rows": [
+          {
+            "itemID": 237359,
+            "ModifiedCraftingReagentItemID": 554,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:237359"
+          },
+          {
+            "itemID": 237361,
+            "ModifiedCraftingReagentItemID": 554,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237362,
+            "ModifiedCraftingReagentItemID": 555,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237363,
+            "ModifiedCraftingReagentItemID": 555,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237364,
+            "ModifiedCraftingReagentItemID": 556,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237365,
+            "ModifiedCraftingReagentItemID": 556,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 242608,
+            "ModifiedCraftingReagentItemID": 586,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242608"
+          },
+          {
+            "itemID": 242712,
+            "ModifiedCraftingReagentItemID": 586,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242712"
+          },
+          {
+            "itemID": 242786,
+            "ModifiedCraftingReagentItemID": 593,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242787,
+            "ModifiedCraftingReagentItemID": 593,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242788,
+            "ModifiedCraftingReagentItemID": 594,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242789,
+            "ModifiedCraftingReagentItemID": 594,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:242789"
+          },
+          {
+            "itemID": 243599,
+            "ModifiedCraftingReagentItemID": 580,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24359"
+          },
+          {
+            "itemID": 243600,
+            "ModifiedCraftingReagentItemID": 580,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243602,
+            "ModifiedCraftingReagentItemID": 581,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243603,
+            "ModifiedCraftingReagentItemID": 581,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243605,
+            "ModifiedCraftingReagentItemID": 582,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243606,
+            "ModifiedCraftingReagentItemID": 582,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 245803,
+            "ModifiedCraftingReagentItemID": 628,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245804,
+            "ModifiedCraftingReagentItemID": 628,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245807,
+            "ModifiedCraftingReagentItemID": 627,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245808,
+            "ModifiedCraftingReagentItemID": 627,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245864,
+            "ModifiedCraftingReagentItemID": 626,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245865,
+            "ModifiedCraftingReagentItemID": 626,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245866,
+            "ModifiedCraftingReagentItemID": 625,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245867,
+            "ModifiedCraftingReagentItemID": 625,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 236761,
+            "ModifiedCraftingReagentItemID": 549,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676"
+          },
+          {
+            "itemID": 236767,
+            "ModifiedCraftingReagentItemID": 549,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676"
+          },
+          {
+            "itemID": 236770,
+            "ModifiedCraftingReagentItemID": 550,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236771,
+            "ModifiedCraftingReagentItemID": 550,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236776,
+            "ModifiedCraftingReagentItemID": 551,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236777,
+            "ModifiedCraftingReagentItemID": 551,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236778,
+            "ModifiedCraftingReagentItemID": 553,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236779,
+            "ModifiedCraftingReagentItemID": 553,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 242606,
+            "ModifiedCraftingReagentItemID": 590,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260"
+          },
+          {
+            "itemID": 242607,
+            "ModifiedCraftingReagentItemID": 588,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260"
+          },
+          {
+            "itemID": 242610,
+            "ModifiedCraftingReagentItemID": 587,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242611,
+            "ModifiedCraftingReagentItemID": 589,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242612,
+            "ModifiedCraftingReagentItemID": 585,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242613,
+            "ModifiedCraftingReagentItemID": 591,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242553,
+            "ModifiedCraftingReagentItemID": 592,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+          },
+          {
+            "itemID": 242554,
+            "ModifiedCraftingReagentItemID": 584,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+          }
+        ],
+        "hotfix_checkbox_state": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null
+      }
     }
   ],
   "newly_verified_cohorts": [],
@@ -13610,14 +14640,31 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/profiles/monk.simc",
-    "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/profiles/monk_parsed.json",
-    "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/profiles/monk_job_response.json",
-    "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/README.md",
-    "https://github.com/RobertsMJ/simc-cloud/commit/c791e4e0b94f84d78dfaaa1353bc55858113a52f",
-    "https://github.com/ErorNya/AuctionCodex/blob/b6e3b0f55ca668929e0f652000c6d458ec570f24/AuctionCodex/Modules/Disenchant.lua",
-    "https://github.com/kaldown/db2-parser/blob/a8e4bc8b4974a137d81104274a3e3522646d76c2/BUILDS.md",
-    "https://github.com/kaldown/db2-parser/blob/a8e4bc8b4974a137d81104274a3e3522646d76c2/.gitignore"
+    "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=exact:272246",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=272246",
+    "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=exact:272246",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:272246",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
+    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
+    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71423&filter[ExpansionID]=exact:11",
+    "https://wago.tools/db2/CraftingQuality?build=12.1.7.71423",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:237359",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242608",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242712",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:242789",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24359",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255",
+    "https://github.com/VoxCore84/wago-db2/blob/7b57ecf15214bdf920868b2417ac19e0ecbb35f7/.gitignore",
+    "https://github.com/VoxCore84/wago-db2/blob/7b57ecf15214bdf920868b2417ac19e0ecbb35f7/wago_db2_downloader.py"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 141 reported disenchants; generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140 snapshot overlaps; scoped replacement/re-review required, not independent pooling.",
@@ -13668,7 +14715,8 @@
     "Craftonomics 5.42.0: no public original participant processing receipt; raw process ledger stores net quantities and output IDs/ranks but lacks persisted original operationID/refunds/profile; session activity preserves refunds but is capped and can overlap ledger. CSV loses exact IDs and refund basis. Verify zero-output heuristic and missing-ID packet behavior; DE path is positive-only. No actual cohort, cast-level build, skill or unlock verified.",
     "250020/260370: four newly recovered original rank-linked Dawn Crystal rows with [1,1] positive stack endpoints. Prior 5/8 aggregate snapshots overlap or have unknown epoch; new live reported totals 6/10 are not independent counts. Actual operation receipts, at-cast variant/build/profile and known zeros missing. Master scoped nonadditive review required; no admission.",
     "272246: Dec 12 Molinari generated table is explicitly sourced from PTR 12.2.0.71330 and excludes neither by explicit ID nor special inclusion; this is not live 71423 flag/eligibility proof. Need actual versioned ItemSparse row, item instance link from original 70783 operation, at-cast profession profile, and source-defined complete operation ledger. Already known ore/mill batch mappings only corroborated; outputs and denominators remain unknown.",
-    "272246: dated SimC equipment export now establishes source-reported 305 with full listed bonus set and tuning in 12.1.5.70961; actual earlier disenchant's instance, eligibility flag, build/profile and operation ledger still unknown. Do not transfer equipped variant to historical cast."
+    "272246: dated SimC equipment export now establishes source-reported 305 with full listed bonus set and tuning in 12.1.5.70961; actual earlier disenchant's instance, eligibility flag, build/profile and operation ledger still unknown. Do not transfer equipped variant to historical cast.",
+    "New raw versioned Wago rows resolve static 272246 flags and bracket: 70783 and 71423 both show Flags_0 0x1000 (0x8000 mask absent per Molinari), class4/subclass2/quality4, base206; bracket331 allows client table range1–999, SkillRequired0. Historical 305 actual item link, server/live eligibility, hotfix control state, complete operation ledger and profession profile remain unverified. Client table alone cannot establish yields. Current rank identity resolved for 42 target material IDs, including 237362 rank1/237363 rank2; do not transfer current tiers onto unknown historical source cohorts. Master to review exact rank corrections and static fact handling; no measurement admission."
   ],
   "exhausted_sources": [
     {
@@ -32514,50 +33562,170 @@
         "specialization": null
       },
       "reason": "Original pinned files explicitly exclude downloaded artifacts from git and list only Classic-family builds. Tool can request other versions but does not supply target Retail records in the inspected cache. Direct Wago ItemSparse filtered page and CSV request for 71423 inaccessible via web; no raw flags obtained."
-    }
-  ],
-  "next_concrete_step": "Seek an actual historical disenchant receipt with item 272246 bonus/context and raw versioned ItemSparse flag; send newly identified 305 equipped context to Master via this owned status. Seek new published participant exports for ore and milling with completed operations and rank-linked outputs; do not reuse derived AuctionCodex values or duplicate older cohorts.",
-  "commit_sha": null,
-  "verified_commit_sha": "162465cd1234c81365328d54f8c3fc14dc58b477",
-  "commit_note": "Previous immutable status verified exact bytes before write. Current commit cannot embed its own SHA; verify current immutable read-back externally.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/profiles/monk.simc",
+      "url": "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=exact:272246",
       "related_sources": [
-        "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/profiles/monk_parsed.json",
-        "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/profiles/monk_job_response.json",
-        "https://github.com/RobertsMJ/simc-cloud/blob/c791e4e0b94f84d78dfaaa1353bc55858113a52f/README.md",
-        "https://github.com/RobertsMJ/simc-cloud/commit/c791e4e0b94f84d78dfaaa1353bc55858113a52f"
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=272246",
+        "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=exact:272246",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:272246",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py"
       ],
-      "screened_on": "2026-12-13T17:14:12.193Z",
+      "screened_on": "2026-12-13T18:18:17.990Z",
       "task_ids": [
         "T0049",
         "T0026"
       ],
-      "disposition": "reviewable_new_dated_equipped_variant_export_not_processing_cohort",
+      "disposition": "reviewable_build_pinned_client_identity_and_negative_flag_bit_not_live_eligibility",
       "source_reported": {
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
         "inputItemID": 272246,
         "inputName": "Miststalker's Wristbands",
-        "equipped_export_ilvl": 305,
-        "bonusIDs": [
-          12841,
-          41,
-          13695,
-          13662
+        "ItemLevel": 206,
+        "ExpansionID": 11,
+        "OverallQualityID": 4,
+        "ClassID": 4,
+        "SubclassID": 2,
+        "InventoryType": 9,
+        "RequiredLevel": 78,
+        "Flags_0": "0x1000",
+        "Flags_1": "0x2000",
+        "Flags_2": "0x0",
+        "Flags_3": "0x0",
+        "Flags_4": "0x0",
+        "ContentTuningID": 0,
+        "ItemSquishEraID": 2,
+        "RequiredSkill": 0,
+        "RequiredSkillRank": 0,
+        "checked_flag_mask": "0x8000",
+        "flag_mask_source": "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
+        "mask_result": "0x0",
+        "hotfix_checkbox_state": null,
+        "actual_at_cast_item_link": null,
+        "actual_at_cast_ilvl": null,
+        "live_operation_eligibility": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Both Wago DB2 versioned ItemSparse rows (HTTP 200, selected named builds) show identical relevant values. Item table confirms armor class 4/leather subclass 2/wrist 9. Molinari generator labels Flags_0 bit 0x8000 as No Disenchant; bit is absent from the reported 0x1000 in both snapshots. This is actual client-table row evidence through a third-party datamining service, not an in-game eligibility test. Wago page labels Use Hotfixes but control state not established from markdown. Base 206 is a static field and not the captured historical instance ilvl305; prior build70783 successful events and dated equipped export remain separate facts. No inference of current success, exact instance bonus, rates or server-side conditions."
+    },
+    {
+      "url": "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
+      "related_sources": [
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71423&filter[ExpansionID]=exact:11"
+      ],
+      "screened_on": "2026-12-13T18:18:17.990Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "reviewable_build_pinned_client_bracket_rows_not_measured_yields",
+      "source_reported": {
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
         ],
-        "content_tuning": 6015,
-        "gemID": 240900,
-        "export_local_timestamp": "2026-11-21 15:33",
-        "export_timezone": null,
-        "export_reported_build": "12.1.5.70961",
-        "interface": 120105,
-        "simc_addon_version": "12.1.0-03",
-        "profile_blob_sha": "435fd28020ba3f0e0134f00581872b3665a8a6c8",
-        "parsed_blob_sha": "3d6f791a72ebe8d4525cd4ad4e6d5b2d3e43d9a8",
-        "job_response_blob_sha": "74c3130d8115b69b939e4d65bcaba7408fb02acb",
-        "job_status": "error",
-        "source_commit": "c791e4e0b94f84d78dfaaa1353bc55858113a52f",
-        "source_commit_date": "2026-12-12T12:54:41Z",
+        "rows": [
+          {
+            "ID": 326,
+            "Class": 2,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 327,
+            "Class": 2,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 328,
+            "Class": 2,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 329,
+            "Class": 4,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 330,
+            "Class": 4,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 331,
+            "Class": 4,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 332,
+            "Class": 19,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 333,
+            "Class": 19,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 334,
+            "Class": 19,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          }
+        ],
+        "hotfix_checkbox_state": null,
         "outputItemID": null,
         "completed_casts": null,
         "castsWithDrop": null,
@@ -32565,89 +33733,947 @@
         "zero_outcomes": null,
         "histogram": null,
         "actual_at_cast_ilvl": null,
-        "actual_at_cast_bonus": null,
-        "actual_at_cast_build": null,
         "skill": null,
         "specialization": null
       },
-      "reason": "Direct pinned original-looking SimC addon equipment export gives exact named ID, 305, ordered bonus IDs and tuning context together, rather than a generic 206 preview or bonus-only fixture. Parsed JSON and failed simulation job repeat same profile; one source, not independent corroborating cohorts. The export is self-reported and not a disenchant event or raw DB2 flag. No evidence that the earlier owner observation or Wowhead aggregate had these bonuses or this build. Preserve as identity context for Master; no model or noDisenchant admission."
+      "reason": "Both expansion-11 filtered ItemDisenchantLoot tables directly return the same nine rows. ID331 is class4 quality4, wildcard subclass -1, MinLevel1 MaxLevel999, SkillRequired0; same broad range for weapon and profession equipment classes and uncommon/rare qualities. These are client lookup brackets/fields only: no material IDs, yields, drop probabilities, empirical profession threshold, or guarantee that all variants in range can be disenchanted. Do not assume rates unchanged across builds or pool classes."
     },
     {
-      "url": "https://github.com/ErorNya/AuctionCodex/blob/b6e3b0f55ca668929e0f652000c6d458ec570f24/AuctionCodex/Modules/Disenchant.lua",
-      "screened_on": "2026-12-13T17:14:12.193Z",
+      "url": "https://wago.tools/db2/CraftingQuality?build=12.1.7.71423",
+      "related_sources": [
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:237359",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242608",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242712",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:242789",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24359",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+      ],
+      "screened_on": "2026-12-13T18:18:17.990Z",
       "task_ids": [
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045",
         "T0026"
       ],
-      "disposition": "held_derived_wowhead_reference_no_source_rows_or_independent_cohort",
+      "disposition": "reviewable_primary_client_quality_tier_and_material_family_join_not_processing_cohort",
       "source_reported": {
-        "source_blob_sha": "46c3b0a29c7b4cf089ad699b16cf711b113a00ab",
-        "claimed_source": "Wowhead November 2026 disenchant logs, item level 197 and up",
-        "quality_pooled_reference_units": {
-          "uncommon": {
-            "243599": 1.35,
-            "243600": 0.45
+        "build": "12.1.7.71423",
+        "CraftingQuality": [
+          {
+            "ID": 13,
+            "QualityTier": 1,
+            "CraftingQualityAtlasSetID": 6
           },
-          "rare": {
-            "243602": 0.7,
-            "243603": 0.3
-          },
-          "epic": {
-            "243605": 0.5,
-            "243606": 0.45
+          {
+            "ID": 14,
+            "QualityTier": 2,
+            "CraftingQualityAtlasSetID": 7
           }
-        },
-        "inputItemID": null,
+        ],
+        "columns": [
+          "itemID",
+          "ModifiedCraftingReagentItemID",
+          "CraftingQualityID",
+          "QualityTier",
+          "source"
+        ],
+        "rows": [
+          {
+            "itemID": 237359,
+            "ModifiedCraftingReagentItemID": 554,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:237359"
+          },
+          {
+            "itemID": 237361,
+            "ModifiedCraftingReagentItemID": 554,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237362,
+            "ModifiedCraftingReagentItemID": 555,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237363,
+            "ModifiedCraftingReagentItemID": 555,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237364,
+            "ModifiedCraftingReagentItemID": 556,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237365,
+            "ModifiedCraftingReagentItemID": 556,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 242608,
+            "ModifiedCraftingReagentItemID": 586,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242608"
+          },
+          {
+            "itemID": 242712,
+            "ModifiedCraftingReagentItemID": 586,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242712"
+          },
+          {
+            "itemID": 242786,
+            "ModifiedCraftingReagentItemID": 593,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242787,
+            "ModifiedCraftingReagentItemID": 593,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242788,
+            "ModifiedCraftingReagentItemID": 594,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242789,
+            "ModifiedCraftingReagentItemID": 594,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:242789"
+          },
+          {
+            "itemID": 243599,
+            "ModifiedCraftingReagentItemID": 580,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24359"
+          },
+          {
+            "itemID": 243600,
+            "ModifiedCraftingReagentItemID": 580,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243602,
+            "ModifiedCraftingReagentItemID": 581,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243603,
+            "ModifiedCraftingReagentItemID": 581,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243605,
+            "ModifiedCraftingReagentItemID": 582,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243606,
+            "ModifiedCraftingReagentItemID": 582,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 245803,
+            "ModifiedCraftingReagentItemID": 628,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245804,
+            "ModifiedCraftingReagentItemID": 628,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245807,
+            "ModifiedCraftingReagentItemID": 627,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245808,
+            "ModifiedCraftingReagentItemID": 627,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245864,
+            "ModifiedCraftingReagentItemID": 626,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245865,
+            "ModifiedCraftingReagentItemID": 626,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245866,
+            "ModifiedCraftingReagentItemID": 625,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245867,
+            "ModifiedCraftingReagentItemID": 625,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 236761,
+            "ModifiedCraftingReagentItemID": 549,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676"
+          },
+          {
+            "itemID": 236767,
+            "ModifiedCraftingReagentItemID": 549,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676"
+          },
+          {
+            "itemID": 236770,
+            "ModifiedCraftingReagentItemID": 550,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236771,
+            "ModifiedCraftingReagentItemID": 550,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236776,
+            "ModifiedCraftingReagentItemID": 551,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236777,
+            "ModifiedCraftingReagentItemID": 551,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236778,
+            "ModifiedCraftingReagentItemID": 553,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236779,
+            "ModifiedCraftingReagentItemID": 553,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 242606,
+            "ModifiedCraftingReagentItemID": 590,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260"
+          },
+          {
+            "itemID": 242607,
+            "ModifiedCraftingReagentItemID": 588,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260"
+          },
+          {
+            "itemID": 242610,
+            "ModifiedCraftingReagentItemID": 587,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242611,
+            "ModifiedCraftingReagentItemID": 589,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242612,
+            "ModifiedCraftingReagentItemID": 585,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242613,
+            "ModifiedCraftingReagentItemID": 591,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242553,
+            "ModifiedCraftingReagentItemID": 592,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+          },
+          {
+            "itemID": 242554,
+            "ModifiedCraftingReagentItemID": 584,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+          }
+        ],
+        "hotfix_checkbox_state": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "actual_at_cast_ilvl": null,
-        "actual_at_cast_bonus": null,
-        "actual_at_cast_build": null,
         "skill": null,
         "specialization": null
       },
-      "reason": "Source code's expected units are derived approximations without named source items, raw rows, denominator, output-hit distribution or skill/build provenance. Retail reference uses same quality table for armor and weapon; own-learning threshold 15 is a code setting, not an observed cohort. Do not treat as independent evidence or introduce its constants into the estimator. Exact source logs would be needed to deduplicate and review."
+      "reason": "Direct named build Wago Item rows joined by explicit CraftingQualityID to CraftingQuality table. This directly verifies static rank identity including Umbral 237362 rank1 versus 237363 rank2, Eversong Diamond 242608/242712 rank1/2, reversed glass and pigment IDs, current gem rows and distinct family IDs. These rows do not attach historical anonymous outputs to a rank or establish at-cast output rank, yield, unlock or operation denominator. Rank field correction in shared queue/pipeline belongs to Master; no worker override."
     },
     {
-      "url": "https://github.com/kaldown/db2-parser/blob/a8e4bc8b4974a137d81104274a3e3522646d76c2/BUILDS.md",
+      "url": "https://github.com/VoxCore84/wago-db2/blob/7b57ecf15214bdf920868b2417ac19e0ecbb35f7/.gitignore",
       "related_sources": [
-        "https://github.com/kaldown/db2-parser/blob/a8e4bc8b4974a137d81104274a3e3522646d76c2/.gitignore"
+        "https://github.com/VoxCore84/wago-db2/blob/7b57ecf15214bdf920868b2417ac19e0ecbb35f7/wago_db2_downloader.py"
       ],
-      "screened_on": "2026-12-13T17:14:12.193Z",
+      "screened_on": "2026-12-13T18:18:17.990Z",
       "task_ids": [
         "T0049"
       ],
-      "disposition": "excluded_candidate_cache_not_committed_no_retail_build_pin",
+      "disposition": "excluded_downloader_repo_not_original_client_cache",
       "source_reported": {
-        "builds_blob_sha": "d1d28bc28d1b522fa93cc4b71525863a7660a12c",
-        "gitignore_blob_sha": "a7bed5d0f282689044e6088edb9fd6d869ace0a3",
-        "pinned_builds": [
-          "1.15.8.67156",
-          "2.5.5.65895",
-          "3.4.5.63697",
-          "3.80.1.68318",
-          "1.60.1.71037"
-        ],
-        "target_builds": [
+        "commit": "7b57ecf15214bdf920868b2417ac19e0ecbb35f7",
+        "gitignore_blob": "323435b830c25577b9ce6f4df8e47e702b14fea7",
+        "downloader_blob": "aa84133bc6ca632086833e3f1e4df7dcb9008b6b",
+        "completed_casts": null
+      },
+      "reason": "Repository root and pinned files show downloader and excluded csv/enriched directories, not the raw build rows. Direct Wago versioned page retrieval succeeded independently instead."
+    }
+  ],
+  "next_concrete_step": "Master to reconcile current build-pinned raw item flag, DE class bracket, and rank family identities against held queue and catalogue fields without changing historic cohorts. Seek original historical cast item link and complete current Retail receipts (actual operations, all outputs/zeros, skill/spec/unlocks/refunds); use Wago versioned Item and CraftingQuality joins for remaining exact rank IDs only when a real source gap exists. No more attempts to recover these same static rows unless target build changes.",
+  "commit_sha": null,
+  "verified_commit_sha": "3168d40812c03b14bca0c87a1ff33496ee9bf3a2",
+  "commit_note": "Previous immutable status exact-byte verified; current commit SHA cannot self-reference. Verify current immutable read-back after update.",
+  "new_leads_screened": [
+    {
+      "url": "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=exact:272246",
+      "related_sources": [
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=272246",
+        "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=exact:272246",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:272246",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py"
+      ],
+      "screened_on": "2026-12-13T18:18:17.990Z",
+      "task_ids": [
+        "T0049",
+        "T0026"
+      ],
+      "disposition": "reviewable_build_pinned_client_identity_and_negative_flag_bit_not_live_eligibility",
+      "source_reported": {
+        "builds": [
           "12.1.5.70783",
           "12.1.7.71423"
         ],
         "inputItemID": 272246,
-        "raw_ItemSparse_row": null,
+        "inputName": "Miststalker's Wristbands",
+        "ItemLevel": 206,
+        "ExpansionID": 11,
+        "OverallQualityID": 4,
+        "ClassID": 4,
+        "SubclassID": 2,
+        "InventoryType": 9,
+        "RequiredLevel": 78,
+        "Flags_0": "0x1000",
+        "Flags_1": "0x2000",
+        "Flags_2": "0x0",
+        "Flags_3": "0x0",
+        "Flags_4": "0x0",
+        "ContentTuningID": 0,
+        "ItemSquishEraID": 2,
+        "RequiredSkill": 0,
+        "RequiredSkillRank": 0,
+        "checked_flag_mask": "0x8000",
+        "flag_mask_source": "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
+        "mask_result": "0x0",
+        "hotfix_checkbox_state": null,
+        "actual_at_cast_item_link": null,
+        "actual_at_cast_ilvl": null,
+        "live_operation_eligibility": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Both Wago DB2 versioned ItemSparse rows (HTTP 200, selected named builds) show identical relevant values. Item table confirms armor class 4/leather subclass 2/wrist 9. Molinari generator labels Flags_0 bit 0x8000 as No Disenchant; bit is absent from the reported 0x1000 in both snapshots. This is actual client-table row evidence through a third-party datamining service, not an in-game eligibility test. Wago page labels Use Hotfixes but control state not established from markdown. Base 206 is a static field and not the captured historical instance ilvl305; prior build70783 successful events and dated equipped export remain separate facts. No inference of current success, exact instance bonus, rates or server-side conditions."
+    },
+    {
+      "url": "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
+      "related_sources": [
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71423&filter[ExpansionID]=exact:11"
+      ],
+      "screened_on": "2026-12-13T18:18:17.990Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "reviewable_build_pinned_client_bracket_rows_not_measured_yields",
+      "source_reported": {
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "rows": [
+          {
+            "ID": 326,
+            "Class": 2,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 327,
+            "Class": 2,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 328,
+            "Class": 2,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 329,
+            "Class": 4,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 330,
+            "Class": 4,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 331,
+            "Class": 4,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 332,
+            "Class": 19,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 333,
+            "Class": 19,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 334,
+            "Class": 19,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          }
+        ],
+        "hotfix_checkbox_state": null,
+        "outputItemID": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
         "actual_at_cast_ilvl": null,
-        "actual_at_cast_bonus": null,
-        "actual_at_cast_build": null,
         "skill": null,
         "specialization": null
       },
-      "reason": "Original pinned files explicitly exclude downloaded artifacts from git and list only Classic-family builds. Tool can request other versions but does not supply target Retail records in the inspected cache. Direct Wago ItemSparse filtered page and CSV request for 71423 inaccessible via web; no raw flags obtained."
+      "reason": "Both expansion-11 filtered ItemDisenchantLoot tables directly return the same nine rows. ID331 is class4 quality4, wildcard subclass -1, MinLevel1 MaxLevel999, SkillRequired0; same broad range for weapon and profession equipment classes and uncommon/rare qualities. These are client lookup brackets/fields only: no material IDs, yields, drop probabilities, empirical profession threshold, or guarantee that all variants in range can be disenchanted. Do not assume rates unchanged across builds or pool classes."
+    },
+    {
+      "url": "https://wago.tools/db2/CraftingQuality?build=12.1.7.71423",
+      "related_sources": [
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:237359",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242608",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242712",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:242789",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24359",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+      ],
+      "screened_on": "2026-12-13T18:18:17.990Z",
+      "task_ids": [
+        "T0005",
+        "T0001",
+        "T0039",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0045",
+        "T0026"
+      ],
+      "disposition": "reviewable_primary_client_quality_tier_and_material_family_join_not_processing_cohort",
+      "source_reported": {
+        "build": "12.1.7.71423",
+        "CraftingQuality": [
+          {
+            "ID": 13,
+            "QualityTier": 1,
+            "CraftingQualityAtlasSetID": 6
+          },
+          {
+            "ID": 14,
+            "QualityTier": 2,
+            "CraftingQualityAtlasSetID": 7
+          }
+        ],
+        "columns": [
+          "itemID",
+          "ModifiedCraftingReagentItemID",
+          "CraftingQualityID",
+          "QualityTier",
+          "source"
+        ],
+        "rows": [
+          {
+            "itemID": 237359,
+            "ModifiedCraftingReagentItemID": 554,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:237359"
+          },
+          {
+            "itemID": 237361,
+            "ModifiedCraftingReagentItemID": 554,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237362,
+            "ModifiedCraftingReagentItemID": 555,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237363,
+            "ModifiedCraftingReagentItemID": 555,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237364,
+            "ModifiedCraftingReagentItemID": 556,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 237365,
+            "ModifiedCraftingReagentItemID": 556,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23736"
+          },
+          {
+            "itemID": 242608,
+            "ModifiedCraftingReagentItemID": 586,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242608"
+          },
+          {
+            "itemID": 242712,
+            "ModifiedCraftingReagentItemID": 586,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=242712"
+          },
+          {
+            "itemID": 242786,
+            "ModifiedCraftingReagentItemID": 593,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242787,
+            "ModifiedCraftingReagentItemID": 593,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242788,
+            "ModifiedCraftingReagentItemID": 594,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24278"
+          },
+          {
+            "itemID": 242789,
+            "ModifiedCraftingReagentItemID": 594,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=exact:242789"
+          },
+          {
+            "itemID": 243599,
+            "ModifiedCraftingReagentItemID": 580,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24359"
+          },
+          {
+            "itemID": 243600,
+            "ModifiedCraftingReagentItemID": 580,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243602,
+            "ModifiedCraftingReagentItemID": 581,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243603,
+            "ModifiedCraftingReagentItemID": 581,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243605,
+            "ModifiedCraftingReagentItemID": 582,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 243606,
+            "ModifiedCraftingReagentItemID": 582,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24360"
+          },
+          {
+            "itemID": 245803,
+            "ModifiedCraftingReagentItemID": 628,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245804,
+            "ModifiedCraftingReagentItemID": 628,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245807,
+            "ModifiedCraftingReagentItemID": 627,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245808,
+            "ModifiedCraftingReagentItemID": 627,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24580"
+          },
+          {
+            "itemID": 245864,
+            "ModifiedCraftingReagentItemID": 626,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245865,
+            "ModifiedCraftingReagentItemID": 626,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245866,
+            "ModifiedCraftingReagentItemID": 625,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 245867,
+            "ModifiedCraftingReagentItemID": 625,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24586"
+          },
+          {
+            "itemID": 236761,
+            "ModifiedCraftingReagentItemID": 549,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676"
+          },
+          {
+            "itemID": 236767,
+            "ModifiedCraftingReagentItemID": 549,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23676"
+          },
+          {
+            "itemID": 236770,
+            "ModifiedCraftingReagentItemID": 550,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236771,
+            "ModifiedCraftingReagentItemID": 550,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236776,
+            "ModifiedCraftingReagentItemID": 551,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236777,
+            "ModifiedCraftingReagentItemID": 551,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236778,
+            "ModifiedCraftingReagentItemID": 553,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 236779,
+            "ModifiedCraftingReagentItemID": 553,
+            "CraftingQualityID": 14,
+            "QualityTier": 2,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=23677"
+          },
+          {
+            "itemID": 242606,
+            "ModifiedCraftingReagentItemID": 590,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260"
+          },
+          {
+            "itemID": 242607,
+            "ModifiedCraftingReagentItemID": 588,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24260"
+          },
+          {
+            "itemID": 242610,
+            "ModifiedCraftingReagentItemID": 587,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242611,
+            "ModifiedCraftingReagentItemID": 589,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242612,
+            "ModifiedCraftingReagentItemID": 585,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242613,
+            "ModifiedCraftingReagentItemID": 591,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24261"
+          },
+          {
+            "itemID": 242553,
+            "ModifiedCraftingReagentItemID": 592,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+          },
+          {
+            "itemID": 242554,
+            "ModifiedCraftingReagentItemID": 584,
+            "CraftingQualityID": 13,
+            "QualityTier": 1,
+            "source": "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=24255"
+          }
+        ],
+        "hotfix_checkbox_state": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Direct named build Wago Item rows joined by explicit CraftingQualityID to CraftingQuality table. This directly verifies static rank identity including Umbral 237362 rank1 versus 237363 rank2, Eversong Diamond 242608/242712 rank1/2, reversed glass and pigment IDs, current gem rows and distinct family IDs. These rows do not attach historical anonymous outputs to a rank or establish at-cast output rank, yield, unlock or operation denominator. Rank field correction in shared queue/pipeline belongs to Master; no worker override."
+    },
+    {
+      "url": "https://github.com/VoxCore84/wago-db2/blob/7b57ecf15214bdf920868b2417ac19e0ecbb35f7/.gitignore",
+      "related_sources": [
+        "https://github.com/VoxCore84/wago-db2/blob/7b57ecf15214bdf920868b2417ac19e0ecbb35f7/wago_db2_downloader.py"
+      ],
+      "screened_on": "2026-12-13T18:18:17.990Z",
+      "task_ids": [
+        "T0049"
+      ],
+      "disposition": "excluded_downloader_repo_not_original_client_cache",
+      "source_reported": {
+        "commit": "7b57ecf15214bdf920868b2417ac19e0ecbb35f7",
+        "gitignore_blob": "323435b830c25577b9ce6f4df8e47e702b14fea7",
+        "downloader_blob": "aa84133bc6ca632086833e3f1e4df7dcb9008b6b",
+        "completed_casts": null
+      },
+      "reason": "Repository root and pinned files show downloader and excluded csv/enriched directories, not the raw build rows. Direct Wago versioned page retrieval succeeded independently instead."
     }
   ],
   "catalogue_checkpoint": {
@@ -32663,16 +34689,16 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "162465cd1234c81365328d54f8c3fc14dc58b477",
+  "previous_verified_status_commit_sha": "3168d40812c03b14bca0c87a1ff33496ee9bf3a2",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch ff2eec1eb7b7963f0622a830981ae5d569138c71 and read all five required instruction/queue files; prior owned status exact byte match at 162465cd1234c81365328d54f8c3fc14dc58b477.",
-      "New public GitHub name search led to pinned dated SimC export, direct original and two derivative representations; identity context recovered.",
-      "Fresh December web and GitHub source search for DE/ore/milling receipts returned prior known studies, references, market pages, unrelated text. New AuctionCodex compiled table is not an independent cohort. Direct Wago ItemSparse row unavailable; alternate db2-parser pinned files do not publish the required cache."
+      "Refreshed 49aa0ecabd806731e1d92cdfff988c9b5143a6d9; read five required instruction and queue files, filtered Midnight tasks; verified previous owned status bytes against 3168d40812c03b14bca0c87a1ff33496ee9bf3a2.",
+      "Fresh web searches returned known Cardinalai, JD3K, existing guide/market results and Classic-only reports. No new independent numeric cohort.",
+      "Direct live retrieval of Wago client table pages succeeded via an alternative read path. Both selected builds' exact ItemSparse and Item rows, two identical expansion-11 ItemDisenchantLoot tables, and current CraftingQuality join inspected. No game operation or schema/runtime changes."
     ],
-    "result": "One new independently sourced 305 equipped-variant identity context, zero new measured cohorts or operation fields; no evidence JSONL. Three unique leads triaged.",
-    "new_unique_leads": 3,
-    "new_raw_linked_rows": 0,
+    "result": "Two exact 272246 client table snapshots, nine DE bracket rows per build and 42 current exact material quality/family identities verified. No new measured operation cohort or numerical rate; no JSONL because the schema does not represent these static metadata facts without misclassification.",
+    "new_unique_leads": 4,
+    "new_raw_linked_rows": 64,
     "new_independent_cohorts": 0
   }
 }
