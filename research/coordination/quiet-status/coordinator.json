@@ -1,41 +1,58 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-13T19:05:47.339Z",
-  "status": "active_worker_client_identity_reconciliation_no_new_cohort",
+  "updated_at": "2026-12-13T19:57:22.784Z",
+  "status": "active_independent_source_snapshot_verification_conditional_only",
   "task_ids": [
     "T0049",
-    "T0026",
-    "T0039",
-    "T0003"
+    "T0026"
   ],
   "exact_gaps_targeted": [
-    "Reconcile reported build-specific 272246 flags and bracket with original Retail capture contexts; exact material rank/family alternatives and actual scope of legacy map gaps."
+    "T0049/T0026: verify changed 151-source aggregate and preserve conditional quantity independently of eligibility, occurrence probability and operation counts."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "kind": "worker_report_reconciled_metadata",
-      "workerCommit": "6c61bed0abfef691b68de0ff888499844cd70a70",
-      "groups": 25,
-      "uniqueIDs": 42,
-      "completeRankPairs": 17,
-      "independentCohorts": 0,
+      "kind": "independently_corroborated_publisher_snapshot",
+      "inputItemID": 272246,
+      "sourceReportedTotal": 151,
+      "conditionalPositiveMeans": [
+        {
+          "outputItemID": 243599,
+          "quantity": 1.666667
+        },
+        {
+          "outputItemID": 243602,
+          "quantity": 1
+        },
+        {
+          "outputItemID": 243603,
+          "quantity": 1
+        },
+        {
+          "outputItemID": 243605,
+          "quantity": 1
+        },
+        {
+          "outputItemID": 243606,
+          "quantity": 1
+        }
+      ],
+      "newIndependentCohorts": 0,
       "admittedNumericFields": 0
     }
   ],
   "source_links": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/6c61bed0abfef691b68de0ff888499844cd70a70/research/coordination/quiet-status/midnight.json",
-    "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=exact:272246",
-    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
-    "https://wago.tools/db2/CraftingQuality?build=12.1.7.71423",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/29c176ed3e3933a408caedc353a0d0200f25dc6b/database/research/rank-families.json",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/29c176ed3e3933a408caedc353a0d0200f25dc6b/database/research/v3-snapshot/research/v3/evidence/master/2026-11-13T0710-midnight-272246-retail-capture-eligibility-reconciliation.md"
+    "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=11215",
+    "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12841",
+    "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12846",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/ee4647fe1a3205cf7bf5884b3307f95f7f152030/research/coordination/quiet-status/midnight.json",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/29c176ed3e3933a408caedc353a0d0200f25dc6b/tools/research_build_review.py"
   ],
   "evidence_files": [],
-  "previous_checkpoint": "49aa0ecabd806731e1d92cdfff988c9b5143a6d9",
-  "verified_commit_sha": "00141199e37e1d5530abb97f3945ad7fbfb69fbf",
-  "verified_commit_sha_scope": "Pre-write research head; verify new coordinator-only commit by immutable readback.",
-  "checked_research_branch_head_before_status_write": "00141199e37e1d5530abb97f3945ad7fbfb69fbf",
+  "previous_checkpoint": "ac99d581662c6169a3dae9f031b07325aabd49c8",
+  "verified_commit_sha": "cd3d4387d86e0420c2215fea5006f5a861a2a1eb",
+  "verified_commit_sha_scope": "Pre-write research head; new status commit verified by immutable readback.",
+  "checked_research_branch_head_before_status_write": "cd3d4387d86e0420c2215fea5006f5a861a2a1eb",
   "main_head_checked": "29c176ed3e3933a408caedc353a0d0200f25dc6b",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -53,22 +70,28 @@
     "scope": "Existing owner verified receipt; no re-catalogue or new full build verification this run."
   },
   "validation_this_run": {
-    "staticAssertions": 9,
-    "existingResearchCI": 49147960199,
-    "CIHead": "00141199e37e1d5530abb97f3945ad7fbfb69fbf",
-    "existingCIConclusion": "success",
-    "nativePipelineExecuted": false,
-    "runtimeTests": false,
-    "newNumericalAdmissions": 0
+    "sourceAssertionsPassed": 7,
+    "independentRawSourceVariants": 3,
+    "newNumericalAdmissions": 0,
+    "newIndependentCohorts": 0,
+    "ci": {
+      "main": {
+        "head": "29c176ed3e3933a408caedc353a0d0200f25dc6b",
+        "run": 49138082419,
+        "conclusion": "success"
+      },
+      "research": {
+        "head": "cd3d4387d86e0420c2215fea5006f5a861a2a1eb",
+        "run": 49155043194,
+        "conclusion": "success"
+      },
+      "scope": "Existing CI only; no new build or runtime tests"
+    }
   },
   "blockers": [
-    "Mana Lily primary DB2 rows/generation provenance and actual output allocation/skill threshold remain unverified; generated VoidProf catalogue corroborates existing ordered identity only.",
-    "Previously identified rank-alternative receipt order issue remains unquantified; the 168-row raw screen does not exercise actual compiled receipts or all corrected rows.",
-    "Original complete processing operation ledgers remain unavailable; existing issue 97 transport hold not bypassed.",
-    "Coordinator size exceeds target; prior entries and archive preserved without compaction.",
-    "No genuinely new original operation data located in recent search or incremental Molinari source delta; no primary DB2 retrieval or runtime verification this run.",
-    "New receipt/producer shared-denominator and field-mask mismatch is statically verified; actual affected corrected records and runtime impact unquantified. No new original operation logs in recent issue delta or targeted publication search.",
-    "Worker reports primary rendered DB2 identity reads succeeded; manager direct Wago retrieval failed. No independent raw binary or server eligibility verification; actual compiled effect remains unknown. Prior Mana Lily primary-identity gap narrowed by worker report, not independently reproduced."
+    "272246 exact live eligibility and actual cast context remain unresolved; publisher outof/count semantics not authenticated as completed operations/hits.",
+    "Conditional positive quantity cannot be admitted as unconditional expected quantity by the existing drop schema.",
+    "No watch result; no current runtime validation."
   ],
   "exhausted_sources": [
     {
@@ -588,7 +611,7 @@
       "reason": "Six-commit incremental comparison inspected; only UI, skill name lookup, manifest and documentation changed. Reopen only on distinct processing data/extraction/capture revision or original receipt."
     }
   ],
-  "next_concrete_step": "Use reported current build family/tier identities to check actual held named-output rows and their existing native/catalogue adapters only where a real unresolved identity exists; seek complete original operation receipts and exact at-cast context; no repeated unchanged static searches or additive Looter snapshots.",
+  "next_concrete_step": "Require new independent operation/variant/profile receipts, or a scoped source-fact review for refreshed conditional quantities without forcing an unconditional EV. Do not re-fetch unchanged 151 snapshot or reopen cutoff catalogue.",
   "publication_screen": {
     "checked_at": "2026-12-13T15:02:00.703Z",
     "scope": "Recent December Retail processing-result queries and addon release discovery; known Disenchantry, Easy Disenchant, Sintezza and Forever sources already screened; no new independently attributable numeric source. No archive retrieval attempted.",
@@ -14696,5 +14719,164 @@
     },
     "pr22and23": "Both closed unmerged on read; no action taken",
     "limitations": "Static arithmetic and exact JSON comparison only, not full native pipeline/tooltip tests; no source binary/hotfix hash; no actual affected compiled field or gold delta verified. Existing worker metadata is not a fresh independent cohort."
+  },
+  "latest_dec13_272246_151_independent_source_verification": {
+    "checked_at": "2026-12-13T19:57:22.784Z",
+    "taskIDs": [
+      "T0049",
+      "T0026"
+    ],
+    "researchPin": "cd3d4387d86e0420c2215fea5006f5a861a2a1eb",
+    "workerPin": "ee4647fe1a3205cf7bf5884b3307f95f7f152030",
+    "mainPin": "29c176ed3e3933a408caedc353a0d0200f25dc6b",
+    "sourceLinks": [
+      "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=11215",
+      "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12841",
+      "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12846",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/ee4647fe1a3205cf7bf5884b3307f95f7f152030/research/coordination/quiet-status/midnight.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/29c176ed3e3933a408caedc353a0d0200f25dc6b/tools/research_build_review.py"
+    ],
+    "sourceScope": "Independently retrieved raw HTML via live-request Firecrawl from three variant URLs; same disenchanting Listview _totalCount=151 and five exact source rows in each. Source row identity and conditional stack fields match pinned worker transcription. Full HTML not persisted or cryptographically hashed; exact scoped numeric fields recorded here. Displayed item level is not an at-cast level.",
+    "inputItemID": 272246,
+    "sourceReportedTotal": 151,
+    "rows": [
+      {
+        "id": 243599,
+        "rank": 1,
+        "count": 3,
+        "outof": 151,
+        "stack": [
+          1,
+          2
+        ],
+        "pctstack": "{1: 33.3333,2: 66.6667}",
+        "sourceConditionalPositiveMean": 1.666667,
+        "sourceConditionalPositiveMeanBasis": "Rounded source positive-stack shares (1*33.3333 + 2*66.6667)/100",
+        "observedCasts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "unconditionalMean": null,
+        "probability": null,
+        "histogram": null,
+        "atCastLevel": null,
+        "skill": null,
+        "specialization": null
+      },
+      {
+        "id": 243602,
+        "rank": 1,
+        "count": 25,
+        "outof": 151,
+        "stack": [
+          1,
+          1
+        ],
+        "pctstack": null,
+        "sourceConditionalPositiveMean": 1,
+        "sourceConditionalPositiveMeanBasis": "Fixed positive source stack [1,1]",
+        "observedCasts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "unconditionalMean": null,
+        "probability": null,
+        "histogram": null,
+        "atCastLevel": null,
+        "skill": null,
+        "specialization": null
+      },
+      {
+        "id": 243603,
+        "rank": 2,
+        "count": 26,
+        "outof": 151,
+        "stack": [
+          1,
+          1
+        ],
+        "pctstack": null,
+        "sourceConditionalPositiveMean": 1,
+        "sourceConditionalPositiveMeanBasis": "Fixed positive source stack [1,1]",
+        "observedCasts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "unconditionalMean": null,
+        "probability": null,
+        "histogram": null,
+        "atCastLevel": null,
+        "skill": null,
+        "specialization": null
+      },
+      {
+        "id": 243605,
+        "rank": 1,
+        "count": 46,
+        "outof": 151,
+        "stack": [
+          1,
+          1
+        ],
+        "pctstack": null,
+        "sourceConditionalPositiveMean": 1,
+        "sourceConditionalPositiveMeanBasis": "Fixed positive source stack [1,1]",
+        "observedCasts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "unconditionalMean": null,
+        "probability": null,
+        "histogram": null,
+        "atCastLevel": null,
+        "skill": null,
+        "specialization": null
+      },
+      {
+        "id": 243606,
+        "rank": 2,
+        "count": 49,
+        "outof": 151,
+        "stack": [
+          1,
+          1
+        ],
+        "pctstack": null,
+        "sourceConditionalPositiveMean": 1,
+        "sourceConditionalPositiveMeanBasis": "Fixed positive source stack [1,1]",
+        "observedCasts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "unconditionalMean": null,
+        "probability": null,
+        "histogram": null,
+        "atCastLevel": null,
+        "skill": null,
+        "specialization": null
+      }
+    ],
+    "priorSourceReportedTotal": 140,
+    "disposition": "One refreshed overlapping publisher aggregate, not a new independent study. Five positive-stack conditional quantities supported at source scope, four exact singleton ranges and one rounded conditional mean; not actual observed cast counts, unconditional quantities or live eligibility. 149 summed source row counts cannot establish the remaining two as zero-output operations; no incremental 11-cast cohort or 140+151 pooling. Preserve earlier snapshot. Do not assign current profile, multiply these conditional means by count/outof as authenticated per-cast probability, or price without valid applicability and unconditional basis. Existing schema's averagePer cast/input/1000 inputs cannot encode these conditional-only quantities as ordinary mean. Current build review preserves unresolved scope/fields or noncounted references; separate scoped source-fact review needed for this new table rather than editing cutoff catalogue or automatic runtime data. No empirical confidence invented.",
+    "assertionsPassed": 7,
+    "newIndependentCohorts": 0,
+    "newNumericalAdmissions": 0,
+    "actualAutomationReports": {
+      "midnight": "ee4647fe completed 19:14 UTC; new aggregate",
+      "warWithin": "8d61a984 completed 19:20 UTC; no new cohort, issue 97 format-blocked",
+      "dragonflight": "0c01af3b completed 19:26 UTC; duplicate 207220",
+      "legacy": "cd3d4387 completed 19:43 UTC; profile collector only, no new cohort",
+      "watch": "last result absent; awaiting report"
+    },
+    "ci": {
+      "main": {
+        "head": "29c176ed3e3933a408caedc353a0d0200f25dc6b",
+        "run": 49138082419,
+        "conclusion": "success"
+      },
+      "research": {
+        "head": "cd3d4387d86e0420c2215fea5006f5a861a2a1eb",
+        "run": 49155043194,
+        "conclusion": "success"
+      },
+      "scope": "Existing CI only; no new build or runtime tests"
+    },
+    "catalogue": "Current coordination receipt CLOSED_VERIFIED_CURRENT_PIPELINE, 731 sources, verified research 858b6c1bda7994c0d29f6f3d93df30f0a9b9674f and implementation a23e65d784f0c36833df0ad903d817d10d2f2ae3, main integration 3f7323db7b28d822d7c1a89d2d48ee15dbfc5b36; not re-catalogued.",
+    "limitations": "No raw participant receipts, confirmed live eligibility, at-cast variant/profile, unconditional fields, source HTML hash, fresh native runtime validation or gold delta. No original evidence or worker files edited. Prior coordinator history preserved despite exceeding compact target."
   }
 }
