@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-14T13:41:22.795Z",
+  "updated_at": "2026-12-14T14:38:20.616Z",
   "status": "active_new_source_audit_no_qualifying_target_cohort",
   "task_ids": [
     "T0047",
@@ -20,19 +20,18 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://goldcap.gg/changelog",
-    "https://github.com/goldcap-gg/goldcap-addon/compare/8f94b0922ca2a4aaef598bf2197dd4f207c1704a...d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047",
-    "https://github.com/goldcap-gg/goldcap-addon/blob/d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047/GoldCap/Core/Disenchant.lua",
-    "https://github.com/goldcap-gg/goldcap-addon/blob/d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047/GoldCap/UI/DisenchantFrame.lua",
-    "https://www.curseforge.com/wow/addons/ccat-copychat",
-    "https://www.curseforge.com/wow/addons/copychat"
+    "https://www.curseforge.com/wow/addons/gearmatic/files/9742332",
+    "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
+    "https://www.curseforge.com/wow/addons/gearmatic/files/10256051",
+    "https://www.curseforge.com/wow/addons/gearmatic/files/10293257",
+    "https://www.curseforge.com/wow/addons/lootrollhistory"
   ],
-  "numeric_summary": "No new target numerical fields. GoldCap 0.59.2 leaves DE source unchanged; CCat and CopyChat exports are not established zero-inclusive input-linked cohorts.",
+  "numeric_summary": "No new target numerical fields. GearMatic documents 15763 static Retail exclusion-list entries, not observed disenchants; Loot Roll History tracks roll choices, not verified processing outcomes.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Prior owned commit 42a7a10c287619e3ee1b781bd04355b9d184854d exact content and blob e1631569f54b353483c0a9cf77d65d00d9dd977e verified against branch; source ledger retained.",
-  "verified_parent_sha": "a6f45e59eaa2b94cba8b8c938c3d93ce206fdd88",
-  "verified_commit_sha": "42a7a10c287619e3ee1b781bd04355b9d184854d",
+  "preserved_prior_status_summary": "Prior owned commit a25020382c4a581982f013e41b9c2ce877db7bfc exact content and blob a1b4327e6f7000726b4ee580732b401c6368b659 verified against branch; prior commit touched only owned status. Source ledger retained.",
+  "verified_parent_sha": "934443a05b2e9040943adbec66ba6943384a30e3",
+  "verified_commit_sha": "a25020382c4a581982f013e41b9c2ce877db7bfc",
   "commit_note": "Previous owned commit verified against immutable and branch content before update. Current commit cannot self-reference; post-write read-back is separate.",
   "backlog_triage": {
     "admitted": 0,
@@ -5890,10 +5889,22 @@
       ],
       "disposition": "New release delta and alternate chat-receipt paths screened; no qualifying independent Retail cohort",
       "reason": "Read all five required v3 instructions and queue at immutable a6f45e59eaa2b94cba8b8c938c3d93ce206fdd88. T0053 done; reuse closed cutoff decisions. New upstream GoldCap addon-v0.59.2 (Dec 13), resolved d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047, 14 commits ahead of reviewed 8f94b0922ca2a4aaef598bf2197dd4f207c1704a: release changes Forever farming/loot sharing, naming and Blackwater auction scan handling. Core/Disenchant.lua blob acfac58d15549f0effccc2e36117d090b83200bc and UI/DisenchantFrame.lua b17064b39a737bb7c3abae7fd0fec462dd99e868 both identical to prior audit. No new documented Retail processing cohort; previously identified decaying aggregate/empty-result limitations remain. Newly screened alternative receipt-acquisition paths: CCat project 1740443 v1.3.3 Oct 16, explicitly supports Retail 12.1.5 and other flavors; description reports persistent per-tab CCatDB, at most 1000 retained lines per tab, stripped hyperlinks in copied text and omitted secret chat lines. CopyChat project 1733263 v2.1.6 Nov 9, listing includes Retail 12.1.5; description reports session-only game-retained history and skipped unreadable messages. These are chat capture/export claims, not verified complete cast receipts, itemLink associations or zero events; underlying archives and raw SavedVariables uninspected, no original target export recovered. A linked independent operation record would be needed to interpret standalone positive chat messages; do not treat missing chat as zero or chat retention as N. Fresh named target searches for Warmaul Legplates, Cobalt Ore and Fel Iron Ore returned known reference/market/Classic families or no qualifying independent original cohort. No new exact target input/output associations, N/H/Q, zero bins, range/histograms, gross/net inputs/refunds, full held itemLink or skill/spec/build/hotfix for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No empty evidence JSONL, gameplay, prices, code, catalogue, production, releases or schedules changed."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://www.curseforge.com/wow/addons/gearmatic/files/9742332",
+        "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
+        "https://www.curseforge.com/wow/addons/gearmatic/files/10256051",
+        "https://www.curseforge.com/wow/addons/gearmatic/files/10293257",
+        "https://www.curseforge.com/wow/addons/lootrollhistory"
+      ],
+      "disposition": "New metadata-only eligibility and roll-history leads; no independent Retail processing cohort",
+      "reason": "Read all five required v3 instructions and current queue at immutable 934443a05b2e9040943adbec66ba6943384a30e3. T0053 done; reuse scoped cutoff decisions. New-to-owned-ledger acquisition/eligibility lead GearMatic (project 1537781): publisher v6.2.0 Nov 21 changelog explicitly uses TSM destroy values, not its own reported disenchant samples; Dec 4 v6.15.6 changelog describes a generated no-disenchant ID list, 15763 Retail entries from ItemSparse Flags[0] bit 0x8000 at 12.1.7.71263, filtered to quality 2–4 and InventoryType >0. This is a static exclusion list count, not casts, yields, or proof of current held-variant eligibility; no per-target row/list bytes recovered, no inference from absence. Dec 12 v6.21.0 mentions integration with TradeMatic marks and keeping off-spec upgrades, not output receipts. Dec 14 file 10293257 v7.0.0 (changelog dated Dec 13) documents gear scoring changes, no original target cohort identified. Package/source bytes uninspected; no claim about undocumented behavior. New-to-ledger Loot Roll History publisher describes Need/Greed/Disenchant/Pass choices, winners and roll tallies by creature/instance/session; a Disenchant roll choice is not an observed completed processing cast or material receipt. No linked consumed item and material data supplied on description; underlying archive uninspected. Fresh named target discovery for Warmaul Legplates, Cobalt Ore and Fel Iron Ore returned previously known reference/market sources, including Wowhead item listings, no new independent original target cohort. No new exact target input/output associations, completed N/H/Q, zero bins, conditional range/histograms, gross/net input/refunds, exact held itemLink, collection skill/spec/build/hotfix or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No empty evidence JSONL, game operations, prices, code/schema, catalogue, production, releases or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek independent published Retail completed-operation receipts or explicitly supported means with input/output identities and context; if only chat messages are available, require independently linked consumed inputs and operation counts. Do not revisit unchanged collector releases or exhausted archive routes. T0053 done.",
+  "next_concrete_step": "Seek independent published Retail completed-operation receipts or explicitly supported per-input means with exact input/output IDs, profile and denominator context. Only revisit static eligibility list if target-specific original build rows or held itemLink are available; do not equate loot-roll choices to casts. T0053 done.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -5902,16 +5913,15 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://goldcap.gg/changelog",
-    "https://github.com/goldcap-gg/goldcap-addon/compare/8f94b0922ca2a4aaef598bf2197dd4f207c1704a...d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047",
-    "https://github.com/goldcap-gg/goldcap-addon/blob/d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047/GoldCap/Core/Disenchant.lua",
-    "https://github.com/goldcap-gg/goldcap-addon/blob/d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047/GoldCap/UI/DisenchantFrame.lua",
-    "https://www.curseforge.com/wow/addons/ccat-copychat",
-    "https://www.curseforge.com/wow/addons/copychat"
+    "https://www.curseforge.com/wow/addons/gearmatic/files/9742332",
+    "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
+    "https://www.curseforge.com/wow/addons/gearmatic/files/10256051",
+    "https://www.curseforge.com/wow/addons/gearmatic/files/10293257",
+    "https://www.curseforge.com/wow/addons/lootrollhistory"
   ],
   "latest_run_source_date": "2026-12-14",
-  "latest_run": "Read all five required v3 instructions and queue at immutable a6f45e59eaa2b94cba8b8c938c3d93ce206fdd88. T0053 done; reuse closed cutoff decisions. New upstream GoldCap addon-v0.59.2 (Dec 13), resolved d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047, 14 commits ahead of reviewed 8f94b0922ca2a4aaef598bf2197dd4f207c1704a: release changes Forever farming/loot sharing, naming and Blackwater auction scan handling. Core/Disenchant.lua blob acfac58d15549f0effccc2e36117d090b83200bc and UI/DisenchantFrame.lua b17064b39a737bb7c3abae7fd0fec462dd99e868 both identical to prior audit. No new documented Retail processing cohort; previously identified decaying aggregate/empty-result limitations remain. Newly screened alternative receipt-acquisition paths: CCat project 1740443 v1.3.3 Oct 16, explicitly supports Retail 12.1.5 and other flavors; description reports persistent per-tab CCatDB, at most 1000 retained lines per tab, stripped hyperlinks in copied text and omitted secret chat lines. CopyChat project 1733263 v2.1.6 Nov 9, listing includes Retail 12.1.5; description reports session-only game-retained history and skipped unreadable messages. These are chat capture/export claims, not verified complete cast receipts, itemLink associations or zero events; underlying archives and raw SavedVariables uninspected, no original target export recovered. A linked independent operation record would be needed to interpret standalone positive chat messages; do not treat missing chat as zero or chat retention as N. Fresh named target searches for Warmaul Legplates, Cobalt Ore and Fel Iron Ore returned known reference/market/Classic families or no qualifying independent original cohort. No new exact target input/output associations, N/H/Q, zero bins, range/histograms, gross/net inputs/refunds, full held itemLink or skill/spec/build/hotfix for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No empty evidence JSONL, gameplay, prices, code, catalogue, production, releases or schedules changed.",
+  "latest_run": "Read all five required v3 instructions and current queue at immutable 934443a05b2e9040943adbec66ba6943384a30e3. T0053 done; reuse scoped cutoff decisions. New-to-owned-ledger acquisition/eligibility lead GearMatic (project 1537781): publisher v6.2.0 Nov 21 changelog explicitly uses TSM destroy values, not its own reported disenchant samples; Dec 4 v6.15.6 changelog describes a generated no-disenchant ID list, 15763 Retail entries from ItemSparse Flags[0] bit 0x8000 at 12.1.7.71263, filtered to quality 2–4 and InventoryType >0. This is a static exclusion list count, not casts, yields, or proof of current held-variant eligibility; no per-target row/list bytes recovered, no inference from absence. Dec 12 v6.21.0 mentions integration with TradeMatic marks and keeping off-spec upgrades, not output receipts. Dec 14 file 10293257 v7.0.0 (changelog dated Dec 13) documents gear scoring changes, no original target cohort identified. Package/source bytes uninspected; no claim about undocumented behavior. New-to-ledger Loot Roll History publisher describes Need/Greed/Disenchant/Pass choices, winners and roll tallies by creature/instance/session; a Disenchant roll choice is not an observed completed processing cast or material receipt. No linked consumed item and material data supplied on description; underlying archive uninspected. Fresh named target discovery for Warmaul Legplates, Cobalt Ore and Fel Iron Ore returned previously known reference/market sources, including Wowhead item listings, no new independent original target cohort. No new exact target input/output associations, completed N/H/Q, zero bins, conditional range/histograms, gross/net input/refunds, exact held itemLink, collection skill/spec/build/hotfix or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No empty evidence JSONL, game operations, prices, code/schema, catalogue, production, releases or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek independent published Retail completed-operation receipts or explicitly supported means with input/output identities and context; if only chat messages are available, require independently linked consumed inputs and operation counts. Do not revisit unchanged collector releases or exhausted archive routes. T0053 done.",
+  "next": "Seek independent published Retail completed-operation receipts or explicitly supported per-input means with exact input/output IDs, profile and denominator context. Only revisit static eligibility list if target-specific original build rows or held itemLink are available; do not equate loot-roll choices to casts. T0053 done.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
