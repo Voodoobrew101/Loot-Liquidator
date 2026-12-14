@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-14T05:09:07.502Z",
-  "status": "active_new_source_build_scope_checked_no_independent_cohort",
+  "updated_at": "2026-12-14T06:14:19.241Z",
+  "status": "active_new_ranked_source_held_for_scope_and_eligibility_no_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -14,8 +14,8 @@
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "T0026/T0049: actual at-cast item link, ilvl 305 vs generic 206 for 272246, rarity, eligibility, completed operations, rank-resolved quantities and full profile.",
-    "T0005/T0001/T0039/T0003/T0002/T0030/T0045: independent rank-specific prospect and mill operations, output quantities, hits, zeros, refunds, Eversong Diamond unlock and effective profession profile."
+    "T0026/T0049: original rank-linked gear source rows and eligibility conflict; 272246 actual at-cast item link, ilvl305 vs generic206 and profile remain unresolved; new 244751 aggregate and dated comment held.",
+    "T0005/T0001/T0039/T0003/T0002/T0030/T0045: independent rank-specific prospect/mill operations, actual output hits/units/zeros, refund and unlock profile."
   ],
   "triage": [
     {
@@ -15575,26 +15575,164 @@
         "specialization": null
       },
       "reason": "Direct publisher's Dec 13 release changelog lines 225–260 states only Forever's pin moved; Retail remains behind at its November 16 client-data pin 12.1.5.70783. 10,738 is a static recipe count, not processing observations. Publisher explicitly reports hotfix-delivered item omissions in Wago ItemSparse for Forever; this supports caution about interpreting missing rows, not a finding that any specific Retail row is missing. The library's Retail recipe sourcing/never-implemented coverage is explicitly unavailable, so no live eligibility conclusion for 272246. Archive not inspected; no participant receipts or yield distributions on the publisher pages. Do not admit Forever examples or library metadata as Retail processing measurements."
+    },
+    {
+      "url": "https://www.wowhead.com/item=244751/evercore-zoomshroud",
+      "related_sources": [
+        "https://www.wowhead.com/item=244751/evercore-zoomshroud?bonus=12249:12248:4785",
+        "https://www.wowhead.com/item=244751/evercore-zoomshroud#comments:id=6323965",
+        "https://www.wowdb.com/items/244751-evercore-zoomshroud",
+        "https://www.wow-professions.com/midnight/enchanting-specialization-guide-and-builds"
+      ],
+      "screened_on": "2026-12-14T06:14:19.241Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "held_new_ranked_item_aggregate_and_original_conditional_range_eligibility_conflict_not_additive",
+      "source_reported": {
+        "inputItemID": 244751,
+        "inputName": "Evercore Zoomshroud",
+        "displayed_quality": 3,
+        "displayed_class": "Cloth head armor",
+        "selected_bonus_query": [
+          12249,
+          12248,
+          4785
+        ],
+        "displayed_ilvl_options": [
+          44,
+          165
+        ],
+        "wowdb_displayed_ilvl": 197,
+        "wowdb_added_build": 63534,
+        "wowdb_label": "Cannot be disenchanted",
+        "source_listview_totalCount": 1419,
+        "rows": [
+          {
+            "outputItemID": 243602,
+            "outputName": "Radiant Shard",
+            "outputRank": 1,
+            "source_count": 845,
+            "source_outof": 1419,
+            "positive_stack": [
+              1,
+              1
+            ]
+          },
+          {
+            "outputItemID": 243603,
+            "outputName": "Radiant Shard",
+            "outputRank": 2,
+            "source_count": 510,
+            "source_outof": 1419,
+            "positive_stack": [
+              1,
+              1
+            ]
+          }
+        ],
+        "source_rows_identical_selected_and_generic": true,
+        "comment": {
+          "id": 6323965,
+          "author": "Grimmella",
+          "published": "2026-04-03T21:34:51-05:00",
+          "outputName": "Radiant Shard",
+          "outputItemID": null,
+          "outputRank": null,
+          "reported_positive_quantity_range": [
+            1,
+            2
+          ],
+          "completed_casts": null
+        },
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "collection_epoch": null,
+        "cutoff_registry_exact_input_id_or_comment_id_matches": 0,
+        "cutoff_final_decisions_exact_input_id_or_comment_id_matches": 0
+      },
+      "reason": "Newly screened direct raw HTML for generic and selected-bonus item pages contains two exact linked Looter rows, identical source counts/outof and positive stack endpoints; Gatherer qualityTier maps 243602 to rank1 and 243603 to rank2. Comment 6323965 gives a family-level positive range 1–2 and a different source scope; author does not provide rank, cast count, build or profile. The April comment may overlap the later mutable aggregate and cannot establish an independent measured cohort. WoWDB reports cannot disenchant and its own different displayed ilvl; original guide calls this mail but direct item data is cloth head, so do not inherit guide's class. No exact 244751/6323965 token in the assigned-source registry or final decision text at refreshed head, but broader source or post-cutoff overlap has not been eliminated. Neither current tooltip preview nor historical comment establishes at-cast variant, current live eligibility, complete denominator, exact hits or known zeros. Do not infer missing overall outcomes by subtracting listed counts, or assign comment range to either rank. Preserve held source fields for Master scoped review; no additive baseline or new evidence JSONL."
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "source_build_provenance_not_processing_measurement",
-      "source": "https://www.curseforge.com/wow/addons/libprofessiondb/files/10285405",
-      "retail_pin": "12.1.5.70783",
-      "release": "1.10.2",
-      "retail_recipes": 10738,
-      "retail_pin_unchanged": true,
-      "measured_yield_fields": 0
+      "kind": "held_original_source_fields_not_admitted_measurement",
+      "inputItemID": 244751,
+      "source": "https://www.wowhead.com/item=244751/evercore-zoomshroud",
+      "source_reported_total": 1419,
+      "ranked_rows": [
+        {
+          "outputItemID": 243602,
+          "outputName": "Radiant Shard",
+          "outputRank": 1,
+          "source_count": 845,
+          "source_outof": 1419,
+          "positive_stack": [
+            1,
+            1
+          ]
+        },
+        {
+          "outputItemID": 243603,
+          "outputName": "Radiant Shard",
+          "outputRank": 2,
+          "source_count": 510,
+          "source_outof": 1419,
+          "positive_stack": [
+            1,
+            1
+          ]
+        }
+      ],
+      "comment": {
+        "id": 6323965,
+        "author": "Grimmella",
+        "published": "2026-04-03T21:34:51-05:00",
+        "outputName": "Radiant Shard",
+        "outputItemID": null,
+        "outputRank": null,
+        "reported_positive_quantity_range": [
+          1,
+          2
+        ],
+        "completed_casts": null
+      },
+      "selected_variant_same_rows": true,
+      "independent_cohort": false
     }
   ],
   "newly_verified_cohorts": [],
-  "numeric_fields_advanced": [],
+  "numeric_fields_advanced": [
+    {
+      "inputItemID": 244751,
+      "source": "https://www.wowhead.com/item=244751/evercore-zoomshroud",
+      "fields": [
+        "source-reported count/outof for exact ranked output IDs",
+        "positive stack endpoints [1,1] for two rank rows",
+        "dated author family-level positive range [1,2]"
+      ],
+      "admission": "held; not measured operation denominators, exact hits, or unconditional yields"
+    }
+  ],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/libprofessiondb/files/10285405",
-    "https://www.curseforge.com/wow/addons/libprofessiondb"
+    "https://www.wowhead.com/item=244751/evercore-zoomshroud",
+    "https://www.wowhead.com/item=244751/evercore-zoomshroud?bonus=12249:12248:4785",
+    "https://www.wowhead.com/item=244751/evercore-zoomshroud#comments:id=6323965",
+    "https://www.wowdb.com/items/244751-evercore-zoomshroud",
+    "https://www.wow-professions.com/midnight/enchanting-specialization-guide-and-builds",
+    "https://www.reddit.com/r/woweconomy/comments/1yc7bvb/runecloth_belt_disenchant_test_with_buff_45_belts/",
+    "https://githubhelp.com/buildthehomelab/wow-mod-retail-professions"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -15657,7 +15795,8 @@
     "Pinned 71263 DE/Jewelcrafting tree mappings resolved; current-build 71423 tree/effect-point web retrieval unavailable. No at-cast profile allocation, measured effect curve, or independent operation denominator. Thorium initial unlock and item 272246 at-cast ilvl/eligibility remain unresolved.",
     "Craftonomics 5.45.0: full-link TSM/Auctionator valuations and changed recommendation opt-in do not resolve 272246 at-cast identity/eligibility or numeric yield fields. Processing/ledger/session code unchanged from 5.42.0; need original published raw participant operations and explicit build/profile/zero/refund provenance; no new sample or measured fields.",
     "Gold Advisor Midnight 2.3.11 comparison normalizes wearer level/current character specialization for saved gear equivalence, not actual processing ilvl, effective profession skill or knowledge allocation. No new participant operation logs or measured yield context; 272246 cast identity, ranked ores/milling denominators, hits, zeros, refunds and at-cast profile remain unresolved.",
-    "LibProfessionDB v1.10.2 Dec 13 only updates Forever; its Retail pin is 12.1.5.70783, not current 12.1.7. No actual operation evidence or Retail eligibility resolution; current build profile, variant, hits, zeros, yields and refunds remain unresolved."
+    "LibProfessionDB v1.10.2 Dec 13 only updates Forever; its Retail pin is 12.1.5.70783, not current 12.1.7. No actual operation evidence or Retail eligibility resolution; current build profile, variant, hits, zeros, yields and refunds remain unresolved.",
+    "244751: direct generic and crafted-bonus HTML gives 1419 source-reported aggregate, 243602 rank1 count845 and 243603 rank2 count510, both stack [1,1]; dated Grimmella comment 6323965 reports family range 1–2. WoWDB noDE conflicts; actual at-cast variant/profile, event completeness, exact denominator and snapshot overlap unresolved. Exact input/comment tokens absent from cutoff registry/final decisions but broader or post-cutoff overlap not ruled out. Master scoped review required; no additive cohort."
   ],
   "exhausted_sources": [
     {
@@ -35549,52 +35688,222 @@
         "specialization": null
       },
       "reason": "Direct publisher's Dec 13 release changelog lines 225–260 states only Forever's pin moved; Retail remains behind at its November 16 client-data pin 12.1.5.70783. 10,738 is a static recipe count, not processing observations. Publisher explicitly reports hotfix-delivered item omissions in Wago ItemSparse for Forever; this supports caution about interpreting missing rows, not a finding that any specific Retail row is missing. The library's Retail recipe sourcing/never-implemented coverage is explicitly unavailable, so no live eligibility conclusion for 272246. Archive not inspected; no participant receipts or yield distributions on the publisher pages. Do not admit Forever examples or library metadata as Retail processing measurements."
-    }
-  ],
-  "next_concrete_step": "Seek previously unscreened original Retail participant logs or public appendices with completed cast linkage and actual input variants, per-output quantities/ranks, zero outcomes and timestamped profession profile. Avoid repeating unchanged collector descriptions, already-screened hotfix sections and the catalogue; revisit LibProfessionDB only if a relevant new Retail pin or original receipt is published.",
-  "commit_sha": null,
-  "verified_commit_sha": "5727f9737b2a7b1ee213704148edc12f352eadd1",
-  "commit_note": "Previous immutable status exactly matched current owned blob before blob-SHA guarded update; current commit SHA cannot self-reference. Verify resulting immutable and current branch bytes after commit.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://www.curseforge.com/wow/addons/libprofessiondb/files/10285405",
+      "url": "https://www.wowhead.com/item=244751/evercore-zoomshroud",
       "related_sources": [
-        "https://www.curseforge.com/wow/addons/libprofessiondb"
+        "https://www.wowhead.com/item=244751/evercore-zoomshroud?bonus=12249:12248:4785",
+        "https://www.wowhead.com/item=244751/evercore-zoomshroud#comments:id=6323965",
+        "https://www.wowdb.com/items/244751-evercore-zoomshroud",
+        "https://www.wow-professions.com/midnight/enchanting-specialization-guide-and-builds"
       ],
-      "screened_on": "2026-12-14T05:09:07.502Z",
+      "screened_on": "2026-12-14T06:14:19.241Z",
       "task_ids": [
         "T0026",
-        "T0049",
-        "T0005",
-        "T0039",
-        "T0045"
+        "T0049"
       ],
-      "disposition": "excluded_new_release_forever_only_retail_pin_older_static_recipe_data_not_observed_yields",
+      "disposition": "held_new_ranked_item_aggregate_and_original_conditional_range_eligibility_conflict_not_additive",
       "source_reported": {
-        "release": "1.10.2",
-        "published": "2026-12-13",
-        "project_id": 1558781,
-        "file_id": 10285405,
-        "retail_data_pin": "12.1.5.70783",
-        "retail_recipe_count": 10738,
-        "retail_pin_previous": "12.1.0.69933",
-        "retail_pin_update_date": "2026-11-16",
-        "new_forever_pin": "1.60.1.71346",
-        "inputItemID": null,
-        "outputItemID": null,
-        "inputRank": null,
-        "outputRank": null,
+        "inputItemID": 244751,
+        "inputName": "Evercore Zoomshroud",
+        "displayed_quality": 3,
+        "displayed_class": "Cloth head armor",
+        "selected_bonus_query": [
+          12249,
+          12248,
+          4785
+        ],
+        "displayed_ilvl_options": [
+          44,
+          165
+        ],
+        "wowdb_displayed_ilvl": 197,
+        "wowdb_added_build": 63534,
+        "wowdb_label": "Cannot be disenchanted",
+        "source_listview_totalCount": 1419,
+        "rows": [
+          {
+            "outputItemID": 243602,
+            "outputName": "Radiant Shard",
+            "outputRank": 1,
+            "source_count": 845,
+            "source_outof": 1419,
+            "positive_stack": [
+              1,
+              1
+            ]
+          },
+          {
+            "outputItemID": 243603,
+            "outputName": "Radiant Shard",
+            "outputRank": 2,
+            "source_count": 510,
+            "source_outof": 1419,
+            "positive_stack": [
+              1,
+              1
+            ]
+          }
+        ],
+        "source_rows_identical_selected_and_generic": true,
+        "comment": {
+          "id": 6323965,
+          "author": "Grimmella",
+          "published": "2026-04-03T21:34:51-05:00",
+          "outputName": "Radiant Shard",
+          "outputItemID": null,
+          "outputRank": null,
+          "reported_positive_quantity_range": [
+            1,
+            2
+          ],
+          "completed_casts": null
+        },
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
         "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
         "actual_build": null,
         "skill": null,
-        "specialization": null
+        "specialization": null,
+        "collection_epoch": null,
+        "cutoff_registry_exact_input_id_or_comment_id_matches": 0,
+        "cutoff_final_decisions_exact_input_id_or_comment_id_matches": 0
       },
-      "reason": "Direct publisher's Dec 13 release changelog lines 225–260 states only Forever's pin moved; Retail remains behind at its November 16 client-data pin 12.1.5.70783. 10,738 is a static recipe count, not processing observations. Publisher explicitly reports hotfix-delivered item omissions in Wago ItemSparse for Forever; this supports caution about interpreting missing rows, not a finding that any specific Retail row is missing. The library's Retail recipe sourcing/never-implemented coverage is explicitly unavailable, so no live eligibility conclusion for 272246. Archive not inspected; no participant receipts or yield distributions on the publisher pages. Do not admit Forever examples or library metadata as Retail processing measurements."
+      "reason": "Newly screened direct raw HTML for generic and selected-bonus item pages contains two exact linked Looter rows, identical source counts/outof and positive stack endpoints; Gatherer qualityTier maps 243602 to rank1 and 243603 to rank2. Comment 6323965 gives a family-level positive range 1–2 and a different source scope; author does not provide rank, cast count, build or profile. The April comment may overlap the later mutable aggregate and cannot establish an independent measured cohort. WoWDB reports cannot disenchant and its own different displayed ilvl; original guide calls this mail but direct item data is cloth head, so do not inherit guide's class. No exact 244751/6323965 token in the assigned-source registry or final decision text at refreshed head, but broader source or post-cutoff overlap has not been eliminated. Neither current tooltip preview nor historical comment establishes at-cast variant, current live eligibility, complete denominator, exact hits or known zeros. Do not infer missing overall outcomes by subtracting listed counts, or assign comment range to either rank. Preserve held source fields for Master scoped review; no additive baseline or new evidence JSONL."
+    },
+    {
+      "url": "https://www.reddit.com/r/woweconomy/comments/1yc7bvb/runecloth_belt_disenchant_test_with_buff_45_belts/",
+      "screened_on": "2026-12-14T06:14:19.241Z",
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "excluded_non_midnight_materials",
+      "reason": "December 3 original test concerns Runecloth Belt and Dream Dust/Lesser Eternal Essence/Small Brilliant Shards, not Midnight; do not transfer counts or buffs."
+    },
+    {
+      "url": "https://githubhelp.com/buildthehomelab/wow-mod-retail-professions",
+      "screened_on": "2026-12-14T06:14:19.241Z",
+      "task_ids": [
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "excluded_unverified_client_scope_mod_description_not_participant_data",
+      "reason": "Search-indexed project description discusses five-input server loot tables, not original Retail Midnight participant logs; no original repository or underlying tables inspected; no inference of recipe or yields."
+    }
+  ],
+  "next_concrete_step": "Seek independent participant-level receipts for 244751/272246 with actual item instance, completed operations, ranked output and profile; otherwise pursue new ore/mill receipts with gross/net/refund and complete zero-inclusive counts. Do not re-transcribe this unchanged aggregate or catalogue; revisit only new original data, scope/lineage or eligibility evidence.",
+  "commit_sha": null,
+  "verified_commit_sha": "ee192e0e2d5fe0eea24c7c483a5ad5fcbb5922fe",
+  "commit_note": "Previous immutable status exactly matched current owned blob before blob-SHA guarded update; current commit SHA cannot self-reference. Verify resulting immutable and current branch bytes after commit.",
+  "new_leads_screened": [
+    {
+      "url": "https://www.wowhead.com/item=244751/evercore-zoomshroud",
+      "related_sources": [
+        "https://www.wowhead.com/item=244751/evercore-zoomshroud?bonus=12249:12248:4785",
+        "https://www.wowhead.com/item=244751/evercore-zoomshroud#comments:id=6323965",
+        "https://www.wowdb.com/items/244751-evercore-zoomshroud",
+        "https://www.wow-professions.com/midnight/enchanting-specialization-guide-and-builds"
+      ],
+      "screened_on": "2026-12-14T06:14:19.241Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "held_new_ranked_item_aggregate_and_original_conditional_range_eligibility_conflict_not_additive",
+      "source_reported": {
+        "inputItemID": 244751,
+        "inputName": "Evercore Zoomshroud",
+        "displayed_quality": 3,
+        "displayed_class": "Cloth head armor",
+        "selected_bonus_query": [
+          12249,
+          12248,
+          4785
+        ],
+        "displayed_ilvl_options": [
+          44,
+          165
+        ],
+        "wowdb_displayed_ilvl": 197,
+        "wowdb_added_build": 63534,
+        "wowdb_label": "Cannot be disenchanted",
+        "source_listview_totalCount": 1419,
+        "rows": [
+          {
+            "outputItemID": 243602,
+            "outputName": "Radiant Shard",
+            "outputRank": 1,
+            "source_count": 845,
+            "source_outof": 1419,
+            "positive_stack": [
+              1,
+              1
+            ]
+          },
+          {
+            "outputItemID": 243603,
+            "outputName": "Radiant Shard",
+            "outputRank": 2,
+            "source_count": 510,
+            "source_outof": 1419,
+            "positive_stack": [
+              1,
+              1
+            ]
+          }
+        ],
+        "source_rows_identical_selected_and_generic": true,
+        "comment": {
+          "id": 6323965,
+          "author": "Grimmella",
+          "published": "2026-04-03T21:34:51-05:00",
+          "outputName": "Radiant Shard",
+          "outputItemID": null,
+          "outputRank": null,
+          "reported_positive_quantity_range": [
+            1,
+            2
+          ],
+          "completed_casts": null
+        },
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "collection_epoch": null,
+        "cutoff_registry_exact_input_id_or_comment_id_matches": 0,
+        "cutoff_final_decisions_exact_input_id_or_comment_id_matches": 0
+      },
+      "reason": "Newly screened direct raw HTML for generic and selected-bonus item pages contains two exact linked Looter rows, identical source counts/outof and positive stack endpoints; Gatherer qualityTier maps 243602 to rank1 and 243603 to rank2. Comment 6323965 gives a family-level positive range 1–2 and a different source scope; author does not provide rank, cast count, build or profile. The April comment may overlap the later mutable aggregate and cannot establish an independent measured cohort. WoWDB reports cannot disenchant and its own different displayed ilvl; original guide calls this mail but direct item data is cloth head, so do not inherit guide's class. No exact 244751/6323965 token in the assigned-source registry or final decision text at refreshed head, but broader source or post-cutoff overlap has not been eliminated. Neither current tooltip preview nor historical comment establishes at-cast variant, current live eligibility, complete denominator, exact hits or known zeros. Do not infer missing overall outcomes by subtracting listed counts, or assign comment range to either rank. Preserve held source fields for Master scoped review; no additive baseline or new evidence JSONL."
+    },
+    {
+      "url": "https://www.reddit.com/r/woweconomy/comments/1yc7bvb/runecloth_belt_disenchant_test_with_buff_45_belts/",
+      "screened_on": "2026-12-14T06:14:19.241Z",
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "excluded_non_midnight_materials",
+      "reason": "December 3 original test concerns Runecloth Belt and Dream Dust/Lesser Eternal Essence/Small Brilliant Shards, not Midnight; do not transfer counts or buffs."
+    },
+    {
+      "url": "https://githubhelp.com/buildthehomelab/wow-mod-retail-professions",
+      "screened_on": "2026-12-14T06:14:19.241Z",
+      "task_ids": [
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "excluded_unverified_client_scope_mod_description_not_participant_data",
+      "reason": "Search-indexed project description discusses five-input server loot tables, not original Retail Midnight participant logs; no original repository or underlying tables inspected; no inference of recipe or yields."
     }
   ],
   "catalogue_checkpoint": {
@@ -35610,14 +35919,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "5727f9737b2a7b1ee213704148edc12f352eadd1",
+  "previous_verified_status_commit_sha": "ee192e0e2d5fe0eea24c7c483a5ad5fcbb5922fe",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch at 4bdae9f1f9da7dc6a8d0688929d2451fe9f84c3c and read required instructions and current queue. Fresh recent searches across Reddit, Blizzard, GitHub, CurseForge and guide indexes returned no new original Midnight operation data. Previously screened Cardinalai/other old posts, market scans, December 11 hotfix article and unchanged addon descriptions were not re-admitted.",
-      "New Dec 13 LibProfessionDB version-specific publisher changelog explicitly confines update to Forever and leaves Retail on 12.1.5.70783."
+      "Refreshed branch 023150e469108f7dd35a9d58ba1ad4026f7a7f73 and read all required files/queue. Recent exact material searches across Reddit, guide and repository indexes yielded duplicates or out-of-scope sources, then targeted a previously unscreened engineering rare armor item.",
+      "Retrieved original raw generic and selected crafted-variant Wowhead HTML and dated comment; compared exact input/comment tokens against assigned-sources and final-source-decisions at refreshed head."
     ],
-    "result": "One new source build-scope exclusion; zero new independent cohorts and zero numerical yield fields. No evidence file or cutoff recatalogue.",
-    "new_unique_leads": 1,
+    "result": "Two exact linked rank rows with source counts and stack endpoints, one dated family-only range report, all held. No independent cohort, no measured baseline admission or evidence JSONL.",
+    "new_unique_leads": 3,
     "new_independent_cohorts": 0
   }
 }
