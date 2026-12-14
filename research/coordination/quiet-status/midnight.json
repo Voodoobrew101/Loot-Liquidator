@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-14T11:13:11.083Z",
-  "status": "active_post_cutoff_static_variant_identity_refined_no_independent_cohort",
+  "updated_at": "2026-12-14T12:08:22.432Z",
+  "status": "active_post_cutoff_no_new_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -10,12 +10,12 @@
     "T0001",
     "T0003",
     "T0002",
-    "T0030",
+    "T0006",
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "Resolve 251250 base versus selected variant rarity/ilvl using pinned client records, without attributing the prior held 22 observations to that variant.",
-    "Seek post-cutoff original DE, rank-specific prospecting and milling observations with independent denominators, rank/skill/spec/build and refund separation."
+    "New independently attributable post-cutoff DE cohorts, including 272246/251250 at-cast rarity and level; rank-specific Tin/Copper/Silver and Diamond yields; milling cast denominators, refund treatment, zero-inclusive histograms and profession context.",
+    "Exclude wrong-flavor Dec 11 disenchant hotfix; distinguish current Retail patch notes from observed processing rates."
   ],
   "triage": [
     {
@@ -16062,123 +16062,41 @@
         "independent_cohort": null
       },
       "reason": "Eight uncached direct HTTP 200 DB2 table reads. Item and ItemSparse agree on the base uncommon one-hand axe ilvl197 and required skill fields in both builds. Bonus 12771 explicitly sets quality 3 (Rare), links scaling config 209 and bonus list group 608; scaling config displays level227 and required level90 in 71423. Bonus 10844 sets bind on equip. This explains the base-vs-selected quality difference and the 227 preview as static context, but does not establish the final computed ilvl for every item instance or show that any of the 22 previously held Looter observations used these bonus IDs. No verified operation coverage, no participant provenance, no observed yield update. No server eligibility or hotfix state claimed."
-    }
-  ],
-  "newly_verified_fields_or_cohorts": [
+    },
     {
-      "kind": "static_identity_context_only",
-      "inputItemID": 251250,
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+      "related_sources": [
+        "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026"
+      ],
+      "screened_on": "2026-12-14T12:08:22.432Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_hotfix_wrong_game_flavor",
       "source_reported": {
-        "inputItemID": 251250,
-        "inputName": "Recovered Sanctum Hacker",
-        "builds": [
-          "12.1.5.70783",
-          "12.1.7.71423"
-        ],
-        "base": {
-          "ExpansionID": 11,
-          "ItemLevel": 197,
-          "OverallQualityID": 2,
-          "ClassID": 2,
-          "SubclassID": 0,
-          "InventoryType": 13,
-          "RequiredSkill": 0,
-          "RequiredSkillRank": 0,
-          "RequiredLevel": 80,
-          "Bonding": 1,
-          "Flags": [
-            "0x0",
-            "0x2000",
-            "0x0",
-            "0x0",
-            "0x0"
-          ]
-        },
-        "bonus12771": {
-          "rows": [
-            {
-              "ID": 27229,
-              "Type": 49,
-              "Value_0": 209,
-              "Value_1": 0,
-              "Value_2": 0,
-              "Value_3": 0,
-              "OrderIndex": 0
-            },
-            {
-              "ID": 27472,
-              "Type": 34,
-              "Value_0": 608,
-              "Value_1": 971,
-              "Value_2": 0,
-              "Value_3": 0,
-              "OrderIndex": 1
-            },
-            {
-              "ID": 27474,
-              "Type": 3,
-              "Value_0": 3,
-              "Value_1": 0,
-              "Value_2": 0,
-              "Value_3": 0,
-              "OrderIndex": 2
-            }
-          ]
-        },
-        "bonus10844": {
-          "build": "12.1.7.71423",
-          "ID": 23159,
-          "Type": 16,
-          "Value_0": 2,
-          "OrderIndex": 0
-        },
-        "scalingConfig209": {
-          "build": "12.1.7.71423",
-          "ItemOffsetCurveID": 47,
-          "ItemLevel": 227,
-          "RequiredLevel": 90,
-          "ItemSquishEraID": 2,
-          "Flags": "0x0"
-        },
-        "hotfix_checkbox_state": null,
-        "actual_at_cast_ilvl": null,
-        "actual_at_cast_rarity": null,
-        "actual_at_cast_bonusIDs": null,
-        "actual_build": null,
+        "date": "2026-12-11",
+        "flavor": "Forever",
+        "change": "Crafted raid gear disenchanting no longer gives Malleable Essence of Nature",
+        "inputItemID": null,
+        "outputItemID": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "skill": null,
-        "specialization": null,
-        "independent_cohort": null
+        "independent_cohort": false
       },
-      "source_links": [
-        "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=251250",
-        "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=251250",
-        "https://wago.tools/db2/ItemBonus?build=12.1.5.70783&filter[ParentItemBonusListID]=12771",
-        "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=251250",
-        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=251250",
-        "https://wago.tools/db2/ItemBonus?build=12.1.7.71423&filter[ParentItemBonusListID]=12771",
-        "https://wago.tools/db2/ItemBonus?build=12.1.7.71423&filter[ParentItemBonusListID]=10844",
-        "https://wago.tools/db2/ItemScalingConfig?build=12.1.7.71423&filter[ID]=209"
-      ]
+      "reason": "Direct official Forever article lines 0–11,71–72, compared with separate official Retail hotfix article (205 lines; entries Dec 2,4,7,8,9,11). The explicit disenchant change is Forever only. No reported Midnight processing change in the inspected Retail article; absence in public notes is not evidence of unchanged server yields. No numerical transfer, no recataloguing."
     }
   ],
+  "newly_verified_fields_or_cohorts": [],
   "newly_verified_cohorts": [],
   "numeric_fields_advanced": [],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=251250",
-    "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=251250",
-    "https://wago.tools/db2/ItemBonus?build=12.1.5.70783&filter[ParentItemBonusListID]=12771",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=251250",
-    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=251250",
-    "https://wago.tools/db2/ItemBonus?build=12.1.7.71423&filter[ParentItemBonusListID]=12771",
-    "https://wago.tools/db2/ItemBonus?build=12.1.7.71423&filter[ParentItemBonusListID]=10844",
-    "https://wago.tools/db2/ItemScalingConfig?build=12.1.7.71423&filter[ID]=209"
+    "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+    "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97#issuecomment-7242671316"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -36696,117 +36614,60 @@
         "independent_cohort": null
       },
       "reason": "Eight uncached direct HTTP 200 DB2 table reads. Item and ItemSparse agree on the base uncommon one-hand axe ilvl197 and required skill fields in both builds. Bonus 12771 explicitly sets quality 3 (Rare), links scaling config 209 and bonus list group 608; scaling config displays level227 and required level90 in 71423. Bonus 10844 sets bind on equip. This explains the base-vs-selected quality difference and the 227 preview as static context, but does not establish the final computed ilvl for every item instance or show that any of the 22 previously held Looter observations used these bonus IDs. No verified operation coverage, no participant provenance, no observed yield update. No server eligibility or hotfix state claimed."
-    }
-  ],
-  "next_concrete_step": "Obtain source-defined original Looter event/variant linkage or original player receipts for 251250 and 272246; do not repeat static preview searches or reinterpret old positive counts. Seek independent post-cutoff rank-specific Tin/Copper/Silver, Diamond and milling logs.",
-  "commit_sha": null,
-  "verified_commit_sha": "00f62c4225621fd6421a5ba51790f602def20621",
-  "commit_note": "Prior immutable checkpoint matched current owned blob byte-for-byte before guarded update; resulting commit cannot self-reference. Verify resulting content at commit and branch after write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=251250",
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
       "related_sources": [
-        "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=251250",
-        "https://wago.tools/db2/ItemBonus?build=12.1.5.70783&filter[ParentItemBonusListID]=12771",
-        "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=251250",
-        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=251250",
-        "https://wago.tools/db2/ItemBonus?build=12.1.7.71423&filter[ParentItemBonusListID]=12771",
-        "https://wago.tools/db2/ItemBonus?build=12.1.7.71423&filter[ParentItemBonusListID]=10844",
-        "https://wago.tools/db2/ItemScalingConfig?build=12.1.7.71423&filter[ID]=209"
+        "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026"
       ],
-      "screened_on": "2026-12-14T11:13:11.083Z",
+      "screened_on": "2026-12-14T12:08:22.432Z",
       "task_ids": [
         "T0026",
         "T0049"
       ],
-      "disposition": "reviewable_new_static_variant_identity_context_existing_held_looter_rows_not_new_cohort",
+      "disposition": "excluded_new_hotfix_wrong_game_flavor",
       "source_reported": {
-        "inputItemID": 251250,
-        "inputName": "Recovered Sanctum Hacker",
-        "builds": [
-          "12.1.5.70783",
-          "12.1.7.71423"
-        ],
-        "base": {
-          "ExpansionID": 11,
-          "ItemLevel": 197,
-          "OverallQualityID": 2,
-          "ClassID": 2,
-          "SubclassID": 0,
-          "InventoryType": 13,
-          "RequiredSkill": 0,
-          "RequiredSkillRank": 0,
-          "RequiredLevel": 80,
-          "Bonding": 1,
-          "Flags": [
-            "0x0",
-            "0x2000",
-            "0x0",
-            "0x0",
-            "0x0"
-          ]
-        },
-        "bonus12771": {
-          "rows": [
-            {
-              "ID": 27229,
-              "Type": 49,
-              "Value_0": 209,
-              "Value_1": 0,
-              "Value_2": 0,
-              "Value_3": 0,
-              "OrderIndex": 0
-            },
-            {
-              "ID": 27472,
-              "Type": 34,
-              "Value_0": 608,
-              "Value_1": 971,
-              "Value_2": 0,
-              "Value_3": 0,
-              "OrderIndex": 1
-            },
-            {
-              "ID": 27474,
-              "Type": 3,
-              "Value_0": 3,
-              "Value_1": 0,
-              "Value_2": 0,
-              "Value_3": 0,
-              "OrderIndex": 2
-            }
-          ]
-        },
-        "bonus10844": {
-          "build": "12.1.7.71423",
-          "ID": 23159,
-          "Type": 16,
-          "Value_0": 2,
-          "OrderIndex": 0
-        },
-        "scalingConfig209": {
-          "build": "12.1.7.71423",
-          "ItemOffsetCurveID": 47,
-          "ItemLevel": 227,
-          "RequiredLevel": 90,
-          "ItemSquishEraID": 2,
-          "Flags": "0x0"
-        },
-        "hotfix_checkbox_state": null,
-        "actual_at_cast_ilvl": null,
-        "actual_at_cast_rarity": null,
-        "actual_at_cast_bonusIDs": null,
-        "actual_build": null,
+        "date": "2026-12-11",
+        "flavor": "Forever",
+        "change": "Crafted raid gear disenchanting no longer gives Malleable Essence of Nature",
+        "inputItemID": null,
+        "outputItemID": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "skill": null,
-        "specialization": null,
-        "independent_cohort": null
+        "independent_cohort": false
       },
-      "reason": "Eight uncached direct HTTP 200 DB2 table reads. Item and ItemSparse agree on the base uncommon one-hand axe ilvl197 and required skill fields in both builds. Bonus 12771 explicitly sets quality 3 (Rare), links scaling config 209 and bonus list group 608; scaling config displays level227 and required level90 in 71423. Bonus 10844 sets bind on equip. This explains the base-vs-selected quality difference and the 227 preview as static context, but does not establish the final computed ilvl for every item instance or show that any of the 22 previously held Looter observations used these bonus IDs. No verified operation coverage, no participant provenance, no observed yield update. No server eligibility or hotfix state claimed."
+      "reason": "Direct official Forever article lines 0–11,71–72, compared with separate official Retail hotfix article (205 lines; entries Dec 2,4,7,8,9,11). The explicit disenchant change is Forever only. No reported Midnight processing change in the inspected Retail article; absence in public notes is not evidence of unchanged server yields. No numerical transfer, no recataloguing."
+    }
+  ],
+  "next_concrete_step": "Seek actual independent, post-cutoff original player exports with operation/variant linkage (272246, 251250, 237362/237363, Copper/Silver and 236761 milling). Community issue 97 remains with dedicated intake; only use reviewed original receipts once compatible and overlap-resolved. Do not repeat static variant previews or old positive-only aggregates.",
+  "commit_sha": null,
+  "verified_commit_sha": "19278595ed03fa25c9c79785e85f04e17952f8a0",
+  "commit_note": "Prior immutable checkpoint verified byte-for-byte against current owned blob before guarded update; resulting commit cannot self-reference. Verify new content at immutable commit and branch after write.",
+  "new_leads_screened": [
+    {
+      "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+      "related_sources": [
+        "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026"
+      ],
+      "screened_on": "2026-12-14T12:08:22.432Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_hotfix_wrong_game_flavor",
+      "source_reported": {
+        "date": "2026-12-11",
+        "flavor": "Forever",
+        "change": "Crafted raid gear disenchanting no longer gives Malleable Essence of Nature",
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "independent_cohort": false
+      },
+      "reason": "Direct official Forever article lines 0–11,71–72, compared with separate official Retail hotfix article (205 lines; entries Dec 2,4,7,8,9,11). The explicit disenchant change is Forever only. No reported Midnight processing change in the inspected Retail article; absence in public notes is not evidence of unchanged server yields. No numerical transfer, no recataloguing."
     }
   ],
   "catalogue_checkpoint": {
@@ -36822,14 +36683,15 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "00f62c4225621fd6421a5ba51790f602def20621",
+  "previous_verified_status_commit_sha": "19278595ed03fa25c9c79785e85f04e17952f8a0",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch 8358477af8f8e69946471467118d692f903c940e; read README, evidence format, mechanics, worker and queue.",
-      "Date-bounded web searches for firsthand DE, Tin/Copper/Silver/Diamond prospecting and milling returned historical/classic records, existing aggregates or guides, not new attributable Retail cohorts.",
-      "Eight build-pinned DB2 direct reads for prior held 251250 source resolved static variant context."
+      "Branch refreshed at 2f973c0b3dcd59680876336dd7d44deed274a767; current README, evidence format, mechanics, worker and queue read.",
+      "Post-cutoff web searches for firsthand DE, exact ore names, Diamond, milling and player exports returned old sources, equipment snapshots, guides, wrong-flavor tools and market data, not newly independent measured cohorts.",
+      "Official Dec 11 Forever disenchant hotfix distinguished from the separate full Dec 11 Retail article.",
+      "GitHub community issue search returned 97/94/91; issue 97 has only prior intake comment holding unsupported cast-transfer/4; no replacement pages visible. No duplication of dedicated intake."
     ],
-    "result": "New static identity/rank metadata only; no new independent measured cohorts or admitted measured numeric fields. No evidence JSONL created.",
+    "result": "No newly independent measured cohorts, yields or profiles; no evidence JSONL. Wrong-flavor hotfix excluded, remaining blockers unchanged.",
     "new_unique_leads": 1,
     "new_independent_cohorts": 0
   },
