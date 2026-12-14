@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-14T00:13:43.208Z",
-  "status": "active_milling_profile_tree_candidates_advanced_no_independent_cohort",
+  "updated_at": "2026-12-14T01:07:13.385Z",
+  "status": "active_milling_profile_mapping_resolved_in_pinned_dump_no_independent_cohort",
   "task_ids": [
     "T0049",
     "T0026",
@@ -14,8 +14,8 @@
     "T0030"
   ],
   "exact_gaps_targeted": [
-    "Original DE and ore/mill receipt denominators, quality profiles and zero outcomes; Thorium first Diamond unlock",
-    "Milling specialization exact path and capstone identity; distinguish speed, quality and yield; resolve duplicate named client trees"
+    "T0045: resolve Midnight Inscription skill-line/tree and exact milling profile allocation IDs in pinned build",
+    "T0026/T0049/T0005/T0001/T0039/T0003/T0002: new independent operation receipts, no repeat admission"
   ],
   "triage": [
     {
@@ -15019,66 +15019,323 @@
         "skill_line_tree_mapping": null
       },
       "reason": "Pinned trait table joins resolve two distinct named 30-point milling path sets and corresponding capstone thresholds. Multiple trees reuse names; no skill-line/active tree mapping verified, so do not select one as canonical live profile. Direct Wowhead trait pages inaccessible; candidate data remains a static profile identity lead, not an observed allocation. Perk text states a temporary crafting-speed effect, not an output multiplier; numeric skill/effect curves absent for these definition IDs in checked same/traitdefinitioneffectpoints.csv. Guides corroborate named three-node path but not exact current tree ID. No observed pigment quantity/rank/hits/refunds or cast denominator."
+    },
+    {
+      "url": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/skilllinextraittree.csv",
+      "related_sources": [
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/skillline.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodeentry.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodextraitnodeentry.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitpathnode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitperknode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodegroupxtraitnode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitdefinitioneffectpoints.csv"
+      ],
+      "screened_on": "2026-12-14T01:07:13.385Z",
+      "task_ids": [
+        "T0045"
+      ],
+      "disposition": "reviewable_static_skillline_tree_mapping_resolved_not_empirical",
+      "source_reported": {
+        "source_commit": "449cc50e160bff23877d8cfadfb9ed5b10a7cc35",
+        "source_build_label": "12.1.7.71263",
+        "skill_line_name": "Midnight Inscription",
+        "skill_line_id": 2913,
+        "mapping_columns": [
+          "row_id",
+          "skill_line_id",
+          "tree_id",
+          "variant"
+        ],
+        "mapping_rows": [
+          [
+            151,
+            2913,
+            1122,
+            0
+          ],
+          [
+            152,
+            2913,
+            1124,
+            1
+          ],
+          [
+            153,
+            2913,
+            1182,
+            2
+          ],
+          [
+            154,
+            2913,
+            1125,
+            3
+          ]
+        ],
+        "previous_candidate_trees_not_mapped": [
+          1123,
+          1181
+        ],
+        "path_columns": [
+          "tree_id",
+          "name",
+          "definition_id",
+          "entry_id",
+          "node_id",
+          "currency_id",
+          "max_ranks",
+          "perk_group_id"
+        ],
+        "path_rows": [
+          [
+            1182,
+            "Perfect Milling",
+            140601,
+            135846,
+            109653,
+            4197,
+            30,
+            12384
+          ],
+          [
+            1182,
+            "Processing",
+            140617,
+            135862,
+            109655,
+            4199,
+            30,
+            12388
+          ],
+          [
+            1182,
+            "Perfected Products",
+            140657,
+            135902,
+            109660,
+            4204,
+            30,
+            12398
+          ]
+        ],
+        "perk_columns": [
+          "definition_id",
+          "entry_id",
+          "node_id",
+          "perk_row_id",
+          "required_points"
+        ],
+        "perfect_milling_perks": [
+          [
+            140594,
+            135839,
+            109596,
+            16157,
+            30
+          ],
+          [
+            140595,
+            135840,
+            109597,
+            16158,
+            25
+          ],
+          [
+            140596,
+            135841,
+            109598,
+            16159,
+            20
+          ],
+          [
+            140597,
+            135842,
+            109599,
+            16160,
+            15
+          ],
+          [
+            140598,
+            135843,
+            109600,
+            16161,
+            10
+          ],
+          [
+            140599,
+            135844,
+            109601,
+            16162,
+            5
+          ],
+          [
+            140600,
+            135845,
+            109602,
+            16163,
+            0
+          ]
+        ],
+        "processing_perks": [
+          [
+            140610,
+            135855,
+            109610,
+            16171,
+            30
+          ],
+          [
+            140611,
+            135856,
+            109611,
+            16172,
+            25
+          ],
+          [
+            140612,
+            135857,
+            109612,
+            16173,
+            20
+          ],
+          [
+            140613,
+            135858,
+            109613,
+            16174,
+            15
+          ],
+          [
+            140614,
+            135859,
+            109614,
+            16175,
+            10
+          ],
+          [
+            140615,
+            135860,
+            109615,
+            16176,
+            5
+          ],
+          [
+            140616,
+            135861,
+            109616,
+            16177,
+            0
+          ]
+        ],
+        "perfected_products_perks": [
+          [
+            140650,
+            135895,
+            109645,
+            16206,
+            30
+          ],
+          [
+            140651,
+            135896,
+            109646,
+            16207,
+            25
+          ],
+          [
+            140652,
+            135897,
+            109647,
+            16208,
+            20
+          ],
+          [
+            140653,
+            135898,
+            109648,
+            16209,
+            15
+          ],
+          [
+            140654,
+            135899,
+            109649,
+            16210,
+            10
+          ],
+          [
+            140655,
+            135900,
+            109650,
+            16211,
+            5
+          ],
+          [
+            140656,
+            135901,
+            109651,
+            16212,
+            0
+          ]
+        ],
+        "source_speed_percent": 2,
+        "source_duration_seconds": 30,
+        "source_max_stacks": 15,
+        "skill_effect_values": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null,
+        "actual_at_cast_build": null
+      },
+      "reason": "Version-pinned skill-line table explicitly maps Midnight Inscription 2913 to tree 1182 at variant 2, not prior same-name candidates 1123 or 1181. Verified path-node, group membership, entry, definition and perk joins; capstone concerns crafting speed only. No matching effect-point rows in same table; diff table absent (404). Static dump mapping is not proof of current live allocation or measured pigment yield. Prior candidate status retained in historical triage; no new operation cohorts."
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "static_named_milling_profile_candidates",
-      "source": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv",
+      "kind": "static_milling_skillline_tree_mapping",
+      "source": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/skilllinextraittree.csv",
       "build": "12.1.7.71263 dump label",
-      "tree_ids": [
-        1123,
-        1181
-      ],
-      "perfect_milling_nodes": [
-        106243,
-        109581
-      ],
-      "processing_nodes": [
-        106646,
-        109583
-      ],
-      "perfected_products_nodes": [
-        106248,
-        109588
-      ],
-      "capstone_nodes": [
-        106200,
-        109524
-      ],
+      "skill_line_id": 2913,
+      "mapped_tree_id": 1182,
+      "variant": 2,
+      "perfect_milling_node": 109653,
+      "processing_node": 109655,
+      "perfected_products_node": 109660,
+      "capstone_node": 109596,
       "required_points": 30,
-      "source_speed_percent": 2,
-      "source_duration_seconds": 30,
-      "source_max_stacks": 15,
-      "active_skill_line_mapping": null,
       "measured_cohorts": 0
     }
   ],
   "newly_verified_cohorts": [],
   "numeric_fields_advanced": [
     {
-      "kind": "static_candidate_profile_ids_and_non_yield_speed",
-      "fields": "6 named path node/entry/currency identities and 14 milling perk threshold rows across two trees; 30-point speed perk text 2%/30s/15 stacks; no skill-line mapping or measured yield",
-      "source": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv"
+      "kind": "static_profile_mapping_and_thresholds",
+      "fields": "4 skill-line/tree mappings, 3 exact mapped path IDs, 21 associated perk thresholds; not measured output coefficients",
+      "source": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/skilllinextraittree.csv"
     }
   ],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/skilllinextraittree.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/skillline.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnode.csv",
     "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodeentry.csv",
     "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodextraitnodeentry.csv",
-    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnode.csv",
-    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitperknode.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv",
     "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitpathnode.csv",
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitperknode.csv",
     "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodegroupxtraitnode.csv",
-    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitdefinitioneffectpoints.csv",
-    "https://www.wow-professions.com/midnight/inscription-specialization-guide-and-builds",
-    "https://www.wowhead.com/guide/midnight/professions/inscription-specializations",
-    "https://www.wowhead.com/profession-trait/thorium-thresher-106978",
-    "https://www.method.gg/guides/midnight-jewelcrafting-profession-guide",
-    "https://www.wow-professions.com/midnight/jewelcrafting-guide",
-    "https://www.wowhead.com/guide/midnight/professions/jewelcrafting-specializations"
+    "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitdefinitioneffectpoints.csv"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -15136,7 +15393,8 @@
     "Archive follow-up: two candidate CDN paths could not be fetched (local DNS failure and web access failure). Actual archive contents, event attribution and participant original receipts remain uninspected. This is an access limitation, not evidence of missing data. No new measurements.",
     "Profile requirement rows do not map named ore child nodes to exact allocated traits, identify actual player profile, or establish observed outcomes. Direct parent-tree file path attempted returned 404; no node/definition join claimed.",
     "Named ore perk and DE rarity-specific specialization identifiers resolved in pinned 71263 data; need original player allocations and at-cast receipts to associate rates; Thorium first-unlock semantics unclear from increased-chance wording, no numeric coefficients, exact essence ID or rank split. 272246 and all completed-operation/zero/refund/profile gaps remain.",
-    "Milling: duplicate named milling trees 1123/1181 with different node IDs; need versioned profession skill-line-to-tree mapping before selecting canonical live allocation; speed perk not output yield."
+    "Milling: duplicate named milling trees 1123/1181 with different node IDs; need versioned profession skill-line-to-tree mapping before selecting canonical live allocation; speed perk not output yield.",
+    "Prior tree-identity ambiguity resolved for pinned 71263 dump only: skill-line 2913 maps to tree 1182 (variant 2). Actual live/at-cast tree version and allocations, effect values and yield observations remain unverified. No matching effect-point rows; alternate diff file unavailable."
   ],
   "exhausted_sources": [
     {
@@ -34892,226 +35150,278 @@
       "reason": "Dec 2 2026 editor articles indexed with live Dec 13 commodity market scans, not operation counts or quantities. Known Cardinalai and JD3K reports surfaced again; not new independent evidence."
     }
   ],
-  "next_concrete_step": "Obtain skill-line-to-trait-tree mapping for named milling candidates (1123/1181), then seek original per-operation exports with exact at-cast profile; prioritize independently new DE receipts, Tin/Copper/Silver ranked operation cohorts, and Thorium before/after first perk evidence. Do not repeat exhausted market pages or reinterpret conditional stack/speed as unconditional output.",
+  "next_concrete_step": "Seek independent post-cutoff processing exports with at-cast profession skill and mapped node allocations; verify current build tree mapping or effect curves if versioned sources available. Prioritize DE eligibility/variant receipts, ranked Tin/Copper/Silver casts and Thorium gate. Do not reprocess prior market or Cardinalai/JD3K reports as new cohorts.",
   "commit_sha": null,
-  "verified_commit_sha": "ec99b1842e26ff5ff7755eb72636631a7c524d8d",
-  "commit_note": "Prior immutable status exact-byte matched current branch before content-SHA-guarded write; current commit cannot self-reference. Verify immutable/current branch read-back after write.",
+  "verified_commit_sha": "016fe5f6574023b5a50a873f395553661328276a",
+  "commit_note": "Prior immutable status exactly matched current branch before content-SHA-guarded write; new commit SHA cannot self-reference. Verify exact immutable/current contents after write.",
   "new_leads_screened": [
     {
-      "url": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv",
+      "url": "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/skilllinextraittree.csv",
       "related_sources": [
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/skillline.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnode.csv",
         "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodeentry.csv",
         "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodextraitnodeentry.csv",
-        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnode.csv",
-        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitperknode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/dbdiff_us/traitdefinition.csv",
         "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitpathnode.csv",
+        "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/proftraitperknode.csv",
         "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitnodegroupxtraitnode.csv",
         "https://github.com/adavak/wow_db_csv_diff/blob/449cc50e160bff23877d8cfadfb9ed5b10a7cc35/same/traitdefinitioneffectpoints.csv"
       ],
-      "screened_on": "2026-12-14T00:13:43.208Z",
+      "screened_on": "2026-12-14T01:07:13.385Z",
       "task_ids": [
-        "T0045",
-        "T0039"
+        "T0045"
       ],
-      "disposition": "reviewable_new_versioned_milling_profile_identity_candidates_not_empirical_yield",
+      "disposition": "reviewable_static_skillline_tree_mapping_resolved_not_empirical",
       "source_reported": {
         "source_commit": "449cc50e160bff23877d8cfadfb9ed5b10a7cc35",
         "source_build_label": "12.1.7.71263",
-        "columns": [
+        "skill_line_name": "Midnight Inscription",
+        "skill_line_id": 2913,
+        "mapping_columns": [
+          "row_id",
+          "skill_line_id",
           "tree_id",
-          "path_name",
+          "variant"
+        ],
+        "mapping_rows": [
+          [
+            151,
+            2913,
+            1122,
+            0
+          ],
+          [
+            152,
+            2913,
+            1124,
+            1
+          ],
+          [
+            153,
+            2913,
+            1182,
+            2
+          ],
+          [
+            154,
+            2913,
+            1125,
+            3
+          ]
+        ],
+        "previous_candidate_trees_not_mapped": [
+          1123,
+          1181
+        ],
+        "path_columns": [
+          "tree_id",
+          "name",
           "definition_id",
           "entry_id",
           "node_id",
           "currency_id",
-          "max_ranks"
+          "max_ranks",
+          "perk_group_id"
         ],
         "path_rows": [
           [
-            1123,
+            1182,
             "Perfect Milling",
-            135759,
-            130958,
-            106243,
-            3914,
-            30
+            140601,
+            135846,
+            109653,
+            4197,
+            30,
+            12384
           ],
           [
-            1123,
+            1182,
             "Processing",
-            136247,
-            131446,
-            106646,
-            3968,
-            30
+            140617,
+            135862,
+            109655,
+            4199,
+            30,
+            12388
           ],
           [
-            1123,
+            1182,
             "Perfected Products",
-            135799,
-            130998,
-            106248,
-            3919,
-            30
-          ],
-          [
-            1181,
-            "Perfect Milling",
-            140520,
-            135765,
-            109581,
-            4188,
-            30
-          ],
-          [
-            1181,
-            "Processing",
-            140536,
-            135781,
-            109583,
-            4190,
-            30
-          ],
-          [
-            1181,
-            "Perfected Products",
-            140576,
-            135821,
-            109588,
-            4195,
-            30
+            140657,
+            135902,
+            109660,
+            4204,
+            30,
+            12398
           ]
         ],
-        "other_same_name_root": [
-          1182,
-          "Perfected Products",
-          140657,
-          135902,
-          109660,
-          4204,
-          30
-        ],
         "perk_columns": [
-          "tree_id",
           "definition_id",
           "entry_id",
           "node_id",
           "perk_row_id",
           "required_points"
         ],
-        "milling_30_point_speed_perk_rows": [
+        "perfect_milling_perks": [
           [
-            1123,
-            135752,
-            130951,
-            106200,
-            14766,
+            140594,
+            135839,
+            109596,
+            16157,
             30
           ],
           [
-            1181,
-            140513,
-            135758,
-            109524,
-            16094,
+            140595,
+            135840,
+            109597,
+            16158,
+            25
+          ],
+          [
+            140596,
+            135841,
+            109598,
+            16159,
+            20
+          ],
+          [
+            140597,
+            135842,
+            109599,
+            16160,
+            15
+          ],
+          [
+            140598,
+            135843,
+            109600,
+            16161,
+            10
+          ],
+          [
+            140599,
+            135844,
+            109601,
+            16162,
+            5
+          ],
+          [
+            140600,
+            135845,
+            109602,
+            16163,
+            0
+          ]
+        ],
+        "processing_perks": [
+          [
+            140610,
+            135855,
+            109610,
+            16171,
             30
+          ],
+          [
+            140611,
+            135856,
+            109611,
+            16172,
+            25
+          ],
+          [
+            140612,
+            135857,
+            109612,
+            16173,
+            20
+          ],
+          [
+            140613,
+            135858,
+            109613,
+            16174,
+            15
+          ],
+          [
+            140614,
+            135859,
+            109614,
+            16175,
+            10
+          ],
+          [
+            140615,
+            135860,
+            109615,
+            16176,
+            5
+          ],
+          [
+            140616,
+            135861,
+            109616,
+            16177,
+            0
+          ]
+        ],
+        "perfected_products_perks": [
+          [
+            140650,
+            135895,
+            109645,
+            16206,
+            30
+          ],
+          [
+            140651,
+            135896,
+            109646,
+            16207,
+            25
+          ],
+          [
+            140652,
+            135897,
+            109647,
+            16208,
+            20
+          ],
+          [
+            140653,
+            135898,
+            109648,
+            16209,
+            15
+          ],
+          [
+            140654,
+            135899,
+            109649,
+            16210,
+            10
+          ],
+          [
+            140655,
+            135900,
+            109650,
+            16211,
+            5
+          ],
+          [
+            140656,
+            135901,
+            109651,
+            16212,
+            0
           ]
         ],
         "source_speed_percent": 2,
         "source_duration_seconds": 30,
         "source_max_stacks": 15,
-        "tree_1123_other_milling_perks": [
-          [
-            135753,
-            130952,
-            106201,
-            14767,
-            25
-          ],
-          [
-            135754,
-            130953,
-            106202,
-            14768,
-            20
-          ],
-          [
-            135755,
-            130954,
-            106203,
-            14769,
-            15
-          ],
-          [
-            135756,
-            130955,
-            106204,
-            14770,
-            10
-          ],
-          [
-            135757,
-            130956,
-            106205,
-            14771,
-            5
-          ],
-          [
-            135758,
-            130957,
-            106206,
-            14772,
-            0
-          ]
-        ],
-        "tree_1181_other_milling_perks": [
-          [
-            140514,
-            135759,
-            109525,
-            16095,
-            25
-          ],
-          [
-            140515,
-            135760,
-            109526,
-            16096,
-            20
-          ],
-          [
-            140516,
-            135761,
-            109527,
-            16097,
-            15
-          ],
-          [
-            140517,
-            135762,
-            109528,
-            16098,
-            10
-          ],
-          [
-            140518,
-            135763,
-            109529,
-            16099,
-            5
-          ],
-          [
-            140519,
-            135764,
-            109530,
-            16100,
-            0
-          ]
-        ],
+        "skill_effect_values": null,
         "inputItemID": null,
-        "inputRank": null,
         "outputItemID": null,
-        "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
@@ -35119,25 +35429,9 @@
         "histogram": null,
         "skill": null,
         "specialization": null,
-        "actual_at_cast_build": null,
-        "skill_line_tree_mapping": null
+        "actual_at_cast_build": null
       },
-      "reason": "Pinned trait table joins resolve two distinct named 30-point milling path sets and corresponding capstone thresholds. Multiple trees reuse names; no skill-line/active tree mapping verified, so do not select one as canonical live profile. Direct Wowhead trait pages inaccessible; candidate data remains a static profile identity lead, not an observed allocation. Perk text states a temporary crafting-speed effect, not an output multiplier; numeric skill/effect curves absent for these definition IDs in checked same/traitdefinitioneffectpoints.csv. Guides corroborate named three-node path but not exact current tree ID. No observed pigment quantity/rank/hits/refunds or cast denominator."
-    },
-    {
-      "url": "https://www.wowhead.com/profession-trait/thorium-thresher-106978",
-      "related_sources": [
-        "https://www.method.gg/guides/midnight-jewelcrafting-profession-guide",
-        "https://www.wow-professions.com/midnight/jewelcrafting-guide",
-        "https://www.wowhead.com/guide/midnight/professions/jewelcrafting-specializations"
-      ],
-      "screened_on": "2026-12-14T00:13:43.208Z",
-      "task_ids": [
-        "T0030",
-        "T0039"
-      ],
-      "disposition": "existing_conflicting_qualitative_thorium_gate_no_new_cohort",
-      "reason": "Direct indexed named trait says enhances ability; Method's table lists Thorium with a small Diamond chance and subsequent note says knowledge unlocks chance from all ores; WoW-Professions describes all four as unlocks. No observed unallocated Thorium event or zero-inclusive comparison, no new measured rate; leave initial Thorium gate unresolved. No repeated admission."
+      "reason": "Version-pinned skill-line table explicitly maps Midnight Inscription 2913 to tree 1182 at variant 2, not prior same-name candidates 1123 or 1181. Verified path-node, group membership, entry, definition and perk joins; capstone concerns crafting speed only. No matching effect-point rows in same table; diff table absent (404). Static dump mapping is not proof of current live allocation or measured pigment yield. Prior candidate status retained in historical triage; no new operation cohorts."
     }
   ],
   "catalogue_checkpoint": {
@@ -35153,14 +35447,13 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "ec99b1842e26ff5ff7755eb72636631a7c524d8d",
+  "previous_verified_status_commit_sha": "016fe5f6574023b5a50a873f395553661328276a",
   "current_search_delta": {
     "channels": [
-      "Refreshed current head and read required instructions/queue.",
-      "Fresh targeted searches for epic essence outputs, Thorium gate and post-cutoff DE/prospect/mill studies found existing or non-empirical reports.",
-      "Pinned client data joins for exact milling path and thresholds, checked direct trait endpoints (inaccessible) and guide context."
+      "Refreshed branch and read all five required files; targeted fresh DE/prospecting/milling searches yielded existing reports or market data.",
+      "Joined pinned skillline, tree, node, entry, definition, path, group and perk tables; checked effect-point table."
     ],
-    "result": "New static milling profile candidate IDs; no new independent measured cohort. No evidence JSONL.",
+    "result": "Static mapped profile IDs advanced; no new independent measured cohort or evidence JSONL.",
     "new_unique_leads": 1,
     "new_independent_cohorts": 0
   }
