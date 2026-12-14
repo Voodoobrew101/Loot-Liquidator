@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-14T06:14:19.241Z",
-  "status": "active_new_ranked_source_held_for_scope_and_eligibility_no_independent_cohort",
+  "updated_at": "2026-12-14T07:16:06.172Z",
+  "status": "active_new_static_item_identity_fields_no_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -14,8 +14,8 @@
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "T0026/T0049: original rank-linked gear source rows and eligibility conflict; 272246 actual at-cast item link, ilvl305 vs generic206 and profile remain unresolved; new 244751 aggregate and dated comment held.",
-    "T0005/T0001/T0039/T0003/T0002/T0030/T0045: independent rank-specific prospect/mill operations, actual output hits/units/zeros, refund and unlock profile."
+    "T0026/T0049: 244751 static item base identity, equip restriction and no-disenchant flag across 70783/71423; 272246 at-cast 305 vs generic 206 remains unresolved.",
+    "T0005/T0001/T0039/T0003/T0002/T0030/T0045: new independent rank-specific prospecting/milling receipt, actual operations, output hits/units/zeros, refund/unlock/profile."
   ],
   "triage": [
     {
@@ -15661,52 +15661,138 @@
         "cutoff_final_decisions_exact_input_id_or_comment_id_matches": 0
       },
       "reason": "Newly screened direct raw HTML for generic and selected-bonus item pages contains two exact linked Looter rows, identical source counts/outof and positive stack endpoints; Gatherer qualityTier maps 243602 to rank1 and 243603 to rank2. Comment 6323965 gives a family-level positive range 1–2 and a different source scope; author does not provide rank, cast count, build or profile. The April comment may overlap the later mutable aggregate and cannot establish an independent measured cohort. WoWDB reports cannot disenchant and its own different displayed ilvl; original guide calls this mail but direct item data is cloth head, so do not inherit guide's class. No exact 244751/6323965 token in the assigned-source registry or final decision text at refreshed head, but broader source or post-cutoff overlap has not been eliminated. Neither current tooltip preview nor historical comment establishes at-cast variant, current live eligibility, complete denominator, exact hits or known zeros. Do not infer missing overall outcomes by subtracting listed counts, or assign comment range to either rank. Preserve held source fields for Master scoped review; no additive baseline or new evidence JSONL."
+    },
+    {
+      "url": "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=244751",
+      "related_sources": [
+        "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=244751",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=244751",
+        "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=244751",
+        "https://wago.tools/db2/SkillLine?build=12.1.7.71423&filter[ID]=exact:2910",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py"
+      ],
+      "screened_on": "2026-12-14T07:16:06.172Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "reviewable_new_build_pinned_static_identity_and_absent_no_disenchant_flag_not_live_eligibility",
+      "source_reported": {
+        "inputItemID": 244751,
+        "inputName": "Evercore Zoomshroud",
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "ItemLevel": 197,
+        "ExpansionID": 11,
+        "OverallQualityID": 3,
+        "ClassID": 4,
+        "SubclassID": 1,
+        "InventoryType": 1,
+        "RequiredSkill": 2910,
+        "RequiredSkillRank": 1,
+        "RequiredLevel": 58,
+        "Bonding": 2,
+        "ItemSquishEraID": 0,
+        "ContentTuningID": 0,
+        "Flags_0": "0x0",
+        "Flags_1": "0x6000",
+        "Flags_2": "0x0",
+        "Flags_3": "0x1000000",
+        "Flags_4": "0x0",
+        "checked_flag_mask": "0x8000",
+        "mask_result": "0x0",
+        "skill_line_name": "Midnight Engineering",
+        "skill_line_parent": 202,
+        "skill_line_build": "12.1.7.71423",
+        "hotfix_checkbox_state": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_build": null,
+        "live_operation_eligibility": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "outputItemID": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Five direct versioned DB2 page reads returned HTTP 200. ItemSparse relevant fields and Item class/subclass/inventory agree across both selected builds. SkillLine 2910 resolves to Midnight Engineering parent 202 in 71423. RequiredSkillRank 1 is the item equip requirement, not an enchanter's at-cast skill. The 0x8000 mask identified as No Disenchant by the previously pinned Molinari generator is absent from Flags_0 in both snapshots. Resolves base ilvl197, rare cloth armor and static negative flag bit; does not establish actual variant, live server eligibility, hotfix checkbox state, source operation denominators or historical build. WoWDB noDE label conflicts with this static bit interpretation, but may use different eligibility logic; do not delete the prior hold or assign earlier 1419 aggregate/845 and 510 row counts to these builds. No independent observations."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/craft-tempo/files/10195745",
+      "screened_on": "2026-12-14T07:16:06.172Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_collector_lead_forever_only_not_retail_receipt",
+      "source_reported": {
+        "project_id": 1864215,
+        "file_id": 10195745,
+        "release": "CraftJournal-1.4.1-forever.zip",
+        "uploaded": "2026-12-10",
+        "client": "Forever",
+        "game_version": "1.60.1",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "actual_at_cast_ilvl": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Publisher file page identifies Forever only; tracking claims and changelog are not original Retail Midnight operation observations. No package or participant receipts inspected."
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "held_original_source_fields_not_admitted_measurement",
+      "kind": "reviewable_static_identity_not_measurement",
+      "source": "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=244751",
       "inputItemID": 244751,
-      "source": "https://www.wowhead.com/item=244751/evercore-zoomshroud",
-      "source_reported_total": 1419,
-      "ranked_rows": [
-        {
-          "outputItemID": 243602,
-          "outputName": "Radiant Shard",
-          "outputRank": 1,
-          "source_count": 845,
-          "source_outof": 1419,
-          "positive_stack": [
-            1,
-            1
-          ]
-        },
-        {
-          "outputItemID": 243603,
-          "outputName": "Radiant Shard",
-          "outputRank": 2,
-          "source_count": 510,
-          "source_outof": 1419,
-          "positive_stack": [
-            1,
-            1
-          ]
-        }
+      "inputName": "Evercore Zoomshroud",
+      "builds": [
+        "12.1.5.70783",
+        "12.1.7.71423"
       ],
-      "comment": {
-        "id": 6323965,
-        "author": "Grimmella",
-        "published": "2026-04-03T21:34:51-05:00",
-        "outputName": "Radiant Shard",
-        "outputItemID": null,
-        "outputRank": null,
-        "reported_positive_quantity_range": [
-          1,
-          2
-        ],
-        "completed_casts": null
-      },
-      "selected_variant_same_rows": true,
+      "ItemLevel": 197,
+      "ExpansionID": 11,
+      "OverallQualityID": 3,
+      "ClassID": 4,
+      "SubclassID": 1,
+      "InventoryType": 1,
+      "RequiredSkill": 2910,
+      "RequiredSkillRank": 1,
+      "RequiredLevel": 58,
+      "Bonding": 2,
+      "ItemSquishEraID": 0,
+      "ContentTuningID": 0,
+      "Flags_0": "0x0",
+      "Flags_1": "0x6000",
+      "Flags_2": "0x0",
+      "Flags_3": "0x1000000",
+      "Flags_4": "0x0",
+      "checked_flag_mask": "0x8000",
+      "mask_result": "0x0",
+      "skill_line_name": "Midnight Engineering",
+      "skill_line_parent": 202,
+      "skill_line_build": "12.1.7.71423",
+      "hotfix_checkbox_state": null,
+      "actual_at_cast_ilvl": null,
+      "actual_at_cast_bonusIDs": null,
+      "actual_build": null,
+      "live_operation_eligibility": null,
+      "completed_casts": null,
+      "castsWithDrop": null,
+      "totalQuantity": null,
+      "zero_outcomes": null,
+      "histogram": null,
+      "outputItemID": null,
+      "skill": null,
+      "specialization": null,
       "independent_cohort": false
     }
   ],
@@ -15714,25 +15800,27 @@
   "numeric_fields_advanced": [
     {
       "inputItemID": 244751,
-      "source": "https://www.wowhead.com/item=244751/evercore-zoomshroud",
+      "source": "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=244751",
       "fields": [
-        "source-reported count/outof for exact ranked output IDs",
-        "positive stack endpoints [1,1] for two rank rows",
-        "dated author family-level positive range [1,2]"
+        "base item level 197",
+        "quality 3 rare",
+        "class 4 armor/subclass 1 cloth/inventory 1 head",
+        "equip skill line 2910 rank 1; required level 58",
+        "Flags_0 0x0 in 70783/71423, 0x8000 mask absent"
       ],
-      "admission": "held; not measured operation denominators, exact hits, or unconditional yields"
+      "admission": "static fields only; no measured rates or cast eligibility"
     }
   ],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.wowhead.com/item=244751/evercore-zoomshroud",
-    "https://www.wowhead.com/item=244751/evercore-zoomshroud?bonus=12249:12248:4785",
-    "https://www.wowhead.com/item=244751/evercore-zoomshroud#comments:id=6323965",
-    "https://www.wowdb.com/items/244751-evercore-zoomshroud",
-    "https://www.wow-professions.com/midnight/enchanting-specialization-guide-and-builds",
-    "https://www.reddit.com/r/woweconomy/comments/1yc7bvb/runecloth_belt_disenchant_test_with_buff_45_belts/",
-    "https://githubhelp.com/buildthehomelab/wow-mod-retail-professions"
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=244751",
+    "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=244751",
+    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=244751",
+    "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=244751",
+    "https://wago.tools/db2/SkillLine?build=12.1.7.71423&filter[ID]=exact:2910",
+    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
+    "https://www.curseforge.com/wow/addons/craft-tempo/files/10195745"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -15796,7 +15884,8 @@
     "Craftonomics 5.45.0: full-link TSM/Auctionator valuations and changed recommendation opt-in do not resolve 272246 at-cast identity/eligibility or numeric yield fields. Processing/ledger/session code unchanged from 5.42.0; need original published raw participant operations and explicit build/profile/zero/refund provenance; no new sample or measured fields.",
     "Gold Advisor Midnight 2.3.11 comparison normalizes wearer level/current character specialization for saved gear equivalence, not actual processing ilvl, effective profession skill or knowledge allocation. No new participant operation logs or measured yield context; 272246 cast identity, ranked ores/milling denominators, hits, zeros, refunds and at-cast profile remain unresolved.",
     "LibProfessionDB v1.10.2 Dec 13 only updates Forever; its Retail pin is 12.1.5.70783, not current 12.1.7. No actual operation evidence or Retail eligibility resolution; current build profile, variant, hits, zeros, yields and refunds remain unresolved.",
-    "244751: direct generic and crafted-bonus HTML gives 1419 source-reported aggregate, 243602 rank1 count845 and 243603 rank2 count510, both stack [1,1]; dated Grimmella comment 6323965 reports family range 1–2. WoWDB noDE conflicts; actual at-cast variant/profile, event completeness, exact denominator and snapshot overlap unresolved. Exact input/comment tokens absent from cutoff registry/final decisions but broader or post-cutoff overlap not ruled out. Master scoped review required; no additive cohort."
+    "244751: direct generic and crafted-bonus HTML gives 1419 source-reported aggregate, 243602 rank1 count845 and 243603 rank2 count510, both stack [1,1]; dated Grimmella comment 6323965 reports family range 1–2. WoWDB noDE conflicts; actual at-cast variant/profile, event completeness, exact denominator and snapshot overlap unresolved. Exact input/comment tokens absent from cutoff registry/final decisions but broader or post-cutoff overlap not ruled out. Master scoped review required; no additive cohort.",
+    "244751: newly retrieved 70783/71423 ItemSparse and Item rows confirm rare cloth armor base197 and absence of 0x8000 bit; equip requirement 2910 rank1 is not DE skill. Actual at-cast instance/build/profile, hotfix selection, server eligibility, source-defined completed operations, zeros and independent cohort remain unverified. Existing 1419 aggregate and family range 1–2 retained as held, not additive. No new independent ore/mill receipts in current searches; Craft Tempo is Forever-only."
   ],
   "exhausted_sources": [
     {
@@ -35793,117 +35882,182 @@
       ],
       "disposition": "excluded_unverified_client_scope_mod_description_not_participant_data",
       "reason": "Search-indexed project description discusses five-input server loot tables, not original Retail Midnight participant logs; no original repository or underlying tables inspected; no inference of recipe or yields."
-    }
-  ],
-  "next_concrete_step": "Seek independent participant-level receipts for 244751/272246 with actual item instance, completed operations, ranked output and profile; otherwise pursue new ore/mill receipts with gross/net/refund and complete zero-inclusive counts. Do not re-transcribe this unchanged aggregate or catalogue; revisit only new original data, scope/lineage or eligibility evidence.",
-  "commit_sha": null,
-  "verified_commit_sha": "ee192e0e2d5fe0eea24c7c483a5ad5fcbb5922fe",
-  "commit_note": "Previous immutable status exactly matched current owned blob before blob-SHA guarded update; current commit SHA cannot self-reference. Verify resulting immutable and current branch bytes after commit.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://www.wowhead.com/item=244751/evercore-zoomshroud",
+      "url": "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=244751",
       "related_sources": [
-        "https://www.wowhead.com/item=244751/evercore-zoomshroud?bonus=12249:12248:4785",
-        "https://www.wowhead.com/item=244751/evercore-zoomshroud#comments:id=6323965",
-        "https://www.wowdb.com/items/244751-evercore-zoomshroud",
-        "https://www.wow-professions.com/midnight/enchanting-specialization-guide-and-builds"
+        "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=244751",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=244751",
+        "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=244751",
+        "https://wago.tools/db2/SkillLine?build=12.1.7.71423&filter[ID]=exact:2910",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py"
       ],
-      "screened_on": "2026-12-14T06:14:19.241Z",
+      "screened_on": "2026-12-14T07:16:06.172Z",
       "task_ids": [
         "T0026",
         "T0049"
       ],
-      "disposition": "held_new_ranked_item_aggregate_and_original_conditional_range_eligibility_conflict_not_additive",
+      "disposition": "reviewable_new_build_pinned_static_identity_and_absent_no_disenchant_flag_not_live_eligibility",
       "source_reported": {
         "inputItemID": 244751,
         "inputName": "Evercore Zoomshroud",
-        "displayed_quality": 3,
-        "displayed_class": "Cloth head armor",
-        "selected_bonus_query": [
-          12249,
-          12248,
-          4785
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
         ],
-        "displayed_ilvl_options": [
-          44,
-          165
-        ],
-        "wowdb_displayed_ilvl": 197,
-        "wowdb_added_build": 63534,
-        "wowdb_label": "Cannot be disenchanted",
-        "source_listview_totalCount": 1419,
-        "rows": [
-          {
-            "outputItemID": 243602,
-            "outputName": "Radiant Shard",
-            "outputRank": 1,
-            "source_count": 845,
-            "source_outof": 1419,
-            "positive_stack": [
-              1,
-              1
-            ]
-          },
-          {
-            "outputItemID": 243603,
-            "outputName": "Radiant Shard",
-            "outputRank": 2,
-            "source_count": 510,
-            "source_outof": 1419,
-            "positive_stack": [
-              1,
-              1
-            ]
-          }
-        ],
-        "source_rows_identical_selected_and_generic": true,
-        "comment": {
-          "id": 6323965,
-          "author": "Grimmella",
-          "published": "2026-04-03T21:34:51-05:00",
-          "outputName": "Radiant Shard",
-          "outputItemID": null,
-          "outputRank": null,
-          "reported_positive_quantity_range": [
-            1,
-            2
-          ],
-          "completed_casts": null
-        },
+        "ItemLevel": 197,
+        "ExpansionID": 11,
+        "OverallQualityID": 3,
+        "ClassID": 4,
+        "SubclassID": 1,
+        "InventoryType": 1,
+        "RequiredSkill": 2910,
+        "RequiredSkillRank": 1,
+        "RequiredLevel": 58,
+        "Bonding": 2,
+        "ItemSquishEraID": 0,
+        "ContentTuningID": 0,
+        "Flags_0": "0x0",
+        "Flags_1": "0x6000",
+        "Flags_2": "0x0",
+        "Flags_3": "0x1000000",
+        "Flags_4": "0x0",
+        "checked_flag_mask": "0x8000",
+        "mask_result": "0x0",
+        "skill_line_name": "Midnight Engineering",
+        "skill_line_parent": 202,
+        "skill_line_build": "12.1.7.71423",
+        "hotfix_checkbox_state": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_build": null,
+        "live_operation_eligibility": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
+        "outputItemID": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Five direct versioned DB2 page reads returned HTTP 200. ItemSparse relevant fields and Item class/subclass/inventory agree across both selected builds. SkillLine 2910 resolves to Midnight Engineering parent 202 in 71423. RequiredSkillRank 1 is the item equip requirement, not an enchanter's at-cast skill. The 0x8000 mask identified as No Disenchant by the previously pinned Molinari generator is absent from Flags_0 in both snapshots. Resolves base ilvl197, rare cloth armor and static negative flag bit; does not establish actual variant, live server eligibility, hotfix checkbox state, source operation denominators or historical build. WoWDB noDE label conflicts with this static bit interpretation, but may use different eligibility logic; do not delete the prior hold or assign earlier 1419 aggregate/845 and 510 row counts to these builds. No independent observations."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/craft-tempo/files/10195745",
+      "screened_on": "2026-12-14T07:16:06.172Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_collector_lead_forever_only_not_retail_receipt",
+      "source_reported": {
+        "project_id": 1864215,
+        "file_id": 10195745,
+        "release": "CraftJournal-1.4.1-forever.zip",
+        "uploaded": "2026-12-10",
+        "client": "Forever",
+        "game_version": "1.60.1",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "actual_at_cast_ilvl": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Publisher file page identifies Forever only; tracking claims and changelog are not original Retail Midnight operation observations. No package or participant receipts inspected."
+    }
+  ],
+  "next_concrete_step": "Seek new participant-level operation receipts for rare and epic gear including 244751/272246; require actual item link, operation completion, ranked outputs and skill/profile, or genuinely new rank-specific ore/mill receipts with gross/net/refunds and zeros. Do not re-transcribe unchanged aggregates or static rows; revisit only source lineage or new actual evidence.",
+  "commit_sha": null,
+  "verified_commit_sha": "46820ba3b4aedcf82c445b4f4b01abf0afa36c01",
+  "commit_note": "Previous immutable status exactly matched current owned blob before blob-SHA guarded update; current commit SHA cannot self-reference. Verify resulting immutable and current branch bytes after commit.",
+  "new_leads_screened": [
+    {
+      "url": "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=244751",
+      "related_sources": [
+        "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=244751",
+        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=244751",
+        "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=244751",
+        "https://wago.tools/db2/SkillLine?build=12.1.7.71423&filter[ID]=exact:2910",
+        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py"
+      ],
+      "screened_on": "2026-12-14T07:16:06.172Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "reviewable_new_build_pinned_static_identity_and_absent_no_disenchant_flag_not_live_eligibility",
+      "source_reported": {
+        "inputItemID": 244751,
+        "inputName": "Evercore Zoomshroud",
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "ItemLevel": 197,
+        "ExpansionID": 11,
+        "OverallQualityID": 3,
+        "ClassID": 4,
+        "SubclassID": 1,
+        "InventoryType": 1,
+        "RequiredSkill": 2910,
+        "RequiredSkillRank": 1,
+        "RequiredLevel": 58,
+        "Bonding": 2,
+        "ItemSquishEraID": 0,
+        "ContentTuningID": 0,
+        "Flags_0": "0x0",
+        "Flags_1": "0x6000",
+        "Flags_2": "0x0",
+        "Flags_3": "0x1000000",
+        "Flags_4": "0x0",
+        "checked_flag_mask": "0x8000",
+        "mask_result": "0x0",
+        "skill_line_name": "Midnight Engineering",
+        "skill_line_parent": 202,
+        "skill_line_build": "12.1.7.71423",
+        "hotfix_checkbox_state": null,
         "actual_at_cast_ilvl": null,
         "actual_at_cast_bonusIDs": null,
         "actual_build": null,
+        "live_operation_eligibility": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "outputItemID": null,
         "skill": null,
-        "specialization": null,
-        "collection_epoch": null,
-        "cutoff_registry_exact_input_id_or_comment_id_matches": 0,
-        "cutoff_final_decisions_exact_input_id_or_comment_id_matches": 0
+        "specialization": null
       },
-      "reason": "Newly screened direct raw HTML for generic and selected-bonus item pages contains two exact linked Looter rows, identical source counts/outof and positive stack endpoints; Gatherer qualityTier maps 243602 to rank1 and 243603 to rank2. Comment 6323965 gives a family-level positive range 1–2 and a different source scope; author does not provide rank, cast count, build or profile. The April comment may overlap the later mutable aggregate and cannot establish an independent measured cohort. WoWDB reports cannot disenchant and its own different displayed ilvl; original guide calls this mail but direct item data is cloth head, so do not inherit guide's class. No exact 244751/6323965 token in the assigned-source registry or final decision text at refreshed head, but broader source or post-cutoff overlap has not been eliminated. Neither current tooltip preview nor historical comment establishes at-cast variant, current live eligibility, complete denominator, exact hits or known zeros. Do not infer missing overall outcomes by subtracting listed counts, or assign comment range to either rank. Preserve held source fields for Master scoped review; no additive baseline or new evidence JSONL."
+      "reason": "Five direct versioned DB2 page reads returned HTTP 200. ItemSparse relevant fields and Item class/subclass/inventory agree across both selected builds. SkillLine 2910 resolves to Midnight Engineering parent 202 in 71423. RequiredSkillRank 1 is the item equip requirement, not an enchanter's at-cast skill. The 0x8000 mask identified as No Disenchant by the previously pinned Molinari generator is absent from Flags_0 in both snapshots. Resolves base ilvl197, rare cloth armor and static negative flag bit; does not establish actual variant, live server eligibility, hotfix checkbox state, source operation denominators or historical build. WoWDB noDE label conflicts with this static bit interpretation, but may use different eligibility logic; do not delete the prior hold or assign earlier 1419 aggregate/845 and 510 row counts to these builds. No independent observations."
     },
     {
-      "url": "https://www.reddit.com/r/woweconomy/comments/1yc7bvb/runecloth_belt_disenchant_test_with_buff_45_belts/",
-      "screened_on": "2026-12-14T06:14:19.241Z",
+      "url": "https://www.curseforge.com/wow/addons/craft-tempo/files/10195745",
+      "screened_on": "2026-12-14T07:16:06.172Z",
       "task_ids": [
-        "T0026"
+        "T0026",
+        "T0049"
       ],
-      "disposition": "excluded_non_midnight_materials",
-      "reason": "December 3 original test concerns Runecloth Belt and Dream Dust/Lesser Eternal Essence/Small Brilliant Shards, not Midnight; do not transfer counts or buffs."
-    },
-    {
-      "url": "https://githubhelp.com/buildthehomelab/wow-mod-retail-professions",
-      "screened_on": "2026-12-14T06:14:19.241Z",
-      "task_ids": [
-        "T0039",
-        "T0045"
-      ],
-      "disposition": "excluded_unverified_client_scope_mod_description_not_participant_data",
-      "reason": "Search-indexed project description discusses five-input server loot tables, not original Retail Midnight participant logs; no original repository or underlying tables inspected; no inference of recipe or yields."
+      "disposition": "excluded_new_collector_lead_forever_only_not_retail_receipt",
+      "source_reported": {
+        "project_id": 1864215,
+        "file_id": 10195745,
+        "release": "CraftJournal-1.4.1-forever.zip",
+        "uploaded": "2026-12-10",
+        "client": "Forever",
+        "game_version": "1.60.1",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "actual_at_cast_ilvl": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Publisher file page identifies Forever only; tracking claims and changelog are not original Retail Midnight operation observations. No package or participant receipts inspected."
     }
   ],
   "catalogue_checkpoint": {
@@ -35919,14 +36073,15 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "ee192e0e2d5fe0eea24c7c483a5ad5fcbb5922fe",
+  "previous_verified_status_commit_sha": "46820ba3b4aedcf82c445b4f4b01abf0afa36c01",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch 023150e469108f7dd35a9d58ba1ad4026f7a7f73 and read all required files/queue. Recent exact material searches across Reddit, guide and repository indexes yielded duplicates or out-of-scope sources, then targeted a previously unscreened engineering rare armor item.",
-      "Retrieved original raw generic and selected crafted-variant Wowhead HTML and dated comment; compared exact input/comment tokens against assigned-sources and final-source-decisions at refreshed head."
+      "Refreshed branch 74b104dda5a108250b205d52df66dc957778fb64; read required README, evidence format, mechanics, worker and parsed queue.",
+      "Fresh post-cutoff exact-material/participant phrasing searches across Reddit, Blizzard, Wowhead, guides and addon indexes returned known sources or non-observational leads; one newly screened Forever collector excluded.",
+      "Direct versioned 244751 ItemSparse/Item rows for 70783/71423 and SkillLine 2910 for 71423 verified; web retrieval initially failed but direct alternate retrieval returned HTTP 200."
     ],
-    "result": "Two exact linked rank rows with source counts and stack endpoints, one dated family-only range report, all held. No independent cohort, no measured baseline admission or evidence JSONL.",
-    "new_unique_leads": 3,
+    "result": "New static identity and eligibility-flag context for 244751; no measured yield field or independent cohort. No evidence JSONL fabricated.",
+    "new_unique_leads": 2,
     "new_independent_cohorts": 0
   }
 }
