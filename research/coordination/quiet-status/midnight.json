@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-14T16:15:40.406Z",
-  "status": "active_post_cutoff_no_new_independent_cohort",
+  "updated_at": "2026-12-14T17:11:11.996Z",
+  "status": "active_post_cutoff_new_scoped_source_fields_no_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -14,8 +14,8 @@
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "New independent Retail DE receipts for 272246 actual ilvl305 versus base206; at-cast rarity/bonus/build/skill/spec and zero-inclusive operation denominator.",
-    "Rank-specific 237362/237363 Umbral Tin, Diamond 242608/242712 occurrence/unlock, 237359/237361 copper, 237364/237365 silver, milling 236761→245807/245808; exact casts, output IDs/ranks, hit/stack distributions, gross inputs and refunds."
+    "T0026: existing 250053 source's unranked material rows and unknown positive-stack range; verify original linked material IDs and ranks without re-cataloguing.",
+    "T0049: 272246 actual at-cast ilvl/bonus, eligibility and zero-inclusive receipts; T0005/T0039/T0001/T0003/T0002/T0006/T0045: rank-specific ore/herb processing completed operations, material hits, stack distribution, refunds and skill/spec."
   ],
   "triage": [
     {
@@ -16139,15 +16139,52 @@
       "reason": "Recent firsthand numeric comment describes low-level classic green armor and Soul Dust, Greater Astral Essence and Large Glimmering Shard under a separate buff. Not Midnight materials, expansion, or profession system; no numerical transfer or recataloguing outside role."
     }
   ],
-  "newly_verified_fields_or_cohorts": [],
+  "newly_verified_fields_or_cohorts": [
+    {
+      "inputItemID": 250053,
+      "source_reported_N": 37,
+      "ranked_positive_rows": [
+        {
+          "outputItemID": 243605,
+          "outputName": "Dawn Crystal",
+          "outputRank": 1,
+          "count": 20,
+          "outof": 37,
+          "stack": [
+            1,
+            1
+          ],
+          "pctstack": null
+        },
+        {
+          "outputItemID": 243606,
+          "outputName": "Dawn Crystal",
+          "outputRank": 2,
+          "count": 16,
+          "outof": 37,
+          "stack": [
+            1,
+            1
+          ],
+          "pctstack": null
+        }
+      ],
+      "verified_scope": "current raw source table, conditional positive-stack endpoints and exact rank identities only",
+      "independent_cohort": false
+    }
+  ],
   "newly_verified_cohorts": [],
-  "numeric_fields_advanced": [],
+  "numeric_fields_advanced": [
+    "250053 source table _totalCount=37; 243605 rank 1 count=20 outof=37 stack=[1,1]; 243606 rank 2 count=16 outof=37 stack=[1,1]. These are source fields, not measured completed casts or inferred zeros."
+  ],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/cellsheets/files/10294801",
-    "https://www.curseforge.com/wow/addons/cellsheets",
-    "https://www.curseforge.com/wow/addons/cellsheets/files/10238256"
+    "https://www.wowhead.com/item=250053/blind-oaths-slippers?bonus=12800",
+    "https://www.wowhead.com/fr/item=250053/mules-du-serment-aveugle?bonus=13335:12806",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/fa6b9feaeb2da264ef7467466f407f6fc43cdcb9/research/v3/evidence/midnight/2026-11-02T0205-six-new-epic-looter-cohorts.jsonl",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/research/catalogue-backlog-20261120/research/coordination/backlog-catalogue-20261120.json",
+    "https://firestorm-servers.com/fr/news/dev/646"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -16218,7 +16255,8 @@
     "251250 static rarity conflict resolved for selected bonus metadata only: base 197/uncommon; bonus12771 rare and config209 227, bonus10844 bind-on-equip. Actual cohort variant, computed at-cast ilvl, server eligibility, zero-inclusive denominator, profile/build and overlap remain unknown.",
     "Dec 14 indexed What to Disenchant 1.4.5 file inaccessible directly; direct project description is version 1.4.4 and relies on estimated DE valuations. No measured Retail processing receipt or at-cast item identity established. Fresh post-cutoff result searches across DE, ore and milling surfaced no independent Midnight measured cohort; new classic buff data excluded.",
     "Dec 14 fresh original-result searches in English and Chinese found no independent complete Retail cohort. Log Everything 1.14.0 direct page has no changelog; 1.15.0 latest header does not establish new processing event linkage or zero-inclusive ledger. Latest archive and actual participant receipts unavailable. SalvageCalc 1.4.0 indexed Forever-only; direct release inaccessible. All at-cast variant, profile, rank and operation denominator gaps remain.",
-    "New named equipped wrist page shows ilvl305 but no numeric item ID, at-cast variant, enchanting allocation, build, eligibility or operation receipt. Log Everything latest file listing inaccessible; original participant logs and complete ranked output, denominator, zeros, and refund context remain missing. No admission."
+    "New named equipped wrist page shows ilvl305 but no numeric item ID, at-cast variant, enchanting allocation, build, eligibility or operation receipt. Log Everything latest file listing inaccessible; original participant logs and complete ranked output, denominator, zeros, and refund context remain missing. No admission.",
+    "250053: ranked raw HTML and [1,1] positive stack endpoints now recovered. Earlier 35-report rows already catalogued; latest 37-report aggregate may overlap and cannot retroactively assign rank to old rows. Master/build-time scoped review needed; no actual at-cast profile, zero-inclusive completed operations, cohort epoch or independence verified."
   ],
   "exhausted_sources": [
     {
@@ -36835,61 +36873,182 @@
         "independent_cohort": false
       },
       "reason": "Direct publisher version pages: Dec 14 file lines 165–213 shows Linux installation fix, Dec 12 file lines 165–215 describes 221 Forever recipe reagent-cost updates, not operation or yield data. Project description lines 178–196 supports user-entered cells, bag item quantity, formula calculations, and text import/export; no automatic processing event attribution is documented. This is a possible format for an independently published original study only, not itself a study or verified collector. No player sheet, archive, exact operation ledger, rank-linked output, profile, or source-defined denominator was retrieved. New project lead absent from owned exhausted ledger; no cutoff recataloguing, no costs copied."
-    }
-  ],
-  "next_concrete_step": "Seek newly published participant processing receipts with operation/input basis and full provenance, including an original text spreadsheet if one is published. Reopen held 272246 variant or rank-specific ore/pigment cases only with new operation-linked evidence; do not repeat unchanged collector descriptions or market/armory pages.",
-  "commit_sha": null,
-  "verified_commit_sha": "523362904fb56ad884c365e8826cce67c92a89d9",
-  "commit_note": "Previous immutable checkpoint 523362904fb56ad884c365e8826cce67c92a89d9 and current owned branch content matched exactly. This commit cannot self-reference; verify immutable and branch content after guarded contents write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://www.curseforge.com/wow/addons/cellsheets/files/10294801",
+      "url": "https://www.wowhead.com/item=250053/blind-oaths-slippers?bonus=12800",
       "related_sources": [
-        "https://www.curseforge.com/wow/addons/cellsheets",
-        "https://www.curseforge.com/wow/addons/cellsheets/files/10238256"
+        "https://www.wowhead.com/fr/item=250053/mules-du-serment-aveugle?bonus=13335:12806",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/fa6b9feaeb2da264ef7467466f407f6fc43cdcb9/research/v3/evidence/midnight/2026-11-02T0205-six-new-epic-looter-cohorts.jsonl",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/research/catalogue-backlog-20261120/research/coordination/backlog-catalogue-20261120.json"
       ],
-      "screened_on": "2026-12-14T16:15:40.406Z",
+      "screened_on": "2026-12-14T17:11:11.996Z",
       "task_ids": [
-        "T0026",
-        "T0049",
-        "T0039",
-        "T0005",
-        "T0001",
-        "T0003",
-        "T0002",
-        "T0045"
+        "T0026"
       ],
-      "disposition": "screened_new_post_cutoff_spreadsheet_export_tool_no_original_cohort",
+      "disposition": "reviewable_new_rank_and_conditional_stack_fields_for_existing_catalogued_source_not_new_cohort",
       "source_reported": {
-        "project_id": 1810753,
-        "file_id": 10294801,
-        "release": "3.1.1412.1",
-        "published": "2026-12-14",
-        "supported_client_labels": [
-          "12.1.7",
-          "1.60.1"
+        "inputItemID": 250053,
+        "inputName": "Blind Oath's Slippers",
+        "metadata_preview_ilvl": 197,
+        "metadata_preview_quality": "Epic",
+        "metadata_kind": "cloth armor feet",
+        "selected_bonus_queries": [
+          "12800",
+          "13335:12806"
         ],
-        "prior_file_id": 10238256,
-        "prior_release": "3.1.1212.1",
-        "prior_published": "2026-12-12",
-        "prior_change_flavor": "Forever",
-        "prior_recipe_cost_reagent_updates": 221,
-        "inputItemID": null,
-        "outputItemID": null,
-        "inputRank": null,
-        "outputRank": null,
+        "indexed_old_reported_N": 35,
+        "indexed_old_unranked_counts": [
+          18,
+          16
+        ],
+        "current_raw_reported_N": 37,
+        "rows": [
+          {
+            "outputItemID": 243605,
+            "outputName": "Dawn Crystal",
+            "outputRank": 1,
+            "count": 20,
+            "outof": 37,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243606,
+            "outputName": "Dawn Crystal",
+            "outputRank": 2,
+            "count": 16,
+            "outof": 37,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          }
+        ],
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
         "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_at_cast_rarity": null,
         "actual_build": null,
         "skill": null,
         "specialization": null,
-        "independent_cohort": false
+        "independent_cohort": null
       },
-      "reason": "Direct publisher version pages: Dec 14 file lines 165–213 shows Linux installation fix, Dec 12 file lines 165–215 describes 221 Forever recipe reagent-cost updates, not operation or yield data. Project description lines 178–196 supports user-entered cells, bag item quantity, formula calculations, and text import/export; no automatic processing event attribution is documented. This is a possible format for an independently published original study only, not itself a study or verified collector. No player sheet, archive, exact operation ledger, rank-linked output, profile, or source-defined denominator was retrieved. New project lead absent from owned exhausted ledger; no cutoff recataloguing, no costs copied."
+      "reason": "Fresh uncached raw HTML HTTP 200 from French and original English bonus query has identical itemdisenchanted_format/_totalCount 37 and linked material count/outof/stack rows; English embedded g_items qualityTier fields explicitly 1 and 2. The French canonical redirect selects 13335:12806; English request remains 12800. Earlier immutable owned records midnight-20261102-020505/020506 show unranked indexed 18/35 and 16/35 with no stack endpoints; exact source key wowhead:item=250053 already reviewed in original-713 catalogue, so preserve old decisions and route only newly established rank and positive-stack scope for Master/build review. The updated rolling aggregate is not independent; do not equate the count difference with new completed casts, retroactively assign old row ranks, infer zeros or calculate EV. No new JSONL because safe scoped replacement rather than duplicate drop records is needed."
+    },
+    {
+      "url": "https://firestorm-servers.com/fr/news/dev/646",
+      "screened_on": "2026-12-14T17:11:11.996Z",
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "excluded_non_blizzard_private_realm_hotfix",
+      "source_reported": {
+        "published": "2026-12-09",
+        "independent_cohort": false,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null
+      },
+      "reason": "Direct private-realm patch notes identify their own realm and describe rare/epic old-dungeon loot now giving Midnight materials; not an official Blizzard Retail hotfix or a measured cohort. No transfer."
+    }
+  ],
+  "next_concrete_step": "Master/build-time reviewer: consider only new 250053 ranked identities and positive stack range against existing exact scoped source decisions; do not duplicate the rolling Looter aggregate. Continue genuinely new participant receipts for 272246 and Midnight ore/herb rank gaps; do not repeat unchanged collector/market sources.",
+  "commit_sha": null,
+  "verified_commit_sha": "6a836693e32f600c9fe5720a11d019d93acd8267",
+  "commit_note": "Prior immutable checkpoint 6a836693e32f600c9fe5720a11d019d93acd8267 matched current owned branch content exactly before this guarded contents update; current commit cannot self-reference. Verify the returned commit and branch content byte for byte.",
+  "new_leads_screened": [
+    {
+      "url": "https://www.wowhead.com/item=250053/blind-oaths-slippers?bonus=12800",
+      "related_sources": [
+        "https://www.wowhead.com/fr/item=250053/mules-du-serment-aveugle?bonus=13335:12806",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/fa6b9feaeb2da264ef7467466f407f6fc43cdcb9/research/v3/evidence/midnight/2026-11-02T0205-six-new-epic-looter-cohorts.jsonl",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/blob/research/catalogue-backlog-20261120/research/coordination/backlog-catalogue-20261120.json"
+      ],
+      "screened_on": "2026-12-14T17:11:11.996Z",
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "reviewable_new_rank_and_conditional_stack_fields_for_existing_catalogued_source_not_new_cohort",
+      "source_reported": {
+        "inputItemID": 250053,
+        "inputName": "Blind Oath's Slippers",
+        "metadata_preview_ilvl": 197,
+        "metadata_preview_quality": "Epic",
+        "metadata_kind": "cloth armor feet",
+        "selected_bonus_queries": [
+          "12800",
+          "13335:12806"
+        ],
+        "indexed_old_reported_N": 35,
+        "indexed_old_unranked_counts": [
+          18,
+          16
+        ],
+        "current_raw_reported_N": 37,
+        "rows": [
+          {
+            "outputItemID": 243605,
+            "outputName": "Dawn Crystal",
+            "outputRank": 1,
+            "count": 20,
+            "outof": 37,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243606,
+            "outputName": "Dawn Crystal",
+            "outputRank": 2,
+            "count": 16,
+            "outof": 37,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          }
+        ],
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_at_cast_rarity": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "independent_cohort": null
+      },
+      "reason": "Fresh uncached raw HTML HTTP 200 from French and original English bonus query has identical itemdisenchanted_format/_totalCount 37 and linked material count/outof/stack rows; English embedded g_items qualityTier fields explicitly 1 and 2. The French canonical redirect selects 13335:12806; English request remains 12800. Earlier immutable owned records midnight-20261102-020505/020506 show unranked indexed 18/35 and 16/35 with no stack endpoints; exact source key wowhead:item=250053 already reviewed in original-713 catalogue, so preserve old decisions and route only newly established rank and positive-stack scope for Master/build review. The updated rolling aggregate is not independent; do not equate the count difference with new completed casts, retroactively assign old row ranks, infer zeros or calculate EV. No new JSONL because safe scoped replacement rather than duplicate drop records is needed."
+    },
+    {
+      "url": "https://firestorm-servers.com/fr/news/dev/646",
+      "screened_on": "2026-12-14T17:11:11.996Z",
+      "task_ids": [
+        "T0026"
+      ],
+      "disposition": "excluded_non_blizzard_private_realm_hotfix",
+      "source_reported": {
+        "published": "2026-12-09",
+        "independent_cohort": false,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null
+      },
+      "reason": "Direct private-realm patch notes identify their own realm and describe rare/epic old-dungeon loot now giving Midnight materials; not an official Blizzard Retail hotfix or a measured cohort. No transfer."
     }
   ],
   "catalogue_checkpoint": {
@@ -36905,15 +37064,16 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "523362904fb56ad884c365e8826cce67c92a89d9",
+  "previous_verified_status_commit_sha": "6a836693e32f600c9fe5720a11d019d93acd8267",
   "current_search_delta": {
     "channels": [
-      "Read all five required files at pinned head 93cba313a6c5e169d11a97749c2b603a9ae81339; checked Midnight queue by taskID and verified prior owned status against current branch.",
-      "Fresh named-material searches for current Retail disenchanting, rank-specific tin/copper/silver prospecting, diamond and pigment results, original spreadsheets, Reddit and Blizzard forums. Prior Cardinalai, market guides, Classic buff reports and older collectors surfaced; did not re-record.",
-      "Direct new CellSheets project description and two version-specific publisher files; no actual participant sheet or event log."
+      "Read required five files and queue at pinned head fa6b9feaeb2da264ef7467466f407f6fc43cdcb9; matched prior owned checkpoint.",
+      "Fresh named-material current and multilingual original-result searches; known JD3K/Cardinalai and market scans not re-recorded.",
+      "French indexed 250053 lead followed to original raw HTML, English original bonus query and embedded linked material metadata; checked exact existing catalogue key and original two evidence rows only.",
+      "Excluded Firestorm private-realm December 9 patch notes."
     ],
-    "result": "No new independent original Retail cohort or measured field. No JSONL created; new lead is a text spreadsheet export facility only.",
-    "new_unique_leads": 1,
+    "result": "New exact ranked identity and conditional stack fields for existing 250053 aggregate; no independently measured completed-operation cohort, no JSONL, no cutoff recataloguing.",
+    "new_unique_leads": 2,
     "new_independent_cohorts": 0
   },
   "original_study_ids_added_this_run": []
