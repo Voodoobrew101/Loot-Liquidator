@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-14T07:16:06.172Z",
-  "status": "active_new_static_item_identity_fields_no_independent_cohort",
+  "updated_at": "2026-12-14T08:17:28.692Z",
+  "status": "active_new_recipe_difficulty_context_no_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -14,8 +14,8 @@
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "T0026/T0049: 244751 static item base identity, equip restriction and no-disenchant flag across 70783/71423; 272246 at-cast 305 vs generic 206 remains unresolved.",
-    "T0005/T0001/T0039/T0003/T0002/T0030/T0045: new independent rank-specific prospecting/milling receipt, actual operations, output hits/units/zeros, refund/unlock/profile."
+    "T0026/T0049: actual at-cast gear variant, completed operations, ranked yields and profile; 272246 actual 305 versus generic 206 and 244751 eligibility remain unresolved.",
+    "T0005/T0001/T0039/T0003/T0002/T0030/T0045: verified recipe difficulty and salvage identifiers for current build; still need rank-specific gross/net receipts, per-operation hits/units/zeros and unlock/profile."
   ],
   "triage": [
     {
@@ -15746,81 +15746,271 @@
         "specialization": null
       },
       "reason": "Publisher file page identifies Forever only; tracking claims and changelog are not original Retail Midnight operation observations. No package or participant receipts inspected."
+    },
+    {
+      "url": "https://wago.tools/db2/SpellEffect?build=12.1.7.71423&filter[SpellID]=1269575",
+      "related_sources": [
+        "https://wago.tools/db2/SpellEffect?build=12.1.5.70783&filter[SpellID]=1269575",
+        "https://wago.tools/db2/CraftingData?build=12.1.5.70783&filter[ID]=6851",
+        "https://wago.tools/db2/CraftingData?build=12.1.7.71423&filter[ID]=6851",
+        "https://wago.tools/db2/CraftingDifficulty?build=12.1.7.71423&filter[ID]=30"
+      ],
+      "screened_on": "2026-12-14T08:17:28.692Z",
+      "task_ids": [
+        "T0045",
+        "T0039"
+      ],
+      "disposition": "reviewable_new_build_pinned_recipe_difficulty_context_not_measured_yields",
+      "source_reported": {
+        "method": "Mill",
+        "spellID": 1269575,
+        "SpellEffectID": 1281493,
+        "Effect": 296,
+        "EffectBasePointsF": 10,
+        "EffectItemType": 262908,
+        "EffectMiscValue_0": 242,
+        "EffectMiscValue_1": 6851,
+        "CraftingDataID": 6851,
+        "CraftingDataType": 2,
+        "CraftingDifficultyID": 30,
+        "CraftingDifficulty": 505,
+        "CraftedItemID": 0,
+        "ItemBonusTreeID": 0,
+        "ConcentrationSkillCurveID": 84397,
+        "ConcentrationDifficultyCurveID": 84879,
+        "MaxRandomSkillBonusPercent": 0,
+        "CraftSkillBonusPercent": 40,
+        "ReCraftSkillBonusPercent": 15,
+        "InspirationSkillBonusPercent": 0,
+        "spell_effect_and_crafting_data_builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "crafting_difficulty_record_build": "12.1.7.71423",
+        "hotfix_checkbox_state": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null,
+        "actual_build": null,
+        "independent_cohort": false
+      },
+      "reason": "Direct versioned DB2 reads returned HTTP 200. SpellEffect and CraftingData fields above (excluding the CraftingDifficulty-table-only curve IDs and bonus fields) match both builds. Effect 296 is CRAFT_SALVAGE_ITEM; MiscValue_1 matches CraftingData ID; CraftingData Type 2 is SCRAP. The raw recipe difficulty is not an observed character skill or a verified output-rank threshold. CraftingDifficulty table bonus fields and curves are recorded literally, not asserted applicable to salvage, and zero CraftedItemID is a static field, not a zero loot outcome. No actual yield, rank distribution, unlock, cast denominator, or live hotfix state established. Do not convert nominal inputs into completed casts."
+    },
+    {
+      "url": "https://wago.tools/db2/SpellEffect?build=12.1.7.71423&filter[SpellID]=1231127",
+      "related_sources": [
+        "https://wago.tools/db2/SpellEffect?build=12.1.5.70783&filter[SpellID]=1231127",
+        "https://wago.tools/db2/CraftingData?build=12.1.5.70783&filter[ID]=3402",
+        "https://wago.tools/db2/CraftingData?build=12.1.7.71423&filter[ID]=3402",
+        "https://wago.tools/db2/CraftingDifficulty?build=12.1.7.71423&filter[ID]=27"
+      ],
+      "screened_on": "2026-12-14T08:17:28.692Z",
+      "task_ids": [
+        "T0005",
+        "T0003",
+        "T0001",
+        "T0002",
+        "T0039"
+      ],
+      "disposition": "reviewable_new_build_pinned_recipe_difficulty_context_not_measured_yields",
+      "source_reported": {
+        "method": "Prospect",
+        "spellID": 1231127,
+        "SpellEffectID": 1222986,
+        "Effect": 296,
+        "EffectBasePointsF": 5,
+        "EffectItemType": 194709,
+        "EffectMiscValue_0": 104,
+        "EffectMiscValue_1": 3402,
+        "CraftingDataID": 3402,
+        "CraftingDataType": 2,
+        "CraftingDifficultyID": 27,
+        "CraftingDifficulty": 365,
+        "CraftedItemID": 0,
+        "ItemBonusTreeID": 0,
+        "ConcentrationSkillCurveID": 84397,
+        "ConcentrationDifficultyCurveID": 84875,
+        "MaxRandomSkillBonusPercent": 0,
+        "CraftSkillBonusPercent": 40,
+        "ReCraftSkillBonusPercent": 15,
+        "InspirationSkillBonusPercent": 0,
+        "spell_effect_and_crafting_data_builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "crafting_difficulty_record_build": "12.1.7.71423",
+        "hotfix_checkbox_state": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null,
+        "actual_build": null,
+        "independent_cohort": false
+      },
+      "reason": "Direct versioned DB2 reads returned HTTP 200. SpellEffect and CraftingData fields above (excluding the CraftingDifficulty-table-only curve IDs and bonus fields) match both builds. Effect 296 is CRAFT_SALVAGE_ITEM; MiscValue_1 matches CraftingData ID; CraftingData Type 2 is SCRAP. The raw recipe difficulty is not an observed character skill or a verified output-rank threshold. CraftingDifficulty table bonus fields and curves are recorded literally, not asserted applicable to salvage, and zero CraftedItemID is a static field, not a zero loot outcome. No actual yield, rank distribution, unlock, cast denominator, or live hotfix state established. Do not convert nominal inputs into completed casts."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/disenchantrix/files/10249201",
+      "screened_on": "2026-12-14T08:17:28.692Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_release_wrong_flavor",
+      "source_reported": {
+        "project_id": 1827202,
+        "file_id": 10249201,
+        "release": "1.3.0",
+        "published": "2026-12-12",
+        "flavor": "Forever",
+        "game_version": "1.60.1",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null
+      },
+      "reason": "Direct publisher page lines 161–214 confirms Forever only; UI/history changes, not original Retail Midnight participant observations. No archive inspected or rates transferred."
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "reviewable_static_identity_not_measurement",
-      "source": "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=244751",
-      "inputItemID": 244751,
-      "inputName": "Evercore Zoomshroud",
-      "builds": [
+      "kind": "reviewable_static_recipe_context_not_measurement",
+      "source": "https://wago.tools/db2/SpellEffect?build=12.1.7.71423&filter[SpellID]=1269575",
+      "method": "Mill",
+      "spellID": 1269575,
+      "SpellEffectID": 1281493,
+      "Effect": 296,
+      "EffectBasePointsF": 10,
+      "EffectItemType": 262908,
+      "EffectMiscValue_0": 242,
+      "EffectMiscValue_1": 6851,
+      "CraftingDataID": 6851,
+      "CraftingDataType": 2,
+      "CraftingDifficultyID": 30,
+      "CraftingDifficulty": 505,
+      "CraftedItemID": 0,
+      "ItemBonusTreeID": 0,
+      "ConcentrationSkillCurveID": 84397,
+      "ConcentrationDifficultyCurveID": 84879,
+      "MaxRandomSkillBonusPercent": 0,
+      "CraftSkillBonusPercent": 40,
+      "ReCraftSkillBonusPercent": 15,
+      "InspirationSkillBonusPercent": 0,
+      "spell_effect_and_crafting_data_builds": [
         "12.1.5.70783",
         "12.1.7.71423"
       ],
-      "ItemLevel": 197,
-      "ExpansionID": 11,
-      "OverallQualityID": 3,
-      "ClassID": 4,
-      "SubclassID": 1,
-      "InventoryType": 1,
-      "RequiredSkill": 2910,
-      "RequiredSkillRank": 1,
-      "RequiredLevel": 58,
-      "Bonding": 2,
-      "ItemSquishEraID": 0,
-      "ContentTuningID": 0,
-      "Flags_0": "0x0",
-      "Flags_1": "0x6000",
-      "Flags_2": "0x0",
-      "Flags_3": "0x1000000",
-      "Flags_4": "0x0",
-      "checked_flag_mask": "0x8000",
-      "mask_result": "0x0",
-      "skill_line_name": "Midnight Engineering",
-      "skill_line_parent": 202,
-      "skill_line_build": "12.1.7.71423",
+      "crafting_difficulty_record_build": "12.1.7.71423",
       "hotfix_checkbox_state": null,
-      "actual_at_cast_ilvl": null,
-      "actual_at_cast_bonusIDs": null,
-      "actual_build": null,
-      "live_operation_eligibility": null,
+      "inputItemID": null,
+      "outputItemID": null,
+      "inputRank": null,
+      "outputRank": null,
       "completed_casts": null,
       "castsWithDrop": null,
       "totalQuantity": null,
       "zero_outcomes": null,
       "histogram": null,
-      "outputItemID": null,
       "skill": null,
       "specialization": null,
+      "actual_build": null,
+      "independent_cohort": false
+    },
+    {
+      "kind": "reviewable_static_recipe_context_not_measurement",
+      "source": "https://wago.tools/db2/SpellEffect?build=12.1.7.71423&filter[SpellID]=1231127",
+      "method": "Prospect",
+      "spellID": 1231127,
+      "SpellEffectID": 1222986,
+      "Effect": 296,
+      "EffectBasePointsF": 5,
+      "EffectItemType": 194709,
+      "EffectMiscValue_0": 104,
+      "EffectMiscValue_1": 3402,
+      "CraftingDataID": 3402,
+      "CraftingDataType": 2,
+      "CraftingDifficultyID": 27,
+      "CraftingDifficulty": 365,
+      "CraftedItemID": 0,
+      "ItemBonusTreeID": 0,
+      "ConcentrationSkillCurveID": 84397,
+      "ConcentrationDifficultyCurveID": 84875,
+      "MaxRandomSkillBonusPercent": 0,
+      "CraftSkillBonusPercent": 40,
+      "ReCraftSkillBonusPercent": 15,
+      "InspirationSkillBonusPercent": 0,
+      "spell_effect_and_crafting_data_builds": [
+        "12.1.5.70783",
+        "12.1.7.71423"
+      ],
+      "crafting_difficulty_record_build": "12.1.7.71423",
+      "hotfix_checkbox_state": null,
+      "inputItemID": null,
+      "outputItemID": null,
+      "inputRank": null,
+      "outputRank": null,
+      "completed_casts": null,
+      "castsWithDrop": null,
+      "totalQuantity": null,
+      "zero_outcomes": null,
+      "histogram": null,
+      "skill": null,
+      "specialization": null,
+      "actual_build": null,
       "independent_cohort": false
     }
   ],
   "newly_verified_cohorts": [],
   "numeric_fields_advanced": [
     {
-      "inputItemID": 244751,
-      "source": "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=244751",
-      "fields": [
-        "base item level 197",
-        "quality 3 rare",
-        "class 4 armor/subclass 1 cloth/inventory 1 head",
-        "equip skill line 2910 rank 1; required level 58",
-        "Flags_0 0x0 in 70783/71423, 0x8000 mask absent"
-      ],
-      "admission": "static fields only; no measured rates or cast eligibility"
+      "method": "Mill",
+      "spellID": 1269575,
+      "SpellEffectID": 1281493,
+      "CraftingDataID": 6851,
+      "CraftingDifficultyID": 30,
+      "CraftingDifficulty": 505,
+      "EffectBasePointsF": 10,
+      "measured_fields_advanced": 0
+    },
+    {
+      "method": "Prospect",
+      "spellID": 1231127,
+      "SpellEffectID": 1222986,
+      "CraftingDataID": 3402,
+      "CraftingDifficultyID": 27,
+      "CraftingDifficulty": 365,
+      "EffectBasePointsF": 5,
+      "measured_fields_advanced": 0
     }
   ],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=244751",
-    "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=244751",
-    "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=244751",
-    "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=244751",
-    "https://wago.tools/db2/SkillLine?build=12.1.7.71423&filter[ID]=exact:2910",
-    "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py",
-    "https://www.curseforge.com/wow/addons/craft-tempo/files/10195745"
+    "https://wago.tools/db2/SpellEffect?build=12.1.7.71423&filter[SpellID]=1269575",
+    "https://wago.tools/db2/SpellEffect?build=12.1.5.70783&filter[SpellID]=1269575",
+    "https://wago.tools/db2/CraftingData?build=12.1.5.70783&filter[ID]=6851",
+    "https://wago.tools/db2/CraftingData?build=12.1.7.71423&filter[ID]=6851",
+    "https://wago.tools/db2/CraftingDifficulty?build=12.1.7.71423&filter[ID]=30",
+    "https://wago.tools/db2/SpellEffect?build=12.1.7.71423&filter[SpellID]=1231127",
+    "https://wago.tools/db2/SpellEffect?build=12.1.5.70783&filter[SpellID]=1231127",
+    "https://wago.tools/db2/CraftingData?build=12.1.5.70783&filter[ID]=3402",
+    "https://wago.tools/db2/CraftingData?build=12.1.7.71423&filter[ID]=3402",
+    "https://wago.tools/db2/CraftingDifficulty?build=12.1.7.71423&filter[ID]=27",
+    "https://www.curseforge.com/wow/addons/disenchantrix/files/10249201"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -35967,97 +36157,288 @@
         "specialization": null
       },
       "reason": "Publisher file page identifies Forever only; tracking claims and changelog are not original Retail Midnight operation observations. No package or participant receipts inspected."
-    }
-  ],
-  "next_concrete_step": "Seek new participant-level operation receipts for rare and epic gear including 244751/272246; require actual item link, operation completion, ranked outputs and skill/profile, or genuinely new rank-specific ore/mill receipts with gross/net/refunds and zeros. Do not re-transcribe unchanged aggregates or static rows; revisit only source lineage or new actual evidence.",
-  "commit_sha": null,
-  "verified_commit_sha": "46820ba3b4aedcf82c445b4f4b01abf0afa36c01",
-  "commit_note": "Previous immutable status exactly matched current owned blob before blob-SHA guarded update; current commit SHA cannot self-reference. Verify resulting immutable and current branch bytes after commit.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://wago.tools/db2/ItemSparse?build=12.1.7.71423&filter[ID]=244751",
+      "url": "https://wago.tools/db2/SpellEffect?build=12.1.7.71423&filter[SpellID]=1269575",
       "related_sources": [
-        "https://wago.tools/db2/ItemSparse?build=12.1.5.70783&filter[ID]=244751",
-        "https://wago.tools/db2/Item?build=12.1.7.71423&filter[ID]=244751",
-        "https://wago.tools/db2/Item?build=12.1.5.70783&filter[ID]=244751",
-        "https://wago.tools/db2/SkillLine?build=12.1.7.71423&filter[ID]=exact:2910",
-        "https://github.com/p3lim-wow/Molinari/blob/67ef78358580bbc9fd4964f5eb6cddf80f37a6cc/scripts/nondisenchantable.py"
+        "https://wago.tools/db2/SpellEffect?build=12.1.5.70783&filter[SpellID]=1269575",
+        "https://wago.tools/db2/CraftingData?build=12.1.5.70783&filter[ID]=6851",
+        "https://wago.tools/db2/CraftingData?build=12.1.7.71423&filter[ID]=6851",
+        "https://wago.tools/db2/CraftingDifficulty?build=12.1.7.71423&filter[ID]=30"
       ],
-      "screened_on": "2026-12-14T07:16:06.172Z",
+      "screened_on": "2026-12-14T08:17:28.692Z",
       "task_ids": [
-        "T0026",
-        "T0049"
+        "T0045",
+        "T0039"
       ],
-      "disposition": "reviewable_new_build_pinned_static_identity_and_absent_no_disenchant_flag_not_live_eligibility",
+      "disposition": "reviewable_new_build_pinned_recipe_difficulty_context_not_measured_yields",
       "source_reported": {
-        "inputItemID": 244751,
-        "inputName": "Evercore Zoomshroud",
-        "builds": [
+        "method": "Mill",
+        "spellID": 1269575,
+        "SpellEffectID": 1281493,
+        "Effect": 296,
+        "EffectBasePointsF": 10,
+        "EffectItemType": 262908,
+        "EffectMiscValue_0": 242,
+        "EffectMiscValue_1": 6851,
+        "CraftingDataID": 6851,
+        "CraftingDataType": 2,
+        "CraftingDifficultyID": 30,
+        "CraftingDifficulty": 505,
+        "CraftedItemID": 0,
+        "ItemBonusTreeID": 0,
+        "ConcentrationSkillCurveID": 84397,
+        "ConcentrationDifficultyCurveID": 84879,
+        "MaxRandomSkillBonusPercent": 0,
+        "CraftSkillBonusPercent": 40,
+        "ReCraftSkillBonusPercent": 15,
+        "InspirationSkillBonusPercent": 0,
+        "spell_effect_and_crafting_data_builds": [
           "12.1.5.70783",
           "12.1.7.71423"
         ],
-        "ItemLevel": 197,
-        "ExpansionID": 11,
-        "OverallQualityID": 3,
-        "ClassID": 4,
-        "SubclassID": 1,
-        "InventoryType": 1,
-        "RequiredSkill": 2910,
-        "RequiredSkillRank": 1,
-        "RequiredLevel": 58,
-        "Bonding": 2,
-        "ItemSquishEraID": 0,
-        "ContentTuningID": 0,
-        "Flags_0": "0x0",
-        "Flags_1": "0x6000",
-        "Flags_2": "0x0",
-        "Flags_3": "0x1000000",
-        "Flags_4": "0x0",
-        "checked_flag_mask": "0x8000",
-        "mask_result": "0x0",
-        "skill_line_name": "Midnight Engineering",
-        "skill_line_parent": 202,
-        "skill_line_build": "12.1.7.71423",
+        "crafting_difficulty_record_build": "12.1.7.71423",
         "hotfix_checkbox_state": null,
-        "actual_at_cast_ilvl": null,
-        "actual_at_cast_bonusIDs": null,
-        "actual_build": null,
-        "live_operation_eligibility": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "outputItemID": null,
         "skill": null,
-        "specialization": null
+        "specialization": null,
+        "actual_build": null,
+        "independent_cohort": false
       },
-      "reason": "Five direct versioned DB2 page reads returned HTTP 200. ItemSparse relevant fields and Item class/subclass/inventory agree across both selected builds. SkillLine 2910 resolves to Midnight Engineering parent 202 in 71423. RequiredSkillRank 1 is the item equip requirement, not an enchanter's at-cast skill. The 0x8000 mask identified as No Disenchant by the previously pinned Molinari generator is absent from Flags_0 in both snapshots. Resolves base ilvl197, rare cloth armor and static negative flag bit; does not establish actual variant, live server eligibility, hotfix checkbox state, source operation denominators or historical build. WoWDB noDE label conflicts with this static bit interpretation, but may use different eligibility logic; do not delete the prior hold or assign earlier 1419 aggregate/845 and 510 row counts to these builds. No independent observations."
+      "reason": "Direct versioned DB2 reads returned HTTP 200. SpellEffect and CraftingData fields above (excluding the CraftingDifficulty-table-only curve IDs and bonus fields) match both builds. Effect 296 is CRAFT_SALVAGE_ITEM; MiscValue_1 matches CraftingData ID; CraftingData Type 2 is SCRAP. The raw recipe difficulty is not an observed character skill or a verified output-rank threshold. CraftingDifficulty table bonus fields and curves are recorded literally, not asserted applicable to salvage, and zero CraftedItemID is a static field, not a zero loot outcome. No actual yield, rank distribution, unlock, cast denominator, or live hotfix state established. Do not convert nominal inputs into completed casts."
     },
     {
-      "url": "https://www.curseforge.com/wow/addons/craft-tempo/files/10195745",
-      "screened_on": "2026-12-14T07:16:06.172Z",
-      "task_ids": [
-        "T0026",
-        "T0049"
+      "url": "https://wago.tools/db2/SpellEffect?build=12.1.7.71423&filter[SpellID]=1231127",
+      "related_sources": [
+        "https://wago.tools/db2/SpellEffect?build=12.1.5.70783&filter[SpellID]=1231127",
+        "https://wago.tools/db2/CraftingData?build=12.1.5.70783&filter[ID]=3402",
+        "https://wago.tools/db2/CraftingData?build=12.1.7.71423&filter[ID]=3402",
+        "https://wago.tools/db2/CraftingDifficulty?build=12.1.7.71423&filter[ID]=27"
       ],
-      "disposition": "excluded_new_collector_lead_forever_only_not_retail_receipt",
+      "screened_on": "2026-12-14T08:17:28.692Z",
+      "task_ids": [
+        "T0005",
+        "T0003",
+        "T0001",
+        "T0002",
+        "T0039"
+      ],
+      "disposition": "reviewable_new_build_pinned_recipe_difficulty_context_not_measured_yields",
       "source_reported": {
-        "project_id": 1864215,
-        "file_id": 10195745,
-        "release": "CraftJournal-1.4.1-forever.zip",
-        "uploaded": "2026-12-10",
-        "client": "Forever",
-        "game_version": "1.60.1",
+        "method": "Prospect",
+        "spellID": 1231127,
+        "SpellEffectID": 1222986,
+        "Effect": 296,
+        "EffectBasePointsF": 5,
+        "EffectItemType": 194709,
+        "EffectMiscValue_0": 104,
+        "EffectMiscValue_1": 3402,
+        "CraftingDataID": 3402,
+        "CraftingDataType": 2,
+        "CraftingDifficultyID": 27,
+        "CraftingDifficulty": 365,
+        "CraftedItemID": 0,
+        "ItemBonusTreeID": 0,
+        "ConcentrationSkillCurveID": 84397,
+        "ConcentrationDifficultyCurveID": 84875,
+        "MaxRandomSkillBonusPercent": 0,
+        "CraftSkillBonusPercent": 40,
+        "ReCraftSkillBonusPercent": 15,
+        "InspirationSkillBonusPercent": 0,
+        "spell_effect_and_crafting_data_builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "crafting_difficulty_record_build": "12.1.7.71423",
+        "hotfix_checkbox_state": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
-        "actual_at_cast_ilvl": null,
+        "histogram": null,
         "skill": null,
-        "specialization": null
+        "specialization": null,
+        "actual_build": null,
+        "independent_cohort": false
       },
-      "reason": "Publisher file page identifies Forever only; tracking claims and changelog are not original Retail Midnight operation observations. No package or participant receipts inspected."
+      "reason": "Direct versioned DB2 reads returned HTTP 200. SpellEffect and CraftingData fields above (excluding the CraftingDifficulty-table-only curve IDs and bonus fields) match both builds. Effect 296 is CRAFT_SALVAGE_ITEM; MiscValue_1 matches CraftingData ID; CraftingData Type 2 is SCRAP. The raw recipe difficulty is not an observed character skill or a verified output-rank threshold. CraftingDifficulty table bonus fields and curves are recorded literally, not asserted applicable to salvage, and zero CraftedItemID is a static field, not a zero loot outcome. No actual yield, rank distribution, unlock, cast denominator, or live hotfix state established. Do not convert nominal inputs into completed casts."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/disenchantrix/files/10249201",
+      "screened_on": "2026-12-14T08:17:28.692Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_release_wrong_flavor",
+      "source_reported": {
+        "project_id": 1827202,
+        "file_id": 10249201,
+        "release": "1.3.0",
+        "published": "2026-12-12",
+        "flavor": "Forever",
+        "game_version": "1.60.1",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null
+      },
+      "reason": "Direct publisher page lines 161–214 confirms Forever only; UI/history changes, not original Retail Midnight participant observations. No archive inspected or rates transferred."
+    }
+  ],
+  "next_concrete_step": "Seek genuinely new participant-level receipts with actual item links for 272246/244751 and uncommon/rare/epic armor/weapons, and rank-specific ore or herb casts with gross/net/refunds and zeros. If original records reveal at-cast effective skill and recipe difficulty, compare like profiles; do not infer output-rank breakpoints from static CraftingDifficulty. Do not repeat unchanged DB2 or catalogue sources.",
+  "commit_sha": null,
+  "verified_commit_sha": "15db7382f59d4de854c45ec164964360217bfe18",
+  "commit_note": "Prior immutable status exactly matched current owned blob before guarded update; current commit SHA cannot self-reference. Verify resulting immutable and current branch content after write.",
+  "new_leads_screened": [
+    {
+      "url": "https://wago.tools/db2/SpellEffect?build=12.1.7.71423&filter[SpellID]=1269575",
+      "related_sources": [
+        "https://wago.tools/db2/SpellEffect?build=12.1.5.70783&filter[SpellID]=1269575",
+        "https://wago.tools/db2/CraftingData?build=12.1.5.70783&filter[ID]=6851",
+        "https://wago.tools/db2/CraftingData?build=12.1.7.71423&filter[ID]=6851",
+        "https://wago.tools/db2/CraftingDifficulty?build=12.1.7.71423&filter[ID]=30"
+      ],
+      "screened_on": "2026-12-14T08:17:28.692Z",
+      "task_ids": [
+        "T0045",
+        "T0039"
+      ],
+      "disposition": "reviewable_new_build_pinned_recipe_difficulty_context_not_measured_yields",
+      "source_reported": {
+        "method": "Mill",
+        "spellID": 1269575,
+        "SpellEffectID": 1281493,
+        "Effect": 296,
+        "EffectBasePointsF": 10,
+        "EffectItemType": 262908,
+        "EffectMiscValue_0": 242,
+        "EffectMiscValue_1": 6851,
+        "CraftingDataID": 6851,
+        "CraftingDataType": 2,
+        "CraftingDifficultyID": 30,
+        "CraftingDifficulty": 505,
+        "CraftedItemID": 0,
+        "ItemBonusTreeID": 0,
+        "ConcentrationSkillCurveID": 84397,
+        "ConcentrationDifficultyCurveID": 84879,
+        "MaxRandomSkillBonusPercent": 0,
+        "CraftSkillBonusPercent": 40,
+        "ReCraftSkillBonusPercent": 15,
+        "InspirationSkillBonusPercent": 0,
+        "spell_effect_and_crafting_data_builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "crafting_difficulty_record_build": "12.1.7.71423",
+        "hotfix_checkbox_state": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null,
+        "actual_build": null,
+        "independent_cohort": false
+      },
+      "reason": "Direct versioned DB2 reads returned HTTP 200. SpellEffect and CraftingData fields above (excluding the CraftingDifficulty-table-only curve IDs and bonus fields) match both builds. Effect 296 is CRAFT_SALVAGE_ITEM; MiscValue_1 matches CraftingData ID; CraftingData Type 2 is SCRAP. The raw recipe difficulty is not an observed character skill or a verified output-rank threshold. CraftingDifficulty table bonus fields and curves are recorded literally, not asserted applicable to salvage, and zero CraftedItemID is a static field, not a zero loot outcome. No actual yield, rank distribution, unlock, cast denominator, or live hotfix state established. Do not convert nominal inputs into completed casts."
+    },
+    {
+      "url": "https://wago.tools/db2/SpellEffect?build=12.1.7.71423&filter[SpellID]=1231127",
+      "related_sources": [
+        "https://wago.tools/db2/SpellEffect?build=12.1.5.70783&filter[SpellID]=1231127",
+        "https://wago.tools/db2/CraftingData?build=12.1.5.70783&filter[ID]=3402",
+        "https://wago.tools/db2/CraftingData?build=12.1.7.71423&filter[ID]=3402",
+        "https://wago.tools/db2/CraftingDifficulty?build=12.1.7.71423&filter[ID]=27"
+      ],
+      "screened_on": "2026-12-14T08:17:28.692Z",
+      "task_ids": [
+        "T0005",
+        "T0003",
+        "T0001",
+        "T0002",
+        "T0039"
+      ],
+      "disposition": "reviewable_new_build_pinned_recipe_difficulty_context_not_measured_yields",
+      "source_reported": {
+        "method": "Prospect",
+        "spellID": 1231127,
+        "SpellEffectID": 1222986,
+        "Effect": 296,
+        "EffectBasePointsF": 5,
+        "EffectItemType": 194709,
+        "EffectMiscValue_0": 104,
+        "EffectMiscValue_1": 3402,
+        "CraftingDataID": 3402,
+        "CraftingDataType": 2,
+        "CraftingDifficultyID": 27,
+        "CraftingDifficulty": 365,
+        "CraftedItemID": 0,
+        "ItemBonusTreeID": 0,
+        "ConcentrationSkillCurveID": 84397,
+        "ConcentrationDifficultyCurveID": 84875,
+        "MaxRandomSkillBonusPercent": 0,
+        "CraftSkillBonusPercent": 40,
+        "ReCraftSkillBonusPercent": 15,
+        "InspirationSkillBonusPercent": 0,
+        "spell_effect_and_crafting_data_builds": [
+          "12.1.5.70783",
+          "12.1.7.71423"
+        ],
+        "crafting_difficulty_record_build": "12.1.7.71423",
+        "hotfix_checkbox_state": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null,
+        "actual_build": null,
+        "independent_cohort": false
+      },
+      "reason": "Direct versioned DB2 reads returned HTTP 200. SpellEffect and CraftingData fields above (excluding the CraftingDifficulty-table-only curve IDs and bonus fields) match both builds. Effect 296 is CRAFT_SALVAGE_ITEM; MiscValue_1 matches CraftingData ID; CraftingData Type 2 is SCRAP. The raw recipe difficulty is not an observed character skill or a verified output-rank threshold. CraftingDifficulty table bonus fields and curves are recorded literally, not asserted applicable to salvage, and zero CraftedItemID is a static field, not a zero loot outcome. No actual yield, rank distribution, unlock, cast denominator, or live hotfix state established. Do not convert nominal inputs into completed casts."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/disenchantrix/files/10249201",
+      "screened_on": "2026-12-14T08:17:28.692Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_release_wrong_flavor",
+      "source_reported": {
+        "project_id": 1827202,
+        "file_id": 10249201,
+        "release": "1.3.0",
+        "published": "2026-12-12",
+        "flavor": "Forever",
+        "game_version": "1.60.1",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null
+      },
+      "reason": "Direct publisher page lines 161–214 confirms Forever only; UI/history changes, not original Retail Midnight participant observations. No archive inspected or rates transferred."
     }
   ],
   "catalogue_checkpoint": {
@@ -36073,15 +36454,16 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "46820ba3b4aedcf82c445b4f4b01abf0afa36c01",
+  "previous_verified_status_commit_sha": "15db7382f59d4de854c45ec164964360217bfe18",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch 74b104dda5a108250b205d52df66dc957778fb64; read required README, evidence format, mechanics, worker and parsed queue.",
-      "Fresh post-cutoff exact-material/participant phrasing searches across Reddit, Blizzard, Wowhead, guides and addon indexes returned known sources or non-observational leads; one newly screened Forever collector excluded.",
-      "Direct versioned 244751 ItemSparse/Item rows for 70783/71423 and SkillLine 2910 for 71423 verified; web retrieval initially failed but direct alternate retrieval returned HTTP 200."
+      "Refreshed ff73b1686e921e89b92ad52e8461d75f695ee27e; read required instructions and parsed queue at ff73b1686e921e89b92ad52e8461d75f695ee27e.",
+      "New searches by name across Reddit, Wowhead, video index, WoWDB, publisher pages, multilingual guides and market articles returned known sources or non-observational leads. No prior cohort re-transcribed.",
+      "Ten HTTP 200 alternate direct versioned Wago DB2 reads after web access failure: four SpellEffect, four CraftingData and two CraftingDifficulty rows."
     ],
-    "result": "New static identity and eligibility-flag context for 244751; no measured yield field or independent cohort. No evidence JSONL fabricated.",
-    "new_unique_leads": 2,
+    "result": "New raw static recipe difficulty/ID linkage; zero measured yield fields or independent cohorts. One new wrong-flavor release excluded. No evidence JSONL fabricated.",
+    "new_unique_leads": 3,
     "new_independent_cohorts": 0
-  }
+  },
+  "original_study_ids_added_this_run": []
 }
