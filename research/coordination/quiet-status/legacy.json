@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-14T12:37:18.058Z",
+  "updated_at": "2026-12-14T13:41:22.795Z",
   "status": "active_new_source_audit_no_qualifying_target_cohort",
   "task_ids": [
     "T0047",
@@ -20,19 +20,19 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/deloot/files/10266597",
-    "https://github.com/mattcburns/deloot/blob/cb96c5d4a00391657fac36617d6416b27ecf593c/deloot.toc",
-    "https://github.com/mattcburns/deloot/blob/cb96c5d4a00391657fac36617d6416b27ecf593c/deloot.lua#L112-L120",
-    "https://github.com/mattcburns/deloot/blob/cb96c5d4a00391657fac36617d6416b27ecf593c/deloot.lua#L547-L579",
-    "https://github.com/mattcburns/deloot/blob/cb96c5d4a00391657fac36617d6416b27ecf593c/deloot.lua#L617-L642",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T11%3A41%3A06Z"
+    "https://goldcap.gg/changelog",
+    "https://github.com/goldcap-gg/goldcap-addon/compare/8f94b0922ca2a4aaef598bf2197dd4f207c1704a...d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047",
+    "https://github.com/goldcap-gg/goldcap-addon/blob/d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047/GoldCap/Core/Disenchant.lua",
+    "https://github.com/goldcap-gg/goldcap-addon/blob/d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047/GoldCap/UI/DisenchantFrame.lua",
+    "https://www.curseforge.com/wow/addons/ccat-copychat",
+    "https://www.curseforge.com/wow/addons/copychat"
   ],
-  "numeric_summary": "No new target numerical fields. deloot uses a successful spell event only to trigger auto-loot; no persisted operation counts, input/output linkage or zero outcomes; Forever-only.",
+  "numeric_summary": "No new target numerical fields. GoldCap 0.59.2 leaves DE source unchanged; CCat and CopyChat exports are not established zero-inclusive input-linked cohorts.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Prior owned commit f09ed339216e01ba44f2e5f5d21fab5555def569 exact content and blob 97facafad0dec10189b1d5e17805e7d708c2e500 verified against branch; source ledger retained.",
-  "verified_parent_sha": "7ecc74786debe15baacb34e9830bae2812ed45fb",
-  "verified_commit_sha": "f09ed339216e01ba44f2e5f5d21fab5555def569",
+  "preserved_prior_status_summary": "Prior owned commit 42a7a10c287619e3ee1b781bd04355b9d184854d exact content and blob e1631569f54b353483c0a9cf77d65d00d9dd977e verified against branch; source ledger retained.",
+  "verified_parent_sha": "a6f45e59eaa2b94cba8b8c938c3d93ce206fdd88",
+  "verified_commit_sha": "42a7a10c287619e3ee1b781bd04355b9d184854d",
   "commit_note": "Previous owned commit verified against immutable and branch content before update. Current commit cannot self-reference; post-write read-back is separate.",
   "backlog_triage": {
     "admitted": 0,
@@ -5877,10 +5877,23 @@
       ],
       "disposition": "New pinned acquisition lead; Forever-only auto-loot trigger, no persistent receipts",
       "reason": "Read all five required v3 files and queue at immutable 7ecc74786debe15baacb34e9830bae2812ed45fb; T0053 done and cutoff catalogue decisions reused. New acquisition lead deloot 1.0.0, Dec 13 release file 10266597, project 1871365, explicitly Forever 1.60.1. Inspected author tag v1.0.0 resolved to cb96c5d4a00391657fac36617d6416b27ecf593c. TOC blob 25a3ebc4ccbcf7caca2498310c78c2ee9c2d42ea declares interface 16001 and delootDB. Lua blob 6d08b75548104eff61f7c61b4171ee4397dd9713: lines 621–642 use UNIT_SPELLCAST_SUCCEEDED spell 13262 to arm a 1.5-second loot window and LOOT_READY/LOOT_OPENED to loot slots; lines 112–120 read only slot icon and call LootSlot, not item IDs/quantities or receipts. SavedVariables initialization lines 559–574 and all db property references are settings enabled, shiftClick, showMinimap, minimapAngle, not a processing cohort. The successful-cast event is a transient auto-loot trigger, not a persisted completed-cast count or zero record. No original player export or package byte equivalence verified; Forever-only, not Retail evidence. Fresh target-name queries after cutoff and for 2026 returned no independent target cohort; Fel Iron loler comment already screened. Owner issue delta since 11:41:06Z returned empty issues (search coverage unknown). No new exact associations, completed N/H/Q, zero bins, conditional range/histogram, gross/net inputs/refunds, held itemLink, skill/spec/build/hotfix or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No evidence JSONL, gameplay, code, prices, catalogue, production, schedule or release changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://goldcap.gg/changelog",
+        "https://github.com/goldcap-gg/goldcap-addon/compare/8f94b0922ca2a4aaef598bf2197dd4f207c1704a...d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047",
+        "https://github.com/goldcap-gg/goldcap-addon/blob/d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047/GoldCap/Core/Disenchant.lua",
+        "https://github.com/goldcap-gg/goldcap-addon/blob/d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047/GoldCap/UI/DisenchantFrame.lua",
+        "https://www.curseforge.com/wow/addons/ccat-copychat",
+        "https://www.curseforge.com/wow/addons/copychat"
+      ],
+      "disposition": "New release delta and alternate chat-receipt paths screened; no qualifying independent Retail cohort",
+      "reason": "Read all five required v3 instructions and queue at immutable a6f45e59eaa2b94cba8b8c938c3d93ce206fdd88. T0053 done; reuse closed cutoff decisions. New upstream GoldCap addon-v0.59.2 (Dec 13), resolved d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047, 14 commits ahead of reviewed 8f94b0922ca2a4aaef598bf2197dd4f207c1704a: release changes Forever farming/loot sharing, naming and Blackwater auction scan handling. Core/Disenchant.lua blob acfac58d15549f0effccc2e36117d090b83200bc and UI/DisenchantFrame.lua b17064b39a737bb7c3abae7fd0fec462dd99e868 both identical to prior audit. No new documented Retail processing cohort; previously identified decaying aggregate/empty-result limitations remain. Newly screened alternative receipt-acquisition paths: CCat project 1740443 v1.3.3 Oct 16, explicitly supports Retail 12.1.5 and other flavors; description reports persistent per-tab CCatDB, at most 1000 retained lines per tab, stripped hyperlinks in copied text and omitted secret chat lines. CopyChat project 1733263 v2.1.6 Nov 9, listing includes Retail 12.1.5; description reports session-only game-retained history and skipped unreadable messages. These are chat capture/export claims, not verified complete cast receipts, itemLink associations or zero events; underlying archives and raw SavedVariables uninspected, no original target export recovered. A linked independent operation record would be needed to interpret standalone positive chat messages; do not treat missing chat as zero or chat retention as N. Fresh named target searches for Warmaul Legplates, Cobalt Ore and Fel Iron Ore returned known reference/market/Classic families or no qualifying independent original cohort. No new exact target input/output associations, N/H/Q, zero bins, range/histograms, gross/net inputs/refunds, full held itemLink or skill/spec/build/hotfix for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No empty evidence JSONL, gameplay, prices, code, catalogue, production, releases or schedules changed."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek new independently published Retail operation-linked receipts or source-supported means, exact held itemLink, skill/build, zero-inclusive denominators and actual consumption/refunds. Do not revisit unchanged auto-loot helpers or failed archive routes. T0053 done.",
+  "next_concrete_step": "Seek independent published Retail completed-operation receipts or explicitly supported means with input/output identities and context; if only chat messages are available, require independently linked consumed inputs and operation counts. Do not revisit unchanged collector releases or exhausted archive routes. T0053 done.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -5889,16 +5902,16 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/deloot/files/10266597",
-    "https://github.com/mattcburns/deloot/blob/cb96c5d4a00391657fac36617d6416b27ecf593c/deloot.toc",
-    "https://github.com/mattcburns/deloot/blob/cb96c5d4a00391657fac36617d6416b27ecf593c/deloot.lua#L112-L120",
-    "https://github.com/mattcburns/deloot/blob/cb96c5d4a00391657fac36617d6416b27ecf593c/deloot.lua#L547-L579",
-    "https://github.com/mattcburns/deloot/blob/cb96c5d4a00391657fac36617d6416b27ecf593c/deloot.lua#L617-L642",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T11%3A41%3A06Z"
+    "https://goldcap.gg/changelog",
+    "https://github.com/goldcap-gg/goldcap-addon/compare/8f94b0922ca2a4aaef598bf2197dd4f207c1704a...d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047",
+    "https://github.com/goldcap-gg/goldcap-addon/blob/d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047/GoldCap/Core/Disenchant.lua",
+    "https://github.com/goldcap-gg/goldcap-addon/blob/d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047/GoldCap/UI/DisenchantFrame.lua",
+    "https://www.curseforge.com/wow/addons/ccat-copychat",
+    "https://www.curseforge.com/wow/addons/copychat"
   ],
   "latest_run_source_date": "2026-12-14",
-  "latest_run": "Read all five required v3 files and queue at immutable 7ecc74786debe15baacb34e9830bae2812ed45fb; T0053 done and cutoff catalogue decisions reused. New acquisition lead deloot 1.0.0, Dec 13 release file 10266597, project 1871365, explicitly Forever 1.60.1. Inspected author tag v1.0.0 resolved to cb96c5d4a00391657fac36617d6416b27ecf593c. TOC blob 25a3ebc4ccbcf7caca2498310c78c2ee9c2d42ea declares interface 16001 and delootDB. Lua blob 6d08b75548104eff61f7c61b4171ee4397dd9713: lines 621–642 use UNIT_SPELLCAST_SUCCEEDED spell 13262 to arm a 1.5-second loot window and LOOT_READY/LOOT_OPENED to loot slots; lines 112–120 read only slot icon and call LootSlot, not item IDs/quantities or receipts. SavedVariables initialization lines 559–574 and all db property references are settings enabled, shiftClick, showMinimap, minimapAngle, not a processing cohort. The successful-cast event is a transient auto-loot trigger, not a persisted completed-cast count or zero record. No original player export or package byte equivalence verified; Forever-only, not Retail evidence. Fresh target-name queries after cutoff and for 2026 returned no independent target cohort; Fel Iron loler comment already screened. Owner issue delta since 11:41:06Z returned empty issues (search coverage unknown). No new exact associations, completed N/H/Q, zero bins, conditional range/histogram, gross/net inputs/refunds, held itemLink, skill/spec/build/hotfix or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No evidence JSONL, gameplay, code, prices, catalogue, production, schedule or release changes.",
+  "latest_run": "Read all five required v3 instructions and queue at immutable a6f45e59eaa2b94cba8b8c938c3d93ce206fdd88. T0053 done; reuse closed cutoff decisions. New upstream GoldCap addon-v0.59.2 (Dec 13), resolved d19ba7ce92c7ed3a83d77ec4b5d926aae2ed6047, 14 commits ahead of reviewed 8f94b0922ca2a4aaef598bf2197dd4f207c1704a: release changes Forever farming/loot sharing, naming and Blackwater auction scan handling. Core/Disenchant.lua blob acfac58d15549f0effccc2e36117d090b83200bc and UI/DisenchantFrame.lua b17064b39a737bb7c3abae7fd0fec462dd99e868 both identical to prior audit. No new documented Retail processing cohort; previously identified decaying aggregate/empty-result limitations remain. Newly screened alternative receipt-acquisition paths: CCat project 1740443 v1.3.3 Oct 16, explicitly supports Retail 12.1.5 and other flavors; description reports persistent per-tab CCatDB, at most 1000 retained lines per tab, stripped hyperlinks in copied text and omitted secret chat lines. CopyChat project 1733263 v2.1.6 Nov 9, listing includes Retail 12.1.5; description reports session-only game-retained history and skipped unreadable messages. These are chat capture/export claims, not verified complete cast receipts, itemLink associations or zero events; underlying archives and raw SavedVariables uninspected, no original target export recovered. A linked independent operation record would be needed to interpret standalone positive chat messages; do not treat missing chat as zero or chat retention as N. Fresh named target searches for Warmaul Legplates, Cobalt Ore and Fel Iron Ore returned known reference/market/Classic families or no qualifying independent original cohort. No new exact target input/output associations, N/H/Q, zero bins, range/histograms, gross/net inputs/refunds, full held itemLink or skill/spec/build/hotfix for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No empty evidence JSONL, gameplay, prices, code, catalogue, production, releases or schedules changed.",
   "new_evidence_file_this_run": [],
-  "next": "Seek new independently published Retail operation-linked receipts or source-supported means, exact held itemLink, skill/build, zero-inclusive denominators and actual consumption/refunds. Do not revisit unchanged auto-loot helpers or failed archive routes. T0053 done.",
+  "next": "Seek independent published Retail completed-operation receipts or explicitly supported means with input/output identities and context; if only chat messages are available, require independently linked consumed inputs and operation counts. Do not revisit unchanged collector releases or exhausted archive routes. T0053 done.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
