@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-14T03:16:13.140Z",
-  "status": "active_new_release_lineage_verified_no_independent_cohort",
+  "updated_at": "2026-12-14T04:14:00.323Z",
+  "status": "active_new_profile_identity_context_no_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -14,8 +14,8 @@
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "T0026/T0049: original Retail DE variant, eligibility, exact output and completed operation/zero/profile coverage; new collector release source lineage.",
-    "T0005/T0001/T0039/T0003/T0002/T0030/T0045: independent ranked prospect/mill operation records including exact outputs, refunds, capstone/unlock, skill and dates."
+    "T0026/T0049: actual at-cast item link, ilvl 305 vs generic 206 for 272246, rarity, eligibility, completed operations, rank-resolved quantities and full profile.",
+    "T0005/T0001/T0039/T0003/T0002/T0030/T0045: independent rank-specific prospect and mill operations, output quantities, hits, zeros, refunds, Eversong Diamond unlock and effective profession profile."
   ],
   "triage": [
     {
@@ -15484,16 +15484,69 @@
         "specialization": null
       },
       "reason": "New post-cutoff release checked against pinned original code. 5.45.0 changes opt-in pricing/recommendation policy; Retail Prices.Disenchant passes full link to TSM destroy valuation, falling back to Auctionator price. Own material table is documented Forever-only; fallback breakdown is Auctionator text. Neither is a new empirical yield cohort or live eligibility test. Processing.lua, Ledger.lua and SessionLog.lua exact blob SHAs match the previously screened 5.42.0 processing implementation; Gone.lua matches earlier 5.39.0. No new collector semantics claimed; earlier operationID persistence, provisional 0.6-second dud, refunds/CSV/zero coverage and profile limitations remain. No actual participant ledger inspected. Fresh post-cutoff searches across Reddit, forums, GitHub, addon indexes and public guides found duplicates or other client scope only; do not re-admit. No numerical yield field advanced."
+    },
+    {
+      "url": "https://github.com/crystaltech/GoldAdvisorMidnight/commit/580cc19f50103866bf04f32f71917dd60cae447b",
+      "related_sources": [
+        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/CraftingStatsGear.lua#L64-L95",
+        "https://github.com/crystaltech/GoldAdvisorMidnight/compare/900d02126f915d300c1cff26d5b005bbbfff5894...580cc19f50103866bf04f32f71917dd60cae447b",
+        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/HistoryCapture.lua",
+        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/CraftHistory.lua"
+      ],
+      "screened_on": "2026-12-14T04:14:00.323Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "new_source_context_only_not_empirical_cohort",
+      "source_reported": {
+        "release": "2.3.11",
+        "commit_utc": "2026-12-12T05:55:08Z",
+        "upstream_commit": "580cc19f50103866bf04f32f71917dd60cae447b",
+        "previous_screened_commit": "900d02126f915d300c1cff26d5b005bbbfff5894",
+        "comparison_commits": 6,
+        "comparison_changed_files": 9,
+        "item_link_fields_ignored_for_gear_equivalence": {
+          "wearer_level": 10,
+          "wearer_current_specialization": 11,
+          "counting_item_as_field": 1
+        },
+        "blobs": {
+          "CraftingStatsGear": "ab1f71d05f08a2af895b3e0411d6af63b536d1ac",
+          "HistoryCapture": "ee2f6881c98b5832c11c18271613905dcb72b729",
+          "CraftHistory": "102c912db3b72d78c4d52a4e24810d7df3fc3cd4",
+          "WorkbookGenerated": "7aa1ab89777e298bf34a48301da28f290320f7b1"
+        },
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Pinned original 2.3.11 code and six-commit comparison show saved profession gear matching now blanks wearer level and current character specialization in item strings (positions 10 and 11 including item prefix) for equivalence, not the equipment's actual item level or profession knowledge allocation. Original signatures remain stored; comparison retains slot, GUID and remaining item-string fields. This is a source-specific profile identity caution, not independent verification of Blizzard item link schema or a measured skill/rate effect. A saved gear-equivalence match alone does not establish actual at-cast profile, build or item variant. No HistoryCapture, CraftHistory or generated workbook file changed in this comparison, no public original participant receipts obtained, and no numerical baseline admission. New post-cutoff source context only; do not treat code constants as observations."
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "kind": "collector_release_lineage_not_yield_evidence",
-      "source": "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/CHANGELOG.md#L3-L5",
-      "upstream_commit": "b750f4265ce73bdf6e8906a3ff834ce9159ebadb",
-      "unchanged_processing_ledger_session_blobs": 3,
-      "unchanged_DE_recorder_blob_since_5_39_0": true,
-      "measured_cohorts": 0
+      "kind": "collector_profile_identity_context_not_yield_evidence",
+      "source": "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/CraftingStatsGear.lua#L64-L95",
+      "upstream_commit": "580cc19f50103866bf04f32f71917dd60cae447b",
+      "wearer_level_field": 10,
+      "wearer_spec_field": 11,
+      "field_index_includes_item_prefix": true,
+      "prior_original_signatures_preserved": true,
+      "measured_yield_fields": 0
     }
   ],
   "newly_verified_cohorts": [],
@@ -15501,13 +15554,9 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/CHANGELOG.md#L3-L5",
-    "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/Prices.lua#L587-L655",
-    "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/Prices.lua#L780-L889",
-    "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/Processing.lua",
-    "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/Ledger.lua",
-    "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/SessionLog.lua",
-    "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/Gone.lua"
+    "https://github.com/crystaltech/GoldAdvisorMidnight/commit/580cc19f50103866bf04f32f71917dd60cae447b",
+    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/CraftingStatsGear.lua#L64-L95",
+    "https://github.com/crystaltech/GoldAdvisorMidnight/compare/900d02126f915d300c1cff26d5b005bbbfff5894...580cc19f50103866bf04f32f71917dd60cae447b"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -15568,7 +15617,8 @@
     "Milling: duplicate named milling trees 1123/1181 with different node IDs; need versioned profession skill-line-to-tree mapping before selecting canonical live allocation; speed perk not output yield.",
     "Prior tree-identity ambiguity resolved for pinned 71263 dump only: skill-line 2913 maps to tree 1182 (variant 2). Actual live/at-cast tree version and allocations, effect values and yield observations remain unverified. No matching effect-point rows; alternate diff file unavailable.",
     "Pinned 71263 DE/Jewelcrafting tree mappings resolved; current-build 71423 tree/effect-point web retrieval unavailable. No at-cast profile allocation, measured effect curve, or independent operation denominator. Thorium initial unlock and item 272246 at-cast ilvl/eligibility remain unresolved.",
-    "Craftonomics 5.45.0: full-link TSM/Auctionator valuations and changed recommendation opt-in do not resolve 272246 at-cast identity/eligibility or numeric yield fields. Processing/ledger/session code unchanged from 5.42.0; need original published raw participant operations and explicit build/profile/zero/refund provenance; no new sample or measured fields."
+    "Craftonomics 5.45.0: full-link TSM/Auctionator valuations and changed recommendation opt-in do not resolve 272246 at-cast identity/eligibility or numeric yield fields. Processing/ledger/session code unchanged from 5.42.0; need original published raw participant operations and explicit build/profile/zero/refund provenance; no new sample or measured fields.",
+    "Gold Advisor Midnight 2.3.11 comparison normalizes wearer level/current character specialization for saved gear equivalence, not actual processing ilvl, effective profession skill or knowledge allocation. No new participant operation logs or measured yield context; 272246 cast identity, ranked ores/milling denominators, hits, zeros, refunds and at-cast profile remain unresolved."
   ],
   "exhausted_sources": [
     {
@@ -35369,24 +35419,16 @@
         "specialization": null
       },
       "reason": "New post-cutoff release checked against pinned original code. 5.45.0 changes opt-in pricing/recommendation policy; Retail Prices.Disenchant passes full link to TSM destroy valuation, falling back to Auctionator price. Own material table is documented Forever-only; fallback breakdown is Auctionator text. Neither is a new empirical yield cohort or live eligibility test. Processing.lua, Ledger.lua and SessionLog.lua exact blob SHAs match the previously screened 5.42.0 processing implementation; Gone.lua matches earlier 5.39.0. No new collector semantics claimed; earlier operationID persistence, provisional 0.6-second dud, refunds/CSV/zero coverage and profile limitations remain. No actual participant ledger inspected. Fresh post-cutoff searches across Reddit, forums, GitHub, addon indexes and public guides found duplicates or other client scope only; do not re-admit. No numerical yield field advanced."
-    }
-  ],
-  "next_concrete_step": "Seek newly published original Retail operation exports (especially raw Craftonomics process ledger paired with unsummarized session activity and provenance, or independently recorded cast-linked item links and zero-inclusive receipts); avoid unchanged release metadata and guide/market aggregates. Seek new versioned live effect/trait tables only if available. No re-cataloguing cutoff sources.",
-  "commit_sha": null,
-  "verified_commit_sha": "f2ba14b8b84ac679e5abb3136701e89043a4896c",
-  "commit_note": "Previous immutable status exactly matched current owned blob before blob-SHA guarded update; current commit SHA cannot self-reference. Verify resulting immutable and current branch bytes after commit.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/CHANGELOG.md#L3-L5",
+      "url": "https://github.com/crystaltech/GoldAdvisorMidnight/commit/580cc19f50103866bf04f32f71917dd60cae447b",
       "related_sources": [
-        "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/Prices.lua#L587-L655",
-        "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/Prices.lua#L780-L889",
-        "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/Processing.lua",
-        "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/Ledger.lua",
-        "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/SessionLog.lua",
-        "https://github.com/Archydude/Craftonomics/blob/b750f4265ce73bdf6e8906a3ff834ce9159ebadb/Gone.lua"
+        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/CraftingStatsGear.lua#L64-L95",
+        "https://github.com/crystaltech/GoldAdvisorMidnight/compare/900d02126f915d300c1cff26d5b005bbbfff5894...580cc19f50103866bf04f32f71917dd60cae447b",
+        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/HistoryCapture.lua",
+        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/CraftHistory.lua"
       ],
-      "screened_on": "2026-12-14T03:16:13.140Z",
+      "screened_on": "2026-12-14T04:14:00.323Z",
       "task_ids": [
         "T0026",
         "T0049",
@@ -35394,18 +35436,24 @@
         "T0039",
         "T0045"
       ],
-      "disposition": "excluded_new_5_45_0_price_policy_not_independent_cohort_collector_blobs_unchanged",
+      "disposition": "new_source_context_only_not_empirical_cohort",
       "source_reported": {
-        "release": "5.45.0",
-        "upstream_commit": "b750f4265ce73bdf6e8906a3ff834ce9159ebadb",
-        "commit_utc": "2026-12-14T02:53:15Z",
-        "previous_processing_release_commit": "f3e8d0d9a0eeca1ce1c537410356b4214a826241",
+        "release": "2.3.11",
+        "commit_utc": "2026-12-12T05:55:08Z",
+        "upstream_commit": "580cc19f50103866bf04f32f71917dd60cae447b",
+        "previous_screened_commit": "900d02126f915d300c1cff26d5b005bbbfff5894",
+        "comparison_commits": 6,
+        "comparison_changed_files": 9,
+        "item_link_fields_ignored_for_gear_equivalence": {
+          "wearer_level": 10,
+          "wearer_current_specialization": 11,
+          "counting_item_as_field": 1
+        },
         "blobs": {
-          "Prices.lua": "cf288d3484c1e2e603ae6e016e4d989245918cd9",
-          "Processing.lua": "2607354628010796da06d884c82f370022ff1197",
-          "Ledger.lua": "a2a817ffa22fc96d7afa8baf8d917f4da62a2b66",
-          "SessionLog.lua": "93439ab2800d98e041698150ed00aebc223da1ef",
-          "Gone.lua": "bce001ef3aa6575a6ed6adc2c4b613e9e75c6362"
+          "CraftingStatsGear": "ab1f71d05f08a2af895b3e0411d6af63b536d1ac",
+          "HistoryCapture": "ee2f6881c98b5832c11c18271613905dcb72b729",
+          "CraftHistory": "102c912db3b72d78c4d52a4e24810d7df3fc3cd4",
+          "WorkbookGenerated": "7aa1ab89777e298bf34a48301da28f290320f7b1"
         },
         "inputItemID": null,
         "outputItemID": null,
@@ -35421,7 +35469,64 @@
         "skill": null,
         "specialization": null
       },
-      "reason": "New post-cutoff release checked against pinned original code. 5.45.0 changes opt-in pricing/recommendation policy; Retail Prices.Disenchant passes full link to TSM destroy valuation, falling back to Auctionator price. Own material table is documented Forever-only; fallback breakdown is Auctionator text. Neither is a new empirical yield cohort or live eligibility test. Processing.lua, Ledger.lua and SessionLog.lua exact blob SHAs match the previously screened 5.42.0 processing implementation; Gone.lua matches earlier 5.39.0. No new collector semantics claimed; earlier operationID persistence, provisional 0.6-second dud, refunds/CSV/zero coverage and profile limitations remain. No actual participant ledger inspected. Fresh post-cutoff searches across Reddit, forums, GitHub, addon indexes and public guides found duplicates or other client scope only; do not re-admit. No numerical yield field advanced."
+      "reason": "Pinned original 2.3.11 code and six-commit comparison show saved profession gear matching now blanks wearer level and current character specialization in item strings (positions 10 and 11 including item prefix) for equivalence, not the equipment's actual item level or profession knowledge allocation. Original signatures remain stored; comparison retains slot, GUID and remaining item-string fields. This is a source-specific profile identity caution, not independent verification of Blizzard item link schema or a measured skill/rate effect. A saved gear-equivalence match alone does not establish actual at-cast profile, build or item variant. No HistoryCapture, CraftHistory or generated workbook file changed in this comparison, no public original participant receipts obtained, and no numerical baseline admission. New post-cutoff source context only; do not treat code constants as observations."
+    }
+  ],
+  "next_concrete_step": "Look for genuinely new original Retail operation exports with cast-linked full input links, ranked outputs, completed operation counts and zero-inclusive receipts; prefer raw logs with build, skill, knowledge allocation and refund basis. Avoid unchanged release descriptions, previously screened gear matching code, duplicate Cardinalai/JD3K snapshots and assigned cutoff catalogue.",
+  "commit_sha": null,
+  "verified_commit_sha": "b74e45c08fe1d26d8c91ab5931d05ae26a25af5a",
+  "commit_note": "Previous immutable status exactly matched current owned blob before blob-SHA guarded update; current commit SHA cannot self-reference. Verify resulting immutable and current branch bytes after commit.",
+  "new_leads_screened": [
+    {
+      "url": "https://github.com/crystaltech/GoldAdvisorMidnight/commit/580cc19f50103866bf04f32f71917dd60cae447b",
+      "related_sources": [
+        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/CraftingStatsGear.lua#L64-L95",
+        "https://github.com/crystaltech/GoldAdvisorMidnight/compare/900d02126f915d300c1cff26d5b005bbbfff5894...580cc19f50103866bf04f32f71917dd60cae447b",
+        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/HistoryCapture.lua",
+        "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/CraftHistory.lua"
+      ],
+      "screened_on": "2026-12-14T04:14:00.323Z",
+      "task_ids": [
+        "T0026",
+        "T0049",
+        "T0005",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "new_source_context_only_not_empirical_cohort",
+      "source_reported": {
+        "release": "2.3.11",
+        "commit_utc": "2026-12-12T05:55:08Z",
+        "upstream_commit": "580cc19f50103866bf04f32f71917dd60cae447b",
+        "previous_screened_commit": "900d02126f915d300c1cff26d5b005bbbfff5894",
+        "comparison_commits": 6,
+        "comparison_changed_files": 9,
+        "item_link_fields_ignored_for_gear_equivalence": {
+          "wearer_level": 10,
+          "wearer_current_specialization": 11,
+          "counting_item_as_field": 1
+        },
+        "blobs": {
+          "CraftingStatsGear": "ab1f71d05f08a2af895b3e0411d6af63b536d1ac",
+          "HistoryCapture": "ee2f6881c98b5832c11c18271613905dcb72b729",
+          "CraftHistory": "102c912db3b72d78c4d52a4e24810d7df3fc3cd4",
+          "WorkbookGenerated": "7aa1ab89777e298bf34a48301da28f290320f7b1"
+        },
+        "inputItemID": null,
+        "outputItemID": null,
+        "inputRank": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_ilvl": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null
+      },
+      "reason": "Pinned original 2.3.11 code and six-commit comparison show saved profession gear matching now blanks wearer level and current character specialization in item strings (positions 10 and 11 including item prefix) for equivalence, not the equipment's actual item level or profession knowledge allocation. Original signatures remain stored; comparison retains slot, GUID and remaining item-string fields. This is a source-specific profile identity caution, not independent verification of Blizzard item link schema or a measured skill/rate effect. A saved gear-equivalence match alone does not establish actual at-cast profile, build or item variant. No HistoryCapture, CraftHistory or generated workbook file changed in this comparison, no public original participant receipts obtained, and no numerical baseline admission. New post-cutoff source context only; do not treat code constants as observations."
     }
   ],
   "catalogue_checkpoint": {
@@ -35437,13 +35542,13 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "f2ba14b8b84ac679e5abb3136701e89043a4896c",
+  "previous_verified_status_commit_sha": "b74e45c08fe1d26d8c91ab5931d05ae26a25af5a",
   "current_search_delta": {
     "channels": [
-      "Read current pinned repository instructions/queue and owned status; searched fresh DE, prospecting and milling publications across forums, Reddit, GitHub and addon indexes; no independent original receipts surfaced.",
-      "Pinned Craftonomics 5.45.0 code confirms valuation policy change only; three processing/ledger/session blobs match 5.42.0 and Gone.lua matches 5.39.0."
+      "Refreshed current branch and read required instructions, queue and owned status. Fresh December searches across public Reddit/forum/guide/addon indexes and exact target names returned duplicate original posts, unrelated Classic/Forever studies and market tables; no new Retail operation cohort.",
+      "Checked previously unscreened pinned Gold Advisor Midnight 2.3.11 commit against prior screened revision: new equipment comparison source context, no history capture or workbook changes."
     ],
-    "result": "New upstream source lineage screening only, no measured numeric field advanced or evidence JSONL added.",
+    "result": "One new source-specific identity clarification; zero measured yield fields advanced. No evidence JSONL added or cutoff source recatalogued.",
     "new_unique_leads": 1,
     "new_independent_cohorts": 0
   }
