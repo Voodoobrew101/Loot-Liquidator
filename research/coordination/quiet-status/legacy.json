@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-14T01:45:00.490Z",
-  "status": "active_new_upstream_model_delta_no_retail_receipts",
+  "updated_at": "2026-12-14T02:45:47.733Z",
+  "status": "active_new_source_delta_no_qualifying_retail_receipts",
   "task_ids": [
     "T0047",
     "T0052",
@@ -20,19 +20,21 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://github.com/Rosenthaler/WoW-AH-Analyzer/blob/b2ce24d4dc747b372cf0bff958c57c9d9e87a59a/wowah/disenchant.py#L3-L12",
-    "https://github.com/Rosenthaler/WoW-AH-Analyzer/blob/b2ce24d4dc747b372cf0bff958c57c9d9e87a59a/wowah/disenchant.py#L39-L78",
-    "https://github.com/MaddMind/Merchants_Eye/blob/91f0a2883ce30cb1d6b2e0dfffc948469aeb4b3e/Core/Services/Disenchant.lua#L118-L138",
-    "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T00%3A42%3A59Z"
+    "https://github.com/dobergit/ItemActions/commit/39ac426ff7157f54ba5ecb37cc5f0f792bfd7d28",
+    "https://github.com/dobergit/ItemActions/blob/39ac426ff7157f54ba5ecb37cc5f0f792bfd7d28/ItemActions.lua",
+    "https://github.com/dobergit/ItemActions/blob/39ac426ff7157f54ba5ecb37cc5f0f792bfd7d28/ItemActions.toc",
+    "https://github.com/robpaolella/bureaucracy-forever/commit/6a7deb7daa5f187b354ebd099de1b1d4e8b43216",
+    "https://github.com/robpaolella/bureaucracy-forever/commit/8bf6732e07d8c9047b04a11b3912c61240522125",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T01%3A45%3A00Z",
+    "https://github.com/Archydude/Craftonomics/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T01%3A45%3A00Z"
   ],
-  "numeric_summary": "No new Retail numeric or identity fields. Two new upstream code revisions screened, one official cumulative hotfix page checked; no qualifying cohort.",
+  "numeric_summary": "No new target input/output numeric fields or independent cohorts; new Forever action-rule and award-routing source deltas excluded.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Previous exact-build XML/flag crosscheck retained in exhausted_sources and immutable status blob 6db1feae1436956394c424d8d959a580db8832d9; prior evidence unchanged.",
-  "verified_parent_sha": "31fab9f8b92582b8620343bb4a4d81ab4e15b068",
-  "verified_commit_sha": "6c03969853b103e7ce54853613c5f5b9fd7b632a",
-  "commit_note": "Previous owned status blob verified at refreshed head; current commit SHA cannot self-reference; exact content, changed-file and branch read-back after write.",
+  "preserved_prior_status_summary": "Previous run model/hotfix review retained in immutable status blob 015ecca892a5881cedad8f3b19cdbe21f36f552e and exhausted_sources; evidence unchanged.",
+  "verified_parent_sha": "f7bea6908d18d2bf819fb3cc740e6401827a3630",
+  "verified_commit_sha": "f7bea6908d18d2bf819fb3cc740e6401827a3630",
+  "commit_note": "Verified pre-write head and owned status blob; a file cannot self-reference its own commit SHA. Post-write commit, content/blob, changed-path and branch read-back checked separately.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -5727,10 +5729,24 @@
       ],
       "disposition": "New upstream model and official hotfix delta; no qualifying independent Retail observations",
       "reason": "Read all five required v3 instructions/queue at immutable 31fab9f8b92582b8620343bb4a4d81ab4e15b068. New upstream commit delta: Rosenthaler WoW-AH-Analyzer b2ce24d4 (blob a44d6db3c10abf66a44ac485e970a954b0712b1b) changes its explicitly Forever model from required level to item level, estimates missing ilvl as req+5, and retains flags2 & 0x2000 exclusion (lines 65–78). Model ilvl 31–35 armor: Soul Dust 11083 x2–5 at 75%, Lesser Mystic Essence 11134 x1–2 at 20%, Small Glowing Shard 11138 x1 at 5%; these are code priors, not current Retail Warmaul measurements. Source cites copied Wowhead Forever Precision Bow ilvl27, 163 disenchants, rounded 76/18/6% for 10939/11083/11084 respectively; not independently verified original, no exact hits or total units, wrong flavor and not a target input. No inferred hit counts. Merchants_Eye 91f0a288 (blob e8a3c37a26ba2b03987e52139d7b6936fae8dee5) pre-Outland table and new DE.Able override concern UI/profession availability, not actual server eligibility, completed operations or independent study; uses base ID for current item level lookup, not verified held link. Do not import either model. Official Blizzard Dec 11 cumulative notes accessed through alternate news domain; published entries Dec 2/4/7/8/9/11 contain no target legacy disenchant, prospecting or milling adjustment; omission is not proof of no server-side change. Dec 11 Forever-only crafted raid Malleable Essence hotfix excluded. Owner issue delta since prior timestamp returned 0, incomplete_results=false (index/private coverage unknown). Fresh date-bounded named target searches produced markets and screened collector families; no independent qualifying target receipts or new supported per-operation means. T0053 done; no duplicate token row. No prices retained, no gameplay, no new evidence JSONL or changes to code, catalogue, production, releases or schedules."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://github.com/dobergit/ItemActions/commit/39ac426ff7157f54ba5ecb37cc5f0f792bfd7d28",
+        "https://github.com/dobergit/ItemActions/blob/39ac426ff7157f54ba5ecb37cc5f0f792bfd7d28/ItemActions.lua",
+        "https://github.com/dobergit/ItemActions/blob/39ac426ff7157f54ba5ecb37cc5f0f792bfd7d28/ItemActions.toc",
+        "https://github.com/robpaolella/bureaucracy-forever/commit/6a7deb7daa5f187b354ebd099de1b1d4e8b43216",
+        "https://github.com/robpaolella/bureaucracy-forever/commit/8bf6732e07d8c9047b04a11b3912c61240522125",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T01%3A45%3A00Z",
+        "https://github.com/Archydude/Craftonomics/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T01%3A45%3A00Z"
+      ],
+      "disposition": "New Forever-only initial addon and raid-routing delta; no qualifying original Retail cohort",
+      "reason": "Read all five v3 instructions and current legacy queue at immutable f7bea6908d18d2bf819fb3cc740e6401827a3630. New original source delta: dobergit ItemActions initial commit 39ac426f (author Cal), README explicitly Forever-only, TOC Interface 16001 version 0.1.0. Full initial diff shows DE menu eligibility uses weapon/armor class 2/4 and quality 2–4 plus spell knowledge, prospecting class 7 and >=5 items with Ore in name, milling class 7/subclass 9 and >=5; these are menu heuristics, not server-confirmed eligible item IDs, actual cast sizes or completed casts. No SavedVariables declared, no cast-result or loot event handlers, and README explicitly lists successful clicking and item-rule validation as outstanding. No target N/H/Q, zeros, conditional histograms, refunds or Retail eligibility; exclude this source. Related bureaucracy-forever 6a7deb7d and release merge 8bf6732e (Dec 14 02:04/02:18 UTC) change raid award routing and disenchant/bank recipient documentation; an award to a designated disenchanter is not a completed disenchant or material receipt. New global commit search since prior timestamp surfaced these changes, unrelated prospecting/milling projects, and no new target processing cohort; owner and Craftonomics issue delta returned empty (search coverage unknown). Date-bounded named web searches for Warmaul, Cobalt and Fel Iron produced no qualifying original cohort; market results excluded and no prices retained. T0053 remains done. No numerical fields advanced, no empty JSONL, no code, catalogue, production, schedule or release changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Only pursue new original published Retail target logs, genuine source-reported means, or exact held itemLink/receipt evidence; do not re-read these unchanged model revisions, the copied Forever Precision Bow vector, or the static profile/flag snapshots. Keep prior flag-word guard for Master, no code/schema changes. Do not reopen T0053.",
+  "next_concrete_step": "Wait for genuinely new published original target Retail logs, source-supported per-input/operation means or exact held itemLink/receipt evidence; do not repeat unchanged ItemActions or award-routing reviews. Reuse scoped catalogue decisions and keep T0053 closed.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -5739,15 +5755,17 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/Rosenthaler/WoW-AH-Analyzer/blob/b2ce24d4dc747b372cf0bff958c57c9d9e87a59a/wowah/disenchant.py#L3-L12",
-    "https://github.com/Rosenthaler/WoW-AH-Analyzer/blob/b2ce24d4dc747b372cf0bff958c57c9d9e87a59a/wowah/disenchant.py#L39-L78",
-    "https://github.com/MaddMind/Merchants_Eye/blob/91f0a2883ce30cb1d6b2e0dfffc948469aeb4b3e/Core/Services/Disenchant.lua#L118-L138",
-    "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T00%3A42%3A59Z"
+    "https://github.com/dobergit/ItemActions/commit/39ac426ff7157f54ba5ecb37cc5f0f792bfd7d28",
+    "https://github.com/dobergit/ItemActions/blob/39ac426ff7157f54ba5ecb37cc5f0f792bfd7d28/ItemActions.lua",
+    "https://github.com/dobergit/ItemActions/blob/39ac426ff7157f54ba5ecb37cc5f0f792bfd7d28/ItemActions.toc",
+    "https://github.com/robpaolella/bureaucracy-forever/commit/6a7deb7daa5f187b354ebd099de1b1d4e8b43216",
+    "https://github.com/robpaolella/bureaucracy-forever/commit/8bf6732e07d8c9047b04a11b3912c61240522125",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T01%3A45%3A00Z",
+    "https://github.com/Archydude/Craftonomics/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T01%3A45%3A00Z"
   ],
   "latest_run_source_date": "2026-12-14",
-  "latest_run": "Read all five required v3 instructions/queue at immutable 31fab9f8b92582b8620343bb4a4d81ab4e15b068. New upstream commit delta: Rosenthaler WoW-AH-Analyzer b2ce24d4 (blob a44d6db3c10abf66a44ac485e970a954b0712b1b) changes its explicitly Forever model from required level to item level, estimates missing ilvl as req+5, and retains flags2 & 0x2000 exclusion (lines 65–78). Model ilvl 31–35 armor: Soul Dust 11083 x2–5 at 75%, Lesser Mystic Essence 11134 x1–2 at 20%, Small Glowing Shard 11138 x1 at 5%; these are code priors, not current Retail Warmaul measurements. Source cites copied Wowhead Forever Precision Bow ilvl27, 163 disenchants, rounded 76/18/6% for 10939/11083/11084 respectively; not independently verified original, no exact hits or total units, wrong flavor and not a target input. No inferred hit counts. Merchants_Eye 91f0a288 (blob e8a3c37a26ba2b03987e52139d7b6936fae8dee5) pre-Outland table and new DE.Able override concern UI/profession availability, not actual server eligibility, completed operations or independent study; uses base ID for current item level lookup, not verified held link. Do not import either model. Official Blizzard Dec 11 cumulative notes accessed through alternate news domain; published entries Dec 2/4/7/8/9/11 contain no target legacy disenchant, prospecting or milling adjustment; omission is not proof of no server-side change. Dec 11 Forever-only crafted raid Malleable Essence hotfix excluded. Owner issue delta since prior timestamp returned 0, incomplete_results=false (index/private coverage unknown). Fresh date-bounded named target searches produced markets and screened collector families; no independent qualifying target receipts or new supported per-operation means. T0053 done; no duplicate token row. No prices retained, no gameplay, no new evidence JSONL or changes to code, catalogue, production, releases or schedules.",
+  "latest_run": "Read all five v3 instructions and current legacy queue at immutable f7bea6908d18d2bf819fb3cc740e6401827a3630. New original source delta: dobergit ItemActions initial commit 39ac426f (author Cal), README explicitly Forever-only, TOC Interface 16001 version 0.1.0. Full initial diff shows DE menu eligibility uses weapon/armor class 2/4 and quality 2–4 plus spell knowledge, prospecting class 7 and >=5 items with Ore in name, milling class 7/subclass 9 and >=5; these are menu heuristics, not server-confirmed eligible item IDs, actual cast sizes or completed casts. No SavedVariables declared, no cast-result or loot event handlers, and README explicitly lists successful clicking and item-rule validation as outstanding. No target N/H/Q, zeros, conditional histograms, refunds or Retail eligibility; exclude this source. Related bureaucracy-forever 6a7deb7d and release merge 8bf6732e (Dec 14 02:04/02:18 UTC) change raid award routing and disenchant/bank recipient documentation; an award to a designated disenchanter is not a completed disenchant or material receipt. New global commit search since prior timestamp surfaced these changes, unrelated prospecting/milling projects, and no new target processing cohort; owner and Craftonomics issue delta returned empty (search coverage unknown). Date-bounded named web searches for Warmaul, Cobalt and Fel Iron produced no qualifying original cohort; market results excluded and no prices retained. T0053 remains done. No numerical fields advanced, no empty JSONL, no code, catalogue, production, schedule or release changes.",
   "new_evidence_file_this_run": [],
-  "next": "Only pursue new original published Retail target logs, genuine source-reported means, or exact held itemLink/receipt evidence; do not re-read these unchanged model revisions, the copied Forever Precision Bow vector, or the static profile/flag snapshots. Keep prior flag-word guard for Master, no code/schema changes. Do not reopen T0053.",
+  "next": "Wait for genuinely new published original target Retail logs, source-supported per-input/operation means or exact held itemLink/receipt evidence; do not repeat unchanged ItemActions or award-routing reviews. Reuse scoped catalogue decisions and keep T0053 closed.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
