@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-14T04:44:28.640Z",
-  "status": "active_new_source_delta_no_qualifying_retail_receipts",
+  "updated_at": "2026-12-14T05:38:09.793Z",
+  "status": "active_new_derivative_schema_lead_no_qualifying_retail_receipts",
   "task_ids": [
     "T0047",
     "T0052",
@@ -20,19 +20,20 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/worldcodex",
-    "https://github.com/WorldCodex-Addon/WorldCodex/compare/8964d5180b13583cb89aa3adddf8ed4c49064c84...44b2c22367acecd92562b730df644e0a5239106c",
-    "https://github.com/WorldCodex-Addon/WorldCodex/blob/44b2c22367acecd92562b730df644e0a5239106c/Data/Community.lua",
-    "https://github.com/WorldCodex-Addon/WorldCodex/blob/44b2c22367acecd92562b730df644e0a5239106c/WorldCodex.toc",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T03%3A43%3A40Z"
+    "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/README.md",
+    "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/ForecastPolicy.lua#L80-L103",
+    "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/Runtime.lua#L9-L26",
+    "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/Disenchantry_Auctionator.toc",
+    "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/Forecast.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T04%3A44%3A28Z"
   ],
-  "numeric_summary": "New Forever WorldCodex snapshot: 61 vs 48 disenchant source rows, 13 added keys, one changed; not casts or qualifying target Retail observations.",
+  "numeric_summary": "Derived Forever sample consumer: key dimensions and N/H/Q/min/max fields verified; count acceptance 20..10000000 is a filter, not an observed denominator. No new target cohort or numeric baseline.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
   "preserved_prior_status_summary": "Previous status retained at blob 3de1d3a818b4f4688e412559a70a8e4a6e1b03ea; prior evidence and source ledger preserved.",
-  "verified_parent_sha": "1447d3677943f2071251c1b5ad8c49b92937aba2",
-  "verified_commit_sha": "1447d3677943f2071251c1b5ad8c49b92937aba2",
-  "commit_note": "Verified pre-write branch and owned status blob; file cannot self-reference its own commit SHA. Post-write commit/content/blob and changed paths checked separately.",
+  "verified_parent_sha": "c850e1e7b6c7d3118631c03d29e957814090da22",
+  "verified_commit_sha": "75133535327fbf4c5b19173463befd24cb07f714",
+  "commit_note": "Verified previous owned-status commit and exact blob, then checked branch-owned blob before write; this file cannot self-reference its own commit SHA. New commit/content/blob and changed paths verified after write separately.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -57,7 +58,8 @@
     "EnchantLens promotional gallery depicts export/filter controls but no authenticated operation cohort; exact Retail package download attempt failed DNS, implementation and export fields unverified. Do not infer rates/zeros from illustration or retry without a new access route.",
     "71423 exact rendered Wago target ItemSparse/brackets/selected bonus/scaling records now available via new retrieval route. Remaining: actual held itemLink and active scaling/quality, complete offset/required-level curve and cache/hotfix coverage, authenticated raw DB2, server eligibility/precedence and operation-level outcomes. No promotion to measured baseline.",
     "71423 offset/curve linkage and selected bonus definitions now read; exact itemLink activation and server selection remain unverified; 71401 equality applies only to selected rendered rows, not whole tables or all hotfixes.",
-    "Direct Retail XML and 71423 Wago flag cross-check: six TBC targets have Flags_0=0, Flags_1=0x2000; Forever external heuristic uses wrong word/bit relative to emulator enums. Current server no-DE meaning, live itemLink and actual eligibility are not established. XML source build/hotfix unknown; Master owns eligibility/schema decisions."
+    "Direct Retail XML and 71423 Wago flag cross-check: six TBC targets have Flags_0=0, Flags_1=0x2000; Forever external heuristic uses wrong word/bit relative to emulator enums. Current server no-DE meaning, live itemLink and actual eligibility are not established. XML source build/hotfix unknown; Master owns eligibility/schema decisions.",
+    "Disenchantry-Auctionator Forever derivative reads sample.count/materials.hits,total,min,max but cannot establish original producer completion/zero semantics, current Retail availability or actual target receipts. Mixed-flavor 1.3.8 original archive remains uninspected; no duplicate retry."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -5769,10 +5771,23 @@
       ],
       "disposition": "New Forever community snapshot delta; no target Retail cohort",
       "reason": "Read required README, evidence-format, mechanics, worker role and legacy queue at immutable 1447d3677943f2071251c1b5ad8c49b92937aba2. T0053 done. New upstream WorldCodex v1.3.2 Forever community snapshot, publisher Dec 13; tag v1.3.2-forever returned 422, so inspected upstream commit 44b2c22367acecd92562b730df644e0a5239106c (eight commits ahead of previously audited 8964d518). Exact Data/Community.lua blob bc3c8f967644504d37f0c7938e36d579732bc629 vs prior 541eaeece8b3e090223525ecb813faf8a486d938: 61 vs 48 source rows explicitly k=disenchant; 13 new source keys 14025,14173,15485,15932,2075,2582,281315,282064,4308,4576,5069,5242,6552; one changed existing key 2569, no removals. These are source-row counts, not casts; packed values not decoded as independent cohorts, nor release ZIP equivalence established. No DE rows contain any target IDs 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866; zero rows explicitly labelled prospect/prospecting/mill/milling (not zero game outcomes). TOC blob ca828f4b5616c70d9a67f36087ec0d08bd120824 declares interface 16001; publisher confirms Forever-only, exclude from Retail baseline. New target-name web discovery returned existing Cobalt comments, known collectors and unrelated market sources; no new qualifying target receipt. Owner issue delta since prior timestamp returned no results (coverage unknown). No target N/H/Q, output association, zero bins, conditional yield range/histogram, skill/spec, exact held itemLink, current eligibility or refunds established. No evidence JSONL, gameplay, prices, code, catalogue, production or schedule changes. EnchantLens/Disenchantry packages still uninspected; no blind retry."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/README.md",
+        "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/ForecastPolicy.lua#L80-L103",
+        "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/Runtime.lua#L9-L26",
+        "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/Disenchantry_Auctionator.toc",
+        "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/Forecast.lua",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T04%3A44%3A28Z"
+      ],
+      "disposition": "New derivative consumer schema verified; excluded from Retail numerical evidence",
+      "reason": "Read required README, evidence-format, mechanics, worker role and queue at immutable c850e1e7b6c7d3118631c03d29e957814090da22. New source route via GitHub repository search found proevilz/Disenchantry-Auctionator at 0e49ee8f60a522ba838311699093230de9301a46, a Forever-only auction scanner adapted from Disenchantry 1.3.3 (README blob 02a9930015e7854095d37e88a843a26e6f23b645; TOC interface 16001, blob e9ff994ca05582daa5130bbc09e1ab9282848782). This is an upstream derivative, NOT the uninspected mixed-flavor 1.3.8 ZIP. ForecastPolicy.lua blob 51f165a3433318753a9b0fef0d44d6d446c09a55 lines 80–103 proves its consumer keys samples by version:build:itemID:quality:baseItemLevel:classID:salvager-or-normal; absent fields default to 0 or empty string, not measured values. It reads sample.count and material hits,total,min,max; accepts count 20..10000000 and positive hits<=count, positive total, numeric min/max; computes conditional mean total/hits and hit percentage from these inputs. These are consumer acceptance thresholds and equations, not raw observed target values. Observed() explicitly rejects non-Forever; no zero-inclusive histogram, full itemLink, profession skill or spec in this key. Runtime.lua blob 70b719b31e626512f612d00d22b3f588881821ca reads optional original addon disenchantSamples without writing; no sample generation or complete original operation receipt provenance established by this consumer. Forecast.lua blob 7debd4d93baf92332241dd51814cae3891482350 explicitly uses pre-squish reference table and estimates; no modern transfer. Do not import its calculated percentages or conflate with original cohort. New route documents potentially useful export field names for original contributor data but no qualifying Retail observations. Dec 12 mixed-flavor release page previously reviewed, no new archive attempt. Target-name discovery returned prior Cobalt historical comments and Fel Iron reference pages; no independent new target receipt. Owner issue delta since 04:44:28Z empty (coverage unknown). No new association or actual N/H/Q/zeros/histogram/refunds/profile-linked means for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866; T0053 done. No evidence JSONL, gameplay, price retention, code, catalogue, release or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek new original Retail input-linked processing receipts or supported per-operation means; do not reweight unchanged WorldCodex snapshots or repeat package access failures without a new route. Keep T0053 closed and reuse scoped catalogue decisions.",
+  "next_concrete_step": "Seek new original Retail input-linked SavedVariables/export receipts or supported per-operation means; derivative Forever consumer provides field names only, not the original producer or Retail samples. Do not retry unchanged archive route or recatalogue cutoff sources. T0053 closed.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -5781,15 +5796,16 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/worldcodex",
-    "https://github.com/WorldCodex-Addon/WorldCodex/compare/8964d5180b13583cb89aa3adddf8ed4c49064c84...44b2c22367acecd92562b730df644e0a5239106c",
-    "https://github.com/WorldCodex-Addon/WorldCodex/blob/44b2c22367acecd92562b730df644e0a5239106c/Data/Community.lua",
-    "https://github.com/WorldCodex-Addon/WorldCodex/blob/44b2c22367acecd92562b730df644e0a5239106c/WorldCodex.toc",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T03%3A43%3A40Z"
+    "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/README.md",
+    "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/ForecastPolicy.lua#L80-L103",
+    "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/Runtime.lua#L9-L26",
+    "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/Disenchantry_Auctionator.toc",
+    "https://github.com/proevilz/Disenchantry-Auctionator/blob/0e49ee8f60a522ba838311699093230de9301a46/Disenchantry_Auctionator/Forecast.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T04%3A44%3A28Z"
   ],
-  "latest_run_source_date": "2026-12-13",
-  "latest_run": "Read required README, evidence-format, mechanics, worker role and legacy queue at immutable 1447d3677943f2071251c1b5ad8c49b92937aba2. T0053 done. New upstream WorldCodex v1.3.2 Forever community snapshot, publisher Dec 13; tag v1.3.2-forever returned 422, so inspected upstream commit 44b2c22367acecd92562b730df644e0a5239106c (eight commits ahead of previously audited 8964d518). Exact Data/Community.lua blob bc3c8f967644504d37f0c7938e36d579732bc629 vs prior 541eaeece8b3e090223525ecb813faf8a486d938: 61 vs 48 source rows explicitly k=disenchant; 13 new source keys 14025,14173,15485,15932,2075,2582,281315,282064,4308,4576,5069,5242,6552; one changed existing key 2569, no removals. These are source-row counts, not casts; packed values not decoded as independent cohorts, nor release ZIP equivalence established. No DE rows contain any target IDs 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866; zero rows explicitly labelled prospect/prospecting/mill/milling (not zero game outcomes). TOC blob ca828f4b5616c70d9a67f36087ec0d08bd120824 declares interface 16001; publisher confirms Forever-only, exclude from Retail baseline. New target-name web discovery returned existing Cobalt comments, known collectors and unrelated market sources; no new qualifying target receipt. Owner issue delta since prior timestamp returned no results (coverage unknown). No target N/H/Q, output association, zero bins, conditional yield range/histogram, skill/spec, exact held itemLink, current eligibility or refunds established. No evidence JSONL, gameplay, prices, code, catalogue, production or schedule changes. EnchantLens/Disenchantry packages still uninspected; no blind retry.",
+  "latest_run_source_date": "2026-12-14",
+  "latest_run": "Read required README, evidence-format, mechanics, worker role and queue at immutable c850e1e7b6c7d3118631c03d29e957814090da22. New source route via GitHub repository search found proevilz/Disenchantry-Auctionator at 0e49ee8f60a522ba838311699093230de9301a46, a Forever-only auction scanner adapted from Disenchantry 1.3.3 (README blob 02a9930015e7854095d37e88a843a26e6f23b645; TOC interface 16001, blob e9ff994ca05582daa5130bbc09e1ab9282848782). This is an upstream derivative, NOT the uninspected mixed-flavor 1.3.8 ZIP. ForecastPolicy.lua blob 51f165a3433318753a9b0fef0d44d6d446c09a55 lines 80–103 proves its consumer keys samples by version:build:itemID:quality:baseItemLevel:classID:salvager-or-normal; absent fields default to 0 or empty string, not measured values. It reads sample.count and material hits,total,min,max; accepts count 20..10000000 and positive hits<=count, positive total, numeric min/max; computes conditional mean total/hits and hit percentage from these inputs. These are consumer acceptance thresholds and equations, not raw observed target values. Observed() explicitly rejects non-Forever; no zero-inclusive histogram, full itemLink, profession skill or spec in this key. Runtime.lua blob 70b719b31e626512f612d00d22b3f588881821ca reads optional original addon disenchantSamples without writing; no sample generation or complete original operation receipt provenance established by this consumer. Forecast.lua blob 7debd4d93baf92332241dd51814cae3891482350 explicitly uses pre-squish reference table and estimates; no modern transfer. Do not import its calculated percentages or conflate with original cohort. New route documents potentially useful export field names for original contributor data but no qualifying Retail observations. Dec 12 mixed-flavor release page previously reviewed, no new archive attempt. Target-name discovery returned prior Cobalt historical comments and Fel Iron reference pages; no independent new target receipt. Owner issue delta since 04:44:28Z empty (coverage unknown). No new association or actual N/H/Q/zeros/histogram/refunds/profile-linked means for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866; T0053 done. No evidence JSONL, gameplay, price retention, code, catalogue, release or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek new original Retail input-linked processing receipts or supported per-operation means; do not reweight unchanged WorldCodex snapshots or repeat package access failures without a new route. Keep T0053 closed and reuse scoped catalogue decisions.",
+  "next": "Seek new original Retail input-linked SavedVariables/export receipts or supported per-operation means; derivative Forever consumer provides field names only, not the original producer or Retail samples. Do not retry unchanged archive route or recatalogue cutoff sources. T0053 closed.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
