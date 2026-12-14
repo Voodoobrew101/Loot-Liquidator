@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-14T09:41:38.643Z",
-  "status": "active_new_source_delta_no_qualifying_target_cohort",
+  "updated_at": "2026-12-14T10:46:03.203Z",
+  "status": "active_new_recorder_source_inspection_no_qualifying_target_cohort",
   "task_ids": [
     "T0047",
     "T0052",
@@ -20,20 +20,20 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://github.com/Archydude/Craftonomics/compare/b750f4265ce73bdf6e8906a3ff834ce9159ebadb...8c75f5ad0fb546bb12414ca83232f3295d5ade83",
-    "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/CHANGELOG.md",
-    "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/Processing.lua",
-    "https://www.curseforge.com/wow/addons/cellsheets",
-    "https://www.curseforge.com/wow/addons/cellsheets/files/10238256",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T08%3A45%3A14Z"
+    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/Core.lua#L117-L189",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Source.lua#L97-L180",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Database.lua#L204-L302",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Export.lua#L36-L65",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/MyLootHistory.toc",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T09%3A41%3A38Z"
   ],
-  "numeric_summary": "No new target numerical fields. Craftonomics 100% display is a disposal-route UI convention, not a measured probability. CellSheets 221 recipe updates are Forever recipe facts, not processing observations.",
+  "numeric_summary": "No newly verified target numerical fields; MyLootHistory source audit distinguishes positive received-item quantities and aggregate CSV tallies from completed operation-linked receipts.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Previous complete owned status preserved and exact-content verified at 202f92348217b7cb48a6f28a1e6b44c6403278e6, blob 9c93b21dcd3f8d7d51b0e544c7336b890b325717; prior evidence and ledger retained.",
-  "verified_parent_sha": "e5e053243af52aa6ccdbf0972d84b470dd7a9824",
-  "verified_commit_sha": "202f92348217b7cb48a6f28a1e6b44c6403278e6",
-  "commit_note": "Previous owned status exact content and blob verified at immutable prior commit and branch before update; current commit cannot self-reference; read back after write.",
+  "preserved_prior_status_summary": "Previous owned status verified byte-for-byte at 8b597c36b8b068d67195028ebc2d7d02c296d7c2 and branch, blob 4d79c9a60f1cf9369ab0bcc5c7a837641d8d6c48; prior evidence and full source ledger retained.",
+  "verified_parent_sha": "3aa7f55b9b7dae5d57b094f8496bc37fd2296076",
+  "verified_commit_sha": "8b597c36b8b068d67195028ebc2d7d02c296d7c2",
+  "commit_note": "Prior owned status verified against immutable commit and branch; current commit cannot self-reference; exact read-back after update.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -5838,10 +5838,23 @@
       ],
       "disposition": "New source delta and manual-sheet screen; no independent Retail numerical cohort",
       "reason": "Read required README, evidence-format, mechanics, worker role and queue at immutable e5e053243af52aa6ccdbf0972d84b470dd7a9824. T0053 remains done. New upstream Craftonomics 5.45.1–5.45.3 delta, three commits ahead of last reviewed b750f426; 373db6add5f89d8e8b43315ef8430ad5371abc94 (Dec 14 05:48:41Z) introduces 100% Sale rate display for Vendor/Disenchant recommendations, not observed processing hit chance, probability of successful disenchant, or actual sale sample. 8c75f5ad0fb546bb12414ca83232f3295d5ade83 (Dec 14 08:07:51Z) cleanup; full compare shows Processing.lua only removes unused ActiveCast accessor (4 deletions), current blob 85289f0034d3b6d962d97171de4d61135db56f78; Ledger.lua a2a817ffa22fc96d7afa8baf8d917f4da62a2b66 and SessionLog.lua 93439ab2800d98e041698150ed00aebc223da1ef remain identical to earlier audited 5.42.0. Prior zero-timer, omitted raw operation ID and arbitrary looted-gear DE linkage limitations remain, no package or live verification. New-to-ledger CellSheets project 1810753, 3.1.1212.1 Dec 12 file 10238256, supports Retail 12.1.7 and Forever 1.60.1; manual/formula sheets with bag quantity, external market prices and text sharing, not documented operation receipt collection. Its 221 recipe reagent updates are explicitly Forever and are recipe records, not casts. No shared original target sheet recovered; archive not inspected. Fresh exact-name discovery with historical/modern and market-excluding terms surfaced no qualifying independent original target cohort; owner issue delta since 08:45:14Z returned total_count=0, incomplete_results=false (private/index coverage unknown). No new output associations, completed N, H/Q, known zeros, conditional histogram/range, gross/net inputs/refunds, full held itemLink/eligibility, collection skill/spec/build/hotfix or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No evidence JSONL, prices, gameplay, code, catalogue, production, schedule or release changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/Core.lua#L117-L189",
+        "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Source.lua#L97-L180",
+        "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Database.lua#L204-L302",
+        "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Export.lua#L36-L65",
+        "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/MyLootHistory.toc",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T09%3A41%3A38Z"
+      ],
+      "disposition": "New pinned source audit of previously metadata-only collector; standalone loot export lacks operation linkage",
+      "reason": "Read required README, evidence-format, mechanics, worker role and queue at immutable 3aa7f55b9b7dae5d57b094f8496bc37fd2296076. T0053 done. Advanced a prior uninspected acquisition lead by examining MyLootHistory 2.10.1 author source at 2a32ab2081dd67595cf4ab114763f6dcbde7e97a (Dec 5 19:19:59Z). TOC blob 5402952f7fe8c7f8aafe74cedbd0a27dd49e19a5 declares 120107 and 16001 compatibility, not observation build. Core.lua e296f9bcb0037b372e9974c2cab989bda486e19d lines 117–189 records positive CHAT_MSG_LOOT item receipts, optional quest/zero-vendor-value filtering, not a successful processing-cast event. Source.lua 44dde5a3f59c1a7f6154238d6e6cb99f27127855 lines 97–180 derives generic loot-window source kind/id or chat-message kind, not consumed itemLink or operation ID. Database.lua 5c2a9146a937ad57d6829162ab693146472495cd lines 204–302 stores quantity, timestamp, session, zone, source and received-item variant where different; received link is not destroyed gear identity. Export.lua 3f0465140143765fb34f23876c3be8c6a0719020 lines 36–65 emits aggregate item ID, quality, quantity, source/character/zone tallies and first/last loot time, not per-operation linked outputs, zero bins, skill/spec, actual consumption or refunds. No original export or release ZIP inspected; these are source-code observations, not game measurements. A standalone export cannot establish target N/H/Q even if it lists target material IDs; independently linked operation data would be required. Fresh dated target-name searches returned already-reviewed Cobalt 180-ore comment and market/collector pages, no new independent cohort. Owner issue delta since 09:41:38Z returned no issues (coverage unknown). No new exact input/output association, completed N/H/Q, known zero, conditional range/histogram, gross/net inputs/refunds, exact held itemLink/current eligibility, collection skill/spec/build/hotfix or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No evidence JSONL, game operations, prices, code/schema, catalogue, production, schedule or release changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published original Retail operation-linked exports or supported means, including actual held itemLink/build, zero-inclusive counts and material totals. Do not repeat unchanged collector descriptions, failed archive routes or catalogue decisions. T0053 closed.",
+  "next_concrete_step": "Seek newly published original Retail operation-linked exports or supported means, exact held itemLink/build, zero-inclusive counts and material totals; MyLootHistory aggregate export alone is insufficient. Do not repeat unchanged collector descriptions, failed archive routes or catalogue decisions. T0053 closed.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -5850,16 +5863,16 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/Archydude/Craftonomics/compare/b750f4265ce73bdf6e8906a3ff834ce9159ebadb...8c75f5ad0fb546bb12414ca83232f3295d5ade83",
-    "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/CHANGELOG.md",
-    "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/Processing.lua",
-    "https://www.curseforge.com/wow/addons/cellsheets",
-    "https://www.curseforge.com/wow/addons/cellsheets/files/10238256",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T08%3A45%3A14Z"
+    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/Core.lua#L117-L189",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Source.lua#L97-L180",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Database.lua#L204-L302",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Export.lua#L36-L65",
+    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/MyLootHistory.toc",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T09%3A41%3A38Z"
   ],
   "latest_run_source_date": "2026-12-14",
-  "latest_run": "Read required README, evidence-format, mechanics, worker role and queue at immutable e5e053243af52aa6ccdbf0972d84b470dd7a9824. T0053 remains done. New upstream Craftonomics 5.45.1–5.45.3 delta, three commits ahead of last reviewed b750f426; 373db6add5f89d8e8b43315ef8430ad5371abc94 (Dec 14 05:48:41Z) introduces 100% Sale rate display for Vendor/Disenchant recommendations, not observed processing hit chance, probability of successful disenchant, or actual sale sample. 8c75f5ad0fb546bb12414ca83232f3295d5ade83 (Dec 14 08:07:51Z) cleanup; full compare shows Processing.lua only removes unused ActiveCast accessor (4 deletions), current blob 85289f0034d3b6d962d97171de4d61135db56f78; Ledger.lua a2a817ffa22fc96d7afa8baf8d917f4da62a2b66 and SessionLog.lua 93439ab2800d98e041698150ed00aebc223da1ef remain identical to earlier audited 5.42.0. Prior zero-timer, omitted raw operation ID and arbitrary looted-gear DE linkage limitations remain, no package or live verification. New-to-ledger CellSheets project 1810753, 3.1.1212.1 Dec 12 file 10238256, supports Retail 12.1.7 and Forever 1.60.1; manual/formula sheets with bag quantity, external market prices and text sharing, not documented operation receipt collection. Its 221 recipe reagent updates are explicitly Forever and are recipe records, not casts. No shared original target sheet recovered; archive not inspected. Fresh exact-name discovery with historical/modern and market-excluding terms surfaced no qualifying independent original target cohort; owner issue delta since 08:45:14Z returned total_count=0, incomplete_results=false (private/index coverage unknown). No new output associations, completed N, H/Q, known zeros, conditional histogram/range, gross/net inputs/refunds, full held itemLink/eligibility, collection skill/spec/build/hotfix or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No evidence JSONL, prices, gameplay, code, catalogue, production, schedule or release changes.",
+  "latest_run": "Read required README, evidence-format, mechanics, worker role and queue at immutable 3aa7f55b9b7dae5d57b094f8496bc37fd2296076. T0053 done. Advanced a prior uninspected acquisition lead by examining MyLootHistory 2.10.1 author source at 2a32ab2081dd67595cf4ab114763f6dcbde7e97a (Dec 5 19:19:59Z). TOC blob 5402952f7fe8c7f8aafe74cedbd0a27dd49e19a5 declares 120107 and 16001 compatibility, not observation build. Core.lua e296f9bcb0037b372e9974c2cab989bda486e19d lines 117–189 records positive CHAT_MSG_LOOT item receipts, optional quest/zero-vendor-value filtering, not a successful processing-cast event. Source.lua 44dde5a3f59c1a7f6154238d6e6cb99f27127855 lines 97–180 derives generic loot-window source kind/id or chat-message kind, not consumed itemLink or operation ID. Database.lua 5c2a9146a937ad57d6829162ab693146472495cd lines 204–302 stores quantity, timestamp, session, zone, source and received-item variant where different; received link is not destroyed gear identity. Export.lua 3f0465140143765fb34f23876c3be8c6a0719020 lines 36–65 emits aggregate item ID, quality, quantity, source/character/zone tallies and first/last loot time, not per-operation linked outputs, zero bins, skill/spec, actual consumption or refunds. No original export or release ZIP inspected; these are source-code observations, not game measurements. A standalone export cannot establish target N/H/Q even if it lists target material IDs; independently linked operation data would be required. Fresh dated target-name searches returned already-reviewed Cobalt 180-ore comment and market/collector pages, no new independent cohort. Owner issue delta since 09:41:38Z returned no issues (coverage unknown). No new exact input/output association, completed N/H/Q, known zero, conditional range/histogram, gross/net inputs/refunds, exact held itemLink/current eligibility, collection skill/spec/build/hotfix or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No evidence JSONL, game operations, prices, code/schema, catalogue, production, schedule or release changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek newly published original Retail operation-linked exports or supported means, including actual held itemLink/build, zero-inclusive counts and material totals. Do not repeat unchanged collector descriptions, failed archive routes or catalogue decisions. T0053 closed.",
+  "next": "Seek newly published original Retail operation-linked exports or supported means, exact held itemLink/build, zero-inclusive counts and material totals; MyLootHistory aggregate export alone is insufficient. Do not repeat unchanged collector descriptions, failed archive routes or catalogue decisions. T0053 closed.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
