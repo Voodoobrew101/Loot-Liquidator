@@ -1,8 +1,8 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-14T10:46:03.203Z",
-  "status": "active_new_recorder_source_inspection_no_qualifying_target_cohort",
+  "updated_at": "2026-12-14T11:41:06.686Z",
+  "status": "active_new_collector_source_audit_no_qualifying_target_cohort",
   "task_ids": [
     "T0047",
     "T0052",
@@ -20,20 +20,20 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/Core.lua#L117-L189",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Source.lua#L97-L180",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Database.lua#L204-L302",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Export.lua#L36-L65",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/MyLootHistory.toc",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T09%3A41%3A38Z"
+    "https://github.com/ttik3r/ForeverAuctionatorLedger/commit/cda92b9e3456a26df3994752c268a47faf246da2",
+    "https://github.com/ttik3r/ForeverAuctionatorLedger/blob/cda92b9e3456a26df3994752c268a47faf246da2/README.md",
+    "https://github.com/ttik3r/ForeverAuctionatorLedger/blob/cda92b9e3456a26df3994752c268a47faf246da2/ForeverAuctionatorLedger/ForeverAuctionatorLedger.toc",
+    "https://github.com/ttik3r/ForeverAuctionatorLedger/blob/cda92b9e3456a26df3994752c268a47faf246da2/ForeverAuctionatorLedger/Source/Ledger/Destroy.lua#L47-L153",
+    "https://github.com/orda13/WoW/commit/6dec666808a24df6853d98676b4bba3515b12685",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T10%3A46%3A03Z"
   ],
-  "numeric_summary": "No newly verified target numerical fields; MyLootHistory source audit distinguishes positive received-item quantities and aggregate CSV tallies from completed operation-linked receipts.",
+  "numeric_summary": "No new target numerical fields. ForeverAuctionatorLedger drops empty outcomes and groups DE without armor/weapon; LevelingLedger endpoint valuation is a reference model, not a measured mean.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "Previous owned status verified byte-for-byte at 8b597c36b8b068d67195028ebc2d7d02c296d7c2 and branch, blob 4d79c9a60f1cf9369ab0bcc5c7a837641d8d6c48; prior evidence and full source ledger retained.",
-  "verified_parent_sha": "3aa7f55b9b7dae5d57b094f8496bc37fd2296076",
-  "verified_commit_sha": "8b597c36b8b068d67195028ebc2d7d02c296d7c2",
-  "commit_note": "Prior owned status verified against immutable commit and branch; current commit cannot self-reference; exact read-back after update.",
+  "preserved_prior_status_summary": "Previous owned status verified exact content and blob 37fe8c5aa7ca1084390f54198e9e65c3b790192a at 8dda17f6fffc36de1892cd10ec6c024819a7ecab and current branch; full prior source ledger retained.",
+  "verified_parent_sha": "a4136ea29e30248775354adcac471b0a74587d1d",
+  "verified_commit_sha": "8dda17f6fffc36de1892cd10ec6c024819a7ecab",
+  "commit_note": "Last owned commit verified against immutable and branch content before update. Current commit SHA cannot self-reference; exact read-back performed after write.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -5851,10 +5851,23 @@
       ],
       "disposition": "New pinned source audit of previously metadata-only collector; standalone loot export lacks operation linkage",
       "reason": "Read required README, evidence-format, mechanics, worker role and queue at immutable 3aa7f55b9b7dae5d57b094f8496bc37fd2296076. T0053 done. Advanced a prior uninspected acquisition lead by examining MyLootHistory 2.10.1 author source at 2a32ab2081dd67595cf4ab114763f6dcbde7e97a (Dec 5 19:19:59Z). TOC blob 5402952f7fe8c7f8aafe74cedbd0a27dd49e19a5 declares 120107 and 16001 compatibility, not observation build. Core.lua e296f9bcb0037b372e9974c2cab989bda486e19d lines 117–189 records positive CHAT_MSG_LOOT item receipts, optional quest/zero-vendor-value filtering, not a successful processing-cast event. Source.lua 44dde5a3f59c1a7f6154238d6e6cb99f27127855 lines 97–180 derives generic loot-window source kind/id or chat-message kind, not consumed itemLink or operation ID. Database.lua 5c2a9146a937ad57d6829162ab693146472495cd lines 204–302 stores quantity, timestamp, session, zone, source and received-item variant where different; received link is not destroyed gear identity. Export.lua 3f0465140143765fb34f23876c3be8c6a0719020 lines 36–65 emits aggregate item ID, quality, quantity, source/character/zone tallies and first/last loot time, not per-operation linked outputs, zero bins, skill/spec, actual consumption or refunds. No original export or release ZIP inspected; these are source-code observations, not game measurements. A standalone export cannot establish target N/H/Q even if it lists target material IDs; independently linked operation data would be required. Fresh dated target-name searches returned already-reviewed Cobalt 180-ore comment and market/collector pages, no new independent cohort. Owner issue delta since 09:41:38Z returned no issues (coverage unknown). No new exact input/output association, completed N/H/Q, known zero, conditional range/histogram, gross/net inputs/refunds, exact held itemLink/current eligibility, collection skill/spec/build/hotfix or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No evidence JSONL, game operations, prices, code/schema, catalogue, production, schedule or release changes."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://github.com/ttik3r/ForeverAuctionatorLedger/commit/cda92b9e3456a26df3994752c268a47faf246da2",
+        "https://github.com/ttik3r/ForeverAuctionatorLedger/blob/cda92b9e3456a26df3994752c268a47faf246da2/README.md",
+        "https://github.com/ttik3r/ForeverAuctionatorLedger/blob/cda92b9e3456a26df3994752c268a47faf246da2/ForeverAuctionatorLedger/ForeverAuctionatorLedger.toc",
+        "https://github.com/ttik3r/ForeverAuctionatorLedger/blob/cda92b9e3456a26df3994752c268a47faf246da2/ForeverAuctionatorLedger/Source/Ledger/Destroy.lua#L47-L153",
+        "https://github.com/orda13/WoW/commit/6dec666808a24df6853d98676b4bba3515b12685",
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T10%3A46%3A03Z"
+      ],
+      "disposition": "New pinned recorder source; Forever-only and positive-result retention; reference model delta not a measurement",
+      "reason": "Read all five required v3 files and queue at immutable a4136ea29e30248775354adcac471b0a74587d1d; current README says cutoff catalogue closed, reuse decisions; T0053 done. New commit-search lead ForeverAuctionatorLedger FAL-490, cda92b9e3456a26df3994752c268a47faf246da2 (Dec 14 10:22:58Z), README explicitly Forever and TOC 16001 (0.1.5; not observation build). Destroy.lua blob b402d35e5ad58fa99cf34d490f032c3a8ea0e4a8 lines 47–153 documents/stores timestamp, method, srcItemID, srcQty, merged positive material itemID/qty, character and optional quality/ilvl for DE. Line 109 explicitly drops empty result lists; therefore retained row count is not guaranteed all completed operations and cannot establish zero-output counts. DE grouping key quality + 5-ilvl band omits armor/weapon; tally range is per source unit, not per operation when srcQty>1. Retention 365 days or last 200 per key and minimum 5 records for measured model are code policy, not observed sample sizes. Nominal D.BATCH values 1/5/5 and five-second linking window are constants, not verified actual consumption/refunds or receipt linkage. No saved player cohort, capture event audit or package equivalence verified; exclude Forever records from Retail. New LevelingLedger commit 6dec666808a24df6853d98676b4bba3515b12685 (Dec 14 07:11:39Z) changes Forever reference valuation from midpoint to lower/upper count endpoints because distribution unknown; neither is measured mean; no source rows or rates admitted. Fresh dated target name and collector discovery returned previously screened source families, no new independent target cohort. Owner issue delta since 10:46:03Z total_count=0, incomplete_results=false (coverage unknown). No new exact target associations, N/H/Q, zeros, conditional histograms, gross/net consumption/refunds, held itemLink/current eligibility or collection skill/spec/build/hotfix for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No evidence JSONL, prices, gameplay, code, catalogue, production, releases or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published original Retail operation-linked exports or supported means, exact held itemLink/build, zero-inclusive counts and material totals; MyLootHistory aggregate export alone is insufficient. Do not repeat unchanged collector descriptions, failed archive routes or catalogue decisions. T0053 closed.",
+  "next_concrete_step": "Seek new original Retail operation-linked receipts or source-supported means with known profile and exact held itemLink; prioritize zero-inclusive denominators, output quantities and actual input/refund evidence. Do not count ForeverAuctionatorLedger positive-only rows as complete casts or repeat unchanged collector reviews. T0053 done.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -5863,16 +5876,16 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/Core.lua#L117-L189",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Source.lua#L97-L180",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Database.lua#L204-L302",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/data/Export.lua#L36-L65",
-    "https://github.com/RustyDaemon/MyLootHistory/blob/2a32ab2081dd67595cf4ab114763f6dcbde7e97a/MyLootHistory.toc",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T09%3A41%3A38Z"
+    "https://github.com/ttik3r/ForeverAuctionatorLedger/commit/cda92b9e3456a26df3994752c268a47faf246da2",
+    "https://github.com/ttik3r/ForeverAuctionatorLedger/blob/cda92b9e3456a26df3994752c268a47faf246da2/README.md",
+    "https://github.com/ttik3r/ForeverAuctionatorLedger/blob/cda92b9e3456a26df3994752c268a47faf246da2/ForeverAuctionatorLedger/ForeverAuctionatorLedger.toc",
+    "https://github.com/ttik3r/ForeverAuctionatorLedger/blob/cda92b9e3456a26df3994752c268a47faf246da2/ForeverAuctionatorLedger/Source/Ledger/Destroy.lua#L47-L153",
+    "https://github.com/orda13/WoW/commit/6dec666808a24df6853d98676b4bba3515b12685",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T10%3A46%3A03Z"
   ],
   "latest_run_source_date": "2026-12-14",
-  "latest_run": "Read required README, evidence-format, mechanics, worker role and queue at immutable 3aa7f55b9b7dae5d57b094f8496bc37fd2296076. T0053 done. Advanced a prior uninspected acquisition lead by examining MyLootHistory 2.10.1 author source at 2a32ab2081dd67595cf4ab114763f6dcbde7e97a (Dec 5 19:19:59Z). TOC blob 5402952f7fe8c7f8aafe74cedbd0a27dd49e19a5 declares 120107 and 16001 compatibility, not observation build. Core.lua e296f9bcb0037b372e9974c2cab989bda486e19d lines 117–189 records positive CHAT_MSG_LOOT item receipts, optional quest/zero-vendor-value filtering, not a successful processing-cast event. Source.lua 44dde5a3f59c1a7f6154238d6e6cb99f27127855 lines 97–180 derives generic loot-window source kind/id or chat-message kind, not consumed itemLink or operation ID. Database.lua 5c2a9146a937ad57d6829162ab693146472495cd lines 204–302 stores quantity, timestamp, session, zone, source and received-item variant where different; received link is not destroyed gear identity. Export.lua 3f0465140143765fb34f23876c3be8c6a0719020 lines 36–65 emits aggregate item ID, quality, quantity, source/character/zone tallies and first/last loot time, not per-operation linked outputs, zero bins, skill/spec, actual consumption or refunds. No original export or release ZIP inspected; these are source-code observations, not game measurements. A standalone export cannot establish target N/H/Q even if it lists target material IDs; independently linked operation data would be required. Fresh dated target-name searches returned already-reviewed Cobalt 180-ore comment and market/collector pages, no new independent cohort. Owner issue delta since 09:41:38Z returned no issues (coverage unknown). No new exact input/output association, completed N/H/Q, known zero, conditional range/histogram, gross/net inputs/refunds, exact held itemLink/current eligibility, collection skill/spec/build/hotfix or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No evidence JSONL, game operations, prices, code/schema, catalogue, production, schedule or release changes.",
+  "latest_run": "Read all five required v3 files and queue at immutable a4136ea29e30248775354adcac471b0a74587d1d; current README says cutoff catalogue closed, reuse decisions; T0053 done. New commit-search lead ForeverAuctionatorLedger FAL-490, cda92b9e3456a26df3994752c268a47faf246da2 (Dec 14 10:22:58Z), README explicitly Forever and TOC 16001 (0.1.5; not observation build). Destroy.lua blob b402d35e5ad58fa99cf34d490f032c3a8ea0e4a8 lines 47–153 documents/stores timestamp, method, srcItemID, srcQty, merged positive material itemID/qty, character and optional quality/ilvl for DE. Line 109 explicitly drops empty result lists; therefore retained row count is not guaranteed all completed operations and cannot establish zero-output counts. DE grouping key quality + 5-ilvl band omits armor/weapon; tally range is per source unit, not per operation when srcQty>1. Retention 365 days or last 200 per key and minimum 5 records for measured model are code policy, not observed sample sizes. Nominal D.BATCH values 1/5/5 and five-second linking window are constants, not verified actual consumption/refunds or receipt linkage. No saved player cohort, capture event audit or package equivalence verified; exclude Forever records from Retail. New LevelingLedger commit 6dec666808a24df6853d98676b4bba3515b12685 (Dec 14 07:11:39Z) changes Forever reference valuation from midpoint to lower/upper count endpoints because distribution unknown; neither is measured mean; no source rows or rates admitted. Fresh dated target name and collector discovery returned previously screened source families, no new independent target cohort. Owner issue delta since 10:46:03Z total_count=0, incomplete_results=false (coverage unknown). No new exact target associations, N/H/Q, zeros, conditional histograms, gross/net consumption/refunds, held itemLink/current eligibility or collection skill/spec/build/hotfix for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. No evidence JSONL, prices, gameplay, code, catalogue, production, releases or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Seek newly published original Retail operation-linked exports or supported means, exact held itemLink/build, zero-inclusive counts and material totals; MyLootHistory aggregate export alone is insufficient. Do not repeat unchanged collector descriptions, failed archive routes or catalogue decisions. T0053 closed.",
+  "next": "Seek new original Retail operation-linked receipts or source-supported means with known profile and exact held itemLink; prioritize zero-inclusive denominators, output quantities and actual input/refund evidence. Do not count ForeverAuctionatorLedger positive-only rows as complete casts or repeat unchanged collector reviews. T0053 done.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
