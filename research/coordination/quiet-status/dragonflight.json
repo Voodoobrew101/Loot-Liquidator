@@ -2,7 +2,7 @@
   "role": "dragonflight",
   "agent": "dragonflight",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-14T23:26:02.579Z",
+  "updated_at": "2026-12-15T00:48:28.650Z",
   "status": "active_no_independent_cohort",
   "task_ids": [
     "T0020",
@@ -24,16 +24,18 @@
   "current_run_evidence_file": null,
   "evidence_file": null,
   "source_links": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T22%3A31%3A52Z",
-    "https://github.com/Archydude/Craftonomics/issues?q=is%3Aissue+created%3A%3E%3D2026-12-12",
-    "https://www.curseforge.com/wow/addons/craftonomics/files/10298693",
-    "https://www.wowhead.com/ptr/spell=374627/dragon-isles-prospecting",
-    "https://www.reddit.com/r/woweconomy/comments/1rtqxbr/any_prospecting_sheet_out_there/",
-    "https://www.reddit.com/r/woweconomy/comments/1r82g3l/prospecting_and_milling_value/",
-    "https://firestorm-servers.com/en/news/dev/628"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T23%3A26%3A02Z",
+    "https://github.com/Archydude/Craftonomics/compare/373db6add5f89d8e8b43315ef8430ad5371abc94...8c75f5ad0fb546bb12414ca83232f3295d5ade83",
+    "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/Processing.lua",
+    "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/LedgerWindow.lua",
+    "https://www.curseforge.com/wow/addons/anvilbook-export",
+    "https://www.wowhead.com/ptr-2/spell%3D374627/dragon-isles-prospecting",
+    "https://www.wowhead.com/ptr-2/item%3D191467/bubble-poppy",
+    "https://www.wowhead.com/ptr-2/item%3D191464/saxifrage",
+    "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight"
   ],
-  "verified_parent_sha": "6aa16e651eeaeba365a9378d77b9050f124fed07",
-  "verified_commit_sha": "6aa16e651eeaeba365a9378d77b9050f124fed07",
+  "verified_parent_sha": "45d9fda7a2db93c04b22d6574c904608ef78a122",
+  "verified_commit_sha": "45d9fda7a2db93c04b22d6574c904608ef78a122",
   "commit_sha_scope": "Verified pre-write branch head; own status commit SHA cannot be embedded. Post-write read-back checked separately.",
   "blockers": [
     "No new independent R1 Draconium 189143, ranked Bubble Poppy 191467 or Saxifrage 191464 completed-operation ledger.",
@@ -9541,13 +9543,38 @@
       "findings": "5.45.3 (Dec 14, 2026, file 10298693) documents AH UI polish and helper consolidation, not player processing measurements. Prior 5.42.0 capture lead remains a potential route only; no fresh public issue payload. Indexed ore result is existing Bugy cumulative study; older Reddit discussion concerns TWW/Midnight or unspecified ores, and Firestorm is private-server gathering, not Retail processing. Recent search and owner intake yielded no new independent DF cohort.",
       "limits": "Release package not inspected; documentation alone cannot establish capture correctness. Unindexed/private logs and original held workbooks not acquired. No measured casts, output totals/hits, refunds, zeros, histogram, profile or build verified. No build/runtime validation; search index coverage incomplete.",
       "new_independent_cohorts": 0
+    },
+    {
+      "at": "2026-12-15T00:48:28.650Z",
+      "scope": "Fresh owner-intake delta; source-level follow-up of 5.45.3 previously documented release, not a repeated release-note screen; new-publication queries for open ranked ore/herb gaps.",
+      "whereLooked": [
+        "Owner issues updated >=2026-12-14T23:26:02Z (0 results)",
+        "Craftonomics latest commit list and exact 5.45.2→5.45.3 source compare",
+        "Recent Draconium prospecting casts; Bubble Poppy milling spreadsheet; Saxifrage milling logs",
+        "Recent Serevite export; Prismatic Ore data; Khaz'gorite Reddit processing results",
+        "Recent public processing ledger/export searches; Anvilbook source listing and client scope"
+      ],
+      "source_links": [
+        "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T23%3A26%3A02Z",
+        "https://github.com/Archydude/Craftonomics/compare/373db6add5f89d8e8b43315ef8430ad5371abc94...8c75f5ad0fb546bb12414ca83232f3295d5ade83",
+        "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/Processing.lua",
+        "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/LedgerWindow.lua",
+        "https://www.curseforge.com/wow/addons/anvilbook-export",
+        "https://www.wowhead.com/ptr-2/spell%3D374627/dragon-isles-prospecting",
+        "https://www.wowhead.com/ptr-2/item%3D191467/bubble-poppy",
+        "https://www.wowhead.com/ptr-2/item%3D191464/saxifrage",
+        "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight"
+      ],
+      "findings": "Craftonomics 5.45.3 commit 8c75f5ad0fb546bb12414ca83232f3295d5ade83 (2026-12-14) compared with 5.45.2. Processing.lua removes ActiveCast accessor only; Ledger.lua, Results.lua and SessionLog.lua unchanged in compare. LedgerWindow.lua relevant export diff changes KIND_SHORT and UI constants, no new processing export fields observed. Prior transient operationID, refund/profile and zero-capture limitations therefore not resolved by this delta. Anvilbook 0.8.1 Nov 11 explicitly Forever 1.60.1; excludes its DE recorder from Retail DF. Indexed ore results duplicate Bugy, and AzureoO herb comments/leveling tables are already historical qualitative/reference leads; no new original numerical payload. Owner intake delta empty.",
+      "limits": "Compare source code only, no full distributed ZIP or live execution, GitHub tags endpoint rejected and not used for release verification. No independent player payload, held workbook access, measured casts, output hits/units, refunds, zeros, histogram, skill/spec/build; search indexes incomplete. No build/runtime validation.",
+      "new_independent_cohorts": 0
     }
   ],
-  "next_concrete_step": "Check new consented player export or original publicly accessible study only when a new lead appears; inspect stage-separated operation IDs, refunds, ranked outputs and zero outcomes before adding evidence. Do not repeat exhausted historical source or release-documentation searches without a material delta.",
+  "next_concrete_step": "Inspect a genuinely new consented player payload or original published stage-separated ledger when available; verify actual operation IDs/zero rows, refunds, ranks and sample profile/build. Do not repeat the exhausted calculator or release-documentation searches without a material change.",
   "validation": {
     "status_json_parsed": true,
-    "previous_search_history_preserved": 529,
-    "new_search_entry_count": 530,
+    "previous_search_history_preserved": 530,
+    "new_search_entry_count": 531,
     "evidence_jsonl_written": false,
     "production_validation_performed": false
   },
@@ -9556,10 +9583,10 @@
   "release_performed": false,
   "new_source_reported_numeric_rows": 0,
   "identity_corrections": [],
-  "backlog_triage": "No new independent cohort or correction; workbook lead held as unverified calculator provenance, not a new measured baseline. Known beta and video not repeated; gathering and TWW excluded.",
+  "backlog_triage": "No new measured source or identity correction. Historical aliases not retranscribed; Forever-only Anvilbook excluded. Craftonomics source delta is provenance context only.",
   "current_run_context_checks": [
-    "Read current branch README, evidence-format, mechanics, worker role and queue; six open Dragonflight tasks retained.",
-    "Owner intake delta and new Craftonomics issue search empty; fresh release/publication screen found no source-original operation ledger."
+    "Read refreshed branch README, evidence-format, mechanics, worker role and queue; six open DF tasks.",
+    "Owner intake delta empty; source compare of latest Craftonomics release inspected; fresh indexed named-item publication searches found no new original cohort."
   ],
   "pipeline_catalogue_receipt": {
     "path": "research/coordination/backlog-catalogue-20261120.json",
@@ -9575,28 +9602,28 @@
     "scope": "Historical receipt retained; not re-inspected this run. Required README confirms cutoff catalogue is complete."
   },
   "last_search_review": {
-    "at": "2026-12-14T23:26:02.579Z",
-    "scope": "Fresh publication/intake delta and newly released capture-tool provenance; no cutoff recatalogue or repeat workbook retrieval.",
+    "at": "2026-12-15T00:48:28.650Z",
+    "scope": "Fresh owner-intake delta; source-level follow-up of 5.45.3 previously documented release, not a repeated release-note screen; new-publication queries for open ranked ore/herb gaps.",
     "whereLooked": [
-      "Owner GitHub issues updated >=2026-12-14T22:31:52Z (0 results)",
-      "Craftonomics GitHub issues created >=2026-12-12 (0 results)",
-      "Recent Draconium casts excluding Bugy/Xenastro; ranked ore prospecting data",
-      "Recent Saxifrage milling results/player exports and Bubble Poppy/Hochenblume workbook data",
-      "Recent Dragonflight processing ledger CSV excluding Craftonomics",
-      "Recent r/woweconomy and Blizzard forum prospecting/milling results",
-      "Craftonomics 5.45.3 December 14 release note; direct author documentation"
+      "Owner issues updated >=2026-12-14T23:26:02Z (0 results)",
+      "Craftonomics latest commit list and exact 5.45.2→5.45.3 source compare",
+      "Recent Draconium prospecting casts; Bubble Poppy milling spreadsheet; Saxifrage milling logs",
+      "Recent Serevite export; Prismatic Ore data; Khaz'gorite Reddit processing results",
+      "Recent public processing ledger/export searches; Anvilbook source listing and client scope"
     ],
     "source_links": [
-      "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T22%3A31%3A52Z",
-      "https://github.com/Archydude/Craftonomics/issues?q=is%3Aissue+created%3A%3E%3D2026-12-12",
-      "https://www.curseforge.com/wow/addons/craftonomics/files/10298693",
-      "https://www.wowhead.com/ptr/spell=374627/dragon-isles-prospecting",
-      "https://www.reddit.com/r/woweconomy/comments/1rtqxbr/any_prospecting_sheet_out_there/",
-      "https://www.reddit.com/r/woweconomy/comments/1r82g3l/prospecting_and_milling_value/",
-      "https://firestorm-servers.com/en/news/dev/628"
+      "https://github.com/Voodoobrew101/Loot-Liquidator/issues?q=is%3Aissue+updated%3A%3E%3D2026-12-14T23%3A26%3A02Z",
+      "https://github.com/Archydude/Craftonomics/compare/373db6add5f89d8e8b43315ef8430ad5371abc94...8c75f5ad0fb546bb12414ca83232f3295d5ade83",
+      "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/Processing.lua",
+      "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/LedgerWindow.lua",
+      "https://www.curseforge.com/wow/addons/anvilbook-export",
+      "https://www.wowhead.com/ptr-2/spell%3D374627/dragon-isles-prospecting",
+      "https://www.wowhead.com/ptr-2/item%3D191467/bubble-poppy",
+      "https://www.wowhead.com/ptr-2/item%3D191464/saxifrage",
+      "https://www.wow-professions.com/guides/dragon-isles-inscription-leveling-guide-dragonflight"
     ],
-    "findings": "5.45.3 (Dec 14, 2026, file 10298693) documents AH UI polish and helper consolidation, not player processing measurements. Prior 5.42.0 capture lead remains a potential route only; no fresh public issue payload. Indexed ore result is existing Bugy cumulative study; older Reddit discussion concerns TWW/Midnight or unspecified ores, and Firestorm is private-server gathering, not Retail processing. Recent search and owner intake yielded no new independent DF cohort.",
-    "limits": "Release package not inspected; documentation alone cannot establish capture correctness. Unindexed/private logs and original held workbooks not acquired. No measured casts, output totals/hits, refunds, zeros, histogram, profile or build verified. No build/runtime validation; search index coverage incomplete.",
+    "findings": "Craftonomics 5.45.3 commit 8c75f5ad0fb546bb12414ca83232f3295d5ade83 (2026-12-14) compared with 5.45.2. Processing.lua removes ActiveCast accessor only; Ledger.lua, Results.lua and SessionLog.lua unchanged in compare. LedgerWindow.lua relevant export diff changes KIND_SHORT and UI constants, no new processing export fields observed. Prior transient operationID, refund/profile and zero-capture limitations therefore not resolved by this delta. Anvilbook 0.8.1 Nov 11 explicitly Forever 1.60.1; excludes its DE recorder from Retail DF. Indexed ore results duplicate Bugy, and AzureoO herb comments/leveling tables are already historical qualitative/reference leads; no new original numerical payload. Owner intake delta empty.",
+    "limits": "Compare source code only, no full distributed ZIP or live execution, GitHub tags endpoint rejected and not used for release verification. No independent player payload, held workbook access, measured casts, output hits/units, refunds, zeros, histogram, skill/spec/build; search indexes incomplete. No build/runtime validation.",
     "new_independent_cohorts": 0
   },
   "held_source_lead": {
@@ -18468,5 +18495,33 @@
     "histogram": null,
     "baseline_admission": false,
     "limits": "Package and implementation delta not inspected; prior capture limitations remain."
+  },
+  "craftonomics_5453_source_delta": {
+    "classification": "Source-code-verified release delta; no observed Dragonflight cohort",
+    "version": "5.45.3",
+    "published": "2026-12-14",
+    "source_commit": "8c75f5ad0fb546bb12414ca83232f3295d5ade83",
+    "previous_review_commit": "373db6add5f89d8e8b43315ef8430ad5371abc94",
+    "source_links": [
+      "https://github.com/Archydude/Craftonomics/compare/373db6add5f89d8e8b43315ef8430ad5371abc94...8c75f5ad0fb546bb12414ca83232f3295d5ade83",
+      "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/Processing.lua",
+      "https://github.com/Archydude/Craftonomics/blob/8c75f5ad0fb546bb12414ca83232f3295d5ade83/LedgerWindow.lua"
+    ],
+    "findings": [
+      "Processing.lua removes ActiveCast accessor; no other diff in file.",
+      "Ledger.lua, Results.lua, SessionLog.lua absent from changed-path list.",
+      "LedgerWindow relevant export changes are UI/helper constant references, no new processing fields observed."
+    ],
+    "casts": null,
+    "castsWithDrop": null,
+    "totalQuantity": null,
+    "zeroOutcomes": null,
+    "histogram": null,
+    "skill": null,
+    "specialization": null,
+    "patch": null,
+    "build": null,
+    "baseline_admission": false,
+    "limits": "Source compare only, not distributed package or live capture validation."
   }
 }
