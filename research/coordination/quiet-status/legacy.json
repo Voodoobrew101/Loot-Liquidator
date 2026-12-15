@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-15T10:38:55.794Z",
+  "updated_at": "2026-12-15T11:39:10.234Z",
   "status": "active_no_new_qualifying_retail_cohort",
   "task_ids": [
     "T0047",
@@ -20,15 +20,17 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/thewowdb-companion/files/10294447",
-    "https://www.curseforge.com/wow/addons/thewowdb-companion/files/10320850"
+    "https://github.com/Vx1125/Nodewalker/commit/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc",
+    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/README.md",
+    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/Professions/Ledger.lua#L347-L505",
+    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/Professions/Ledger.lua#L510-L604"
   ],
-  "numeric_summary": "No new qualifying Retail measurements or supported means; version-specific publisher provenance only.",
+  "numeric_summary": "No new qualifying Retail measurements or supported means; new Forever ledger source audit separates lot aggregates, model expectations and missing receipts from true per-input operations.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "All 715 prior source-review entries retained; prior immutable blob matched b09f8b9c883ff75d07fc735022300e0a7213b295.",
-  "verified_parent_sha": "a58c89cf6f142e9851cfe07ce869794ec59a0f16",
-  "verified_commit_sha": "306b54d8e84db9400b7850a76ced015a496f78d5",
+  "preserved_prior_status_summary": "All 716 prior source-review entries retained; prior immutable blob matched 559dbe9947ba032777cb3a7f10e53599de81a7f4.",
+  "verified_parent_sha": "c1356301cefb5f07126cc424e5a7c97bfbe985e5",
+  "verified_commit_sha": "f75337aab89debddc80e9143d5753c1a4d8d183f",
   "commit_note": "Prior owned status read-back verified; current commit verified externally (cannot self-reference).",
   "backlog_triage": {
     "admitted": 0,
@@ -6118,6 +6120,17 @@
       ],
       "disposition": "New dated publisher release scope, Forever only; no independent Retail cohort",
       "reason": "Pinned all five required v3 documents/queue at a58c89cf6f142e9851cfe07ce869794ec59a0f16. TheWoWDB Companion publisher's Dec 14 file 10294447 (0.21.2) explicitly ships updated player-shared drop rates for Forever 1.60.1, not a Retail release; Dec 15 file 10320850 (0.21.9) indexed as Forever while Retail remains 0.20.3 dated Nov 23. Direct latest page inaccessible; ZIPs and raw player receipts uninspected. No new eligible Retail processing cohort, target 24995/36909/23424 N/H/Q, zeros, conditional histograms, refunds or skill/spec/build-specific outcome fields. Named target searches returned existing historical references and markets; T0053 done. No new JSONL or cutoff reassessment."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://github.com/Vx1125/Nodewalker/commit/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc",
+        "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/README.md",
+        "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/Professions/Ledger.lua#L347-L505",
+        "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/Professions/Ledger.lua#L510-L604"
+      ],
+      "disposition": "New post-cutoff original source audit of changed Nodewalker ledger; Forever-only, lot aggregation and heuristic bag attribution; no Retail cohort",
+      "reason": "Read five required v3 documents and current queue; pinned matching blobs at c1356301cefb5f07126cc424e5a7c97bfbe985e5. New Dec 14 20:36:56Z Nodewalker commit implements bag-delta disenchant ledger; README explicitly Forever interface 16001. Inspected original Ledger.lua blob 7d9ab6985d916aed1157be28dad8a4db2b7e82ab. Lines 347–374 count per purchase lot and aggregate table expectations separately; 394–505 link sent/succeeded events where known and aggregate recognized material quantities by lot. Missing loot increments miss on timeout/no recognized material, but a later sent event can clear pending; miss is NOT a measured zero yield. Lines 510–604 fallback attributes disappearing queued base IDs and material bag gains in temporal windows, can book losses even without a seen cast when gains follow, and can attribute multiple gains to one lot. Therefore lot.de is not a guaranteed independently verified completed-cast denominator, lot.got not item-specific per-hit histogram, and lot.exp model-only. No raw actual player receipts, build-linked input variants, source skill/spec, complete zero-inclusive rows or Retail target profile. New named searches for Warmaul, Cobalt and Fel Iron returned historical/market and previously screened source families; direct Live Warmaul tooltip repeats ilvl14 without accessible DE table; MoP Classic Fel Iron table explicitly excluded. No new independently grounded Retail associations, N/H/Q, zeros, conditional ranges/histograms, refunds or supported means for queued targets. T0053 remains done. No new JSONL or cutoff reassessment; no game experiments, code, prices, production or schedule changes. Source audit limited to pinned relevant modules; release archive and actual player export uninspected."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
@@ -6130,11 +6143,13 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/thewowdb-companion/files/10294447",
-    "https://www.curseforge.com/wow/addons/thewowdb-companion/files/10320850"
+    "https://github.com/Vx1125/Nodewalker/commit/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc",
+    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/README.md",
+    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/Professions/Ledger.lua#L347-L505",
+    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/Professions/Ledger.lua#L510-L604"
   ],
-  "latest_run_source_date": "2026-12-14/2026-12-15",
-  "latest_run": "Pinned all five required v3 documents/queue at a58c89cf6f142e9851cfe07ce869794ec59a0f16. TheWoWDB Companion publisher's Dec 14 file 10294447 (0.21.2) explicitly ships updated player-shared drop rates for Forever 1.60.1, not a Retail release; Dec 15 file 10320850 (0.21.9) indexed as Forever while Retail remains 0.20.3 dated Nov 23. Direct latest page inaccessible; ZIPs and raw player receipts uninspected. No new eligible Retail processing cohort, target 24995/36909/23424 N/H/Q, zeros, conditional histograms, refunds or skill/spec/build-specific outcome fields. Named target searches returned existing historical references and markets; T0053 done. No new JSONL or cutoff reassessment.",
+  "latest_run_source_date": "2026-12-14",
+  "latest_run": "Read five required v3 documents and current queue; pinned matching blobs at c1356301cefb5f07126cc424e5a7c97bfbe985e5. New Dec 14 20:36:56Z Nodewalker commit implements bag-delta disenchant ledger; README explicitly Forever interface 16001. Inspected original Ledger.lua blob 7d9ab6985d916aed1157be28dad8a4db2b7e82ab. Lines 347–374 count per purchase lot and aggregate table expectations separately; 394–505 link sent/succeeded events where known and aggregate recognized material quantities by lot. Missing loot increments miss on timeout/no recognized material, but a later sent event can clear pending; miss is NOT a measured zero yield. Lines 510–604 fallback attributes disappearing queued base IDs and material bag gains in temporal windows, can book losses even without a seen cast when gains follow, and can attribute multiple gains to one lot. Therefore lot.de is not a guaranteed independently verified completed-cast denominator, lot.got not item-specific per-hit histogram, and lot.exp model-only. No raw actual player receipts, build-linked input variants, source skill/spec, complete zero-inclusive rows or Retail target profile. New named searches for Warmaul, Cobalt and Fel Iron returned historical/market and previously screened source families; direct Live Warmaul tooltip repeats ilvl14 without accessible DE table; MoP Classic Fel Iron table explicitly excluded. No new independently grounded Retail associations, N/H/Q, zeros, conditional ranges/histograms, refunds or supported means for queued targets. T0053 remains done. No new JSONL or cutoff reassessment; no game experiments, code, prices, production or schedule changes. Source audit limited to pinned relevant modules; release archive and actual player export uninspected.",
   "new_evidence_file_this_run": [],
   "next": "Require genuinely new original target Retail operation receipts, independent per-input means or changed build/eligibility evidence; do not rescreen unchanged collector releases. Master archival decision needed near 1 MiB.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
