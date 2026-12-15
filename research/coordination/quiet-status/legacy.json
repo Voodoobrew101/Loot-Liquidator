@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-15T16:39:12.735Z",
+  "updated_at": "2026-12-15T17:43:54.136Z",
   "status": "active_no_new_qualifying_retail_cohort",
   "task_ids": [
     "T0047",
@@ -20,16 +20,20 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://github.com/poetac/wowgold/commit/2c1962c79a1b69e61daf135196e684e0d5e5b102",
-    "https://github.com/poetac/wowgold/blob/2c1962c79a1b69e61daf135196e684e0d5e5b102/research/tailoring-2026-12-14/data/forever_disenchant_observed.json",
-    "https://github.com/Nibbelz/NibbelzInstanceFarm/commit/bd0ce7ecb4b434bbff36903f7fb30c99c5bf5ffb"
+    "https://github.com/mcbisken/wow-gold-master/commit/77a374544f6ee18893db85aac1b716b914722358",
+    "https://github.com/mcbisken/wow-gold-master/blob/77a374544f6ee18893db85aac1b716b914722358/README.md",
+    "https://github.com/mcbisken/wow-gold-master/blob/77a374544f6ee18893db85aac1b716b914722358/GoldMaster/Modules/Prices.lua",
+    "https://github.com/aktalaybilisim/BagForever/commit/5d5510a52a1db39cdfe0d1861b2a78664997b81e",
+    "https://github.com/yannlugrin/Prorata_EPGP/commit/1bff760b2d2be4fed55e933f7dcb48caaa8bdaf6",
+    "https://github.com/Maupa47/GuildLedger/commit/182e2f64521b7f7959f946165c8323fd80ccfa82",
+    "https://github.com/poetac/wowgold/commit/24af2d4ab9048288aeae9eda5f959e4e74c12677"
   ],
-  "numeric_summary": "No new qualifying Retail measurements. Newly inspected Forever aggregate rows have rounded probabilities and conditional means, not raw hits/quantities or independent cohorts.",
+  "numeric_summary": "No qualifying new Retail measurements; source changes are simulated reference valuation, slot protection, loot routing or non-processing history.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "All 721 prior source-review entries retained from owned blob 2d9fd536ac3ac26fded5148b897ea74653b4e149.",
-  "verified_parent_sha": "700e74a2211662e133cf81f54ddb10ecff5c77df",
-  "verified_commit_sha": "cb1764e810eabc1e465214c2d2eb072a45f4afa9",
+  "preserved_prior_status_summary": "All 722 prior source-review entries retained from owned blob b1e29386999642beb60b223e988504a8e19436c5.",
+  "verified_parent_sha": "d58d2528cfaa8a69f070047168cfb91be2351f41",
+  "verified_commit_sha": "6d8da7c7a67e21989addc44a5a7e2223e09bf791",
   "commit_note": "Previous owned commit verified against current blob; this update is verified externally because a commit cannot self-reference.",
   "backlog_triage": {
     "admitted": 0,
@@ -6186,10 +6190,24 @@
       ],
       "disposition": "New Forever aggregate derivative and disappearing-item attribution fix; excluded from Retail",
       "reason": "Read all five required v3 instructions/queue on branch and verified matching file blobs at immutable 700e74a2211662e133cf81f54ddb10ecff5c77df. Dec 15 01:22Z wowgold 2c1962c7 corrects its Forever-only green 56–60 model using a derivative 31-input Wowhead aggregate JSON (blob 1ebb9b2cf9800e464896c4a9f168b55cdf50ff3c). Source rows [output ID, rounded probability, conditional mean, reported sample size]: 13864: [14344,.027,1,37],[16203,.27,1.4,37],[16204,.703,1.65,37]; 254123: [14344,.03,1,305],[16203,.226,1.62,305],[16204,.744,1.54,305]; 7057: [11135,.175,1.63,280],[11137,.782,1.45,280],[11139,.043,1,280]. No original receipt rows, per-output exact hits/totals, zeros, skill, build or verified independent overlap; no target 24995/36909/23424. Do not back-calculate exact hits or transfer Forever to Retail. New Nibbelz Instance Farm 1.4.7 bd0ce7ec README targets Forever despite mixed TOC interfaces. Farm.lua diff excludes disappearing potions from DE attribution using quality/class checks within 8s after sent or 4s after completed event; a disappearing gear item remains a heuristic, demo items synthetic. No published player export or package/live test. Fresh named target and post-cutoff searches returned known references and previously held WorthIt Patreon titles only. No new qualifying Retail N/H/Q, zero bins, histograms, identity, refunds or supported means. T0053 done. No JSONL or other changes; Master archival review needed near 1 MiB."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://github.com/mcbisken/wow-gold-master/commit/77a374544f6ee18893db85aac1b716b914722358",
+        "https://github.com/mcbisken/wow-gold-master/blob/77a374544f6ee18893db85aac1b716b914722358/README.md",
+        "https://github.com/mcbisken/wow-gold-master/blob/77a374544f6ee18893db85aac1b716b914722358/GoldMaster/Modules/Prices.lua",
+        "https://github.com/aktalaybilisim/BagForever/commit/5d5510a52a1db39cdfe0d1861b2a78664997b81e",
+        "https://github.com/yannlugrin/Prorata_EPGP/commit/1bff760b2d2be4fed55e933f7dcb48caaa8bdaf6",
+        "https://github.com/Maupa47/GuildLedger/commit/182e2f64521b7f7959f946165c8323fd80ccfa82",
+        "https://github.com/poetac/wowgold/commit/24af2d4ab9048288aeae9eda5f959e4e74c12677"
+      ],
+      "disposition": "New source deltas; no qualifying original Retail processing cohort",
+      "reason": "Read required README, evidence-format, mechanics, worker and queue pinned at d58d2528cfaa8a69f070047168cfb91be2351f41. New Dec 15 commits not present in owned ledger: GoldMaster 77a37454 README identifies Forever 1.60.1/interface 16001 and simulated testing only; classic reference table with stated one-Nexus-Crystal epic adjustment, other bands uncertain. Prices.lua blob 2d7643740ba7cc9e9d91221895ab7e9d152f2637 uses quality/ilvl/class lookup and Enchanting skill-line 333 gate, not completed spell observations or actual skill thresholds. No Retail eligibility/rates. BagForever 5d5510a5 adds user-reserved slot guard for DE spell 13262; blocked click is not a completed zero-yield cast. Prorata EPGP 1bff760b and GuildLedger 182e2f64 changes record or route raid loot awards to disenchanters, not destruction receipts. wowgold 24af2d4a uses actual Forever dungeon roll/award counts and local addon history to revise future estimates; not input-linked disenchant yield observations; original local files not inspected. Named post-cutoff Warmaul Legplates, Cobalt and Fel Iron web searches and fresh public commit searches returned known collectors/reference families, unrelated market data or the above nonqualifying deltas. No new target Retail IDs, N/H/Q, zero bins, conditional histograms, skill/spec/build/hotfix or refund data. T0053 done. No evidence JSONL; no game actions, prices, code, catalogue, PR, release or schedule changes. Preserve prior 722 entries; Master archive decision needed before 1 MiB."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published original Retail input-linked receipts or supported per-input/operation means for 24995/25003/30364/36909/23424/36910/13866; require flavor/build, completion and refund semantics. No repeat of Forever derivatives or inaccessible WorthIt titles. Master archival decision needed before status exceeds 1 MiB.",
+  "next_concrete_step": "Seek newly published original Retail item-linked completion/loot receipts or supported per-input/operation means for 24995/25003/30364/36909/23424/36910/13866, including zero/refund semantics and flavor/build. Avoid repeat of known non-processing collectors. Master archival decision needed before status exceeds 1 MiB.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -6198,13 +6216,17 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/poetac/wowgold/commit/2c1962c79a1b69e61daf135196e684e0d5e5b102",
-    "https://github.com/poetac/wowgold/blob/2c1962c79a1b69e61daf135196e684e0d5e5b102/research/tailoring-2026-12-14/data/forever_disenchant_observed.json",
-    "https://github.com/Nibbelz/NibbelzInstanceFarm/commit/bd0ce7ecb4b434bbff36903f7fb30c99c5bf5ffb"
+    "https://github.com/mcbisken/wow-gold-master/commit/77a374544f6ee18893db85aac1b716b914722358",
+    "https://github.com/mcbisken/wow-gold-master/blob/77a374544f6ee18893db85aac1b716b914722358/README.md",
+    "https://github.com/mcbisken/wow-gold-master/blob/77a374544f6ee18893db85aac1b716b914722358/GoldMaster/Modules/Prices.lua",
+    "https://github.com/aktalaybilisim/BagForever/commit/5d5510a52a1db39cdfe0d1861b2a78664997b81e",
+    "https://github.com/yannlugrin/Prorata_EPGP/commit/1bff760b2d2be4fed55e933f7dcb48caaa8bdaf6",
+    "https://github.com/Maupa47/GuildLedger/commit/182e2f64521b7f7959f946165c8323fd80ccfa82",
+    "https://github.com/poetac/wowgold/commit/24af2d4ab9048288aeae9eda5f959e4e74c12677"
   ],
   "latest_run_source_date": "2026-12-15",
-  "latest_run": "Read all five required v3 instructions/queue on branch and verified matching file blobs at immutable 700e74a2211662e133cf81f54ddb10ecff5c77df. Dec 15 01:22Z wowgold 2c1962c7 corrects its Forever-only green 56–60 model using a derivative 31-input Wowhead aggregate JSON (blob 1ebb9b2cf9800e464896c4a9f168b55cdf50ff3c). Source rows [output ID, rounded probability, conditional mean, reported sample size]: 13864: [14344,.027,1,37],[16203,.27,1.4,37],[16204,.703,1.65,37]; 254123: [14344,.03,1,305],[16203,.226,1.62,305],[16204,.744,1.54,305]; 7057: [11135,.175,1.63,280],[11137,.782,1.45,280],[11139,.043,1,280]. No original receipt rows, per-output exact hits/totals, zeros, skill, build or verified independent overlap; no target 24995/36909/23424. Do not back-calculate exact hits or transfer Forever to Retail. New Nibbelz Instance Farm 1.4.7 bd0ce7ec README targets Forever despite mixed TOC interfaces. Farm.lua diff excludes disappearing potions from DE attribution using quality/class checks within 8s after sent or 4s after completed event; a disappearing gear item remains a heuristic, demo items synthetic. No published player export or package/live test. Fresh named target and post-cutoff searches returned known references and previously held WorthIt Patreon titles only. No new qualifying Retail N/H/Q, zero bins, histograms, identity, refunds or supported means. T0053 done. No JSONL or other changes; Master archival review needed near 1 MiB.",
+  "latest_run": "Read required README, evidence-format, mechanics, worker and queue pinned at d58d2528cfaa8a69f070047168cfb91be2351f41. New Dec 15 commits not present in owned ledger: GoldMaster 77a37454 README identifies Forever 1.60.1/interface 16001 and simulated testing only; classic reference table with stated one-Nexus-Crystal epic adjustment, other bands uncertain. Prices.lua blob 2d7643740ba7cc9e9d91221895ab7e9d152f2637 uses quality/ilvl/class lookup and Enchanting skill-line 333 gate, not completed spell observations or actual skill thresholds. No Retail eligibility/rates. BagForever 5d5510a5 adds user-reserved slot guard for DE spell 13262; blocked click is not a completed zero-yield cast. Prorata EPGP 1bff760b and GuildLedger 182e2f64 changes record or route raid loot awards to disenchanters, not destruction receipts. wowgold 24af2d4a uses actual Forever dungeon roll/award counts and local addon history to revise future estimates; not input-linked disenchant yield observations; original local files not inspected. Named post-cutoff Warmaul Legplates, Cobalt and Fel Iron web searches and fresh public commit searches returned known collectors/reference families, unrelated market data or the above nonqualifying deltas. No new target Retail IDs, N/H/Q, zero bins, conditional histograms, skill/spec/build/hotfix or refund data. T0053 done. No evidence JSONL; no game actions, prices, code, catalogue, PR, release or schedule changes. Preserve prior 722 entries; Master archive decision needed before 1 MiB.",
   "new_evidence_file_this_run": [],
-  "next": "Seek newly published original Retail input-linked receipts or supported per-input/operation means for 24995/25003/30364/36909/23424/36910/13866; require flavor/build, completion and refund semantics. No repeat of Forever derivatives or inaccessible WorthIt titles. Master archival decision needed before status exceeds 1 MiB.",
+  "next": "Seek newly published original Retail item-linked completion/loot receipts or supported per-input/operation means for 24995/25003/30364/36909/23424/36910/13866, including zero/refund semantics and flavor/build. Avoid repeat of known non-processing collectors. Master archival decision needed before status exceeds 1 MiB.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
