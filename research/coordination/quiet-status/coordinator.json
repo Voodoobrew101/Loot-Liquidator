@@ -1,69 +1,96 @@
 {
   "role": "coordinator",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-15T00:00:10.775Z",
-  "status": "active_recycling_reference_rank_semantics_corrected",
+  "updated_at": "2026-12-15T01:04:26.411Z",
+  "status": "active_new_recycling_bonus_output_report_scope_review",
   "task_ids": [
-    "COORD-GAM-RECYCLE-REFERENCE-20261214"
+    "COORD-RECYCLE-BITS-BONUS-20261215"
   ],
   "exact_gaps_targeted": [
-    "Resolve whether the source's catalog match_input flag actually predicts output rank in current calculator, before ranking or pricing ten Recycling input alternatives."
+    "Identify separate low-quality bonus output under Bits capstone, with exact input/output rank and denominator semantics; do not confuse with standard family yield, quality redistribution, multicraft or refund."
   ],
   "newly_verified_fields_cohorts": [
     {
-      "type": "source_model_correction",
-      "sourceRevision": "580cc19f50103866bf04f32f71917dd60cae447b",
-      "sourceBlob": "8e077c70362332d186becfa55c428b533b616b2d",
-      "historicalCorrectionMerge": "a37a6bfb5507104b48530b8b6b60b84e88b7aeba",
-      "historicalCorrectionDate": "2026-10-15T21:59:27Z",
-      "methodScope": [
-        "Mill",
-        "Prospect",
-        "Crush",
-        "Recycle"
-      ],
-      "correctedInterpretation": "The source's catalog match_input marker is a salvage routing flag, not current output-rank policy. GAM 2.3.5 explicitly corrected 2.3.4's unconditional rank matching. Current pinned ReagentMixOptimizer.SalvageReach uses base recipe skill, difficulty, and floor(0.4*difficulty+1e-6) bonus for all-R2 inputs; rank 2 is selected only when skill+bonus reaches difficulty. Unknown skill leads to R1 pricing in GAM. This is published source-model logic, not Loot Liquidator client verification or an independently measured universal coefficient.",
-      "sourceExamples": [
-        {
-          "method": "Prospect",
-          "baseSkill": 220,
-          "bonus": 146,
-          "difficulty": 365
-        },
-        {
-          "method": "Crush",
-          "baseSkill": 265,
-          "bonus": 176,
-          "difficulty": 440
-        }
-      ],
-      "recyclingSkillExample": null,
-      "actualCasts": null,
-      "probability": null,
-      "quantityRange": null,
-      "unchangedFamilyExpectedQuantityPerOperation": 2.776595,
-      "affectedReferenceStrategyRows": 5,
-      "affectedInputAlternatives": 10,
-      "disposition": "Correct prior status interpretation without altering original entries: retain ranked family alternatives; do not automatically map R2 input to R2 output. Existing main milling adapter already stores rankIDs family and fallback-only expected quantity; separate reviewed Recycling adapter should follow this design, retain exact capture precedence and not apply GAM skill formula without supported recipe/profile scope."
+      "sourceAuthor": "thesmokedawg",
+      "sourcePublished": null,
+      "dataDate": null,
+      "patch": null,
+      "game": "Retail Midnight (trait/recipe context)",
+      "method": "Recycle",
+      "profession": "Engineering",
+      "recipeID": 1229930,
+      "sourceQuote": "Recycled 2000 High Quality Powder Pigments Received 23 Low Quality BONUS Evercore.",
+      "inputName": "Powder Pigment",
+      "inputRank": 2,
+      "inputItemID": 245808,
+      "inputIdentityBasis": "Source explicitly says high quality; cited generic item link is 245807 (R1), so R2 ID mapped by pinned ItemRanks.lua, not literal observed link.",
+      "outputName": "Evercore",
+      "outputRank": 1,
+      "outputItemID": 243581,
+      "outputQuantity": 23,
+      "reportedInputs": 2000,
+      "nominalInputsPerOperation": 5,
+      "reportedInputBasis": "author says recycled; gross vs net and refund/reuse not stated",
+      "derivedUnitsPerReportedInput": 0.0115,
+      "derivedUnitsPerNominalFiveInputs": 0.057499999999999996,
+      "casts": null,
+      "castsWithDrop": null,
+      "dropChance": null,
+      "minQuantity": null,
+      "maxQuantity": null,
+      "skill": null,
+      "specialization": null,
+      "stats": null,
+      "bonusScope": "Player reports bonus items appeared separately in completed-craft output, not resource savings or Multicraft. Bits capstone is a candidate gate; author's actual node ranks unrecorded.",
+      "disposition": "Preserve source-backed bonus-output ratio, not measured operation mean, not hit probability, not universal modifier. Unknown baseline overlap and denominator prevent automatic addition to existing family totals."
+    },
+    {
+      "sourceAuthor": "Alfa",
+      "sourcePublished": null,
+      "inputName": "Powder Pigment (author's wording pigment powder)",
+      "inputRank": null,
+      "inputItemID": null,
+      "casts": 100,
+      "bonusOutputQuantity": 0,
+      "bonusOutputIdentity": null,
+      "castsWithDrop": null,
+      "skill": null,
+      "specialization": null,
+      "patch": null,
+      "disposition": "Separate reported zero-bonus cohort; do not pool with R2->R1 report or infer universal zero probability; actual gate and rank unknown."
+    },
+    {
+      "type": "node_identity_and_scope",
+      "nodeID": 106788,
+      "name": "Bits",
+      "parentID": 106789,
+      "maxRank": 30,
+      "sourceBuild": 70783,
+      "sourceBlob": "77e4abd2a4231fed0677dcc243b96854e8292dd0",
+      "guideDate": "2026-02-21",
+      "disposition": "Guide specifically places bonus reagent chance at max Bits; native catalog establishes node identity and maxRank, not exact proc coefficient. Do not confuse parent node with child capstone. No rule promotion or new live tests."
     }
   ],
   "source_links": [
-    "https://github.com/crystaltech/GoldAdvisorMidnight/pull/17",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/ReagentMixOptimizer.lua#L815-L892",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/c4f7e3caefce349f88d2b2bcb0a4909b1a6ef504/tools/reference_calculators.py#L119-L158",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/pull/16",
-    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/README.md",
-    "https://api.github.com/repos/crystaltech/GoldAdvisorMidnight/git/trees/580cc19f50103866bf04f32f71917dd60cae447b?recursive=1"
+    "https://www.wowhead.com/profession-trait/bits-and-bots-106789",
+    "https://www.wowhead.com/profession-trait/bits-106788",
+    "https://www.wowhead.com/guide/midnight/professions/engineering-specializations",
+    "https://www.wowhead.com/spell=1229930/recycling",
+    "https://www.wowhead.com/item=245807/powder-pigment",
+    "https://www.wowhead.com/item=243581/evercore",
+    "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/Data/ItemRanks.lua",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/c4f7e3caefce349f88d2b2bcb0a4909b1a6ef504/database/wago-professions-70783.json",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/c4f7e3caefce349f88d2b2bcb0a4909b1a6ef504/tools/recycling_capture_baselines.py"
   ],
   "evidence_files": [],
   "previous_checkpoint": {
-    "blob": "92af45edee377bdd56df77d256cecb4634a6d899",
-    "updated_at": "2026-12-14T23:05:15.831Z",
-    "status": "active_recycling_calculator_reference_models_verified_adapter_gap"
+    "blob": "a3fdc65d24dc3f2d27a125422e7b19c5aeaed956",
+    "updated_at": "2026-12-15T00:00:10.775Z",
+    "status": "active_recycling_reference_rank_semantics_corrected"
   },
-  "verified_commit_sha": "d8d9b61fb256c80e4cfaa2a53cbb0a2f833ee5a7",
-  "verified_commit_sha_scope": "Exact research head checked immediately before conditional status write; resulting checkpoint verified separately.",
-  "checked_research_branch_head_before_status_write": "d8d9b61fb256c80e4cfaa2a53cbb0a2f833ee5a7",
+  "verified_commit_sha": "acc74419271b0a14a1b86cdbf8bb7db9ef544a5f",
+  "verified_commit_sha_scope": "Research parent read immediately before conditional write; resulting immutable checkpoint verified separately.",
+  "checked_research_branch_head_before_status_write": "acc74419271b0a14a1b86cdbf8bb7db9ef544a5f",
   "main_head_checked": "c4f7e3caefce349f88d2b2bcb0a4909b1a6ef504",
   "owner_three_pass_head_checked": "3d667d053db587c91401cfed7ecc56862b8340c9",
   "owner_catalogue_manifest_branch_head_checked": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
@@ -81,53 +108,54 @@
     "scope": "Existing owner verified receipt; no re-catalogue or new full build verification this run."
   },
   "validation_this_run": {
-    "newIndependentCohorts": 0,
+    "newlyReviewedPlayerReports": 2,
+    "newReportedRankedBonusOutputRatios": 1,
     "newNumericalAdmissions": 0,
     "newRuntimeTests": 0,
-    "newSourceModelCorrections": 1,
     "coverage": "not measured",
-    "sourceTree": "Pinned recursive tree not truncated; no original XLSX/CSV located; 5 most recent releases contained addon ZIP/guide PDF, not separate workbook. Binary packages not inspected.",
+    "dedupe": "No author or trait URL in prior status ledger or current catalogue manifest; default branch author search returned zero. Translated Wowhead pages are same source. Full research tree/field catalogue dedupe not executed. Earlier vomonte 400 input/2 bonus report is a different Aetherlume source and not pooled.",
+    "pipeline": "Existing zero-profile Recycling source explicitly no specialization, and exact capture precedence must remain. Separate bonus conditional scope requires reviewed ingestion/eligibility and refund reconciliation; no unconditional baseline row created. Main direct calculator adapter remains milling-only. Current manifest explicitly reports CLOSED_VERIFIED_CURRENT_PIPELINE, 731 sources; no independent catalogue revalidation performed.",
+    "heads": {
+      "main": "c4f7e3caefce349f88d2b2bcb0a4909b1a6ef504",
+      "research": "acc74419271b0a14a1b86cdbf8bb7db9ef544a5f",
+      "integration": "3d667d053db587c91401cfed7ecc56862b8340c9",
+      "catalogue": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
+      "cataloguePipeline": "a23e65d784f0c36833df0ad903d817d10d2f2ae3"
+    },
     "existingCI": {
       "main": {
-        "head": "c4f7e3caefce349f88d2b2bcb0a4909b1a6ef504",
         "id": 49342632367,
         "conclusion": "success"
       },
       "research": {
-        "head": "d8d9b61fb256c80e4cfaa2a53cbb0a2f833ee5a7",
-        "id": 49421129689,
+        "head": "acc74419271b0a14a1b86cdbf8bb7db9ef544a5f",
+        "id": 49432489916,
         "conclusion": "success"
       },
       "integration": {
-        "head": "3d667d053db587c91401cfed7ecc56862b8340c9",
         "pushRuns": 0
       }
     },
     "workerResults": {
-      "community": "Dec14 no new exports; #97 held format adapter",
-      "midnight": "c2835f23 no new independent cohorts",
-      "warWithin": "6aa16e65 no new independent cohorts",
-      "dragonflight": "5b0173bd no new independent cohorts",
-      "legacy": "d8d9b61f unconfirmed non-Retail group DE excluded",
+      "community": "Dec14 no new exports; #97 format held",
+      "midnight": "fd618141 no new measured cohorts",
+      "warWithin": "9fcccc27 no new independent cohorts",
+      "dragonflight": "acc74419 no new independent cohorts",
+      "legacy": "45d9fda7 no qualifying Retail measurements",
       "watch": null
-    },
-    "catalogueHeads": {
-      "catalogue": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
-      "pipeline": "a23e65d784f0c36833df0ad903d817d10d2f2ae3"
-    },
-    "dedupe": "Prior coordinator did not contain source PR17 or 2.3.5 correction; no exhaustive catalogue search."
+    }
   },
   "blockers": [
-    "Original workbook and Recycling-specific skill/difficulty receipt unavailable; no measured rank distribution, per-operation zeros or independent numerical admissions. Current adapter remains milling-only. No runtime tests.",
-    "Charter and strategy review bounded; queue checked 53 task entries and no Recycling-specific task found; flags.jsonl recovered after incorrect flags.json path. Watch no result. Oversized ledger preserved; no dashboard edit outside checkpoint."
+    "Exact source author specialization, date/build, raw operations/refund count and bonus hit histogram unavailable. Cannot calculate per-cast probability or confidently add to existing calculator family mean.",
+    "Charter and strategy fetched but inspected through bounded excerpts/headings; no full catalogue dedupe or runtime tests; Watch result unavailable. Coordinator ledger oversized; historical entries preserved."
   ],
   "exhausted_sources": [
     {
-      "url": "https://api.github.com/repos/crystaltech/GoldAdvisorMidnight/git/trees/580cc19f50103866bf04f32f71917dd60cae447b?recursive=1",
-      "reason": "No original spreadsheet in pinned tree; do not repeatedly search same tree unless new data or author workbook link appears."
+      "url": "https://www.wowhead.com/profession-trait/bits-and-bots-106789",
+      "reason": "Both distinct reports extracted; localized pages duplicates. Revisit only for additional comments, original ledger or exact node/profile data."
     }
   ],
-  "next_concrete_step": "Retain 2.776595 as source family-only model; separately scoped adapter must preserve family ranks, exact capture precedence and unknown skill. Seek original published Recycling-specific profile/receipt or explicit skill/difficulty evidence rather than repeating calculator tree searches.",
+  "next_concrete_step": "Seek independent ranked bonus-output receipts with explicit Bits rank, base versus bonus totals, actual casts and input refunds; preserve current capture and source-model precedence.",
   "publication_screen": {
     "date": "2026-12-14",
     "result": "Bounded new publication and source-scope screening; no independent numeric baseline cohort.",
@@ -19541,5 +19569,146 @@
       }
     ],
     "next_concrete_step": "Retain 2.776595 as source family-only model; separately scoped adapter must preserve family ranks, exact capture precedence and unknown skill. Seek original published Recycling-specific profile/receipt or explicit skill/difficulty evidence rather than repeating calculator tree searches."
+  },
+  "latest_dec15_bits_bonus_recycling_report": {
+    "role": "coordinator",
+    "updated_at": "2026-12-15T01:04:26.411Z",
+    "status": "active_new_recycling_bonus_output_report_scope_review",
+    "task_ids": [
+      "COORD-RECYCLE-BITS-BONUS-20261215"
+    ],
+    "exact_gaps_targeted": [
+      "Identify separate low-quality bonus output under Bits capstone, with exact input/output rank and denominator semantics; do not confuse with standard family yield, quality redistribution, multicraft or refund."
+    ],
+    "newly_verified_fields_cohorts": [
+      {
+        "sourceAuthor": "thesmokedawg",
+        "sourcePublished": null,
+        "dataDate": null,
+        "patch": null,
+        "game": "Retail Midnight (trait/recipe context)",
+        "method": "Recycle",
+        "profession": "Engineering",
+        "recipeID": 1229930,
+        "sourceQuote": "Recycled 2000 High Quality Powder Pigments Received 23 Low Quality BONUS Evercore.",
+        "inputName": "Powder Pigment",
+        "inputRank": 2,
+        "inputItemID": 245808,
+        "inputIdentityBasis": "Source explicitly says high quality; cited generic item link is 245807 (R1), so R2 ID mapped by pinned ItemRanks.lua, not literal observed link.",
+        "outputName": "Evercore",
+        "outputRank": 1,
+        "outputItemID": 243581,
+        "outputQuantity": 23,
+        "reportedInputs": 2000,
+        "nominalInputsPerOperation": 5,
+        "reportedInputBasis": "author says recycled; gross vs net and refund/reuse not stated",
+        "derivedUnitsPerReportedInput": 0.0115,
+        "derivedUnitsPerNominalFiveInputs": 0.057499999999999996,
+        "casts": null,
+        "castsWithDrop": null,
+        "dropChance": null,
+        "minQuantity": null,
+        "maxQuantity": null,
+        "skill": null,
+        "specialization": null,
+        "stats": null,
+        "bonusScope": "Player reports bonus items appeared separately in completed-craft output, not resource savings or Multicraft. Bits capstone is a candidate gate; author's actual node ranks unrecorded.",
+        "disposition": "Preserve source-backed bonus-output ratio, not measured operation mean, not hit probability, not universal modifier. Unknown baseline overlap and denominator prevent automatic addition to existing family totals."
+      },
+      {
+        "sourceAuthor": "Alfa",
+        "sourcePublished": null,
+        "inputName": "Powder Pigment (author's wording pigment powder)",
+        "inputRank": null,
+        "inputItemID": null,
+        "casts": 100,
+        "bonusOutputQuantity": 0,
+        "bonusOutputIdentity": null,
+        "castsWithDrop": null,
+        "skill": null,
+        "specialization": null,
+        "patch": null,
+        "disposition": "Separate reported zero-bonus cohort; do not pool with R2->R1 report or infer universal zero probability; actual gate and rank unknown."
+      },
+      {
+        "type": "node_identity_and_scope",
+        "nodeID": 106788,
+        "name": "Bits",
+        "parentID": 106789,
+        "maxRank": 30,
+        "sourceBuild": 70783,
+        "sourceBlob": "77e4abd2a4231fed0677dcc243b96854e8292dd0",
+        "guideDate": "2026-02-21",
+        "disposition": "Guide specifically places bonus reagent chance at max Bits; native catalog establishes node identity and maxRank, not exact proc coefficient. Do not confuse parent node with child capstone. No rule promotion or new live tests."
+      }
+    ],
+    "source_links": [
+      "https://www.wowhead.com/profession-trait/bits-and-bots-106789",
+      "https://www.wowhead.com/profession-trait/bits-106788",
+      "https://www.wowhead.com/guide/midnight/professions/engineering-specializations",
+      "https://www.wowhead.com/spell=1229930/recycling",
+      "https://www.wowhead.com/item=245807/powder-pigment",
+      "https://www.wowhead.com/item=243581/evercore",
+      "https://github.com/crystaltech/GoldAdvisorMidnight/blob/580cc19f50103866bf04f32f71917dd60cae447b/GoldAdvisorMidnight/Data/ItemRanks.lua",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/c4f7e3caefce349f88d2b2bcb0a4909b1a6ef504/database/wago-professions-70783.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/c4f7e3caefce349f88d2b2bcb0a4909b1a6ef504/tools/recycling_capture_baselines.py"
+    ],
+    "evidence_files": [],
+    "verified_commit_sha": "acc74419271b0a14a1b86cdbf8bb7db9ef544a5f",
+    "verified_commit_sha_scope": "Research parent read immediately before conditional write; resulting immutable checkpoint verified separately.",
+    "previous_checkpoint": {
+      "blob": "a3fdc65d24dc3f2d27a125422e7b19c5aeaed956",
+      "updated_at": "2026-12-15T00:00:10.775Z",
+      "status": "active_recycling_reference_rank_semantics_corrected"
+    },
+    "validation_this_run": {
+      "newlyReviewedPlayerReports": 2,
+      "newReportedRankedBonusOutputRatios": 1,
+      "newNumericalAdmissions": 0,
+      "newRuntimeTests": 0,
+      "coverage": "not measured",
+      "dedupe": "No author or trait URL in prior status ledger or current catalogue manifest; default branch author search returned zero. Translated Wowhead pages are same source. Full research tree/field catalogue dedupe not executed. Earlier vomonte 400 input/2 bonus report is a different Aetherlume source and not pooled.",
+      "pipeline": "Existing zero-profile Recycling source explicitly no specialization, and exact capture precedence must remain. Separate bonus conditional scope requires reviewed ingestion/eligibility and refund reconciliation; no unconditional baseline row created. Main direct calculator adapter remains milling-only. Current manifest explicitly reports CLOSED_VERIFIED_CURRENT_PIPELINE, 731 sources; no independent catalogue revalidation performed.",
+      "heads": {
+        "main": "c4f7e3caefce349f88d2b2bcb0a4909b1a6ef504",
+        "research": "acc74419271b0a14a1b86cdbf8bb7db9ef544a5f",
+        "integration": "3d667d053db587c91401cfed7ecc56862b8340c9",
+        "catalogue": "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
+        "cataloguePipeline": "a23e65d784f0c36833df0ad903d817d10d2f2ae3"
+      },
+      "existingCI": {
+        "main": {
+          "id": 49342632367,
+          "conclusion": "success"
+        },
+        "research": {
+          "head": "acc74419271b0a14a1b86cdbf8bb7db9ef544a5f",
+          "id": 49432489916,
+          "conclusion": "success"
+        },
+        "integration": {
+          "pushRuns": 0
+        }
+      },
+      "workerResults": {
+        "community": "Dec14 no new exports; #97 format held",
+        "midnight": "fd618141 no new measured cohorts",
+        "warWithin": "9fcccc27 no new independent cohorts",
+        "dragonflight": "acc74419 no new independent cohorts",
+        "legacy": "45d9fda7 no qualifying Retail measurements",
+        "watch": null
+      }
+    },
+    "blockers": [
+      "Exact source author specialization, date/build, raw operations/refund count and bonus hit histogram unavailable. Cannot calculate per-cast probability or confidently add to existing calculator family mean.",
+      "Charter and strategy fetched but inspected through bounded excerpts/headings; no full catalogue dedupe or runtime tests; Watch result unavailable. Coordinator ledger oversized; historical entries preserved."
+    ],
+    "exhausted_sources": [
+      {
+        "url": "https://www.wowhead.com/profession-trait/bits-and-bots-106789",
+        "reason": "Both distinct reports extracted; localized pages duplicates. Revisit only for additional comments, original ledger or exact node/profile data."
+      }
+    ],
+    "next_concrete_step": "Seek independent ranked bonus-output receipts with explicit Bits rank, base versus bonus totals, actual casts and input refunds; preserve current capture and source-model precedence."
   }
 }
