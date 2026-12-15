@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-15T18:38:05.114Z",
+  "updated_at": "2026-12-15T19:42:39.112Z",
   "status": "active_no_new_qualifying_retail_cohort",
   "task_ids": [
     "T0047",
@@ -20,18 +20,18 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://github.com/jykwon91/MyFreeApps/commit/3465a8ce84a7b99fba04fee79860b19ddab64fcf",
-    "https://github.com/jykwon91/MyFreeApps/blob/3465a8ce84a7b99fba04fee79860b19ddab64fcf/apps/mygamingassistant/api-client/src/wow/data/professions/crafting/classic/disenchantTables.json",
-    "https://github.com/poetac/wowgold/blob/e9550c9fa70915d0799fd08febd9cad01fb4662d/research/studies/2026-12-15-activity-rates.md",
-    "https://github.com/johannjahng/YoMissingRecipes/blob/f618a158a1db5a5514830fef524405eb36549ed00fc0fa1ba42e4020b71feef8/docs/recipe-data.md"
+    "https://github.com/brilliance-git/auctionhouse/commit/5708fe482b0d700c7c72ea3953bcdc43b16901cf",
+    "https://github.com/brilliance-git/auctionhouse/blob/5708fe482b0d700c7c72ea3953bcdc43b16901cf/scripts/disenchant_cross.py",
+    "https://github.com/dayightt/DaylightUI/blob/eaddf9fb48bcc401348f9f0ac266c06e1ab23839/DaylightUI_AuctionHouse/Disenchant.lua",
+    "https://github.com/WolffM/hadoku-tradewinds/commit/6c73329eb5bf08d0ae53df7858a41d6c7c4dc02e"
   ],
-  "numeric_summary": "No qualifying new Retail numerical or identity fields. Forever build refresh is derived reference; activity study uses assumed DE table; recipe bundle omits disenchant.",
+  "numeric_summary": "No qualifying new Retail numeric or identity fields; three new derivative model revisions screened.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "All 723 prior source-review entries retained from owned blob 1d826c6b4937a143e743de694ae1264ca3ac86bc.",
-  "verified_parent_sha": "db34ca9e7e5d8ef39f3393e58c5e52e1fbe8b02a",
-  "verified_commit_sha": "108a731699b832510798854c4245590fd2e37e78",
-  "commit_note": "Previous owned commit verified against current blob; new commit verified externally because it cannot self-reference.",
+  "preserved_prior_status_summary": "All 724 prior source-review entries preserved from owned blob 17ec9424aa16a949d672b14cafb240fb12497175.",
+  "verified_parent_sha": "ba766e4538b0de784d9232a4cfd25a17a6d3468d",
+  "verified_commit_sha": "601f091b02e46e50e221b3dc05d9dfec3e87aac2",
+  "commit_note": "Prior owned commit blob verified before update; new commit verified by immutable read-back (cannot self-reference).",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -6212,10 +6212,21 @@
       ],
       "disposition": "New December 15 source revisions: emulator/Forever reference and derivative recipe data; no new Retail cohort",
       "reason": "Read required five v3 files at immutable db34ca9e7e5d8ef39f3393e58c5e52e1fbe8b02a. December 15 MyFreeApps 3465a8ce refreshed Forever client 1.60.1.71427: source commit reports 194 stale disenchant mappings after 290 invalidated items; refreshed JSON blob fc220a76faea335780e32df6fabe16474d88ad71 explicitly sources cmangos/classic-db@ec4f596146be6467ea93c57397858e329e2db852. No 24995, 25003, 30364, 36909 or 23424 input keys; missing keys are not zero results or Retail eligibility. December 15 wowgold e9550c9f activity study uses historical Classic table for Forever disenchant projection, not measured input-linked DE receipts; other logged activity measurements irrelevant. YoMissingRecipes f618a158 packages derivative Forever recipe data from DaylightRecipes 36c75934128ecfd838892310ac951ce9f34369e2 and explicitly omits Disenchant; no new processing data. Named post-cutoff web searches for Warmaul Legplates, Cobalt Ore and Fel Iron Ore returned already known collector families, no original target measurements. No new N/H/Q, zero bins, conditional histograms, current profile or refund semantics. Original player processing receipts unavailable; T0053 done. No JSONL, no catalogue reassessment, no game actions or price freeze. Master archive decision remains necessary near 1 MiB."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://github.com/brilliance-git/auctionhouse/commit/5708fe482b0d700c7c72ea3953bcdc43b16901cf",
+        "https://github.com/brilliance-git/auctionhouse/blob/5708fe482b0d700c7c72ea3953bcdc43b16901cf/scripts/disenchant_cross.py",
+        "https://github.com/dayightt/DaylightUI/blob/eaddf9fb48bcc401348f9f0ac266c06e1ab23839/DaylightUI_AuctionHouse/Disenchant.lua",
+        "https://github.com/WolffM/hadoku-tradewinds/commit/6c73329eb5bf08d0ae53df7858a41d6c7c4dc02e"
+      ],
+      "disposition": "New December 15 derivative Classic/Forever models; not measured Retail processing",
+      "reason": "Read five required v3 instructions/queue at ba766e4538b0de784d9232a4cfd25a17a6d3468d. December 15 source revisions: KiwiFarm 2.26-ah5 (5708fe48) uses Classic wiki green/epic tables and December 11 Wowhead Forever rare brackets; scripts/disenchant_cross.py blob 74ee59a9bd7b9df472d16980e9eaa8f1fd28b4e9 explicitly assumes Forever-only items follow the same tiers, with no completed casts. Its 56+ rare model describes ~1.3% Nexus Crystal 20725; script adds this to one shard while tooltip assumes an alternative outcome. Neither is a new measured cohort; original Wowhead rows uninspected. DaylightUI 2.8.6 interface 16001, eaddf9fb Disenchant.lua blob 59dd075c3e07e4413fb3f0e9c132c14510adbb9f uses Classic average counts; e.g. 31-35 uncommon armor 11083=2.625,11134=0.3,11138=0.05 expected units, not actual observations or valid 24995 Retail mapping. Tradewinds 6c73329e explicitly uses untested Classic odds and simulated tooltip tests, Forever. No new original Retail item-linked N/H/Q, zero bins, histograms, skill/spec/build or refunds. Named post-cutoff Warmaul, Cobalt, Fel Iron and fresh processing searches returned known addons, unrelated market data or derivative references; no new target receipts. T0053 already done per queue. No evidence JSONL, no catalogue reassessment, code, price freeze or game actions."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek newly published original Retail item-linked completion/loot receipts or supported per-input/operation means for 24995/25003/30364/36909/23424/36910/13866, including zero/refund semantics and flavor/build. Avoid repeat of known non-processing collectors. Master archival decision needed before status exceeds 1 MiB.",
+  "next_concrete_step": "Seek new original Retail completed-operation exports or source-supported per-input/operation means for 24995/25003/30364/36909/23424/36910/13866 with exact identity, flavor, build and refund/zero semantics. Do not recycle derivative Classic/Forever model searches. Master archival decision needed before status exceeds 1 MiB.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -6224,14 +6235,14 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/jykwon91/MyFreeApps/commit/3465a8ce84a7b99fba04fee79860b19ddab64fcf",
-    "https://github.com/jykwon91/MyFreeApps/blob/3465a8ce84a7b99fba04fee79860b19ddab64fcf/apps/mygamingassistant/api-client/src/wow/data/professions/crafting/classic/disenchantTables.json",
-    "https://github.com/poetac/wowgold/blob/e9550c9fa70915d0799fd08febd9cad01fb4662d/research/studies/2026-12-15-activity-rates.md",
-    "https://github.com/johannjahng/YoMissingRecipes/blob/f618a158a1db5a5514830fef524405eb36549ed00fc0fa1ba42e4020b71feef8/docs/recipe-data.md"
+    "https://github.com/brilliance-git/auctionhouse/commit/5708fe482b0d700c7c72ea3953bcdc43b16901cf",
+    "https://github.com/brilliance-git/auctionhouse/blob/5708fe482b0d700c7c72ea3953bcdc43b16901cf/scripts/disenchant_cross.py",
+    "https://github.com/dayightt/DaylightUI/blob/eaddf9fb48bcc401348f9f0ac266c06e1ab23839/DaylightUI_AuctionHouse/Disenchant.lua",
+    "https://github.com/WolffM/hadoku-tradewinds/commit/6c73329eb5bf08d0ae53df7858a41d6c7c4dc02e"
   ],
   "latest_run_source_date": "2026-12-15",
-  "latest_run": "Read required five v3 files at immutable db34ca9e7e5d8ef39f3393e58c5e52e1fbe8b02a. December 15 MyFreeApps 3465a8ce refreshed Forever client 1.60.1.71427: source commit reports 194 stale disenchant mappings after 290 invalidated items; refreshed JSON blob fc220a76faea335780e32df6fabe16474d88ad71 explicitly sources cmangos/classic-db@ec4f596146be6467ea93c57397858e329e2db852. No 24995, 25003, 30364, 36909 or 23424 input keys; missing keys are not zero results or Retail eligibility. December 15 wowgold e9550c9f activity study uses historical Classic table for Forever disenchant projection, not measured input-linked DE receipts; other logged activity measurements irrelevant. YoMissingRecipes f618a158 packages derivative Forever recipe data from DaylightRecipes 36c75934128ecfd838892310ac951ce9f34369e2 and explicitly omits Disenchant; no new processing data. Named post-cutoff web searches for Warmaul Legplates, Cobalt Ore and Fel Iron Ore returned already known collector families, no original target measurements. No new N/H/Q, zero bins, conditional histograms, current profile or refund semantics. Original player processing receipts unavailable; T0053 done. No JSONL, no catalogue reassessment, no game actions or price freeze. Master archive decision remains necessary near 1 MiB.",
+  "latest_run": "Read five required v3 instructions/queue at ba766e4538b0de784d9232a4cfd25a17a6d3468d. December 15 source revisions: KiwiFarm 2.26-ah5 (5708fe48) uses Classic wiki green/epic tables and December 11 Wowhead Forever rare brackets; scripts/disenchant_cross.py blob 74ee59a9bd7b9df472d16980e9eaa8f1fd28b4e9 explicitly assumes Forever-only items follow the same tiers, with no completed casts. Its 56+ rare model describes ~1.3% Nexus Crystal 20725; script adds this to one shard while tooltip assumes an alternative outcome. Neither is a new measured cohort; original Wowhead rows uninspected. DaylightUI 2.8.6 interface 16001, eaddf9fb Disenchant.lua blob 59dd075c3e07e4413fb3f0e9c132c14510adbb9f uses Classic average counts; e.g. 31-35 uncommon armor 11083=2.625,11134=0.3,11138=0.05 expected units, not actual observations or valid 24995 Retail mapping. Tradewinds 6c73329e explicitly uses untested Classic odds and simulated tooltip tests, Forever. No new original Retail item-linked N/H/Q, zero bins, histograms, skill/spec/build or refunds. Named post-cutoff Warmaul, Cobalt, Fel Iron and fresh processing searches returned known addons, unrelated market data or derivative references; no new target receipts. T0053 already done per queue. No evidence JSONL, no catalogue reassessment, code, price freeze or game actions.",
   "new_evidence_file_this_run": [],
-  "next": "Seek newly published original Retail item-linked completion/loot receipts or supported per-input/operation means for 24995/25003/30364/36909/23424/36910/13866, including zero/refund semantics and flavor/build. Avoid repeat of known non-processing collectors. Master archival decision needed before status exceeds 1 MiB.",
+  "next": "Seek new original Retail completed-operation exports or source-supported per-input/operation means for 24995/25003/30364/36909/23424/36910/13866 with exact identity, flavor, build and refund/zero semantics. Do not recycle derivative Classic/Forever model searches. Master archival decision needed before status exceeds 1 MiB.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
