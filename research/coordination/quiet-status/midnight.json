@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-15T22:10:06.433Z",
-  "status": "active_new_milling_availability_context_held_no_independent_numeric_cohort",
+  "updated_at": "2026-12-15T23:16:07.502Z",
+  "status": "active_new_restoration_identity_context_held_no_independent_numeric_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -15,8 +15,8 @@
     "T0045"
   ],
   "exact_gaps_targeted": [
-    "T0026/T0049: original at-cast 272246 variant and ranked DE operation receipts; tooltip levels are not cast identity.",
-    "T0005/T0039/T0001/T0003/T0004/T0002/T0006/T0045: rank-specific completed prospect/mill operations, outputs, zero-inclusive distributions, refund and profile basis."
+    "DE: actual variant/ilvl/build and rank-specific source receipt; separate restoration inventory from cast outputs.",
+    "Ore/milling: independent zero-inclusive completed operations and refund ledger remain missing."
   ],
   "triage": [
     {
@@ -17771,20 +17771,72 @@
         "independent_numeric_cohort": false
       },
       "reason": "Original Blizzard forum posts 1–4, April 6, direct text lines 5–25. The author reports a UI indicator of 17 possible operations, but insufficient single-kind/quality herb stacks and inability to initiate milling; approx three per quality/type is illustrative, not an inventory ledger. This is not 17 completed casts or 17 attempted zero-output casts. It documents a historical availability/eligibility complaint, not a controlled same-herb mixed-rank test; the September 26 bjm report of mixed ranks under inventory constraints is not necessarily contradicted because different dates, inventories and possible UI paths are involved. No output quantities or observed rank transformation. Exact topic ID and author absent from prior owned status, catalogue manifest and final-source-decisions blob b820d68e9447acd484e78831dd534b8d30c7f79f (19,537,696 characters); no claim of comprehensive post-cutoff dedup. Held as source context only."
+    },
+    {
+      "category": "held_new_restoration_context_inventory_not_cast_receipt",
+      "source": "https://us.forums.blizzard.com/en/wow/t/unable-to-restore-item-using-item-restoration-webpage/2299311",
+      "source_original": {
+        "published": "2026-04-28/2026-04-30",
+        "author": "Advil-3400117",
+        "inputName": "Heart of Wind",
+        "inputItemID": 250256,
+        "identity_basis": "Named Mythic item in original post; Retail item ID confirmed by GuildLoot and live Wowhead; no original item link/bonus IDs.",
+        "reported_difficulty": "Mythic",
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_rarity": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_build": null,
+        "actual_patch": null,
+        "skill": null,
+        "specialization": null,
+        "reported_inventory": [
+          {
+            "name": "Dawn Crystal",
+            "reported_rank": 1,
+            "quantity": 1,
+            "itemID": null
+          },
+          {
+            "name": "Swirling Arcane Essence",
+            "quantity": 1,
+            "catalogueItemID": 267654
+          },
+          {
+            "name": "Professions Tracker Weekly Enchanting knowledge",
+            "quantity": 1,
+            "itemID": null
+          }
+        ],
+        "later_inventory_both_dawn_crystal_ranks": true,
+        "restoration_success_reported": "2026-04-30",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "refunds": null,
+        "actual_outputItemID": null,
+        "actual_outputRank": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "Original posts 1,6,8,13–15: named Mythic trinket and inventory amounts, then reported successful restoration after having both crystal ranks; inventory is not original cast receipt and exact consumed rank/quantities are unstated. Screenshot album inaccessible via web, so no item link, restoration cost or original loot receipt verified. Post 5's guaranteed essence and weekly cap of 4 are another player's unverified claim, not measured rates. Do not infer gear ilvl from current preview or classify trinket as cloth/weapon. Topic ID, author and album ID absent from current owned status and exact-token scan of cutoff manifest/final-source-decisions blob b820d68e9447acd484e78831dd534b8d30c7f79f; full post-cutoff dedup not established. May 22 Mantle of Dark Devotion forum 2308765 already catalogue-owned, not re-recorded."
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "task_id": "T0045",
-      "source": "https://us.forums.blizzard.com/en/wow/t/can-we-fix-inscriptions-milling-ability/2287404",
-      "verified_as": "source-reported UI availability and required batch context only",
+      "task_id": "T0026",
+      "source": "https://us.forums.blizzard.com/en/wow/t/unable-to-restore-item-using-item-restoration-webpage/2299311",
+      "verified_as": "named Mythic trinket identity and reported inventory/restore outcome, not a yield cohort",
       "fields": {
-        "reported_ui_available_operations": 17,
-        "reported_approx_inventory_each_herb_quality": 3,
-        "reported_required_batch": 10
+        "inputItemID": 250256,
+        "reported_inventory_rank1_crystal": 1,
+        "reported_inventory_essence": 1,
+        "essence_catalogue_id": 267654,
+        "reported_inventory_tracker": 1,
+        "restoration_success_reported": "2026-04-30"
       },
-      "exact_input_output_ids": null,
-      "completed_casts": null
+      "completed_casts": null,
+      "actual_outputItemID": null
     }
   ],
   "newly_verified_cohorts": [],
@@ -17792,7 +17844,11 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://us.forums.blizzard.com/en/wow/t/can-we-fix-inscriptions-milling-ability/2287404"
+    "https://us.forums.blizzard.com/en/wow/t/unable-to-restore-item-using-item-restoration-webpage/2299311",
+    "https://guildloot.de/en/item/retail/250256-heart-of-wind/",
+    "https://www.wowhead.com/item=250256/heart-of-wind?bonus=13440%3A6652%3A12699%3A12794&ilvl=263",
+    "https://www.wowdb.com/items/267654-swirling-arcane-essence",
+    "https://imgur.com/a/JIfEbuK"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -17876,7 +17932,8 @@
     "274874: four ranked positive-stack source rows recovered, but variant at cast, actual N, zeros, profiles and cohort dedup unresolved; no new measured baseline or independence claim.",
     "December 15 What to Disenchant 1.4.6 release provides no published original processing measurements. Archive not inspected; cast-time variants and complete ranked DE/prospect/mill receipts, zeros, refunds and profiles still unknown.",
     "T0045 Sep 26 Perfect Milling thread: firsthand 24/30 specialization points and +40 tools; reported 505 target vs projected 455 skill are not measured yield or verified threshold. Mixed-quality batching and 25-point bonus reply unverified. Need exact herb/pigment IDs, actual profile/build, full gross/refund input ledger, completed operations, quality split, quantities/hits/zeros and independent source lineage. Other DE and ore targets unchanged.",
-    "T0045 April 6 UI indicator is not observed casts; Sept 26 mixed-rank claim still lacks exact same-herb item/rank counts, selected input mix, client build, completed operations and rank-specific output ledger. No inferred failed or zero-output cast. Need existing recorded transactions or versioned UI mechanics and original player exports."
+    "T0045 April 6 UI indicator is not observed casts; Sept 26 mixed-rank claim still lacks exact same-herb item/rank counts, selected input mix, client build, completed operations and rank-specific output ledger. No inferred failed or zero-output cast. Need existing recorded transactions or versioned UI mechanics and original player exports.",
+    "Heart of Wind 250256: restoration inventory not a cast receipt; no exact consumed material rank, original output quantity, item bonus/ilvl, build, skill, specialization or denominator. Original screenshot inaccessible; no rate or zero inference."
   ],
   "exhausted_sources": [
     {
@@ -40615,44 +40672,132 @@
         "independent_numeric_cohort": false
       },
       "reason": "Original Blizzard forum posts 1–4, April 6, direct text lines 5–25. The author reports a UI indicator of 17 possible operations, but insufficient single-kind/quality herb stacks and inability to initiate milling; approx three per quality/type is illustrative, not an inventory ledger. This is not 17 completed casts or 17 attempted zero-output casts. It documents a historical availability/eligibility complaint, not a controlled same-herb mixed-rank test; the September 26 bjm report of mixed ranks under inventory constraints is not necessarily contradicted because different dates, inventories and possible UI paths are involved. No output quantities or observed rank transformation. Exact topic ID and author absent from prior owned status, catalogue manifest and final-source-decisions blob b820d68e9447acd484e78831dd534b8d30c7f79f (19,537,696 characters); no claim of comprehensive post-cutoff dedup. Held as source context only."
-    }
-  ],
-  "next_concrete_step": "Target published same-herb mixed-quality milling logs or recorded inventory and recipe selection with before/after rank IDs; distinguish UI availability from successful operations, and seek raw DE/ore operation exports rather than repeat pooled aggregates or catalogue.",
-  "commit_sha": null,
-  "verified_commit_sha": "bf6b27c33f1160c6ffe7005a35530b3da516f5d3",
-  "commit_note": "Previous immutable checkpoint matches current owned blob byte-for-byte. Current commit SHA cannot be embedded in its own content; verify branch and immutable read-back after write.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://us.forums.blizzard.com/en/wow/t/can-we-fix-inscriptions-milling-ability/2287404",
-      "screened_on": "2026-12-15T22:10:06.433Z",
-      "task_ids": [
-        "T0045"
+      "url": "https://us.forums.blizzard.com/en/wow/t/unable-to-restore-item-using-item-restoration-webpage/2299311",
+      "related_sources": [
+        "https://guildloot.de/en/item/retail/250256-heart-of-wind/",
+        "https://www.wowhead.com/item=250256/heart-of-wind?bonus=13440%3A6652%3A12699%3A12794&ilvl=263",
+        "https://www.wowdb.com/items/267654-swirling-arcane-essence",
+        "https://imgur.com/a/JIfEbuK"
       ],
-      "disposition": "held_new_historical_ui_availability_report_not_completed_casts",
+      "screened_on": "2026-12-15T23:16:07.502Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "held_new_restoration_context_inventory_not_cast_receipt",
       "source_reported": {
-        "published": "2026-04-06",
-        "author": "Errtu-2443806",
-        "recipeSpellID": 1269575,
-        "recipe_identity_basis": "Midnight milling name; spell ID from existing verified recipe crosswalk, not linked by forum participant",
-        "reported_ui_available_operations": 17,
-        "reported_approx_inventory_each_herb_quality": 3,
-        "reported_required_batch": 10,
+        "published": "2026-04-28/2026-04-30",
+        "author": "Advil-3400117",
+        "inputName": "Heart of Wind",
+        "inputItemID": 250256,
+        "identity_basis": "Named Mythic item in original post; Retail item ID confirmed by GuildLoot and live Wowhead; no original item link/bonus IDs.",
+        "reported_difficulty": "Mythic",
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_rarity": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_build": null,
+        "actual_patch": null,
+        "skill": null,
+        "specialization": null,
+        "reported_inventory": [
+          {
+            "name": "Dawn Crystal",
+            "reported_rank": 1,
+            "quantity": 1,
+            "itemID": null
+          },
+          {
+            "name": "Swirling Arcane Essence",
+            "quantity": 1,
+            "catalogueItemID": 267654
+          },
+          {
+            "name": "Professions Tracker Weekly Enchanting knowledge",
+            "quantity": 1,
+            "itemID": null
+          }
+        ],
+        "later_inventory_both_dawn_crystal_ranks": true,
+        "restoration_success_reported": "2026-04-30",
         "completed_casts": null,
-        "inputItemID": null,
-        "inputRank": null,
-        "outputItemID": null,
-        "outputRank": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "histogram": null,
         "zero_outcomes": null,
         "refunds": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null,
+        "actual_outputItemID": null,
+        "actual_outputRank": null,
         "independent_numeric_cohort": false
       },
-      "reason": "Original Blizzard forum posts 1–4, April 6, direct text lines 5–25. The author reports a UI indicator of 17 possible operations, but insufficient single-kind/quality herb stacks and inability to initiate milling; approx three per quality/type is illustrative, not an inventory ledger. This is not 17 completed casts or 17 attempted zero-output casts. It documents a historical availability/eligibility complaint, not a controlled same-herb mixed-rank test; the September 26 bjm report of mixed ranks under inventory constraints is not necessarily contradicted because different dates, inventories and possible UI paths are involved. No output quantities or observed rank transformation. Exact topic ID and author absent from prior owned status, catalogue manifest and final-source-decisions blob b820d68e9447acd484e78831dd534b8d30c7f79f (19,537,696 characters); no claim of comprehensive post-cutoff dedup. Held as source context only."
+      "reason": "Original posts 1,6,8,13–15: named Mythic trinket and inventory amounts, then reported successful restoration after having both crystal ranks; inventory is not original cast receipt and exact consumed rank/quantities are unstated. Screenshot album inaccessible via web, so no item link, restoration cost or original loot receipt verified. Post 5's guaranteed essence and weekly cap of 4 are another player's unverified claim, not measured rates. Do not infer gear ilvl from current preview or classify trinket as cloth/weapon. Topic ID, author and album ID absent from current owned status and exact-token scan of cutoff manifest/final-source-decisions blob b820d68e9447acd484e78831dd534b8d30c7f79f; full post-cutoff dedup not established. May 22 Mantle of Dark Devotion forum 2308765 already catalogue-owned, not re-recorded."
+    }
+  ],
+  "next_concrete_step": "Seek original dated item-linked disenchant loot receipts or saved-variable exports with ranked material quantities and actual cast profile; distinguish restoration cost and inventory from cast outcomes. Continue ore/mill raw logs and mixed-rank identity gaps; do not reopen cutoff sources absent new fields.",
+  "commit_sha": null,
+  "verified_commit_sha": "d06fcc914d19877020b0aa3b173c1613b40dbb4a",
+  "commit_note": "Previous immutable checkpoint matches branch owned blob byte-for-byte. Current commit SHA cannot be self-embedded; verify branch and immutable read-back after write.",
+  "new_leads_screened": [
+    {
+      "url": "https://us.forums.blizzard.com/en/wow/t/unable-to-restore-item-using-item-restoration-webpage/2299311",
+      "related_sources": [
+        "https://guildloot.de/en/item/retail/250256-heart-of-wind/",
+        "https://www.wowhead.com/item=250256/heart-of-wind?bonus=13440%3A6652%3A12699%3A12794&ilvl=263",
+        "https://www.wowdb.com/items/267654-swirling-arcane-essence",
+        "https://imgur.com/a/JIfEbuK"
+      ],
+      "screened_on": "2026-12-15T23:16:07.502Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "held_new_restoration_context_inventory_not_cast_receipt",
+      "source_reported": {
+        "published": "2026-04-28/2026-04-30",
+        "author": "Advil-3400117",
+        "inputName": "Heart of Wind",
+        "inputItemID": 250256,
+        "identity_basis": "Named Mythic item in original post; Retail item ID confirmed by GuildLoot and live Wowhead; no original item link/bonus IDs.",
+        "reported_difficulty": "Mythic",
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_rarity": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_build": null,
+        "actual_patch": null,
+        "skill": null,
+        "specialization": null,
+        "reported_inventory": [
+          {
+            "name": "Dawn Crystal",
+            "reported_rank": 1,
+            "quantity": 1,
+            "itemID": null
+          },
+          {
+            "name": "Swirling Arcane Essence",
+            "quantity": 1,
+            "catalogueItemID": 267654
+          },
+          {
+            "name": "Professions Tracker Weekly Enchanting knowledge",
+            "quantity": 1,
+            "itemID": null
+          }
+        ],
+        "later_inventory_both_dawn_crystal_ranks": true,
+        "restoration_success_reported": "2026-04-30",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "refunds": null,
+        "actual_outputItemID": null,
+        "actual_outputRank": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "Original posts 1,6,8,13–15: named Mythic trinket and inventory amounts, then reported successful restoration after having both crystal ranks; inventory is not original cast receipt and exact consumed rank/quantities are unstated. Screenshot album inaccessible via web, so no item link, restoration cost or original loot receipt verified. Post 5's guaranteed essence and weekly cap of 4 are another player's unverified claim, not measured rates. Do not infer gear ilvl from current preview or classify trinket as cloth/weapon. Topic ID, author and album ID absent from current owned status and exact-token scan of cutoff manifest/final-source-decisions blob b820d68e9447acd484e78831dd534b8d30c7f79f; full post-cutoff dedup not established. May 22 Mantle of Dark Devotion forum 2308765 already catalogue-owned, not re-recorded."
     }
   ],
   "catalogue_checkpoint": {
@@ -40668,14 +40813,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "bf6b27c33f1160c6ffe7005a35530b3da516f5d3",
+  "previous_verified_status_commit_sha": "d06fcc914d19877020b0aa3b173c1613b40dbb4a",
   "current_search_delta": {
     "channels": [
-      "Refreshed b5d182fd8a84b4a64414e1b0b3c584972155ce05 and read current README, evidence format, mechanics, worker and queue.",
-      "New exact mixed-quality salvage and milling searches; prior Cardinalai, JD3K, Miststalker variant and Sept 26 sources not re-transcribed.",
-      "Original April 6 forum thread opened and exact source tokens checked against prior owned status, catalogue manifest and pinned final decisions."
+      "Refreshed branch instructions, queue and prior owned status.",
+      "Searched new DE restoration receipt queries and ore/milling source leads; excluded already catalogued 2308765 and prior market guide without re-transcription.",
+      "Opened original April 28–30 forum thread and checked item identities against Retail catalogue; checked exact source tokens against cutoff manifest and final decisions."
     ],
-    "result": "New historical UI availability context held; no measured baseline fields or independent cohort. No empty JSONL.",
+    "result": "One new held item-identity/restoration context, no independently grounded baseline measurements; original screenshot inaccessible. No empty JSONL.",
     "new_unique_leads": 1,
     "new_independent_cohorts": 0
   },
