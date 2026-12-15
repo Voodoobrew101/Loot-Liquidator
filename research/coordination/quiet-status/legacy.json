@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-15T11:39:10.234Z",
+  "updated_at": "2026-12-15T12:40:58.066Z",
   "status": "active_no_new_qualifying_retail_cohort",
   "task_ids": [
     "T0047",
@@ -20,18 +20,19 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://github.com/Vx1125/Nodewalker/commit/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc",
-    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/README.md",
-    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/Professions/Ledger.lua#L347-L505",
-    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/Professions/Ledger.lua#L510-L604"
+    "https://github.com/derfloh205/CraftSim/compare/27.0.7...27.0.10",
+    "https://github.com/derfloh205/CraftSim/blob/b51f07019753f44d97bf74c21237ee18f7b4ddb0/Classes/ReagentData.lua#L704-L809",
+    "https://github.com/derfloh205/CraftSim/blob/b51f07019753f44d97bf74c21237ee18f7b4ddb0/Classes/RecipeData.lua",
+    "https://github.com/derfloh205/CraftSim/blob/b51f07019753f44d97bf74c21237ee18f7b4ddb0/DevTools/DataMining/LAST_BUILD",
+    "https://www.curseforge.com/wow/addons/craftsim/files/all?page=1&pageSize=20&showAlphaFiles=hide&version=12.1.7"
   ],
-  "numeric_summary": "No new qualifying Retail measurements or supported means; new Forever ledger source audit separates lot aggregates, model expectations and missing receipts from true per-input operations.",
+  "numeric_summary": "No new qualifying Retail measurements; CraftSim changed planned craft reagent limits and data-mining build, neither a completed-operation denominator nor an observation epoch.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "All 716 prior source-review entries retained; prior immutable blob matched 559dbe9947ba032777cb3a7f10e53599de81a7f4.",
-  "verified_parent_sha": "c1356301cefb5f07126cc424e5a7c97bfbe985e5",
-  "verified_commit_sha": "f75337aab89debddc80e9143d5753c1a4d8d183f",
-  "commit_note": "Prior owned status read-back verified; current commit verified externally (cannot self-reference).",
+  "preserved_prior_status_summary": "All 717 prior source-review entries retained from owned blob cc0884321bf9066f1f5010d1a85ec1bdcb95841b.",
+  "verified_parent_sha": "33bebd62a82aa8987de0a11fe3dd502ae10b289d",
+  "verified_commit_sha": "649a38c94c888bb6bd6a0b60209ca7a2542ea16f",
+  "commit_note": "Prior owned status SHA retained as last externally reported verified commit; current commit verified externally (cannot self-reference).",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -6131,10 +6132,22 @@
       ],
       "disposition": "New post-cutoff original source audit of changed Nodewalker ledger; Forever-only, lot aggregation and heuristic bag attribution; no Retail cohort",
       "reason": "Read five required v3 documents and current queue; pinned matching blobs at c1356301cefb5f07126cc424e5a7c97bfbe985e5. New Dec 14 20:36:56Z Nodewalker commit implements bag-delta disenchant ledger; README explicitly Forever interface 16001. Inspected original Ledger.lua blob 7d9ab6985d916aed1157be28dad8a4db2b7e82ab. Lines 347–374 count per purchase lot and aggregate table expectations separately; 394–505 link sent/succeeded events where known and aggregate recognized material quantities by lot. Missing loot increments miss on timeout/no recognized material, but a later sent event can clear pending; miss is NOT a measured zero yield. Lines 510–604 fallback attributes disappearing queued base IDs and material bag gains in temporal windows, can book losses even without a seen cast when gains follow, and can attribute multiple gains to one lot. Therefore lot.de is not a guaranteed independently verified completed-cast denominator, lot.got not item-specific per-hit histogram, and lot.exp model-only. No raw actual player receipts, build-linked input variants, source skill/spec, complete zero-inclusive rows or Retail target profile. New named searches for Warmaul, Cobalt and Fel Iron returned historical/market and previously screened source families; direct Live Warmaul tooltip repeats ilvl14 without accessible DE table; MoP Classic Fel Iron table explicitly excluded. No new independently grounded Retail associations, N/H/Q, zeros, conditional ranges/histograms, refunds or supported means for queued targets. T0053 remains done. No new JSONL or cutoff reassessment; no game experiments, code, prices, production or schedule changes. Source audit limited to pinned relevant modules; release archive and actual player export uninspected."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://github.com/derfloh205/CraftSim/compare/27.0.7...27.0.10",
+        "https://github.com/derfloh205/CraftSim/blob/b51f07019753f44d97bf74c21237ee18f7b4ddb0/Classes/ReagentData.lua#L704-L809",
+        "https://github.com/derfloh205/CraftSim/blob/b51f07019753f44d97bf74c21237ee18f7b4ddb0/Classes/RecipeData.lua",
+        "https://github.com/derfloh205/CraftSim/blob/b51f07019753f44d97bf74c21237ee18f7b4ddb0/DevTools/DataMining/LAST_BUILD",
+        "https://www.curseforge.com/wow/addons/craftsim/files/all?page=1&pageSize=20&showAlphaFiles=hide&version=12.1.7"
+      ],
+      "disposition": "New Retail release delta; nominal planned crafts and data-mining build, no measured target outcomes",
+      "reason": "Refreshed branch and pinned all five required v3 documents at 33bebd62a82aa8987de0a11fe3dd502ae10b289d. Fresh named Warmaul, Cobalt and Fel Iron web searches returned previously reviewed Wowhead historical comments, pre-BfA tables, farming guides and Classic references. Live 24995 page again exposes level 14 and 74 tooltips but no accessible four-row disenchant table; WotLK Classic level 108/skill 275 does not resolve Retail eligibility. New Dec 14 Retail CraftSim 27.0.10 tag b51f07019753f44d97bf74c21237ee18f7b4ddb0 compared with 27.0.7: 14 commits, 17 changed files, no changed processing receipt, export or observed yield dataset paths. Inspected original ReagentData.lua blob 4e8fc2669100b58fe3223e231e2754b17bf5ff6b lines 704–809: floors available inventory divided by nominal reagent demand and reserves a planned craft count, not completed operations. RecipeData.lua blob 4e31d68546e4395bfcba824baad1875db7e45261 changed unpurchaseable reagent selection checks, not observed yield. LAST_BUILD reports 12.1.7.71423 as data-mining build, not an observation epoch. No new target receipts; release archive and actual player logs not inspected. No new exact input/output associations, Retail N/H/Q, zeros, histograms, supported means, refunds or skill/spec/observed build for queued targets; T0053 identity done. No evidence file or cutoff reassessment. Preserve prior evidence and request Master archival decision near 1 MiB; no code, price, gameplay, production or schedule changes."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Require genuinely new original target Retail operation receipts, independent per-input means or changed build/eligibility evidence; do not rescreen unchanged collector releases. Master archival decision needed near 1 MiB.",
+  "next_concrete_step": "Require new original Retail target receipts, independent reported means, or changed build/eligibility evidence. Do not rescreen unchanged releases. Master archival decision needed near 1 MiB.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -6143,14 +6156,15 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/Vx1125/Nodewalker/commit/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc",
-    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/README.md",
-    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/Professions/Ledger.lua#L347-L505",
-    "https://github.com/Vx1125/Nodewalker/blob/0f0ed84b680f7568a0b05a5696d5c65a7ce886fc/Professions/Ledger.lua#L510-L604"
+    "https://github.com/derfloh205/CraftSim/compare/27.0.7...27.0.10",
+    "https://github.com/derfloh205/CraftSim/blob/b51f07019753f44d97bf74c21237ee18f7b4ddb0/Classes/ReagentData.lua#L704-L809",
+    "https://github.com/derfloh205/CraftSim/blob/b51f07019753f44d97bf74c21237ee18f7b4ddb0/Classes/RecipeData.lua",
+    "https://github.com/derfloh205/CraftSim/blob/b51f07019753f44d97bf74c21237ee18f7b4ddb0/DevTools/DataMining/LAST_BUILD",
+    "https://www.curseforge.com/wow/addons/craftsim/files/all?page=1&pageSize=20&showAlphaFiles=hide&version=12.1.7"
   ],
   "latest_run_source_date": "2026-12-14",
-  "latest_run": "Read five required v3 documents and current queue; pinned matching blobs at c1356301cefb5f07126cc424e5a7c97bfbe985e5. New Dec 14 20:36:56Z Nodewalker commit implements bag-delta disenchant ledger; README explicitly Forever interface 16001. Inspected original Ledger.lua blob 7d9ab6985d916aed1157be28dad8a4db2b7e82ab. Lines 347–374 count per purchase lot and aggregate table expectations separately; 394–505 link sent/succeeded events where known and aggregate recognized material quantities by lot. Missing loot increments miss on timeout/no recognized material, but a later sent event can clear pending; miss is NOT a measured zero yield. Lines 510–604 fallback attributes disappearing queued base IDs and material bag gains in temporal windows, can book losses even without a seen cast when gains follow, and can attribute multiple gains to one lot. Therefore lot.de is not a guaranteed independently verified completed-cast denominator, lot.got not item-specific per-hit histogram, and lot.exp model-only. No raw actual player receipts, build-linked input variants, source skill/spec, complete zero-inclusive rows or Retail target profile. New named searches for Warmaul, Cobalt and Fel Iron returned historical/market and previously screened source families; direct Live Warmaul tooltip repeats ilvl14 without accessible DE table; MoP Classic Fel Iron table explicitly excluded. No new independently grounded Retail associations, N/H/Q, zeros, conditional ranges/histograms, refunds or supported means for queued targets. T0053 remains done. No new JSONL or cutoff reassessment; no game experiments, code, prices, production or schedule changes. Source audit limited to pinned relevant modules; release archive and actual player export uninspected.",
+  "latest_run": "Refreshed branch and pinned all five required v3 documents at 33bebd62a82aa8987de0a11fe3dd502ae10b289d. Fresh named Warmaul, Cobalt and Fel Iron web searches returned previously reviewed Wowhead historical comments, pre-BfA tables, farming guides and Classic references. Live 24995 page again exposes level 14 and 74 tooltips but no accessible four-row disenchant table; WotLK Classic level 108/skill 275 does not resolve Retail eligibility. New Dec 14 Retail CraftSim 27.0.10 tag b51f07019753f44d97bf74c21237ee18f7b4ddb0 compared with 27.0.7: 14 commits, 17 changed files, no changed processing receipt, export or observed yield dataset paths. Inspected original ReagentData.lua blob 4e8fc2669100b58fe3223e231e2754b17bf5ff6b lines 704–809: floors available inventory divided by nominal reagent demand and reserves a planned craft count, not completed operations. RecipeData.lua blob 4e31d68546e4395bfcba824baad1875db7e45261 changed unpurchaseable reagent selection checks, not observed yield. LAST_BUILD reports 12.1.7.71423 as data-mining build, not an observation epoch. No new target receipts; release archive and actual player logs not inspected. No new exact input/output associations, Retail N/H/Q, zeros, histograms, supported means, refunds or skill/spec/observed build for queued targets; T0053 identity done. No evidence file or cutoff reassessment. Preserve prior evidence and request Master archival decision near 1 MiB; no code, price, gameplay, production or schedule changes.",
   "new_evidence_file_this_run": [],
-  "next": "Require genuinely new original target Retail operation receipts, independent per-input means or changed build/eligibility evidence; do not rescreen unchanged collector releases. Master archival decision needed near 1 MiB.",
+  "next": "Require new original Retail target receipts, independent reported means, or changed build/eligibility evidence. Do not rescreen unchanged releases. Master archival decision needed near 1 MiB.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
