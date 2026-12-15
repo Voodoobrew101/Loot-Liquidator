@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-15T04:06:49.869Z",
-  "status": "active_no_new_independent_cohort_new_wrong_flavor_source_excluded",
+  "updated_at": "2026-12-15T05:06:27.902Z",
+  "status": "active_no_new_independent_cohort_variant_metadata_verified",
   "task_ids": [
     "T0026",
     "T0049",
@@ -16796,16 +16796,122 @@
         "specialization": null
       },
       "reason": "New release absent from prior owned status. Publisher-indexed release explicitly lists Forever 1.60.1, adds estimates categorized by item level, rarity and armor/weapon, and personal observations; direct release open failed, but direct project page lines 97–143 corroborates exclusive Forever support. No archive or participant export inspected. Examples and five-observation display threshold are not Retail Midnight data. No transferred rates or inferred zeros."
+    },
+    {
+      "url": "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12834%3A6652%3A13696%3A13662",
+      "related_sources": [
+        "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12841",
+        "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026"
+      ],
+      "screened_on": "2026-12-15T05:06:27.902Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "reviewable_new_variant_metadata_duplicate_source_aggregate_not_new_cohort",
+      "source_reported": {
+        "inputItemID": 272246,
+        "inputName": "Miststalker's Wristbands",
+        "selected_preview_bonusIDs": [
+          12834,
+          6652,
+          13696,
+          13662
+        ],
+        "selected_preview_ilvl": 295,
+        "selected_preview_upgrade": "Champion 2/6",
+        "selected_preview_rarity": "Epic",
+        "generic_metadata_ilvl": 206,
+        "source_totalCount": 151,
+        "rows": [
+          {
+            "outputItemID": 243599,
+            "count": 3,
+            "outof": 151,
+            "stack": [
+              1,
+              2
+            ],
+            "pctstack": "{1: 33.3333,2: 66.6667}"
+          },
+          {
+            "outputItemID": 243602,
+            "count": 25,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243603,
+            "count": 26,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243605,
+            "count": 46,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243606,
+            "count": 49,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          }
+        ],
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "independent_cohort": false
+      },
+      "reason": "Previously unscreened bonus 12834 variant: live raw HTML HTTP 200 directly displays ilvl 295 Champion 2/6 while metadata remains 206. Raw disenchant listview 151 and all five count/outof/stack/pctstack rows exactly match the prior verified 206/305/321 snapshot. Additional corroboration of base-ID pooling only; no new operations, no subtraction from old 140, no zeros or inferred cast-level variants. Official Dec 2–11 2026 hotfix article inspected in full: no stated change to target processing rates; absence is not proof of unchanged server behavior."
     }
   ],
-  "newly_verified_fields_or_cohorts": [],
+  "newly_verified_fields_or_cohorts": [
+    {
+      "inputItemID": 272246,
+      "field": "selected_preview_ilvl",
+      "value": 295,
+      "bonusIDs": [
+        12834,
+        6652,
+        13696,
+        13662
+      ],
+      "source": "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12834%3A6652%3A13696%3A13662",
+      "scope": "tooltip only; duplicate 151-row base-ID aggregate; not actual cast item level"
+    }
+  ],
   "newly_verified_cohorts": [],
   "numeric_fields_advanced": [],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/tanuki-resources/files/10312212",
-    "https://www.curseforge.com/wow/addons/tanuki-resources"
+    "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12834%3A6652%3A13696%3A13662",
+    "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -38340,46 +38446,196 @@
         "specialization": null
       },
       "reason": "New release absent from prior owned status. Publisher-indexed release explicitly lists Forever 1.60.1, adds estimates categorized by item level, rarity and armor/weapon, and personal observations; direct release open failed, but direct project page lines 97–143 corroborates exclusive Forever support. No archive or participant export inspected. Examples and five-observation display threshold are not Retail Midnight data. No transferred rates or inferred zeros."
-    }
-  ],
-  "next_concrete_step": "Prioritize newly published original Retail Midnight participant exports with actual successful operations, at-cast bonus/ilvl/build and zero-inclusive output histograms, especially 272246 and ranked 237362/237363; require skill/spec/diamond unlock/capstone context and distinguish input consumption from refunds. Skip unchanged collectors, non-Retail projects, existing Looter aggregates and cutoff re-cataloguing.",
-  "commit_sha": null,
-  "verified_commit_sha": "85393adb6f1434c4d7871b9150480f94dac04040",
-  "commit_note": "Previous immutable checkpoint matched live owned status bytes/blob; current commit SHA cannot be self-embedded. SHA-guarded update followed by immutable read-back.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://www.curseforge.com/wow/addons/tanuki-resources/files/10312212",
+      "url": "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12834%3A6652%3A13696%3A13662",
       "related_sources": [
-        "https://www.curseforge.com/wow/addons/tanuki-resources"
+        "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12841",
+        "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026"
       ],
-      "screened_on": "2026-12-15T04:06:49.869Z",
+      "screened_on": "2026-12-15T05:06:27.902Z",
       "task_ids": [
         "T0026",
         "T0049"
       ],
-      "disposition": "excluded_new_collector_release_wrong_game_flavor",
+      "disposition": "reviewable_new_variant_metadata_duplicate_source_aggregate_not_new_cohort",
       "source_reported": {
-        "project": "Tanuki Resources",
-        "author": "TheAgain",
-        "release": "0.5.2",
-        "published": "2026-12-14",
-        "project_id": 1789526,
-        "file_id": 10312212,
-        "game_flavor": "Forever",
-        "game_version": "1.60.1",
-        "inputItemID": null,
-        "outputItemID": null,
+        "inputItemID": 272246,
+        "inputName": "Miststalker's Wristbands",
+        "selected_preview_bonusIDs": [
+          12834,
+          6652,
+          13696,
+          13662
+        ],
+        "selected_preview_ilvl": 295,
+        "selected_preview_upgrade": "Champion 2/6",
+        "selected_preview_rarity": "Epic",
+        "generic_metadata_ilvl": 206,
+        "source_totalCount": 151,
+        "rows": [
+          {
+            "outputItemID": 243599,
+            "count": 3,
+            "outof": 151,
+            "stack": [
+              1,
+              2
+            ],
+            "pctstack": "{1: 33.3333,2: 66.6667}"
+          },
+          {
+            "outputItemID": 243602,
+            "count": 25,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243603,
+            "count": 26,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243605,
+            "count": 46,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243606,
+            "count": 49,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          }
+        ],
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
-        "zero_outcomes": null,
         "histogram": null,
+        "zero_outcomes": null,
         "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
         "actual_build": null,
         "skill": null,
-        "specialization": null
+        "specialization": null,
+        "independent_cohort": false
       },
-      "reason": "New release absent from prior owned status. Publisher-indexed release explicitly lists Forever 1.60.1, adds estimates categorized by item level, rarity and armor/weapon, and personal observations; direct release open failed, but direct project page lines 97–143 corroborates exclusive Forever support. No archive or participant export inspected. Examples and five-observation display threshold are not Retail Midnight data. No transferred rates or inferred zeros."
+      "reason": "Previously unscreened bonus 12834 variant: live raw HTML HTTP 200 directly displays ilvl 295 Champion 2/6 while metadata remains 206. Raw disenchant listview 151 and all five count/outof/stack/pctstack rows exactly match the prior verified 206/305/321 snapshot. Additional corroboration of base-ID pooling only; no new operations, no subtraction from old 140, no zeros or inferred cast-level variants. Official Dec 2–11 2026 hotfix article inspected in full: no stated change to target processing rates; absence is not proof of unchanged server behavior."
+    }
+  ],
+  "next_concrete_step": "Seek original Retail participant receipts with successful operation denominators and at-cast instance links; avoid further unchanged base-ID tooltip variants unless a new source actually links variant to operation. Next prioritize ranked Umbral Tin 237362/237363 actual input and output counts, unlock/capstone and refunds, then post-hotfix copper/silver and milling cohorts.",
+  "commit_sha": null,
+  "verified_commit_sha": "f9333b56fbb2eb4d5bc2dfbaffa8404b95b6028a",
+  "commit_note": "Previous immutable checkpoint matched live owned status bytes/blob; current SHA cannot be self-embedded. SHA-guarded update followed by immutable read-back.",
+  "new_leads_screened": [
+    {
+      "url": "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12834%3A6652%3A13696%3A13662",
+      "related_sources": [
+        "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=12841",
+        "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026"
+      ],
+      "screened_on": "2026-12-15T05:06:27.902Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "reviewable_new_variant_metadata_duplicate_source_aggregate_not_new_cohort",
+      "source_reported": {
+        "inputItemID": 272246,
+        "inputName": "Miststalker's Wristbands",
+        "selected_preview_bonusIDs": [
+          12834,
+          6652,
+          13696,
+          13662
+        ],
+        "selected_preview_ilvl": 295,
+        "selected_preview_upgrade": "Champion 2/6",
+        "selected_preview_rarity": "Epic",
+        "generic_metadata_ilvl": 206,
+        "source_totalCount": 151,
+        "rows": [
+          {
+            "outputItemID": 243599,
+            "count": 3,
+            "outof": 151,
+            "stack": [
+              1,
+              2
+            ],
+            "pctstack": "{1: 33.3333,2: 66.6667}"
+          },
+          {
+            "outputItemID": 243602,
+            "count": 25,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243603,
+            "count": 26,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243605,
+            "count": 46,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          },
+          {
+            "outputItemID": 243606,
+            "count": 49,
+            "outof": 151,
+            "stack": [
+              1,
+              1
+            ],
+            "pctstack": null
+          }
+        ],
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "histogram": null,
+        "zero_outcomes": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_build": null,
+        "skill": null,
+        "specialization": null,
+        "independent_cohort": false
+      },
+      "reason": "Previously unscreened bonus 12834 variant: live raw HTML HTTP 200 directly displays ilvl 295 Champion 2/6 while metadata remains 206. Raw disenchant listview 151 and all five count/outof/stack/pctstack rows exactly match the prior verified 206/305/321 snapshot. Additional corroboration of base-ID pooling only; no new operations, no subtraction from old 140, no zeros or inferred cast-level variants. Official Dec 2–11 2026 hotfix article inspected in full: no stated change to target processing rates; absence is not proof of unchanged server behavior."
     }
   ],
   "catalogue_checkpoint": {
@@ -38395,14 +38651,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "85393adb6f1434c4d7871b9150480f94dac04040",
+  "previous_verified_status_commit_sha": "f9333b56fbb2eb4d5bc2dfbaffa8404b95b6028a",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch at 005551ec4abed213954bc738c68ea983c01d2c97; read required README, evidence-format, mechanics, worker and current queue. Preserved current catalogue handoff without recataloguing.",
-      "Fresh recent-name and original-participant searches across gear disenchanting, ranked Umbral Tin, Eversong Diamond, Brilliant Silver, Refulgent Copper and milling returned existing Cardinalai/JD3K observations, mutable Looter aggregates, earlier collector projects and market reports, not new independent completed-cast receipts. No repeat admissions or subtraction of aggregates.",
-      "New Dec 14 Tanuki Resources 0.5.2 collector release is Forever-only; direct project corroboration and indexed release metadata. Also screened newly surfaced ShuffleStonks 3.2.0, explicitly Classic TBC 2.5.6, released Oct 5, 2026, using TBC tables (https://www.curseforge.com/wow/addons/shufflestonks); not a Midnight source and no cutoff re-cataloguing."
+      "Refreshed branch at 645221ec46531a52ff87fc940bb39cd94966619a; read required README, evidence-format, mechanics, worker and current queue. Preserved catalogue handoff.",
+      "Recent web searches for original Retail gear, prospecting and milling samples resurfaced existing Cardinalai source, previously screened collector and market pages; no new independent participant ledger.",
+      "New 295 Champion 2/6 bonus query verified from direct raw HTML. Official Dec 11 cumulative hotfix page contained no stated change to these processing methods."
     ],
-    "result": "Zero new independent measured cohorts or numerical baseline fields; no empty evidence file.",
+    "result": "One newly verified item-preview metadata variant; zero new independent measured cohorts or numerical baseline fields. No empty evidence file.",
     "new_unique_leads": 1,
     "new_independent_cohorts": 0
   },
