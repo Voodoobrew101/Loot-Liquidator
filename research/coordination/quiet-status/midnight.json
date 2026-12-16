@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-16T05:06:41.389Z",
-  "status": "active_new_history_denominator_semantics_no_measured_cohort",
+  "updated_at": "2026-12-16T06:11:16.494Z",
+  "status": "active_no_new_original_cohort_archive_retrieval_blocked",
   "task_ids": [
     "T0026",
     "T0049",
@@ -14,7 +14,7 @@
     "T0006",
     "T0045"
   ],
-  "exact_gaps_targeted": "Variant-linked DE and ranked ore/herb output yields; distinguish actual completed casts, batched log entries, positive outcomes, input bag deltas and refund quantities; confirm Diamond unlock and actual profession profile.",
+  "exact_gaps_targeted": "T0026/T0049 variant-linked DE, T0005/T0001 rank-specific tin and Diamond, T0003/T0004/T0002/T0006 other ore, T0039/T0045 operation denominators and milling. Seek new original player exports, not repeated source summaries.",
   "triage": [
     {
       "category": "reviewable_existing_source_identity",
@@ -18390,76 +18390,17 @@
       "reason": "NEW source distinction for previously held December 8 publisher screenshot: History view is not the same calculation as SalvageLogic's single-cast subset. Exact history UI lines 240–257 divide castsWith by #row.entries, and history logic lines 124–136 increment castsWith once per entry even when entry.c >1. Thus the screenshot's rounded 7% Diamond share cannot be mapped to completed-cast hit chance or exact hit count. UI separately divides quantity by sum of recorded casts (one decimal) or sum of recorded input count (two decimals); these are captured bag-delta entries, not an independently audited complete operation ledger. Both files byte-identical at Dec 8 and Dec 13 commits; screenshot capture version and actual player provenance remain unknown. Watch can coalesce successive casts; timed-out/empty results may be omitted. History prunes at 180 days or 2000 entries; no assumption all historical casts remain. New release 1.7.3 upstream tree retains previously screened SourceData and SalvageData blobs; Data_Community.lua is only a placeholder for desktop-replaced data. No real public participant payload inspected, ZIP uninspected; no measured rate or new source cohort. Do not re-transcribe the screenshot or rerun identical source checks absent actual new payload."
     }
   ],
-  "newly_verified_fields_or_cohorts": [
-    {
-      "task_id": "T0039",
-      "source": "https://github.com/ukon1990/Tradewright/blob/7b61006c6766642ff8199dd561615bbeef39db3d/src/Tradewright_UI/src/ui/Tradewright_SalvageHistory.lua#L237-L257",
-      "verified_as": "pinned history display denominator and retention semantics, not player measurement",
-      "fields": {
-        "upstream_commit": "7b61006c6766642ff8199dd561615bbeef39db3d",
-        "comparison_commit": "82909bfe4b6155a9d4fd17af0bb968aadef4f427",
-        "release": "1.7.3",
-        "published": "2026-12-13",
-        "file_id": 10287556,
-        "history_UI_blob": "2b5b5bd2d7c3cbf920afae2f5ba8f6c214cce6dd",
-        "history_logic_blob": "398b85e99b842e28663e0575836d8a83994f65e3",
-        "identical_history_blobs_at_both_commits": true,
-        "history_share_numerator": "number of recorded log entries containing output itemID",
-        "history_share_denominator": "number of recorded log entries in item/action group",
-        "displayed_times": "sum of recorded entry.c",
-        "displayed_items": "sum of recorded entry.n",
-        "displayed_average_per_cast": "sum of output quantities / sum of entry.c, rounded to one decimal",
-        "displayed_average_per_input": "sum of output quantities / sum of entry.n, rounded to two decimals",
-        "entry_cap": 2000,
-        "retention_days": 180,
-        "watch_settle_seconds": 0.5,
-        "watch_timeout_seconds": 20,
-        "community_placeholder_blob": "565ed9e474357c3662494c9c706449ac28c4797f",
-        "published_source_data_blob": "ec07b48784d647672a006f02b90c551a2c936d93",
-        "published_salvage_data_blob": "37a5990e1c6e42cfc47f87c38ee37d827b461da1",
-        "candidate_input_ids": [
-          272246,
-          237362,
-          237363,
-          237359,
-          237361,
-          237364,
-          237365,
-          236761
-        ],
-        "candidate_output_ids": [
-          242608
-        ],
-        "inputItemID": null,
-        "outputItemID": null,
-        "inputRank": null,
-        "outputRank": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "refunds": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null,
-        "independent_numeric_cohort": false
-      }
-    }
-  ],
+  "newly_verified_fields_or_cohorts": [],
   "newly_verified_cohorts": [],
   "numeric_fields_advanced": [],
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/ukon1990/Tradewright/blob/7b61006c6766642ff8199dd561615bbeef39db3d/src/Tradewright_UI/src/ui/Tradewright_SalvageHistory.lua#L237-L257",
-    "https://github.com/ukon1990/Tradewright/blob/7b61006c6766642ff8199dd561615bbeef39db3d/src/Tradewright/src/util/Tradewright_SalvageLogLogic.lua#L119-L148",
-    "https://github.com/ukon1990/Tradewright/blob/82909bfe4b6155a9d4fd17af0bb968aadef4f427/src/Tradewright_UI/src/ui/Tradewright_SalvageHistory.lua#L237-L257",
-    "https://github.com/ukon1990/Tradewright/blob/82909bfe4b6155a9d4fd17af0bb968aadef4f427/src/Tradewright/src/util/Tradewright_SalvageLogLogic.lua#L119-L148",
-    "https://github.com/ukon1990/Tradewright/blob/7b61006c6766642ff8199dd561615bbeef39db3d/src/Tradewright/src/modules/Tradewright_SalvageSightings.lua",
-    "https://github.com/ukon1990/Tradewright/blob/7b61006c6766642ff8199dd561615bbeef39db3d/src/Tradewright_Data/Data_Community.lua",
     "https://www.curseforge.com/wow/addons/tradewright/files/10287556",
-    "https://media.forgecdn.net/attachments/2308/276/11-destroying-history-png.png"
+    "https://www.curseforge.com/wow/addons/tradewright/download/10287556",
+    "https://mediafilez.forgecdn.net/files/10287/556/Tradewright-1.7.3.zip",
+    "https://www.reddit.com/r/wow/comments/1s0q5o0/why_does_jewelcrafting_have_to_be_so_tedious_to/",
+    "https://www.reddit.com/r/woweconomy/comments/1tcy12k/are_dawn_crystals_falling_faster_than_usual/"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -18550,7 +18491,8 @@
     "March 6 and 13 original reports: two distinct reported 100-skill prospecting profiles with 24%/34% Resourcefulness display, and a copper-only anecdote with no flawless gems over unspecified thousands of ore. No observed ranked item IDs, exact input/cast counts, measured refunds or output histogram; stat display is not refund fraction and qualitative family absence is not an exact per-ID zero. No new admission. Full post-cutoff dedup unresolved.",
     "April 29 spreadsheet lead: privately offered base calculator only, no downloadable operation records; 39.6% reported Resourcefulness stat from separate commenter cannot be attached to spreadsheet or treated as a refund fraction. Video spreadsheet destination unavailable; no cast-level evidence or alias dedup.",
     "CraftSim 27.0.10: published specialization files contain unchanged 44-entry milling mapping versus 27.0.7 and unchanged JC/Enchanting blobs. Not actual at-cast profiles or proof server yields unchanged. No actual ranked input/output events, completed-cast denominators, refunds or per-output histograms. Package binaries and player exports uninspected.",
-    "Tradewright History share uses output-positive log entries / all recorded log entries, not casts or the SalvageLogic single-cast subset. The screenshot has no exact entry counts, rank IDs, original log version, complete ledger, refunds or actual profession profiles. Public community placeholder is not the desktop-delivered payload; player exports and release ZIP were not inspected. Existing 272246 and other baseline gaps unchanged."
+    "Tradewright History share uses output-positive log entries / all recorded log entries, not casts or the SalvageLogic single-cast subset. The screenshot has no exact entry counts, rank IDs, original log version, complete ledger, refunds or actual profession profiles. Public community placeholder is not the desktop-delivered payload; player exports and release ZIP were not inspected. Existing 272246 and other baseline gaps unchanged.",
+    "Tradewright Dec 13 release archive file 10287556: publisher download page accessible but no binary link exposed by text view; candidate ForgeCDN URL failed DNS in container and web open was inaccessible, container download also rejected unverified URL. No ZIP bytes inspected, no assertion about archive payload. New searches did not yield original complete player receipts. No measured numeric fields advanced."
   ],
   "exhausted_sources": [
     {
@@ -41858,89 +41800,11 @@
       "reason": "NEW source distinction for previously held December 8 publisher screenshot: History view is not the same calculation as SalvageLogic's single-cast subset. Exact history UI lines 240–257 divide castsWith by #row.entries, and history logic lines 124–136 increment castsWith once per entry even when entry.c >1. Thus the screenshot's rounded 7% Diamond share cannot be mapped to completed-cast hit chance or exact hit count. UI separately divides quantity by sum of recorded casts (one decimal) or sum of recorded input count (two decimals); these are captured bag-delta entries, not an independently audited complete operation ledger. Both files byte-identical at Dec 8 and Dec 13 commits; screenshot capture version and actual player provenance remain unknown. Watch can coalesce successive casts; timed-out/empty results may be omitted. History prunes at 180 days or 2000 entries; no assumption all historical casts remain. New release 1.7.3 upstream tree retains previously screened SourceData and SalvageData blobs; Data_Community.lua is only a placeholder for desktop-replaced data. No real public participant payload inspected, ZIP uninspected; no measured rate or new source cohort. Do not re-transcribe the screenshot or rerun identical source checks absent actual new payload."
     }
   ],
-  "next_concrete_step": "Seek a genuinely new public player receipt or dated community payload with original item IDs, per-entry c/n/r, verified gross/refund accounting and skill/spec/build; reconstruct hit counts only for verified single-operation complete ledgers. Do not re-screen unchanged Tradewright history/source data, screenshot, or CraftSim mappings absent a new payload/revision.",
+  "next_concrete_step": "Seek new dated original receipts or public participant payload with exact IDs, completed operations and refund/profile data. If publisher exposes a verified downloadable binary or GitHub release asset, inspect archive statically; do not repeat inaccessible CDN attempts without a new access route. Do not re-enumerate equivalent Armory variants, reread unchanged addon source, or recatalogue cutoff sources.",
   "commit_sha": null,
-  "verified_commit_sha": "510be7b077a6edcd33cb3d13fe1422ba92247a94",
-  "commit_note": "Previous immutable status matched live blob byte-for-byte. Current commit cannot self-embed; verify current immutable and live branch read-back.",
-  "new_leads_screened": [
-    {
-      "url": "https://github.com/ukon1990/Tradewright/blob/7b61006c6766642ff8199dd561615bbeef39db3d/src/Tradewright_UI/src/ui/Tradewright_SalvageHistory.lua#L237-L257",
-      "related_sources": [
-        "https://github.com/ukon1990/Tradewright/blob/7b61006c6766642ff8199dd561615bbeef39db3d/src/Tradewright/src/util/Tradewright_SalvageLogLogic.lua#L119-L148",
-        "https://github.com/ukon1990/Tradewright/blob/82909bfe4b6155a9d4fd17af0bb968aadef4f427/src/Tradewright_UI/src/ui/Tradewright_SalvageHistory.lua#L237-L257",
-        "https://github.com/ukon1990/Tradewright/blob/82909bfe4b6155a9d4fd17af0bb968aadef4f427/src/Tradewright/src/util/Tradewright_SalvageLogLogic.lua#L119-L148",
-        "https://github.com/ukon1990/Tradewright/blob/7b61006c6766642ff8199dd561615bbeef39db3d/src/Tradewright/src/modules/Tradewright_SalvageSightings.lua",
-        "https://github.com/ukon1990/Tradewright/blob/7b61006c6766642ff8199dd561615bbeef39db3d/src/Tradewright_Data/Data_Community.lua",
-        "https://www.curseforge.com/wow/addons/tradewright/files/10287556",
-        "https://media.forgecdn.net/attachments/2308/276/11-destroying-history-png.png"
-      ],
-      "screened_on": "2026-12-16T05:06:41.389Z",
-      "task_ids": [
-        "T0026",
-        "T0049",
-        "T0005",
-        "T0001",
-        "T0039",
-        "T0003",
-        "T0004",
-        "T0002",
-        "T0006",
-        "T0045"
-      ],
-      "disposition": "held_new_exact_history_UI_denominator_semantics_not_original_cohort",
-      "source_reported": {
-        "upstream_commit": "7b61006c6766642ff8199dd561615bbeef39db3d",
-        "comparison_commit": "82909bfe4b6155a9d4fd17af0bb968aadef4f427",
-        "release": "1.7.3",
-        "published": "2026-12-13",
-        "file_id": 10287556,
-        "history_UI_blob": "2b5b5bd2d7c3cbf920afae2f5ba8f6c214cce6dd",
-        "history_logic_blob": "398b85e99b842e28663e0575836d8a83994f65e3",
-        "identical_history_blobs_at_both_commits": true,
-        "history_share_numerator": "number of recorded log entries containing output itemID",
-        "history_share_denominator": "number of recorded log entries in item/action group",
-        "displayed_times": "sum of recorded entry.c",
-        "displayed_items": "sum of recorded entry.n",
-        "displayed_average_per_cast": "sum of output quantities / sum of entry.c, rounded to one decimal",
-        "displayed_average_per_input": "sum of output quantities / sum of entry.n, rounded to two decimals",
-        "entry_cap": 2000,
-        "retention_days": 180,
-        "watch_settle_seconds": 0.5,
-        "watch_timeout_seconds": 20,
-        "community_placeholder_blob": "565ed9e474357c3662494c9c706449ac28c4797f",
-        "published_source_data_blob": "ec07b48784d647672a006f02b90c551a2c936d93",
-        "published_salvage_data_blob": "37a5990e1c6e42cfc47f87c38ee37d827b461da1",
-        "candidate_input_ids": [
-          272246,
-          237362,
-          237363,
-          237359,
-          237361,
-          237364,
-          237365,
-          236761
-        ],
-        "candidate_output_ids": [
-          242608
-        ],
-        "inputItemID": null,
-        "outputItemID": null,
-        "inputRank": null,
-        "outputRank": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "refunds": null,
-        "actual_build": null,
-        "skill": null,
-        "specialization": null,
-        "independent_numeric_cohort": false
-      },
-      "reason": "NEW source distinction for previously held December 8 publisher screenshot: History view is not the same calculation as SalvageLogic's single-cast subset. Exact history UI lines 240–257 divide castsWith by #row.entries, and history logic lines 124–136 increment castsWith once per entry even when entry.c >1. Thus the screenshot's rounded 7% Diamond share cannot be mapped to completed-cast hit chance or exact hit count. UI separately divides quantity by sum of recorded casts (one decimal) or sum of recorded input count (two decimals); these are captured bag-delta entries, not an independently audited complete operation ledger. Both files byte-identical at Dec 8 and Dec 13 commits; screenshot capture version and actual player provenance remain unknown. Watch can coalesce successive casts; timed-out/empty results may be omitted. History prunes at 180 days or 2000 entries; no assumption all historical casts remain. New release 1.7.3 upstream tree retains previously screened SourceData and SalvageData blobs; Data_Community.lua is only a placeholder for desktop-replaced data. No real public participant payload inspected, ZIP uninspected; no measured rate or new source cohort. Do not re-transcribe the screenshot or rerun identical source checks absent actual new payload."
-    }
-  ],
+  "verified_commit_sha": "4a39a6548ecd9a4d0a50387c239e329cfc8d2c25",
+  "commit_note": "Previous immutable status matched live blob exactly. This commit cannot self-embed; verify current immutable and live read-back.",
+  "new_leads_screened": [],
   "catalogue_checkpoint": {
     "source_count": 731,
     "cutoff": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -41954,15 +41818,15 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "510be7b077a6edcd33cb3d13fe1422ba92247a94",
+  "previous_verified_status_commit_sha": "4a39a6548ecd9a4d0a50387c239e329cfc8d2c25",
   "current_search_delta": {
     "channels": [
-      "Refreshed target branch 213594eca14f7c6f037fcf8802634968cb7086b9; read all five required files and Midnight queue/status.",
-      "Fresh web queries for current Midnight item variants, original disenchant/prospect/mill results, public player exports and new addon releases. Previously screened sources not re-recorded.",
-      "Inspected immutable Tradewright history UI and aggregation source at December 8 and 13, plus upstream tree and community placeholder."
+      "Read required five files pinned at 5b1e5348f0a29546fee4a39ff2a1c64d0b04bcc8; rechecked live status and prior immutable checkpoint.",
+      "Fresh searches by name on Reddit, Blizzard forums, WoWhead (including German/French), public collector exports and post-cutoff dated terms. Prior source JD3K and Cardinalai are known; March 23 specialization discussion 1s0q5o0 is in the owner catalogue, not independently re-catalogued. May 14 Dawn Crystal discussion 1tcy12k gives only anecdotal crystals per coffer key, not DE operations. Equivalent indexed Armory item levels are already verified previously and not re-recorded.",
+      "Attempted previously uninspected release ZIP through publisher download page, candidate CDN URL via curl/web/container download; binary unavailable. No duplicate source record or empty JSONL."
     ],
-    "result": "New exact denominator clarification for held source; zero new independent numeric cohorts or baseline fields; no evidence JSONL added.",
-    "new_unique_leads": 1,
+    "result": "Zero new independent numeric cohorts and zero baseline fields; archive retrieval attempt documented without treating failed retrieval as evidence.",
+    "new_unique_leads": 0,
     "new_independent_cohorts": 0
   },
   "original_study_ids_added_this_run": []
