@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-16T07:42:41.180Z",
+  "updated_at": "2026-12-16T08:45:54.816Z",
   "status": "active_no_new_qualifying_retail_cohort",
   "task_ids": [
     "T0047",
@@ -20,16 +20,16 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10349161",
-    "https://www.curseforge.com/wow/addons/forever-stats/files/10316877",
-    "https://www.curseforge.com/wow/addons/forever-stats-core/files/10316875"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/92d27bd850f3c25ed38f666499c4c48f7cb12d7e/tools/validate_craft_export.py#L45-L61",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/67f43e116cf77fd630b5a242004b34c48e4bc945/tools/validate_craft_export.py"
   ],
-  "numeric_summary": "No new independent target numerical or identity fields; no new evidence JSONL.",
+  "numeric_summary": "No new target numerical or identity fields; issue #97 transport-format compatibility blocker independently checked against current source. No new evidence JSONL.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "All 735 previous source-review entries preserved unchanged; one release-screen entry added.",
-  "verified_parent_sha": "e4ae9bafa9ed13a5775fcd9a99f8022308e6c0c7",
-  "verified_commit_sha": "fa3cbad15440235d7dec4d705ea2cbbc74184960",
+  "preserved_prior_status_summary": "All 736 prior source-review entries preserved unchanged; no duplicate entry added.",
+  "verified_parent_sha": "67f43e116cf77fd630b5a242004b34c48e4bc945",
+  "verified_commit_sha": "7afe6eedc4a45a7b0795e5c3b4ed07dbd421ebdb",
   "commit_note": "Prior verified status revision retained; current commit read-back is verified externally, not self-referential.",
   "backlog_triage": {
     "admitted": 0,
@@ -57,7 +57,8 @@
     "71423 offset/curve linkage and selected bonus definitions now read; exact itemLink activation and server selection remain unverified; 71401 equality applies only to selected rendered rows, not whole tables or all hotfixes.",
     "Direct Retail XML and 71423 Wago flag cross-check: six TBC targets have Flags_0=0, Flags_1=0x2000; Forever external heuristic uses wrong word/bit relative to emulator enums. Current server no-DE meaning, live itemLink and actual eligibility are not established. XML source build/hotfix unknown; Master owns eligibility/schema decisions.",
     "Disenchantry-Auctionator Forever derivative reads sample.count/materials.hits,total,min,max but cannot establish original producer completion/zero semantics, current Retail availability or actual target receipts. Mixed-flavor 1.3.8 original archive remains uninspected; no duplicate retry.",
-    "WarCrown Disenchantry mirror redirects to known official release metadata; displayed hash is not full SHA-256. Original ZIP and producer logic remain uninspected; no repeat of this route without an actual new source."
+    "WarCrown Disenchantry mirror redirects to known official release metadata; displayed hash is not full SHA-256. Original ZIP and producer logic remain uninspected; no repeat of this route without an actual new source.",
+    "Current validator static check: issue #97 cast-transfer/4 craft-groups-zlib-ascii13 is not the supported transfer/1 zlib-base64 path at main 92d27bd8. Decode and scope unverified; Master owns any compatibility change."
   ],
   "exhausted_sources": [
     "2026-11-22 fresh check: Warcraft Wiki item 24995 and Wowhead 12.1.5 PTR profile context corroborate documented level scaling but contain no actual DE operation ledger, source itemLink/bonus/skill or material zero outcomes.",
@@ -6347,7 +6348,7 @@
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Prioritize genuinely new original Retail completed-operation receipts or compatible complete export pages; do not repeat screened releases. T0053 closed. Master archival review needed before 1 MiB; preserve prior ledger.",
+  "next_concrete_step": "Master: validate cast-transfer/4 decoding and original group reconstruction or obtain complete supported pages for #97; confirm target input IDs, completed-operation deduplication and output stage before any admission. Await genuinely new original target receipts; avoid repeat screening. Master archival review needed before 1 MiB; preserve ledger.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -6356,13 +6357,13 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/what-to-disenchant/files/10349161",
-    "https://www.curseforge.com/wow/addons/forever-stats/files/10316877",
-    "https://www.curseforge.com/wow/addons/forever-stats-core/files/10316875"
+    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/92d27bd850f3c25ed38f666499c4c48f7cb12d7e/tools/validate_craft_export.py#L45-L61",
+    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/67f43e116cf77fd630b5a242004b34c48e4bc945/tools/validate_craft_export.py"
   ],
   "latest_run_source_date": "2026-12-16",
-  "latest_run": "Read required README, evidence-format, mechanics, worker role and legacy queue at e4ae9bafa9ed13a5775fcd9a99f8022308e6c0c7. New publisher release What to Disenchant 1.4.7 (Dec 16 UTC, file 10349161) reports maintenance only. ForeverStats 0.101.1 (Dec 15, file 10316877) and Core 0.100.1 (file 10316875) describe summary alignment and record-loading performance; bundled Dungeons 0.99.1 describes faster record summaries. No published processing capture change or original target observations; release archives uninspected, no claim about actual collector semantics. Named recent Warmaul Legplates, Cobalt Ore and Fel Iron Ore queries returned already-reviewed historical/reference and recorder families, not new original observations. No new exact input-output association, N/H/Q, zeros, conditional range/histogram, input/refund ledger, actual skill/spec/build or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. T0053 done; no repeat. Original receipts and spreadsheets remain uninspected; issue #97 compatibility not retested. No new JSONL or recatalogue.",
+  "latest_run": "Refreshed branch and read all five required v3 files at 67f43e116cf77fd630b5a242004b34c48e4bc945. Original owner-authorized issue #97 (Nov 27, one Nov 28 comment, no subsequent pages) explicitly declares Retail, cast-transfer/4, craft-groups-zlib-ascii13, compressedBytes=52099, groupBytes=178329, uncompressedBytes=4894427. These are transport metadata, NOT operation counts. Current main 92d27bd850f3c25ed38f666499c4c48f7cb12d7e validator blob fd7ad6a03c69789155850bec9356e8613bc451e1 lines 45-61 accepts compact transfer/1 zlib-base64, not this encoding; research-branch validator blob a20444b8be040dfde8d6ccb0bb4d114413e6b83e validates cast-log/1. Static inspection only; decoder not executed, payload not decoded, target scope unknown. Master/implementation owner needs compatible validated decoder or complete supported pages; no independent code changes. Recent Dec 16 named target searches returned market and profession population statistics, not processing measurements; no prices retained. No newly verified target N/H/Q, zeros, item-output IDs, conditional histograms, skill/spec/build or refunds, no evidence JSONL. T0053 remains complete; no recatalogue.",
   "new_evidence_file_this_run": [],
-  "next": "Prioritize genuinely new original Retail completed-operation receipts or compatible complete export pages; do not repeat screened releases. T0053 closed. Master archival review needed before 1 MiB; preserve prior ledger.",
+  "next": "Master: validate cast-transfer/4 decoding and original group reconstruction or obtain complete supported pages for #97; confirm target input IDs, completed-operation deduplication and output stage before any admission. Await genuinely new original target receipts; avoid repeat screening. Master archival review needed before 1 MiB; preserve ledger.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
