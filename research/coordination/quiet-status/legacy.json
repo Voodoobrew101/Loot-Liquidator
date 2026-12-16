@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-16T09:38:06.504Z",
+  "updated_at": "2026-12-16T10:46:36.174Z",
   "status": "active_no_new_qualifying_retail_cohort",
   "task_ids": [
     "T0047",
@@ -20,18 +20,18 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://www.curseforge.com/wow/addons/profession-reagents/files/10342139",
-    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/Core/CastBar.lua",
-    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/ProfessionReagents.toc",
-    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/ProfessionReagents_Camelot.toc"
+    "https://github.com/peppeaiello/bags-qol/commit/c532a5b4ad504785e32f1fb98ee1497569c28a1d",
+    "https://github.com/peppeaiello/bags-qol/blob/c532a5b4ad504785e32f1fb98ee1497569c28a1d/Data_Money.lua#L1-L32",
+    "https://github.com/peppeaiello/bags-qol/blob/c532a5b4ad504785e32f1fb98ee1497569c28a1d/Rules.lua#L371-L411",
+    "https://github.com/peppeaiello/bags-qol/blob/c532a5b4ad504785e32f1fb98ee1497569c28a1d/BagsQoL.toc"
   ],
-  "numeric_summary": "No new target N/H/Q, identities, zeros or supported means. Pinned CastBar source verifies remaining-queue estimates are not completed operation counts.",
+  "numeric_summary": "No new target N/H/Q, identities, zeros or supported means. New source verifies Classic 1.12 model provenance and price-dependent predicted output substitution.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "All 736 prior source-review entries preserved unchanged; one appended.",
-  "verified_parent_sha": "632c5471e97615196d33f99da7214745fff1bcab",
-  "verified_commit_sha": "7e94c26dbbdbf5c797c91f8a5548838006e29d7a",
-  "commit_note": "Prior status commit read-back verified by immutable file/blob; new commit read-back verified externally, not self-referential.",
+  "preserved_prior_status_summary": "All 737 prior source-review entries preserved unchanged; one appended.",
+  "verified_parent_sha": "7cb534b6759d46275509355dff70c287b600f5d4",
+  "verified_commit_sha": "1bf7affaa71cdec3a3467ce9ba729cb22225be5c",
+  "commit_note": "Prior verified status commit retained; current write verified externally by immutable read-back, not self-referential.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -6357,10 +6357,21 @@
       ],
       "disposition": "New pinned release source check; queue timing not completed operations, Forever-only DE result extras; no new Retail cohort",
       "reason": "Refreshed all five required v3 files at 632c5471e97615196d33f99da7214745fff1bcab. New Dec 15 Profession Reagents v1.04 release 10342139 and pinned upstream source 518f0d708e0a1940457e82faacf09ae3990aba9f: Core/CastBar.lua blob 5b5e44fd134988278f27cc2da2101985352840b0 reads UnitCastingInfo start/end and remaining recasts; legacy repeat API subtracts current cast. Display uses remaining recasts plus current and estimated duration, not completed receipts; its zero fallback is an unavailable/invalid remaining-queue count, not a zero material outcome. No result/hit/loot ledger in this module. Retail manifest blob a8c400e9b6c050ff3dae494fff5ac34e79d54069 loads Data/Retail/Reagents.lua and CastBar; Forever manifest d57f992d75a060bd53a92ea6e793a96c5961113d separately loads Forever Enchanting and Extras. Publisher scopes disenchant result extras to Forever. Static source inspection only; distributed ZIP and client runtime not inspected; no independently grounded Retail measurement. Disenchantry 1.3.9 and historical material tables already screened; no repeat entry. Fresh post-cutoff named Warmaul Legplates, Cobalt Ore and Fel Iron searches and public export searches yielded existing historical/reference/market or collector documentation, no new original target receipt. No new exact input-output ID, completed N/H/Q, zeros, conditional histogram/range, refunds, observed skill/spec/build/hotfix or supported mean. Token T0053 done; no recataloguing. Issue #97 remains held from prior compatibility check, not retested. No evidence JSONL."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://github.com/peppeaiello/bags-qol/commit/c532a5b4ad504785e32f1fb98ee1497569c28a1d",
+        "https://github.com/peppeaiello/bags-qol/blob/c532a5b4ad504785e32f1fb98ee1497569c28a1d/Data_Money.lua#L1-L32",
+        "https://github.com/peppeaiello/bags-qol/blob/c532a5b4ad504785e32f1fb98ee1497569c28a1d/Rules.lua#L371-L411",
+        "https://github.com/peppeaiello/bags-qol/blob/c532a5b4ad504785e32f1fb98ee1497569c28a1d/BagsQoL.toc"
+      ],
+      "disposition": "New derivative Classic reference source; price-dependent output substitution is not a receipt; excluded from Retail",
+      "reason": "Refreshed all five required v3 files at 7cb534b6759d46275509355dff70c287b600f5d4. Dec 15 Bags QoL 1.7.0 pinned commit c532a5b4ad504785e32f1fb98ee1497569c28a1d: Data_Money.lua d03e697940639e48ea6789ef008bcdd13781914e explicitly derives DE rows from CMaNGOS classic-db patch 1.12, not player receipts. Rules.lua 17f7925599ff505840013460360ce4a8e14d8750 lines 371–411 stores tooltip/refusal and low-skill thresholds separately; its weapon output prediction can substitute GREATER_MAGIC for an ASTRAL ID based on relative market prices, so the returned predicted ID is not a measured material receipt. TOC 653faedc01afbd5ff71e069397b2c6fe7f18d859 interface 16001; Forever only. No new Retail eligibility, independent numerical cohort or target IDs; do not import its derived table or prices. Fresh named Warmaul Legplates/Cobalt Ore/Fel Iron Ore and post-cutoff player export searches returned prior references or screened recorder families; owner issue search updated >= Dec 16 returned no results (index coverage unknown). No new completed N, H/Q, zeros, conditional ranges/histograms, refunds, observed skill/spec/build/hotfix or supported means. Token T0053 complete; no duplicate work. Original receipts/spreadsheets and issue #97 payload remain unverified; no archive or live client inspected."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Seek actual newly published original target receipt or complete supported community export. Master: validate issue #97 cast-transfer/4 decoding and deduplicate completed operations; preserve existing ledger, decide archival before 1 MiB. Avoid unchanged release checks.",
+  "next_concrete_step": "Seek actual newly published original target receipt or complete supported community export; Master owns issue #97 compatibility and archival decision before 1 MiB. Avoid unchanged source re-audits.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -6369,14 +6380,14 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://www.curseforge.com/wow/addons/profession-reagents/files/10342139",
-    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/Core/CastBar.lua",
-    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/ProfessionReagents.toc",
-    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/ProfessionReagents_Camelot.toc"
+    "https://github.com/peppeaiello/bags-qol/commit/c532a5b4ad504785e32f1fb98ee1497569c28a1d",
+    "https://github.com/peppeaiello/bags-qol/blob/c532a5b4ad504785e32f1fb98ee1497569c28a1d/Data_Money.lua#L1-L32",
+    "https://github.com/peppeaiello/bags-qol/blob/c532a5b4ad504785e32f1fb98ee1497569c28a1d/Rules.lua#L371-L411",
+    "https://github.com/peppeaiello/bags-qol/blob/c532a5b4ad504785e32f1fb98ee1497569c28a1d/BagsQoL.toc"
   ],
   "latest_run_source_date": "2026-12-15",
-  "latest_run": "Refreshed all five required v3 files at 632c5471e97615196d33f99da7214745fff1bcab. New Dec 15 Profession Reagents v1.04 release 10342139 and pinned upstream source 518f0d708e0a1940457e82faacf09ae3990aba9f: Core/CastBar.lua blob 5b5e44fd134988278f27cc2da2101985352840b0 reads UnitCastingInfo start/end and remaining recasts; legacy repeat API subtracts current cast. Display uses remaining recasts plus current and estimated duration, not completed receipts; its zero fallback is an unavailable/invalid remaining-queue count, not a zero material outcome. No result/hit/loot ledger in this module. Retail manifest blob a8c400e9b6c050ff3dae494fff5ac34e79d54069 loads Data/Retail/Reagents.lua and CastBar; Forever manifest d57f992d75a060bd53a92ea6e793a96c5961113d separately loads Forever Enchanting and Extras. Publisher scopes disenchant result extras to Forever. Static source inspection only; distributed ZIP and client runtime not inspected; no independently grounded Retail measurement. Disenchantry 1.3.9 and historical material tables already screened; no repeat entry. Fresh post-cutoff named Warmaul Legplates, Cobalt Ore and Fel Iron searches and public export searches yielded existing historical/reference/market or collector documentation, no new original target receipt. No new exact input-output ID, completed N/H/Q, zeros, conditional histogram/range, refunds, observed skill/spec/build/hotfix or supported mean. Token T0053 done; no recataloguing. Issue #97 remains held from prior compatibility check, not retested. No evidence JSONL.",
+  "latest_run": "Refreshed all five required v3 files at 7cb534b6759d46275509355dff70c287b600f5d4. Dec 15 Bags QoL 1.7.0 pinned commit c532a5b4ad504785e32f1fb98ee1497569c28a1d: Data_Money.lua d03e697940639e48ea6789ef008bcdd13781914e explicitly derives DE rows from CMaNGOS classic-db patch 1.12, not player receipts. Rules.lua 17f7925599ff505840013460360ce4a8e14d8750 lines 371–411 stores tooltip/refusal and low-skill thresholds separately; its weapon output prediction can substitute GREATER_MAGIC for an ASTRAL ID based on relative market prices, so the returned predicted ID is not a measured material receipt. TOC 653faedc01afbd5ff71e069397b2c6fe7f18d859 interface 16001; Forever only. No new Retail eligibility, independent numerical cohort or target IDs; do not import its derived table or prices. Fresh named Warmaul Legplates/Cobalt Ore/Fel Iron Ore and post-cutoff player export searches returned prior references or screened recorder families; owner issue search updated >= Dec 16 returned no results (index coverage unknown). No new completed N, H/Q, zeros, conditional ranges/histograms, refunds, observed skill/spec/build/hotfix or supported means. Token T0053 complete; no duplicate work. Original receipts/spreadsheets and issue #97 payload remain unverified; no archive or live client inspected.",
   "new_evidence_file_this_run": [],
-  "next": "Seek actual newly published original target receipt or complete supported community export. Master: validate issue #97 cast-transfer/4 decoding and deduplicate completed operations; preserve existing ledger, decide archival before 1 MiB. Avoid unchanged release checks.",
+  "next": "Seek actual newly published original target receipt or complete supported community export; Master owns issue #97 compatibility and archival decision before 1 MiB. Avoid unchanged source re-audits.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
