@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-16T17:12:27.729Z",
+  "updated_at": "2026-12-16T18:06:53.143Z",
   "status": "active_new_source_search_no_independent_cohort",
   "task_ids": [
     "T0026",
@@ -18834,6 +18834,46 @@
         "independent_numeric_cohort": false
       },
       "reason": "Indexed publisher file page identifies December 15 latest release as Forever 0.21.13 and latest Retail release still 0.20.3 dated November 23; player-shared drop-rate update explicitly belongs to Forever release. Direct latest release inaccessible, older file listing readable but stale December 11. No ZIP inspected or participant data acquired. Do not assume project-level December 15 update is Retail."
+    },
+    {
+      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/steamwheedle-cartel/midnight/",
+      "related_sources": [
+        "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=6652:13696:12841:13662&ilvl=305&spec=102",
+        "https://www.wowhead.com/item=272246/miststalkers-wristbands"
+      ],
+      "screened_on": "2026-12-16T17:12:27.729Z",
+      "task_ids": [
+        "T0049",
+        "T0026"
+      ],
+      "disposition": "held_new_indexed_equipped_variant_not_processing_cohort",
+      "source_reported": {
+        "indexed_item_name": "Miststalker's Wristbands",
+        "indexed_equipped_ilvl": 311,
+        "indexed_equipped_itemID": null,
+        "related_preview_itemID": 272246,
+        "related_preview_ilvl": 305,
+        "related_preview_bonusIDs": [
+          6652,
+          13696,
+          12841,
+          13662
+        ],
+        "generic_preview_ilvl": 206,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null,
+        "inputItemID": null,
+        "outputItemID": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "Newly indexed official Armory result crawled today shows same named equipped wristbands at ilvl 311; direct Armory retrieval failed and the index does not expose the equipped item ID. Direct live Wowhead selected preview shows 305 and generic preview 206, neither exposes the underlying disenchant listview in the readable page. 305/206 distinction already known; no inference that 311 belongs to the 140-operation cohort or proves eligibility. Character class specialization is not enchanting specialization. Do not count armory profiles as processing data."
     }
   ],
   "newly_verified_fields_or_cohorts": [],
@@ -18842,10 +18882,9 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/steamwheedle-cartel/midnight/",
-    "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=6652:13696:12841:13662&ilvl=305&spec=102",
-    "https://www.wowhead.com/item=272246/miststalkers-wristbands",
-    "https://www.wowhead.com/item=242620/glimmering-gemdust"
+    "https://github.com/Urutseg/ProspectMate/blob/2d8d2f2a268fef68d9cae6996c4cc5ede7db622b/ProspectMate.lua#L605-L740",
+    "https://github.com/Urutseg/ProspectMate/blob/2d8d2f2a268fef68d9cae6996c4cc5ede7db622b/ProspectMate.toc",
+    "https://www.wowhead.com/spell=13262/disenchanted-items"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -18942,7 +18981,8 @@
     "December 15 official hotfix text does not announce target processing changes; no original at-cast ledger or proof of unchanged server yields. Direct official page open/find failed; indexed dated section available. All existing baseline gaps remain.",
     "Aug 20 indexed approximate gold-quality comment: direct source unavailable; exact author, output material/rarity, count basis, at-cast profile and cohort unknown. No measured baseline fields advanced.",
     "December 16 indexed Craftonomics 6.0 announcement supplies no original player operation receipts; both direct Reddit variants unavailable. December 15 latest TheWoWDB release is explicitly Forever, not new Retail data. DE 272246 actual at-cast variant/eligibility, ranked ore and milling operation denominators, outputs/hits/zeros, refunds and profiles remain unresolved.",
-    "Dec 16 indexed Armory variant 311 has no visible equipped item ID or at-cast link; direct Armory blocked. Live 272246 selected 305 and generic 206 previews omit processing rows. No new complete casts or refund-adjusted ranked ore/milling cohort."
+    "Dec 16 indexed Armory variant 311 has no visible equipped item ID or at-cast link; direct Armory blocked. Live 272246 selected 305 and generic 206 previews omit processing rows. No new complete casts or refund-adjusted ranked ore/milling cohort.",
+    "ProspectMate 2.0.4 source confirms net consumed/output aggregate persistence, not operation history; participant SavedVariables absent. Wowhead spell-side pooled display directly blocked and cohort identity/overlap unresolved."
   ],
   "exhausted_sources": [
     {
@@ -42742,50 +42782,104 @@
       "reason": "Indexed publisher file page identifies December 15 latest release as Forever 0.21.13 and latest Retail release still 0.20.3 dated November 23; player-shared drop-rate update explicitly belongs to Forever release. Direct latest release inaccessible, older file listing readable but stale December 11. No ZIP inspected or participant data acquired. Do not assume project-level December 15 update is Retail."
     }
   ],
-  "next_concrete_step": "Seek newly published original Retail operation exports with input item links including bonus IDs, output IDs/ranks, zero outcomes and gross/refunded inputs; reopen 272246 only with at-cast item linkage or genuinely new cohort. Do not repeat unchanged Armory or pre-cutoff comment searches.",
+  "next_concrete_step": "Seek newly published original Retail player processing exports; for ProspectMate accept only clean, dated single-input consumed-unit totals after provenance checks, not casts. Prefer full gross/refund/zero-inclusive operation receipts and at-cast item links. Reopen 272246 only with new at-cast linkage, not known selected variants or pooled spell view.",
   "commit_sha": null,
-  "verified_commit_sha": "796a7cffd87b6c283dcccb4e96170df1e4b84bc7",
-  "commit_note": "Previous immutable checkpoint matched current branch blob byte-for-byte. Current checkpoint cannot self-embed its SHA; verify returned commit and branch after write.",
+  "verified_commit_sha": "c2e4ced6420511a5e31a30ee3d3ed48490ccb62e",
+  "commit_note": "Previous immutable checkpoint c2e4ced6 matched refreshed owned branch blob byte-for-byte. Current checkpoint cannot self-embed SHA; verify after write.",
   "new_leads_screened": [
     {
-      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/steamwheedle-cartel/midnight/",
+      "url": "https://github.com/Urutseg/ProspectMate/blob/2d8d2f2a268fef68d9cae6996c4cc5ede7db622b/ProspectMate.lua#L605-L740",
       "related_sources": [
-        "https://www.wowhead.com/item=272246/miststalkers-wristbands?bonus=6652:13696:12841:13662&ilvl=305&spec=102",
-        "https://www.wowhead.com/item=272246/miststalkers-wristbands"
+        "https://github.com/Urutseg/ProspectMate/blob/2d8d2f2a268fef68d9cae6996c4cc5ede7db622b/ProspectMate.toc"
       ],
-      "screened_on": "2026-12-16T17:12:27.729Z",
+      "screened_on": "2026-12-16T18:06:53.143Z",
       "task_ids": [
-        "T0049",
-        "T0026"
+        "T0005",
+        "T0001",
+        "T0003",
+        "T0004",
+        "T0002",
+        "T0006",
+        "T0039",
+        "T0045"
       ],
-      "disposition": "held_new_indexed_equipped_variant_not_processing_cohort",
+      "disposition": "held_acquisition_channel_only_no_participant_export",
       "source_reported": {
-        "indexed_item_name": "Miststalker's Wristbands",
-        "indexed_equipped_ilvl": 311,
-        "indexed_equipped_itemID": null,
-        "related_preview_itemID": 272246,
-        "related_preview_ilvl": 305,
-        "related_preview_bonusIDs": [
-          6652,
-          13696,
-          12841,
-          13662
-        ],
-        "generic_preview_ilvl": 206,
-        "actual_at_cast_ilvl": null,
-        "actual_at_cast_build": null,
-        "skill": null,
-        "specialization": null,
         "inputItemID": null,
+        "inputRank": null,
         "outputItemID": null,
+        "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "independent_numeric_cohort": false
+        "refunds": null,
+        "skill": null,
+        "specialization": null,
+        "actual_at_cast_build": null,
+        "independent_numeric_cohort": false,
+        "release": "2.0.4",
+        "commit_utc": "2026-06-17T00:50:36Z",
+        "interface": 120007,
+        "source_blob": "2e15542a54a31c546275cdf488a69d24edad0a06",
+        "saved_variables": "SmartProspectorDB",
+        "persisted_fields": [
+          "reagents[inputID].consumed",
+          "reagents[inputID].results[outputID]"
+        ],
+        "session_timeout_seconds": 2.5
       },
-      "reason": "Newly indexed official Armory result crawled today shows same named equipped wristbands at ilvl 311; direct Armory retrieval failed and the index does not expose the equipped item ID. Direct live Wowhead selected preview shows 305 and generic preview 206, neither exposes the underlying disenchant listview in the readable page. 305/206 distinction already known; no inference that 311 belongs to the 140-operation cohort or proves eligibility. Character class specialization is not enchanting specialization. Do not count armory profiles as processing data."
+      "reason": "Direct immutable code: CommitSession computes consumed items from pre/post reagent inventory, merges output observations, accumulates consumed counts and output quantities by item ID; successful spell event reschedules session commit, but no completed-cast count, per-cast outcome/zero ledger, explicit refund field or at-cast profile persisted by this function. A real clean single-input participant export could support net-consumed-input means after provenance and inventory reconciliation, not completed-cast probabilities. Code predates cutoff; inspected solely as a possible new export acquisition channel, not recatalogued as a study. No participant export found; README absent at this revision."
+    },
+    {
+      "url": "https://www.wowhead.com/spell=13262/disenchanted-items",
+      "screened_on": "2026-12-16T18:06:53.143Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "held_indexed_cross_expansion_pooled_spell_view_not_independent",
+      "source_reported": {
+        "inputItemID": null,
+        "inputRank": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "refunds": null,
+        "skill": null,
+        "specialization": null,
+        "actual_at_cast_build": null,
+        "independent_numeric_cohort": false,
+        "spellID": 13262,
+        "indexed_examples": [
+          {
+            "quality": "Uncommon",
+            "displayed_ilvl_range": [
+              1,
+              279
+            ],
+            "outputName": "Dawn Crystal",
+            "displayed_count": 9770,
+            "displayed_outof": 83959
+          },
+          {
+            "quality": "Uncommon",
+            "displayed_ilvl_range": [
+              1,
+              279
+            ],
+            "outputName": "Dawn Crystal",
+            "displayed_count": 14022,
+            "displayed_outof": 171277
+          }
+        ]
+      },
+      "reason": "Search index exposes broad spell-side pooled item groups with divergent denominators, no item/output rank links in excerpt and level ranges crossing expansion boundaries. Direct page gives JavaScript challenge. Counts are indexed display fields only, not validated independent casts or rank-specific rates; likely overlap with item-side Looter observations, no admission or cutoff recataloguing."
     }
   ],
   "catalogue_checkpoint": {
@@ -42801,16 +42895,16 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "796a7cffd87b6c283dcccb4e96170df1e4b84bc7",
+  "previous_verified_status_commit_sha": "c2e4ced6420511a5e31a30ee3d3ed48490ccb62e",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch d43cd14215ad4db1ff3261c992f1a9d000bb4c23; read README, evidence-format, mechanics, worker and queue. Prior immutable checkpoint 796a7cffd87b6c283dcccb4e96170df1e4b84bc7 matches current owned blob exactly.",
-      "Fresh December-targeted searches for DE, ore/diamond and milling found known JD3K/market/guide results, no independent post-cutoff cohort. Previously reviewed sources not transcribed again.",
-      "New indexed equipped variant lead recorded with unknown item ID; direct selected and generic Wowhead previews corroborate existing 305/206 distinction only.",
-      "Direct Glimmering Gemdust 242620 comment by Perridan reports 200 mixed ore and 5 dust with materials from earlier prospects. Same comment visible in PTR snapshot crawled three months ago, so pre-cutoff; conflates crushing and prospecting, prior inventory and mixed ranks, no independent current cohort. No recataloguing or rates inferred."
+      "Refreshed current branch files: README, evidence-format, mechanics, worker and queue; verified previous immutable owned status exact match.",
+      "Fresh date-constrained web searches for DE, tin/diamond, other ore and milling returned known JD3K/Cardinalai, market guides and already screened 272246 variants; no new independent cohort.",
+      "Github code search by named materials identified ProspectMate as a possible acquisition channel. Direct source inspected; no participant data. GatherBuffs 0.99.23 commit is April 24, before cutoff; no recataloguing. AuctionCodex same pinned revision already screened.",
+      "Spell-side DE index has mixed broad groups; direct challenge prevents source linkage."
     ],
-    "result": "Zero new independent Retail cohorts or numerical baseline fields. No new evidence JSONL. Only owned status updated.",
-    "new_unique_leads": 1,
+    "result": "Zero new independent Retail cohorts or numerical baseline fields. No evidence JSONL. Only owned status updated.",
+    "new_unique_leads": 2,
     "new_independent_cohorts": 0
   },
   "original_study_ids_added_this_run": []
