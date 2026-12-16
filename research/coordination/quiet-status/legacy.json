@@ -1,7 +1,7 @@
 {
   "role": "legacy",
   "branch": "implementation/five-agent-completion",
-  "updated_at": "2026-12-16T08:45:54.816Z",
+  "updated_at": "2026-12-16T09:38:06.504Z",
   "status": "active_no_new_qualifying_retail_cohort",
   "task_ids": [
     "T0047",
@@ -20,17 +20,18 @@
   ],
   "newly_verified_fields_cohorts": [],
   "source_urls": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/92d27bd850f3c25ed38f666499c4c48f7cb12d7e/tools/validate_craft_export.py#L45-L61",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/67f43e116cf77fd630b5a242004b34c48e4bc945/tools/validate_craft_export.py"
+    "https://www.curseforge.com/wow/addons/profession-reagents/files/10342139",
+    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/Core/CastBar.lua",
+    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/ProfessionReagents.toc",
+    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/ProfessionReagents_Camelot.toc"
   ],
-  "numeric_summary": "No new target numerical or identity fields; issue #97 transport-format compatibility blocker independently checked against current source. No new evidence JSONL.",
+  "numeric_summary": "No new target N/H/Q, identities, zeros or supported means. Pinned CastBar source verifies remaining-queue estimates are not completed operation counts.",
   "evidence_file": null,
   "preserved_prior_evidence_file": "research/v3/evidence/legacy/2026-12-02T1643-croda-comment-historical-ashen-means.jsonl",
-  "preserved_prior_status_summary": "All 736 prior source-review entries preserved unchanged; no duplicate entry added.",
-  "verified_parent_sha": "67f43e116cf77fd630b5a242004b34c48e4bc945",
-  "verified_commit_sha": "7afe6eedc4a45a7b0795e5c3b4ed07dbd421ebdb",
-  "commit_note": "Prior verified status revision retained; current commit read-back is verified externally, not self-referential.",
+  "preserved_prior_status_summary": "All 736 prior source-review entries preserved unchanged; one appended.",
+  "verified_parent_sha": "632c5471e97615196d33f99da7214745fff1bcab",
+  "verified_commit_sha": "7e94c26dbbdbf5c797c91f8a5548838006e29d7a",
+  "commit_note": "Prior status commit read-back verified by immutable file/blob; new commit read-back verified externally, not self-referential.",
   "backlog_triage": {
     "admitted": 0,
     "reviewable": "Prior same-lineage 24995 and 24880 correction candidates retained in ledger for Master.",
@@ -6345,10 +6346,21 @@
       ],
       "disposition": "New release metadata only; no original processing cohort",
       "reason": "Read required README, evidence-format, mechanics, worker role and legacy queue at e4ae9bafa9ed13a5775fcd9a99f8022308e6c0c7. New publisher release What to Disenchant 1.4.7 (Dec 16 UTC, file 10349161) reports maintenance only. ForeverStats 0.101.1 (Dec 15, file 10316877) and Core 0.100.1 (file 10316875) describe summary alignment and record-loading performance; bundled Dungeons 0.99.1 describes faster record summaries. No published processing capture change or original target observations; release archives uninspected, no claim about actual collector semantics. Named recent Warmaul Legplates, Cobalt Ore and Fel Iron Ore queries returned already-reviewed historical/reference and recorder families, not new original observations. No new exact input-output association, N/H/Q, zeros, conditional range/histogram, input/refund ledger, actual skill/spec/build or supported mean for 24995/25003/30364/24880/25206/30363/36909/23424/36910/13866. T0053 done; no repeat. Original receipts and spreadsheets remain uninspected; issue #97 compatibility not retested. No new JSONL or recatalogue."
+    },
+    {
+      "task": "T0047/T0052/T0042/T0022/T0044/T0021/T0050",
+      "source": [
+        "https://www.curseforge.com/wow/addons/profession-reagents/files/10342139",
+        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/Core/CastBar.lua",
+        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/ProfessionReagents.toc",
+        "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/ProfessionReagents_Camelot.toc"
+      ],
+      "disposition": "New pinned release source check; queue timing not completed operations, Forever-only DE result extras; no new Retail cohort",
+      "reason": "Refreshed all five required v3 files at 632c5471e97615196d33f99da7214745fff1bcab. New Dec 15 Profession Reagents v1.04 release 10342139 and pinned upstream source 518f0d708e0a1940457e82faacf09ae3990aba9f: Core/CastBar.lua blob 5b5e44fd134988278f27cc2da2101985352840b0 reads UnitCastingInfo start/end and remaining recasts; legacy repeat API subtracts current cast. Display uses remaining recasts plus current and estimated duration, not completed receipts; its zero fallback is an unavailable/invalid remaining-queue count, not a zero material outcome. No result/hit/loot ledger in this module. Retail manifest blob a8c400e9b6c050ff3dae494fff5ac34e79d54069 loads Data/Retail/Reagents.lua and CastBar; Forever manifest d57f992d75a060bd53a92ea6e793a96c5961113d separately loads Forever Enchanting and Extras. Publisher scopes disenchant result extras to Forever. Static source inspection only; distributed ZIP and client runtime not inspected; no independently grounded Retail measurement. Disenchantry 1.3.9 and historical material tables already screened; no repeat entry. Fresh post-cutoff named Warmaul Legplates, Cobalt Ore and Fel Iron searches and public export searches yielded existing historical/reference/market or collector documentation, no new original target receipt. No new exact input-output ID, completed N/H/Q, zeros, conditional histogram/range, refunds, observed skill/spec/build/hotfix or supported mean. Token T0053 done; no recataloguing. Issue #97 remains held from prior compatibility check, not retested. No evidence JSONL."
     }
   ],
   "previous_verified_evidence_sha": "18cd102bb976e64af7391914dd9e0e725a59e405",
-  "next_concrete_step": "Master: validate cast-transfer/4 decoding and original group reconstruction or obtain complete supported pages for #97; confirm target input IDs, completed-operation deduplication and output stage before any admission. Await genuinely new original target receipts; avoid repeat screening. Master archival review needed before 1 MiB; preserve ledger.",
+  "next_concrete_step": "Seek actual newly published original target receipt or complete supported community export. Master: validate issue #97 cast-transfer/4 decoding and deduplicate completed operations; preserve existing ledger, decide archival before 1 MiB. Avoid unchanged release checks.",
   "coordination_cutoff": {
     "summary": "Owner catalogue receipt reports 731 sources and 12222 scopes, 0 unresolved build rows; reuse scoped decisions.",
     "scopeCutoffResearchCommit": "0cd0bad8867e7a8d909b4ecae74f6136a3e23d42",
@@ -6357,13 +6369,14 @@
     "releasePublication": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending"
   },
   "sources_reviewed_this_run": [
-    "https://github.com/Voodoobrew101/Loot-Liquidator/issues/97",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/92d27bd850f3c25ed38f666499c4c48f7cb12d7e/tools/validate_craft_export.py#L45-L61",
-    "https://github.com/Voodoobrew101/Loot-Liquidator/blob/67f43e116cf77fd630b5a242004b34c48e4bc945/tools/validate_craft_export.py"
+    "https://www.curseforge.com/wow/addons/profession-reagents/files/10342139",
+    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/Core/CastBar.lua",
+    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/ProfessionReagents.toc",
+    "https://github.com/Pirson-s-Addons/ProfessionReagents/blob/518f0d708e0a1940457e82faacf09ae3990aba9f/ProfessionReagents_Camelot.toc"
   ],
-  "latest_run_source_date": "2026-12-16",
-  "latest_run": "Refreshed branch and read all five required v3 files at 67f43e116cf77fd630b5a242004b34c48e4bc945. Original owner-authorized issue #97 (Nov 27, one Nov 28 comment, no subsequent pages) explicitly declares Retail, cast-transfer/4, craft-groups-zlib-ascii13, compressedBytes=52099, groupBytes=178329, uncompressedBytes=4894427. These are transport metadata, NOT operation counts. Current main 92d27bd850f3c25ed38f666499c4c48f7cb12d7e validator blob fd7ad6a03c69789155850bec9356e8613bc451e1 lines 45-61 accepts compact transfer/1 zlib-base64, not this encoding; research-branch validator blob a20444b8be040dfde8d6ccb0bb4d114413e6b83e validates cast-log/1. Static inspection only; decoder not executed, payload not decoded, target scope unknown. Master/implementation owner needs compatible validated decoder or complete supported pages; no independent code changes. Recent Dec 16 named target searches returned market and profession population statistics, not processing measurements; no prices retained. No newly verified target N/H/Q, zeros, item-output IDs, conditional histograms, skill/spec/build or refunds, no evidence JSONL. T0053 remains complete; no recatalogue.",
+  "latest_run_source_date": "2026-12-15",
+  "latest_run": "Refreshed all five required v3 files at 632c5471e97615196d33f99da7214745fff1bcab. New Dec 15 Profession Reagents v1.04 release 10342139 and pinned upstream source 518f0d708e0a1940457e82faacf09ae3990aba9f: Core/CastBar.lua blob 5b5e44fd134988278f27cc2da2101985352840b0 reads UnitCastingInfo start/end and remaining recasts; legacy repeat API subtracts current cast. Display uses remaining recasts plus current and estimated duration, not completed receipts; its zero fallback is an unavailable/invalid remaining-queue count, not a zero material outcome. No result/hit/loot ledger in this module. Retail manifest blob a8c400e9b6c050ff3dae494fff5ac34e79d54069 loads Data/Retail/Reagents.lua and CastBar; Forever manifest d57f992d75a060bd53a92ea6e793a96c5961113d separately loads Forever Enchanting and Extras. Publisher scopes disenchant result extras to Forever. Static source inspection only; distributed ZIP and client runtime not inspected; no independently grounded Retail measurement. Disenchantry 1.3.9 and historical material tables already screened; no repeat entry. Fresh post-cutoff named Warmaul Legplates, Cobalt Ore and Fel Iron searches and public export searches yielded existing historical/reference/market or collector documentation, no new original target receipt. No new exact input-output ID, completed N/H/Q, zeros, conditional histogram/range, refunds, observed skill/spec/build/hotfix or supported mean. Token T0053 done; no recataloguing. Issue #97 remains held from prior compatibility check, not retested. No evidence JSONL.",
   "new_evidence_file_this_run": [],
-  "next": "Master: validate cast-transfer/4 decoding and original group reconstruction or obtain complete supported pages for #97; confirm target input IDs, completed-operation deduplication and output stage before any admission. Await genuinely new original target receipts; avoid repeat screening. Master archival review needed before 1 MiB; preserve ledger.",
+  "next": "Seek actual newly published original target receipt or complete supported community export. Master: validate issue #97 cast-transfer/4 decoding and deduplicate completed operations; preserve existing ledger, decide archival before 1 MiB. Avoid unchanged release checks.",
   "previous_run_model_summary": "14 XML profiles and 8 exact-build flag vectors; static metadata only; no proven eligibility or yields."
 }
