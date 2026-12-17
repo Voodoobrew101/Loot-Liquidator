@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-17T02:15:10.686Z",
-  "status": "active_fresh_search_no_independent_cohort",
+  "updated_at": "2026-12-17T03:06:57.159Z",
+  "status": "active_new_eligibility_lookup_lead_no_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -12,7 +12,8 @@
     "T0004",
     "T0002",
     "T0006",
-    "T0045"
+    "T0045",
+    "T0025"
   ],
   "exact_gaps_targeted": "T0026/T0049 exact at-cast variant, skill/spec/build, complete DE operation denominator and ranked outcomes; T0005/T0001 tin and Diamond; T0003/T0004/T0002/T0006 copper/silver; T0039/T0045 complete prospect/mill operation receipts",
   "triage": [
@@ -19328,13 +19329,55 @@
         "independent_numeric_cohort": false
       },
       "reason": "Direct patch note lines 303–308 describes realm-specific rerouting of older Mythic+ loot to Midnight materials. Publisher FAQ explicitly identifies Firestorm as a private server. This is not a Blizzard Retail hotfix, participant cohort, or evidence of official Retail item routing. No numerical rates or source item IDs supplied."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/gearmatic/download/10142661",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=272246"
+      ],
+      "screened_on": "2026-12-17T03:06:57.159Z",
+      "task_ids": [
+        "T0049",
+        "T0025",
+        "T0026"
+      ],
+      "disposition": "held_new_build_pinned_eligibility_lookup_lead_exact_item_flag_unverified",
+      "source_reported": {
+        "release": "6.17.3",
+        "file_id": 10142661,
+        "published": "2026-12-08",
+        "changelog_entry": "6.15.6",
+        "changelog_date": "2026-12-04",
+        "declared_retail_db2_build": "12.1.7.71263",
+        "declared_retail_flagged_item_count": 15763,
+        "declared_field": "ItemSparse Flags[0]",
+        "declared_mask": "0x8000",
+        "declared_generated_list": "Scales/no_disenchant_retail.lua",
+        "inputItemID": 272246,
+        "exact_input_flag": null,
+        "exact_input_membership": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "Direct original publisher release lines 342–349 reports a build-pinned ItemSparse-derived no-disenchant list, distinct from earlier screened TSM yield tables. Exact 272246 membership and primary DB2 row are not supplied in changelog. Download link returns HTML landing page, not inspected archive; filtered Wago row unavailable; public code search did not locate list. The source-reported aggregate 15763 is a count of flagged IDs, not processing operations. The cited 270084 example is Forever, not Retail. No assertion that 272246 is flagged or eligible, and no cast-time variant or measured output inferred. Seek exact primary ItemSparse row and list membership in the stated build, then independent actual item-instance receipt."
     }
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "source": "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-15-2026",
+      "source": "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
       "verified_fields": [
-        "direct primary-source retrieval of December 15 dated section; no target processing changes announced"
+        "publisher's dated build-pinned list provenance: Retail 12.1.7.71263; ItemSparse Flags[0] mask 0x8000; 15763 flagged IDs reported; exact 272246 row and list membership not verified"
       ],
       "independent_cohort": false
     }
@@ -19344,8 +19387,9 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/mindfists",
-    "https://news.blizzard.com/en-us/article/24315749/hotfixes-december-15-2026"
+    "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
+    "https://www.curseforge.com/wow/addons/gearmatic/download/10142661",
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=272246"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -19448,7 +19492,8 @@
     "277785/280799/277895: six exact live rank-linked Dawn Crystal count/outof rows and [1,1] positive stack endpoints retrieved. 277785 base uncommon versus selected epic preview; 280799 and 277895 base epic. No at-cast variant/rarity/skill/spec/build/date, complete operation denominator or independent cohort proven. Exact cutoff tokens absent but broader/post-cutoff overlap unknown. Master scoped review; no additive measured baseline.",
     "276058/280692: five new exact linked rank-specific source rows with [1,1] positive endpoints. Neither current operation completeness, at-cast variant/profile/build, contributor independence nor overlap with broader and post-cutoff studies established. Prior PTR reverse counts are not additive. No overall or material zero counts inferred. No measured numeric baseline admitted.",
     "Newly screened DisenchantOrVendor and Auction Detonator v0.22.12 do not supply Midnight operation receipts. No new independent participant data recovered; actual variant/skill/spec/build, ranked hit/quantity/zero distributions and refund-aware operation denominators remain unresolved.",
-    "New December 9 Firestorm note is private-server-only; not a Retail hotfix. Fresh public searches recovered no independent rank-linked completed-operation records, actual at-cast build/skill/spec or refund-aware histograms. Wowhead pooled spell search snippets differ across live and PTR routes; direct PTR page resolved to older version, and raw operation/participant linkage remains unavailable. No cumulative snapshot promoted or differenced."
+    "New December 9 Firestorm note is private-server-only; not a Retail hotfix. Fresh public searches recovered no independent rank-linked completed-operation records, actual at-cast build/skill/spec or refund-aware histograms. Wowhead pooled spell search snippets differ across live and PTR routes; direct PTR page resolved to older version, and raw operation/participant linkage remains unavailable. No cumulative snapshot promoted or differenced.",
+    "GearMatic 6.15.6 build-pinned flag list is an exact eligibility acquisition lead, but archive bytes and primary 272246 ItemSparse row inaccessible in this run; actual at-cast identity/eligibility and independent complete ranked DE/prospect/mill operation receipts remain unknown."
   ],
   "exhausted_sources": [
     {
@@ -43773,38 +43818,96 @@
         "independent_numeric_cohort": false
       },
       "reason": "Previously indexed official Dec 15 hotfix now retrieved directly (lines 8–39). No DE/prospecting/milling/unlock/refund changes announced in this dated section. No inference of unchanged rates from silence. No new cohort."
-    }
-  ],
-  "next_concrete_step": "Seek new participant-shared operation receipts or explicit measured per-input means after cutoff; prioritize independently linked DE item-instance profiles and rank-specific tin/Diamond, then copper/silver and milling. Do not revisit known Armory or collector pages without new linked event/profile data.",
-  "commit_sha": null,
-  "verified_commit_sha": "1a787a345294ca153c8fd2f482215ad48f4ddb2b",
-  "commit_note": "Prior immutable status matched current branch exactly. This commit's own SHA is verified externally by immutable and branch read-back, not self-embedded.",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/area-52/mindfists",
-      "screened_on": "2026-12-17T02:15:10.686Z",
-      "task_ids": [
-        "T0026",
-        "T0049"
+      "url": "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/gearmatic/download/10142661",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=272246"
       ],
-      "disposition": "held_indexed_equipped_variant_only_no_direct_identity_or_processing_receipt",
+      "screened_on": "2026-12-17T03:06:57.159Z",
+      "task_ids": [
+        "T0049",
+        "T0025",
+        "T0026"
+      ],
+      "disposition": "held_new_build_pinned_eligibility_lookup_lead_exact_item_flag_unverified",
       "source_reported": {
-        "inputName": "Miststalker's Wristbands",
-        "inputItemID": null,
-        "indexed_equipped_ilvl": 305,
+        "release": "6.17.3",
+        "file_id": 10142661,
+        "published": "2026-12-08",
+        "changelog_entry": "6.15.6",
+        "changelog_date": "2026-12-04",
+        "declared_retail_db2_build": "12.1.7.71263",
+        "declared_retail_flagged_item_count": 15763,
+        "declared_field": "ItemSparse Flags[0]",
+        "declared_mask": "0x8000",
+        "declared_generated_list": "Scales/no_disenchant_retail.lua",
+        "inputItemID": 272246,
+        "exact_input_flag": null,
+        "exact_input_membership": null,
         "actual_at_cast_ilvl": null,
-        "actual_at_cast_bonusIDs": null,
         "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null,
+        "outputItemID": null,
+        "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "skill": null,
-        "specialization": null,
         "independent_numeric_cohort": false
       },
-      "reason": "Fresh official Armory search index shows equipped named wristbands at 305. Direct page open unavailable; no exact linked item object or actual disenchant event. Already-established preview/equipped variant context is not a new baseline measurement. Do not assign 272246 to this sighting without direct identity linkage."
+      "reason": "Direct original publisher release lines 342–349 reports a build-pinned ItemSparse-derived no-disenchant list, distinct from earlier screened TSM yield tables. Exact 272246 membership and primary DB2 row are not supplied in changelog. Download link returns HTML landing page, not inspected archive; filtered Wago row unavailable; public code search did not locate list. The source-reported aggregate 15763 is a count of flagged IDs, not processing operations. The cited 270084 example is Forever, not Retail. No assertion that 272246 is flagged or eligible, and no cast-time variant or measured output inferred. Seek exact primary ItemSparse row and list membership in the stated build, then independent actual item-instance receipt."
+    }
+  ],
+  "next_concrete_step": "Obtain build 12.1.7.71263 primary ItemSparse row for 272246 or inspect exact generated Retail list in publisher archive; distinguish base metadata flag from actual item-instance eligibility and operation receipts. Continue new post-cutoff rank-specific tin/Diamond, copper/silver and milling cohorts, not cumulative snapshots or exhausted market sources.",
+  "commit_sha": null,
+  "verified_commit_sha": "53cd54a2aa827c635897403b87e42a686a4cdb35",
+  "commit_note": "Prior immutable status matched branch byte-for-byte. Current commit SHA verified externally after write (cannot self-embed).",
+  "new_leads_screened": [
+    {
+      "url": "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/gearmatic/download/10142661",
+        "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=272246"
+      ],
+      "screened_on": "2026-12-17T03:06:57.159Z",
+      "task_ids": [
+        "T0049",
+        "T0025",
+        "T0026"
+      ],
+      "disposition": "held_new_build_pinned_eligibility_lookup_lead_exact_item_flag_unverified",
+      "source_reported": {
+        "release": "6.17.3",
+        "file_id": 10142661,
+        "published": "2026-12-08",
+        "changelog_entry": "6.15.6",
+        "changelog_date": "2026-12-04",
+        "declared_retail_db2_build": "12.1.7.71263",
+        "declared_retail_flagged_item_count": 15763,
+        "declared_field": "ItemSparse Flags[0]",
+        "declared_mask": "0x8000",
+        "declared_generated_list": "Scales/no_disenchant_retail.lua",
+        "inputItemID": 272246,
+        "exact_input_flag": null,
+        "exact_input_membership": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "Direct original publisher release lines 342–349 reports a build-pinned ItemSparse-derived no-disenchant list, distinct from earlier screened TSM yield tables. Exact 272246 membership and primary DB2 row are not supplied in changelog. Download link returns HTML landing page, not inspected archive; filtered Wago row unavailable; public code search did not locate list. The source-reported aggregate 15763 is a count of flagged IDs, not processing operations. The cited 270084 example is Forever, not Retail. No assertion that 272246 is flagged or eligible, and no cast-time variant or measured output inferred. Seek exact primary ItemSparse row and list membership in the stated build, then independent actual item-instance receipt."
     }
   ],
   "catalogue_checkpoint": {
@@ -43820,14 +43923,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "1a787a345294ca153c8fd2f482215ad48f4ddb2b",
+  "previous_verified_status_commit_sha": "53cd54a2aa827c635897403b87e42a686a4cdb35",
   "current_search_delta": {
     "channels": [
-      "Read current branch README, evidence-format, mechanics, worker role and queue; verified prior owned status byte-for-byte against immutable commit.",
-      "Fresh dated searches: Reddit, Blizzard forums/news, Wowhead, original guide and public addon/GitHub pages for DE profiles, 305 wristbands, ranked tin/Diamond, copper/silver, and milling; results are already-screened studies/metadata, unrelated old expansions, or collectors without original participant receipts.",
-      "Direct official Dec 15 hotfix retrieval now succeeds, no target processing adjustment announced. Direct Mindfists Armory open unavailable."
+      "Refreshed current branch README, evidence-format, mechanics, worker role and queue; compared owned status with previous immutable commit.",
+      "Fresh dated web searches across Reddit, Blizzard forums, Wowhead, public GitHub, profession guides, video and addon publishers for item profiles, rank-specific tin/Diamond, copper/silver and milling. Known JD3K/market/collector/variant leads resurfaced; no new independent operation receipt.",
+      "Direct version-specific GearMatic release inspected; exact archive and Wago filtered row unavailable."
     ],
-    "result": "Zero new independent Retail cohorts or baseline numeric fields. No evidence JSONL; existing backlog and other agents untouched.",
+    "result": "One new build-specific eligibility acquisition lead, zero new independent Retail cohorts or measured baseline fields. No evidence JSONL, cutoff recataloguing, or other worker edits.",
     "new_unique_leads": 1,
     "new_independent_cohorts": 0
   },
