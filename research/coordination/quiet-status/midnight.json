@@ -1,6 +1,6 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-17T14:10:25.158Z",
+  "updated_at": "2026-12-17T15:13:19.293Z",
   "status": "active_no_new_independent_cohort",
   "task_ids": [
     "T0026",
@@ -15,7 +15,7 @@
     "T0006",
     "T0045"
   ],
-  "exact_gaps_targeted": "T0026/T0049 gear disenchant ranked material identities, conditional positive stacks and actual cast profiles/denominators; T0005/T0001 tin/Diamond; T0003/T0004/T0002/T0006 copper/silver; T0039/T0045 original prospect/mill operation receipts and refunds",
+  "exact_gaps_targeted": "T0026/T0049: actual gear itemLink/bonus/ilvl, eligibility, rarity/slot, rank-specific hit counts and conditional stacks, skill/spec/build; T0005/T0001/T0039: rank-specific Umbral Tin and Diamond unlock/occurrence, gross/net inputs and refunds; T0003/T0004/T0002/T0006: copper/silver; T0045: ten-herb milling operation receipts",
   "triage": [
     {
       "category": "reviewable_existing_source_identity",
@@ -19607,6 +19607,69 @@
         "independent_numeric_cohort": false
       },
       "reason": "New post-cutoff immutable revision and Dec 17 publisher release. Changelog 6.0.7 reports a fix for duplicate ordinary craft counts when a result splits across bag slots. Current Processing.lua merges same-operation ordinary-craft packet quantities and returned-resource arrays; multi-output and salvage paths remain distinct. This is a collector provenance warning, not proof that prospect/mill or disenchant counts were previously duplicated. Raw process rows still store one emitted operation, input IDs and net quantities, output IDs/ranks/quantities, but not original operationID or separate refund array; DE ledger still rejects empty loot. No live validation or package equivalence check. No participant receipts found, no evidence weight; future receipts need collector revision, packet lineage and complete profiles."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/yield/files/10250489",
+      "related_sources": [
+        "https://www.curseforge.com/wow/addons/yield"
+      ],
+      "screened_on": "2026-12-17T15:13:19.293Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "excluded_new_release_forever_only_accounting_not_retail_operations",
+      "source_reported": {
+        "release": "0.8.8",
+        "published": "2026-12-12",
+        "file_id": 10250489,
+        "project_id": 1722333,
+        "declared_game": "Forever",
+        "supported_version": "1.60.1",
+        "disenchant_net_value_accounting_fix": true,
+        "inputItemID": null,
+        "inputRank": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "Publisher release lines 158–201 and project lines 106–140,172–185 confirm Forever-only 1.60.1. The Dec 12 change removes the double-counted economic value of gear converted to enchanting materials; it does not document duplicated processing cast counts or provide participant operation receipts. Previous 0.8.2 and 0.8.5 releases were screened. No package inspected or counts transferred."
+    },
+    {
+      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/tichondrius/sendostbh/",
+      "screened_on": "2026-12-17T15:13:19.293Z",
+      "task_ids": [
+        "T0049"
+      ],
+      "disposition": "held_new_indexed_equipment_name_only_not_exact_variant_or_processing",
+      "source_reported": {
+        "item_name": "Miststalker's Wristbands",
+        "indexed_equipped_ilvl": 295,
+        "inputItemID": null,
+        "requested_target_itemID": 272246,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_at_cast_build": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "New indexed official Armory character excerpt, crawled four days ago, places the named wrist item at 295. Direct page retrieval failed, so embedded item ID, bonus context and date of equipment observation are unverified. This is only a name-matched equipped item lead, not a new verified variant or at-cast record. No added scope or measurement."
     }
   ],
   "newly_verified_fields_or_cohorts": [],
@@ -19615,15 +19678,11 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://github.com/Archydude/Craftonomics/compare/d4532f9cf1b22ff1b6b80241eab4efaaeafca274...3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7",
-    "https://www.curseforge.com/wow/addons/craftonomics/files/10372074",
-    "https://www.curseforge.com/wow/addons/craftonomics/files/10363215",
-    "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/CHANGELOG.md",
-    "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/Processing.lua#L385-L452",
-    "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/Ledger.lua#L2232-L2355",
-    "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/Results.lua",
-    "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/SessionLog.lua",
-    "https://www.wowhead.com/ptr-2/item=237362/umbral-tin-ore"
+    "https://www.curseforge.com/wow/addons/yield/files/10250489",
+    "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/tichondrius/sendostbh/",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315749/hotfixes-december-2-2026",
+    "https://www.wowhead.com/ptr-2/item=237362/umbral-tin-ore",
+    "https://www.wowhead.com/ptr/spell=1231127/midnight-prospecting"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -44522,56 +44581,40 @@
     {
       "url": "https://github.com/Archydude/Craftonomics/compare/d4532f9cf1b22ff1b6b80241eab4efaaeafca274...3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7",
       "reason": "Current immutable code and Dec 17 publisher release screened; reopen only on new participant receipt or collector change affecting capture integrity."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/yield/files/10250489",
+      "reason": "Publisher release lines 158–201 and project lines 106–140,172–185 confirm Forever-only 1.60.1. The Dec 12 change removes the double-counted economic value of gear converted to enchanting materials; it does not document duplicated processing cast counts or provide participant operation receipts. Previous 0.8.2 and 0.8.5 releases were screened. No package inspected or counts transferred."
+    },
+    {
+      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/tichondrius/sendostbh/",
+      "reason": "New indexed official Armory character excerpt, crawled four days ago, places the named wrist item at 295. Direct page retrieval failed, so embedded item ID, bonus context and date of equipment observation are unverified. This is only a name-matched equipped item lead, not a new verified variant or at-cast record. No added scope or measurement."
     }
   ],
-  "next_concrete_step": "Seek existing newly published raw player operation receipts for actual variants of 272246 and other gear, rank-specific 237362/237363 and 242608/242712, copper/silver and ten-herb milling. For Craftonomics receipts require exact collector release, original cast/packet lineage, refunds, zeros and profiles; do not repeat unchanged releases or infer previously affected processing scopes.",
+  "next_concrete_step": "Seek new existing participant receipts or genuinely new source fields: actual at-cast 272246 itemLink/bonus/eligibility and rank-specific output logs; 237362/237363 and 242608/242712 with unlock, gross/net input reconciliation and completed casts; copper/silver and ten-herb milling with per-output hit and zero histograms. Reopen screened sources only on new original data or a meaningful source change.",
   "commit_sha": null,
-  "verified_commit_sha": "c880a6fe48ab82fc7d28a3daa30b1dcdb67b3d3b",
-  "commit_note": "Prior immutable checkpoint matched current owned status blob. This update uses current blob SHA; its own resulting commit cannot self-embed and is verified externally.",
+  "verified_commit_sha": "3f1965e668b200bdb72ef9396cfa3f901b9bcd9d",
+  "commit_note": "Previous immutable checkpoint matched current owned blob; current write uses exact blob SHA. New commit cannot self-embed; verify externally.",
   "new_leads_screened": [
     {
-      "url": "https://github.com/Archydude/Craftonomics/compare/d4532f9cf1b22ff1b6b80241eab4efaaeafca274...3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7",
+      "url": "https://www.curseforge.com/wow/addons/yield/files/10250489",
       "related_sources": [
-        "https://www.curseforge.com/wow/addons/craftonomics/files/10372074",
-        "https://www.curseforge.com/wow/addons/craftonomics/files/10363215",
-        "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/CHANGELOG.md",
-        "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/Processing.lua#L385-L452",
-        "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/Ledger.lua#L2232-L2355",
-        "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/Results.lua",
-        "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/SessionLog.lua"
+        "https://www.curseforge.com/wow/addons/yield"
       ],
-      "screened_on": "2026-12-17T14:10:25.158Z",
+      "screened_on": "2026-12-17T15:13:19.293Z",
       "task_ids": [
         "T0026",
-        "T0049",
-        "T0025",
-        "T0005",
-        "T0001",
-        "T0039",
-        "T0003",
-        "T0004",
-        "T0002",
-        "T0006",
-        "T0045"
+        "T0049"
       ],
-      "disposition": "held_new_recorder_revision_split_packet_dedup_fix_not_participant_cohort",
+      "disposition": "excluded_new_release_forever_only_accounting_not_retail_operations",
       "source_reported": {
-        "release": "6.2.0",
-        "published": "2026-12-17",
-        "file_id": 10372074,
-        "previous_release": "6.1.0",
-        "previous_release_date": "2026-12-16",
-        "supported_retail_version": "12.1.7",
-        "upstream_commit": "3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7",
-        "comparison_base": "d4532f9cf1b22ff1b6b80241eab4efaaeafca274",
-        "commits_ahead": 5,
-        "processing_blob": "6fc8a2451c04c81441ca3c93fbc719a5c10dc3b7",
-        "ledger_blob": "6ed52063abcff6874e1db3dcd43e8f40a625bc29",
-        "session_blob": "eb02086b5e62a1074c708839d463ff409534c5a1",
-        "results_blob": "3528697949f55684e798c6d0f43270d5fc66f8a0",
-        "split_packet_fix_release": "6.0.7",
-        "regular_packet_merge": true,
-        "processing_dud_delay_seconds": 0.6,
+        "release": "0.8.8",
+        "published": "2026-12-12",
+        "file_id": 10250489,
+        "project_id": 1722333,
+        "declared_game": "Forever",
+        "supported_version": "1.60.1",
+        "disenchant_net_value_accounting_fix": true,
         "inputItemID": null,
         "inputRank": null,
         "outputItemID": null,
@@ -44581,14 +44624,40 @@
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "refunds": null,
-        "actual_at_cast_ilvl": null,
         "actual_at_cast_build": null,
         "skill": null,
         "specialization": null,
         "independent_numeric_cohort": false
       },
-      "reason": "New post-cutoff immutable revision and Dec 17 publisher release. Changelog 6.0.7 reports a fix for duplicate ordinary craft counts when a result splits across bag slots. Current Processing.lua merges same-operation ordinary-craft packet quantities and returned-resource arrays; multi-output and salvage paths remain distinct. This is a collector provenance warning, not proof that prospect/mill or disenchant counts were previously duplicated. Raw process rows still store one emitted operation, input IDs and net quantities, output IDs/ranks/quantities, but not original operationID or separate refund array; DE ledger still rejects empty loot. No live validation or package equivalence check. No participant receipts found, no evidence weight; future receipts need collector revision, packet lineage and complete profiles."
+      "reason": "Publisher release lines 158–201 and project lines 106–140,172–185 confirm Forever-only 1.60.1. The Dec 12 change removes the double-counted economic value of gear converted to enchanting materials; it does not document duplicated processing cast counts or provide participant operation receipts. Previous 0.8.2 and 0.8.5 releases were screened. No package inspected or counts transferred."
+    },
+    {
+      "url": "https://worldofwarcraft.blizzard.com/en-us/worldsoul/us/armory/character/tichondrius/sendostbh/",
+      "screened_on": "2026-12-17T15:13:19.293Z",
+      "task_ids": [
+        "T0049"
+      ],
+      "disposition": "held_new_indexed_equipment_name_only_not_exact_variant_or_processing",
+      "source_reported": {
+        "item_name": "Miststalker's Wristbands",
+        "indexed_equipped_ilvl": 295,
+        "inputItemID": null,
+        "requested_target_itemID": 272246,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_at_cast_build": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "New indexed official Armory character excerpt, crawled four days ago, places the named wrist item at 295. Direct page retrieval failed, so embedded item ID, bonus context and date of equipment observation are unverified. This is only a name-matched equipped item lead, not a new verified variant or at-cast record. No added scope or measurement."
     }
   ],
   "catalogue_checkpoint": {
@@ -44604,15 +44673,15 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "c880a6fe48ab82fc7d28a3daa30b1dcdb67b3d3b",
+  "previous_verified_status_commit_sha": "3f1965e668b200bdb72ef9396cfa3f901b9bcd9d",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch 8302c4ce196119ea41659821603209c099b7ff3c and read required README, evidence-format, mechanics, worker role and queue; prior immutable status c880a6fe48ab82fc7d28a3daa30b1dcdb67b3d3b matched owned blob.",
-      "Fresh December searches for completed gear disenchant casts, Umbral Tin/Diamond and copper/silver prospecting, ten-herb milling, public player data and exports. Returned Cardinalai PTR mirrors already known; market scans, guide recipes and old recorder descriptions are not new cohorts.",
-      "New Craftonomics 6.2.0 and preceding 6.1.0 release verified on publisher; pinned upstream comparison against prior 6.0.4 source reveals regular craft split-packet fix and unchanged raw processing denominator limitations."
+      "Read current branch README, evidence-format, mechanics, worker role, queue; branch head observed 25585c5e6504da87ad7c07c5f3503f4419756f76. Prior immutable status blob matches current status before write.",
+      "Fresh searches for December gear disenchant logs, actual wrist variants, Umbral Tin/Diamond, copper/silver prospecting, ten-herb milling, participant exports and Retail hotfixes. Existing Cardinalai and JD3K mirrors, guide shopping quantities, and market listings not independent new cohorts. Dec 15 Retail hotfix section has no relevant processing change; Dec 16 Forever hotfixes excluded.",
+      "Direct Yield release and project confirm Forever-only accounting change. New indexed Armory name-only lead held because direct page inaccessible. No new completed-cast receipt."
     ],
-    "result": "No new independent operation cohort or numerical baseline field. New collector provenance warning retained in triage only.",
-    "new_unique_leads": 1,
+    "result": "No new independent operation cohort or verified numerical baseline field; no empty evidence file.",
+    "new_unique_leads": 2,
     "new_independent_cohorts": 0
   },
   "original_study_ids_added_this_run": []
