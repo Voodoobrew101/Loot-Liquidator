@@ -1,10 +1,11 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-17T03:06:57.159Z",
-  "status": "active_new_eligibility_lookup_lead_no_independent_cohort",
+  "updated_at": "2026-12-17T04:08:52.013Z",
+  "status": "active_static_intermediate_build_fields_verified_no_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
+    "T0025",
     "T0005",
     "T0001",
     "T0039",
@@ -12,8 +13,7 @@
     "T0004",
     "T0002",
     "T0006",
-    "T0045",
-    "T0025"
+    "T0045"
   ],
   "exact_gaps_targeted": "T0026/T0049 exact at-cast variant, skill/spec/build, complete DE operation denominator and ranked outcomes; T0005/T0001 tin and Diamond; T0003/T0004/T0002/T0006 copper/silver; T0039/T0045 complete prospect/mill operation receipts",
   "triage": [
@@ -19375,9 +19375,16 @@
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "source": "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
+      "source": "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter[ID]=exact:272246",
       "verified_fields": [
-        "publisher's dated build-pinned list provenance: Retail 12.1.7.71263; ItemSparse Flags[0] mask 0x8000; 15763 flagged IDs reported; exact 272246 row and list membership not verified"
+        "272246 12.1.7.71263: base ilvl206, epic quality4, armor class4 leather subclass2 wrist9; Flags_0 0x1000; No Disenchant bit0x8000 absent from source field; required skill/rank0 is static item metadata"
+      ],
+      "independent_cohort": false
+    },
+    {
+      "source": "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263&filter[ExpansionID]=exact:11",
+      "verified_fields": [
+        "12.1.7.71263 expansion11 ItemDisenchantLoot rows326–334, compared with previously verified 70783 and 71423: classes2/4/19 × qualities2/3/4, wildcard subclass -1, range1–999, SkillRequired0"
       ],
       "independent_cohort": false
     }
@@ -19387,9 +19394,11 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
-    "https://www.curseforge.com/wow/addons/gearmatic/download/10142661",
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=272246"
+    "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter[ID]=exact:272246",
+    "https://wago.tools/db2/Item?build=12.1.7.71263&filter[ID]=exact:272246",
+    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263&filter[ExpansionID]=exact:11",
+    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
+    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71423&filter[ExpansionID]=exact:11"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -19493,7 +19502,8 @@
     "276058/280692: five new exact linked rank-specific source rows with [1,1] positive endpoints. Neither current operation completeness, at-cast variant/profile/build, contributor independence nor overlap with broader and post-cutoff studies established. Prior PTR reverse counts are not additive. No overall or material zero counts inferred. No measured numeric baseline admitted.",
     "Newly screened DisenchantOrVendor and Auction Detonator v0.22.12 do not supply Midnight operation receipts. No new independent participant data recovered; actual variant/skill/spec/build, ranked hit/quantity/zero distributions and refund-aware operation denominators remain unresolved.",
     "New December 9 Firestorm note is private-server-only; not a Retail hotfix. Fresh public searches recovered no independent rank-linked completed-operation records, actual at-cast build/skill/spec or refund-aware histograms. Wowhead pooled spell search snippets differ across live and PTR routes; direct PTR page resolved to older version, and raw operation/participant linkage remains unavailable. No cumulative snapshot promoted or differenced.",
-    "GearMatic 6.15.6 build-pinned flag list is an exact eligibility acquisition lead, but archive bytes and primary 272246 ItemSparse row inaccessible in this run; actual at-cast identity/eligibility and independent complete ranked DE/prospect/mill operation receipts remain unknown."
+    "GearMatic 6.15.6 build-pinned flag list is an exact eligibility acquisition lead, but archive bytes and primary 272246 ItemSparse row inaccessible in this run; actual at-cast identity/eligibility and independent complete ranked DE/prospect/mill operation receipts remain unknown.",
+    "Dec17: exact intermediate 71263 ItemSparse/Item and nine ItemDisenchantLoot rows now retrieved; supersedes prior primary-row retrieval failure for that build only. GearMatic list membership, hotfix control state, server routing/eligibility, actual at-cast ilvl/bonus/profile and independent operation receipts remain unknown. No new independent tin/copper/silver/milling sample in fresh searches."
   ],
   "exhausted_sources": [
     {
@@ -43860,54 +43870,368 @@
         "independent_numeric_cohort": false
       },
       "reason": "Direct original publisher release lines 342–349 reports a build-pinned ItemSparse-derived no-disenchant list, distinct from earlier screened TSM yield tables. Exact 272246 membership and primary DB2 row are not supplied in changelog. Download link returns HTML landing page, not inspected archive; filtered Wago row unavailable; public code search did not locate list. The source-reported aggregate 15763 is a count of flagged IDs, not processing operations. The cited 270084 example is Forever, not Retail. No assertion that 272246 is flagged or eligible, and no cast-time variant or measured output inferred. Seek exact primary ItemSparse row and list membership in the stated build, then independent actual item-instance receipt."
-    }
-  ],
-  "next_concrete_step": "Obtain build 12.1.7.71263 primary ItemSparse row for 272246 or inspect exact generated Retail list in publisher archive; distinguish base metadata flag from actual item-instance eligibility and operation receipts. Continue new post-cutoff rank-specific tin/Diamond, copper/silver and milling cohorts, not cumulative snapshots or exhausted market sources.",
-  "commit_sha": null,
-  "verified_commit_sha": "53cd54a2aa827c635897403b87e42a686a4cdb35",
-  "commit_note": "Prior immutable status matched branch byte-for-byte. Current commit SHA verified externally after write (cannot self-embed).",
-  "new_leads_screened": [
+    },
     {
-      "url": "https://www.curseforge.com/wow/addons/gearmatic/files/10142661",
+      "url": "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter[ID]=exact:272246",
       "related_sources": [
-        "https://www.curseforge.com/wow/addons/gearmatic/download/10142661",
-        "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter%5BID%5D=272246"
+        "https://wago.tools/db2/Item?build=12.1.7.71263&filter[ID]=exact:272246",
+        "https://www.curseforge.com/wow/addons/gearmatic/files/10142661"
       ],
-      "screened_on": "2026-12-17T03:06:57.159Z",
+      "screened_on": "2026-12-17T04:08:52.013Z",
       "task_ids": [
         "T0049",
-        "T0025",
-        "T0026"
+        "T0025"
       ],
-      "disposition": "held_new_build_pinned_eligibility_lookup_lead_exact_item_flag_unverified",
+      "disposition": "reviewable_exact_intermediate_build_static_item_row_not_live_eligibility",
       "source_reported": {
-        "release": "6.17.3",
-        "file_id": 10142661,
-        "published": "2026-12-08",
-        "changelog_entry": "6.15.6",
-        "changelog_date": "2026-12-04",
-        "declared_retail_db2_build": "12.1.7.71263",
-        "declared_retail_flagged_item_count": 15763,
-        "declared_field": "ItemSparse Flags[0]",
-        "declared_mask": "0x8000",
-        "declared_generated_list": "Scales/no_disenchant_retail.lua",
         "inputItemID": 272246,
-        "exact_input_flag": null,
-        "exact_input_membership": null,
-        "actual_at_cast_ilvl": null,
-        "actual_at_cast_build": null,
-        "skill": null,
-        "specialization": null,
-        "outputItemID": null,
-        "outputRank": null,
+        "inputName": "Miststalker's Wristbands",
+        "build": "12.1.7.71263",
+        "ExpansionID": 11,
+        "ItemLevel": 206,
+        "OverallQualityID": 4,
+        "InventoryType": 9,
+        "ClassID": 4,
+        "SubclassID": 2,
+        "Flags_0": "0x1000",
+        "Flags_1": "0x2000",
+        "Flags_2": "0x0",
+        "Flags_3": "0x0",
+        "Flags_4": "0x0",
+        "RequiredSkill": 0,
+        "RequiredSkillRank": 0,
+        "ContentTuningID": 0,
+        "no_disenchant_mask": "0x8000",
+        "mask_present": false,
+        "gearmatic_list_membership": null,
+        "hotfix_checkbox_state": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null,
         "independent_numeric_cohort": false
       },
-      "reason": "Direct original publisher release lines 342–349 reports a build-pinned ItemSparse-derived no-disenchant list, distinct from earlier screened TSM yield tables. Exact 272246 membership and primary DB2 row are not supplied in changelog. Download link returns HTML landing page, not inspected archive; filtered Wago row unavailable; public code search did not locate list. The source-reported aggregate 15763 is a count of flagged IDs, not processing operations. The cited 270084 example is Forever, not Retail. No assertion that 272246 is flagged or eligible, and no cast-time variant or measured output inferred. Seek exact primary ItemSparse row and list membership in the stated build, then independent actual item-instance receipt."
+      "reason": "Both exact filtered DB2 pages returned HTTP 200 via alternate public retrieval after web open failed. The intermediate 71263 client row matches previously verified 70783/71423 static item fields: base206 epic leather wrist; Flags_0 0x1000 does not contain 0x8000. This resolves the prior build-specific primary-row retrieval blocker, not GearMatic archive membership or server eligibility. Do not equate base206 with owner-observed 305/292 instances or infer their cast-time profession/profile or material rates."
+    },
+    {
+      "url": "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263&filter[ExpansionID]=exact:11",
+      "related_sources": [
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71423&filter[ExpansionID]=exact:11"
+      ],
+      "screened_on": "2026-12-17T04:08:52.013Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "reviewable_third_build_client_bracket_rows_static_not_new_operation_cohort",
+      "source_reported": {
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71263",
+          "12.1.7.71423"
+        ],
+        "newly_verified_build": "12.1.7.71263",
+        "rows": [
+          {
+            "ID": 326,
+            "Class": 2,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 327,
+            "Class": 2,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 328,
+            "Class": 2,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 329,
+            "Class": 4,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 330,
+            "Class": 4,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 331,
+            "Class": 4,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 332,
+            "Class": 19,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 333,
+            "Class": 19,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 334,
+            "Class": 19,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          }
+        ],
+        "hotfix_checkbox_state": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "All three directly retrieved expansion11 filtered client tables return the identical nine source rows (IDs326–334). Intermediate build71263 is new; earlier endpoint snapshots were already screened. Classes2/4/19 each have quality2/3/4, wildcard subclass -1, MinLevel1 MaxLevel999 SkillRequired0. Row331 is the broad epic armor client lookup; both base206 and observed 305 fit its numerical bounds, but the data does not establish actual server selection, per-item live eligibility, a profession threshold, item-level-independent yields, output IDs, rates or unchanged hotfix effects. No scope admission or additive counts."
+    }
+  ],
+  "next_concrete_step": "Seek genuinely new published Retail operation receipts (actual item links and build/profile, complete outputs/hits/zeros) and independent rank-specific tin/Diamond, copper/silver and milling ledgers; static client rows now verified across 70783/71263/71423 so do not repeat identical DB2 lookups or infer rates from bracket ranges. Master scoped static-field review; archive membership remains unverified.",
+  "commit_sha": null,
+  "verified_commit_sha": "93de4230337f04d9fb1dc14dc59a0a3bb59c9a25",
+  "commit_note": "Prior immutable status matched branch byte-for-byte before this single path update. Current commit SHA verified externally after write (cannot self-embed).",
+  "new_leads_screened": [
+    {
+      "url": "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter[ID]=exact:272246",
+      "related_sources": [
+        "https://wago.tools/db2/Item?build=12.1.7.71263&filter[ID]=exact:272246",
+        "https://www.curseforge.com/wow/addons/gearmatic/files/10142661"
+      ],
+      "screened_on": "2026-12-17T04:08:52.013Z",
+      "task_ids": [
+        "T0049",
+        "T0025"
+      ],
+      "disposition": "reviewable_exact_intermediate_build_static_item_row_not_live_eligibility",
+      "source_reported": {
+        "inputItemID": 272246,
+        "inputName": "Miststalker's Wristbands",
+        "build": "12.1.7.71263",
+        "ExpansionID": 11,
+        "ItemLevel": 206,
+        "OverallQualityID": 4,
+        "InventoryType": 9,
+        "ClassID": 4,
+        "SubclassID": 2,
+        "Flags_0": "0x1000",
+        "Flags_1": "0x2000",
+        "Flags_2": "0x0",
+        "Flags_3": "0x0",
+        "Flags_4": "0x0",
+        "RequiredSkill": 0,
+        "RequiredSkillRank": 0,
+        "ContentTuningID": 0,
+        "no_disenchant_mask": "0x8000",
+        "mask_present": false,
+        "gearmatic_list_membership": null,
+        "hotfix_checkbox_state": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "Both exact filtered DB2 pages returned HTTP 200 via alternate public retrieval after web open failed. The intermediate 71263 client row matches previously verified 70783/71423 static item fields: base206 epic leather wrist; Flags_0 0x1000 does not contain 0x8000. This resolves the prior build-specific primary-row retrieval blocker, not GearMatic archive membership or server eligibility. Do not equate base206 with owner-observed 305/292 instances or infer their cast-time profession/profile or material rates."
+    },
+    {
+      "url": "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263&filter[ExpansionID]=exact:11",
+      "related_sources": [
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
+        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71423&filter[ExpansionID]=exact:11"
+      ],
+      "screened_on": "2026-12-17T04:08:52.013Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "reviewable_third_build_client_bracket_rows_static_not_new_operation_cohort",
+      "source_reported": {
+        "builds": [
+          "12.1.5.70783",
+          "12.1.7.71263",
+          "12.1.7.71423"
+        ],
+        "newly_verified_build": "12.1.7.71263",
+        "rows": [
+          {
+            "ID": 326,
+            "Class": 2,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 327,
+            "Class": 2,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 328,
+            "Class": 2,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 329,
+            "Class": 4,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 330,
+            "Class": 4,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 331,
+            "Class": 4,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 332,
+            "Class": 19,
+            "Quality": 2,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 333,
+            "Class": 19,
+            "Quality": 3,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          },
+          {
+            "ID": 334,
+            "Class": 19,
+            "Quality": 4,
+            "Subclass": -1,
+            "MinLevel": 1,
+            "MaxLevel": 999,
+            "SkillRequired": 0,
+            "ExpansionID": 11
+          }
+        ],
+        "hotfix_checkbox_state": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "actual_at_cast_ilvl": null,
+        "actual_at_cast_bonusIDs": null,
+        "actual_at_cast_build": null,
+        "skill": null,
+        "specialization": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "All three directly retrieved expansion11 filtered client tables return the identical nine source rows (IDs326–334). Intermediate build71263 is new; earlier endpoint snapshots were already screened. Classes2/4/19 each have quality2/3/4, wildcard subclass -1, MinLevel1 MaxLevel999 SkillRequired0. Row331 is the broad epic armor client lookup; both base206 and observed 305 fit its numerical bounds, but the data does not establish actual server selection, per-item live eligibility, a profession threshold, item-level-independent yields, output IDs, rates or unchanged hotfix effects. No scope admission or additive counts."
     }
   ],
   "catalogue_checkpoint": {
@@ -43923,15 +44247,15 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "53cd54a2aa827c635897403b87e42a686a4cdb35",
+  "previous_verified_status_commit_sha": "93de4230337f04d9fb1dc14dc59a0a3bb59c9a25",
   "current_search_delta": {
     "channels": [
-      "Refreshed current branch README, evidence-format, mechanics, worker role and queue; compared owned status with previous immutable commit.",
-      "Fresh dated web searches across Reddit, Blizzard forums, Wowhead, public GitHub, profession guides, video and addon publishers for item profiles, rank-specific tin/Diamond, copper/silver and milling. Known JD3K/market/collector/variant leads resurfaced; no new independent operation receipt.",
-      "Direct version-specific GearMatic release inspected; exact archive and Wago filtered row unavailable."
+      "Refreshed branch head cc6a0e347200086add43e490f035fa8382ea4c0f and read current README, evidence-format, mechanics, worker and queue.",
+      "Fresh dated public searches across Reddit, Blizzard forums, GitHub, Wowhead, profession/market sites for DE, tin/Diamond, copper/silver and milling: known Cardinalai and equipped variants resurfaced; market/recorder descriptions supplied no new original measurements.",
+      "Direct HTTP200 exact 71263 ItemSparse/Item and three versioned expansion11 ItemDisenchantLoot pages via alternate retrieval. Compared row scopes against prior ledger; intermediate build only is new."
     ],
-    "result": "One new build-specific eligibility acquisition lead, zero new independent Retail cohorts or measured baseline fields. No evidence JSONL, cutoff recataloguing, or other worker edits.",
-    "new_unique_leads": 1,
+    "result": "New static identity/eligibility-field and bracket snapshot for 71263, zero new independent cohorts or measured baseline fields. No evidence JSONL because existing evidence schema has no client-bracket record and no new measured outcome or proven noDisenchant condition. No cutoff recataloguing, other worker edits or schema change.",
+    "new_unique_leads": 2,
     "new_independent_cohorts": 0
   },
   "original_study_ids_added_this_run": []
