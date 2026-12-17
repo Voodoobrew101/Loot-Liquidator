@@ -1494,5 +1494,82 @@
     "blob": "0fa34a2422db253966b5ac54907631b7f337334f",
     "path": "research/coordination/quiet-status/coordinator.json",
     "previousTopLevelKeyCount": 30
+  },
+  "latest_dec17_tww_adapter_fixture_and_cutoff_scope": {
+    "role": "coordinator",
+    "updated_at": "2026-12-17T03:03:12.500Z",
+    "status": "verified_adapter_excerpt_and_exact_catalogue_scope_gap",
+    "task_ids": [
+      "T0048"
+    ],
+    "verified_commit_sha": "80051ccb1d3cbab9ae1091f02545cec20ab8e143",
+    "verified_commit_sha_scope": "Exact pre-write research head; status commit separately verified.",
+    "main_head": "25df03a6259b060c8b3548e9776bc71dd20f939a",
+    "integration_head": "3d667d053db587c91401cfed7ecc56862b8340c9",
+    "catalogue_heads": [
+      "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
+      "a23e65d784f0c36833df0ad903d817d10d2f2ae3"
+    ],
+    "exact_gaps_targeted": [
+      "T0048: execute adapter arithmetic and unknown-field retention on four existing independently verified reference vectors; determine original catalogue scope without revisiting assigned backlog."
+    ],
+    "newly_verified_fields_cohorts": [],
+    "source_links": [
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/25df03a6259b060c8b3548e9776bc71dd20f939a/tools/reviewed_source_catalogue.py#L110-L209",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/80051ccb1d3cbab9ae1091f02545cec20ab8e143/research/v3/evidence/master/backlog-catalogue-20261120/assigned-sources.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/80051ccb1d3cbab9ae1091f02545cec20ab8e143/research/v3/evidence/master/backlog-catalogue-20261120/final-source-decisions.json",
+      "https://github.com/Voodoobrew101/Loot-Liquidator/blob/0cd0bad8867e7a8d909b4ecae74f6136a3e23d42/research/v3/evidence/war-within/2026-11-06T0525-four-epic-armor-looter-hits.jsonl#L4-L6",
+      "https://wowstats.io/statistics/professions/enchanting"
+    ],
+    "evidence_files": [],
+    "findings": [
+      "Executed exact 6,933-character main adapter excerpt field_value, unknown, model_record in isolated Python, matching FNV-1a 2683617041 against fetched source; helper definitions/constants copied from same source. Four synthetic model specs using previously verified source fractions, empty provenance (fixture only, intentionally not full source_rows verification), unknown profile, explicit operation units; no data written. Four positive cases passed: 12 distinct rank expectedQuantity fields retained, sampleSizeKnown false, samples 0, unknown chance/ranges inference-blocked, original input unchanged, fixedReference and supersedesResearch=false. Nine negative cases passed (4 conditional-positive-event denominators, 4 duplicate IDs, 1 inconsistent renormalized value). Listed synthetic prices 100/200/400 copper: 237615 176.190476, 237616 157.894737, 237611 141.666667 (23/24 listed units), 237663 138.888889. This validates only the extracted adapter functions; not the complete build, source proof, runtime selection, price calculation or tooltip.",
+      "Parsed full current 731-entry assigned-sources and final-source-decisions documents for exact relevant locators, not entire catalogue review. 12 of 15 historical rows found: 237615 PTR lines 1–3 SOURCE_FACT; 237611 PTR lines 7–9 REJECTED_CURRENT_NUMERICAL, PTR-2 Nov 8 lines 1–3 SOURCE_FACT; 237663 PTR lines 10–12 REJECTED_CURRENT_NUMERICAL (missing material ID/rank and unconditional positive-stack quantity). No exact source key or locators 4–6 for 237616 in either current assignment or final decisions; the three 237616 rankless PTR-2 rows are demonstrably present at owner cutoff 0cd0bad8 (raw blob dfedb6da98efa7133b4ab5bcdd2e991363369426; 12/5/2 hits of 19). This is a confirmed narrow assignment/decision scope omission, not proof all equivalent evidence or models absent; leave Codex-owned catalogue untouched. Do not treat PTR snapshots as independent or current live data.",
+      "Public searches on this run surfaced a Dec 15/16 profession prevalence snapshot, pre-BfA wiki tables and Forever-only calculator; none supplies new qualifying Retail TWW outcomes."
+    ],
+    "validation_this_run": {
+      "newIndependentCohorts": 0,
+      "newNumericalAdmissions": 0,
+      "adapterExcerptPositiveCases": 4,
+      "adapterExcerptNegativeCases": 9,
+      "referenceFieldsChecked": 12,
+      "fullBuildTests": 0,
+      "actualAddonRuntimeTests": 0,
+      "adapterBlob": "a64ee5eceb1b68c2eed7830b2950355be2da4c35",
+      "assignedSourcesBlob": "c1d928c803cf97f57890b281d105fb34fb14823b",
+      "finalDecisionsBlob": "b820d68e9447acd484e78831dd534b8d30c7f79f",
+      "existingCI": {
+        "main": 49853835795,
+        "research": 49961341773,
+        "integration": 41484262496,
+        "cataloguePipeline": [
+          44870412829,
+          44869373725,
+          44869373708,
+          44869373743,
+          44869373689
+        ],
+        "conclusion": "success at reviewed revisions; no new CI triggered manually"
+      },
+      "PR22and23": "closed unmerged; untouched",
+      "workerReports": {
+        "midnight": "53cd54a2 no new independent cohorts",
+        "warWithin": "b5af210d no new cohorts",
+        "dragonflight": "6bac5f38 no new cohorts",
+        "legacy": "80051ccb no new cohorts",
+        "community": "25df03a6 no new exports, #97 format unsupported",
+        "watch": "no result body"
+      },
+      "instructionReview": "Charter, plan/PASS1, README, evidence-format, mechanics, queue, flags, strategy, master role, current adapter and related test source read in bounded excerpts; original spreadsheets not refreshed."
+    },
+    "blockers": [
+      "Full repository checkout still blocked by GitHub DNS; native Lua binary not on PATH, but liblua5.4.so.0 present (not native Lua 5.1 compatibility proof). No full pinned build, source_rows proof, runtime selection or tooltip executed.",
+      "237616 cutoff scope omission must be addressed by catalogue owner or a new reviewed source-specific evidence handoff, not routine recatalogue; exact original live-vs-PTR linkage, source profile and eligibility remain unresolved.",
+      "Watch result unavailable."
+    ],
+    "exhausted_sources": [
+      "Do not fetch same four publisher snapshots absent source change; no additive counting or repeated old backlog review. Public population and Forever data cannot establish Retail conversion."
+    ],
+    "next_concrete_step": "Preserve source-specific proof for post-cutoff live ranked values and flag exact 237616 cutoff omission for catalogue-owned handoff via this status. Validate actual compiled model and selection/valuation/tooltip using pinned source and synthetic prices in an isolated supported execution lane; never merge or edit catalogue/production branches."
   }
 }
