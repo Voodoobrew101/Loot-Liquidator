@@ -1,7 +1,7 @@
 {
   "role": "midnight",
-  "updated_at": "2026-12-17T04:08:52.013Z",
-  "status": "active_static_intermediate_build_fields_verified_no_independent_cohort",
+  "updated_at": "2026-12-17T05:14:19.266Z",
+  "status": "active_new_recorder_provenance_guard_no_independent_cohort",
   "task_ids": [
     "T0026",
     "T0049",
@@ -19375,16 +19375,9 @@
   ],
   "newly_verified_fields_or_cohorts": [
     {
-      "source": "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter[ID]=exact:272246",
+      "source": "https://www.curseforge.com/wow/addons/ah-analyzer-pro/files/10318588",
       "verified_fields": [
-        "272246 12.1.7.71263: base ilvl206, epic quality4, armor class4 leather subclass2 wrist9; Flags_0 0x1000; No Disenchant bit0x8000 absent from source field; required skill/rank0 is static item metadata"
-      ],
-      "independent_cohort": false
-    },
-    {
-      "source": "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263&filter[ExpansionID]=exact:11",
-      "verified_fields": [
-        "12.1.7.71263 expansion11 ItemDisenchantLoot rows326–334, compared with previously verified 70783 and 71423: classes2/4/19 × qualities2/3/4, wildcard subclass -1, range1–999, SkillRequired0"
+        "AHSentinel 0.65.717 release notes report prior duplicate DE loot accounting and new buff-separated counting; affected flavor and operation-event semantics unknown."
       ],
       "independent_cohort": false
     }
@@ -19394,11 +19387,8 @@
   "evidence_files_added_this_run": [],
   "original_study_ids_added": [],
   "source_links": [
-    "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter[ID]=exact:272246",
-    "https://wago.tools/db2/Item?build=12.1.7.71263&filter[ID]=exact:272246",
-    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263&filter[ExpansionID]=exact:11",
-    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
-    "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71423&filter[ExpansionID]=exact:11"
+    "https://www.curseforge.com/wow/addons/ah-analyzer-pro/files/10318588",
+    "https://www.curseforge.com/wow/addons/worldcodex/files/10348602"
   ],
   "blockers": [
     "272246: original ranked HTML now recovered at 151 source-reported disenchants (latest prior verified snapshot); generic and selected 305 URL have identical rows. Historical build70783 successful events still do not establish current eligibility, at-cast variant, zero-inclusive ledger, profession or hotfix context. Prior 140/141 snapshots may overlap; scoped replacement/re-review required, not independent pooling.",
@@ -44048,190 +44038,122 @@
         "independent_numeric_cohort": false
       },
       "reason": "All three directly retrieved expansion11 filtered client tables return the identical nine source rows (IDs326–334). Intermediate build71263 is new; earlier endpoint snapshots were already screened. Classes2/4/19 each have quality2/3/4, wildcard subclass -1, MinLevel1 MaxLevel999 SkillRequired0. Row331 is the broad epic armor client lookup; both base206 and observed 305 fit its numerical bounds, but the data does not establish actual server selection, per-item live eligibility, a profession threshold, item-level-independent yields, output IDs, rates or unchanged hotfix effects. No scope admission or additive counts."
-    }
-  ],
-  "next_concrete_step": "Seek genuinely new published Retail operation receipts (actual item links and build/profile, complete outputs/hits/zeros) and independent rank-specific tin/Diamond, copper/silver and milling ledgers; static client rows now verified across 70783/71263/71423 so do not repeat identical DB2 lookups or infer rates from bracket ranges. Master scoped static-field review; archive membership remains unverified.",
-  "commit_sha": null,
-  "verified_commit_sha": "93de4230337f04d9fb1dc14dc59a0a3bb59c9a25",
-  "commit_note": "Prior immutable status matched branch byte-for-byte before this single path update. Current commit SHA verified externally after write (cannot self-embed).",
-  "new_leads_screened": [
-    {
-      "url": "https://wago.tools/db2/ItemSparse?build=12.1.7.71263&filter[ID]=exact:272246",
-      "related_sources": [
-        "https://wago.tools/db2/Item?build=12.1.7.71263&filter[ID]=exact:272246",
-        "https://www.curseforge.com/wow/addons/gearmatic/files/10142661"
-      ],
-      "screened_on": "2026-12-17T04:08:52.013Z",
-      "task_ids": [
-        "T0049",
-        "T0025"
-      ],
-      "disposition": "reviewable_exact_intermediate_build_static_item_row_not_live_eligibility",
-      "source_reported": {
-        "inputItemID": 272246,
-        "inputName": "Miststalker's Wristbands",
-        "build": "12.1.7.71263",
-        "ExpansionID": 11,
-        "ItemLevel": 206,
-        "OverallQualityID": 4,
-        "InventoryType": 9,
-        "ClassID": 4,
-        "SubclassID": 2,
-        "Flags_0": "0x1000",
-        "Flags_1": "0x2000",
-        "Flags_2": "0x0",
-        "Flags_3": "0x0",
-        "Flags_4": "0x0",
-        "RequiredSkill": 0,
-        "RequiredSkillRank": 0,
-        "ContentTuningID": 0,
-        "no_disenchant_mask": "0x8000",
-        "mask_present": false,
-        "gearmatic_list_membership": null,
-        "hotfix_checkbox_state": null,
-        "completed_casts": null,
-        "castsWithDrop": null,
-        "totalQuantity": null,
-        "zero_outcomes": null,
-        "histogram": null,
-        "outputItemID": null,
-        "outputRank": null,
-        "actual_at_cast_ilvl": null,
-        "actual_at_cast_bonusIDs": null,
-        "actual_at_cast_build": null,
-        "skill": null,
-        "specialization": null,
-        "independent_numeric_cohort": false
-      },
-      "reason": "Both exact filtered DB2 pages returned HTTP 200 via alternate public retrieval after web open failed. The intermediate 71263 client row matches previously verified 70783/71423 static item fields: base206 epic leather wrist; Flags_0 0x1000 does not contain 0x8000. This resolves the prior build-specific primary-row retrieval blocker, not GearMatic archive membership or server eligibility. Do not equate base206 with owner-observed 305/292 instances or infer their cast-time profession/profile or material rates."
     },
     {
-      "url": "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71263&filter[ExpansionID]=exact:11",
-      "related_sources": [
-        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.5.70783&filter[ExpansionID]=exact:11",
-        "https://wago.tools/db2/ItemDisenchantLoot?build=12.1.7.71423&filter[ExpansionID]=exact:11"
-      ],
-      "screened_on": "2026-12-17T04:08:52.013Z",
+      "url": "https://www.curseforge.com/wow/addons/ah-analyzer-pro/files/10318588",
+      "screened_on": "2026-12-17T05:14:19.266Z",
       "task_ids": [
         "T0026",
         "T0049"
       ],
-      "disposition": "reviewable_third_build_client_bracket_rows_static_not_new_operation_cohort",
+      "disposition": "held_new_recorder_provenance_warning_no_retail_cohort",
       "source_reported": {
-        "builds": [
-          "12.1.5.70783",
-          "12.1.7.71263",
-          "12.1.7.71423"
+        "release": "0.65.717",
+        "published": "2026-12-15",
+        "file_id": 10318588,
+        "supported_retail_versions": [
+          "12.1.7",
+          "12.1.5"
         ],
-        "newly_verified_build": "12.1.7.71263",
-        "rows": [
-          {
-            "ID": 326,
-            "Class": 2,
-            "Quality": 2,
-            "Subclass": -1,
-            "MinLevel": 1,
-            "MaxLevel": 999,
-            "SkillRequired": 0,
-            "ExpansionID": 11
-          },
-          {
-            "ID": 327,
-            "Class": 2,
-            "Quality": 3,
-            "Subclass": -1,
-            "MinLevel": 1,
-            "MaxLevel": 999,
-            "SkillRequired": 0,
-            "ExpansionID": 11
-          },
-          {
-            "ID": 328,
-            "Class": 2,
-            "Quality": 4,
-            "Subclass": -1,
-            "MinLevel": 1,
-            "MaxLevel": 999,
-            "SkillRequired": 0,
-            "ExpansionID": 11
-          },
-          {
-            "ID": 329,
-            "Class": 4,
-            "Quality": 2,
-            "Subclass": -1,
-            "MinLevel": 1,
-            "MaxLevel": 999,
-            "SkillRequired": 0,
-            "ExpansionID": 11
-          },
-          {
-            "ID": 330,
-            "Class": 4,
-            "Quality": 3,
-            "Subclass": -1,
-            "MinLevel": 1,
-            "MaxLevel": 999,
-            "SkillRequired": 0,
-            "ExpansionID": 11
-          },
-          {
-            "ID": 331,
-            "Class": 4,
-            "Quality": 4,
-            "Subclass": -1,
-            "MinLevel": 1,
-            "MaxLevel": 999,
-            "SkillRequired": 0,
-            "ExpansionID": 11
-          },
-          {
-            "ID": 332,
-            "Class": 19,
-            "Quality": 2,
-            "Subclass": -1,
-            "MinLevel": 1,
-            "MaxLevel": 999,
-            "SkillRequired": 0,
-            "ExpansionID": 11
-          },
-          {
-            "ID": 333,
-            "Class": 19,
-            "Quality": 3,
-            "Subclass": -1,
-            "MinLevel": 1,
-            "MaxLevel": 999,
-            "SkillRequired": 0,
-            "ExpansionID": 11
-          },
-          {
-            "ID": 334,
-            "Class": 19,
-            "Quality": 4,
-            "Subclass": -1,
-            "MinLevel": 1,
-            "MaxLevel": 999,
-            "SkillRequired": 0,
-            "ExpansionID": 11
-          }
-        ],
-        "hotfix_checkbox_state": null,
+        "accounting_duplicate_loot_fix": true,
+        "buff_stratification_reported": true,
+        "inputItemID": null,
+        "outputItemID": null,
+        "outputRank": null,
         "completed_casts": null,
         "castsWithDrop": null,
         "totalQuantity": null,
         "zero_outcomes": null,
         "histogram": null,
-        "outputItemID": null,
-        "outputRank": null,
-        "actual_at_cast_ilvl": null,
-        "actual_at_cast_bonusIDs": null,
-        "actual_at_cast_build": null,
         "skill": null,
         "specialization": null,
+        "actual_at_cast_build": null,
+        "affected_flavor": null,
         "independent_numeric_cohort": false
       },
-      "reason": "All three directly retrieved expansion11 filtered client tables return the identical nine source rows (IDs326–334). Intermediate build71263 is new; earlier endpoint snapshots were already screened. Classes2/4/19 each have quality2/3/4, wildcard subclass -1, MinLevel1 MaxLevel999 SkillRequired0. Row331 is the broad epic armor client lookup; both base206 and observed 305 fit its numerical bounds, but the data does not establish actual server selection, per-item live eligibility, a profession threshold, item-level-independent yields, output IDs, rates or unchanged hotfix effects. No scope admission or additive counts."
+      "reason": "Direct original release notes lines 280–288: author reports duplicate DE loot accounting fixed, separate counting with/without Salvager buff, and table fallback when own sample insufficient. Prior release described guild/group learning; inherited tables are not independent. No evidence which flavor(s) were affected, no proof that research-event counts (as distinct from accounting entries) were duplicated, no raw participant receipts or measured Midnight rates. Future imported AHSentinel data require flavor, recorder version, raw event deduplication and profile, not accounting totals or tooltip estimates. No inference of contamination in existing unrelated evidence; no archive/private logs inspected."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/worldcodex/files/10348602",
+      "screened_on": "2026-12-17T05:14:19.266Z",
+      "task_ids": [
+        "T0026",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "excluded_non_retail_new_release",
+      "source_reported": {
+        "release": "v1.3.3-forever",
+        "published": "2026-12-16",
+        "file_id": 10348602,
+        "client": "Forever 1.60.1",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "Direct release and project lines 105–150 identify Forever 1.60.1 only. New release of previously excluded community data project; not Retail. No transferable Midnight measurements; archive not inspected."
+    }
+  ],
+  "next_concrete_step": "Seek new public original Retail event receipts with item instance, exact build/skill/spec, complete hits/zeros; prioritize rank-specific tin/Diamond then copper/silver and milling. For any AHSentinel participant export verify game flavor, recorder version, raw event identity/deduplication, and buff context before using it; accounting records and table estimates are not measured processing rows. Do not repeat static DB2 checks or cutoff catalogue.",
+  "commit_sha": null,
+  "verified_commit_sha": "82b0dd46dfd436c58800ce9f975bfa8485880240",
+  "commit_note": "Prior immutable status exactly matched branch contents before single-path update; current commit verified externally after write (cannot self-embed).",
+  "new_leads_screened": [
+    {
+      "url": "https://www.curseforge.com/wow/addons/ah-analyzer-pro/files/10318588",
+      "screened_on": "2026-12-17T05:14:19.266Z",
+      "task_ids": [
+        "T0026",
+        "T0049"
+      ],
+      "disposition": "held_new_recorder_provenance_warning_no_retail_cohort",
+      "source_reported": {
+        "release": "0.65.717",
+        "published": "2026-12-15",
+        "file_id": 10318588,
+        "supported_retail_versions": [
+          "12.1.7",
+          "12.1.5"
+        ],
+        "accounting_duplicate_loot_fix": true,
+        "buff_stratification_reported": true,
+        "inputItemID": null,
+        "outputItemID": null,
+        "outputRank": null,
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "zero_outcomes": null,
+        "histogram": null,
+        "skill": null,
+        "specialization": null,
+        "actual_at_cast_build": null,
+        "affected_flavor": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "Direct original release notes lines 280–288: author reports duplicate DE loot accounting fixed, separate counting with/without Salvager buff, and table fallback when own sample insufficient. Prior release described guild/group learning; inherited tables are not independent. No evidence which flavor(s) were affected, no proof that research-event counts (as distinct from accounting entries) were duplicated, no raw participant receipts or measured Midnight rates. Future imported AHSentinel data require flavor, recorder version, raw event deduplication and profile, not accounting totals or tooltip estimates. No inference of contamination in existing unrelated evidence; no archive/private logs inspected."
+    },
+    {
+      "url": "https://www.curseforge.com/wow/addons/worldcodex/files/10348602",
+      "screened_on": "2026-12-17T05:14:19.266Z",
+      "task_ids": [
+        "T0026",
+        "T0039",
+        "T0045"
+      ],
+      "disposition": "excluded_non_retail_new_release",
+      "source_reported": {
+        "release": "v1.3.3-forever",
+        "published": "2026-12-16",
+        "file_id": 10348602,
+        "client": "Forever 1.60.1",
+        "completed_casts": null,
+        "castsWithDrop": null,
+        "totalQuantity": null,
+        "independent_numeric_cohort": false
+      },
+      "reason": "Direct release and project lines 105–150 identify Forever 1.60.1 only. New release of previously excluded community data project; not Retail. No transferable Midnight measurements; archive not inspected."
     }
   ],
   "catalogue_checkpoint": {
@@ -44247,14 +44169,14 @@
     "release_status": "CurseForge publication explicitly requested; verified main build prepared; release workflow pending",
     "worker_recataloguing": "not performed"
   },
-  "previous_verified_status_commit_sha": "93de4230337f04d9fb1dc14dc59a0a3bb59c9a25",
+  "previous_verified_status_commit_sha": "82b0dd46dfd436c58800ce9f975bfa8485880240",
   "current_search_delta": {
     "channels": [
-      "Refreshed branch head cc6a0e347200086add43e490f035fa8382ea4c0f and read current README, evidence-format, mechanics, worker and queue.",
-      "Fresh dated public searches across Reddit, Blizzard forums, GitHub, Wowhead, profession/market sites for DE, tin/Diamond, copper/silver and milling: known Cardinalai and equipped variants resurfaced; market/recorder descriptions supplied no new original measurements.",
-      "Direct HTTP200 exact 71263 ItemSparse/Item and three versioned expansion11 ItemDisenchantLoot pages via alternate retrieval. Compared row scopes against prior ledger; intermediate build only is new."
+      "Refreshed branch head dfe5890d3c268c8b90eddbee49401e43bcd8002e; fetched README, evidence-format, mechanics, worker and queue; read owned status and verified prior immutable copy exactly.",
+      "Fresh searches for DE including Miststalker's Wristbands, tin/Diamond, copper/silver, and milling across Reddit, Blizzard, Wowhead, profession/market sites and addon publisher listings. Previously recorded guides, Cardinalai totals and item variants resurfaced; no new independent measurements.",
+      "Direct publisher releases AHSentinel 0.65.717 (Dec 15) and WorldCodex v1.3.3-forever (Dec 16) checked against exhausted source ledger."
     ],
-    "result": "New static identity/eligibility-field and bracket snapshot for 71263, zero new independent cohorts or measured baseline fields. No evidence JSONL because existing evidence schema has no client-bracket record and no new measured outcome or proven noDisenchant condition. No cutoff recataloguing, other worker edits or schema change.",
+    "result": "New recorder provenance warning; WorldCodex release excluded as non-Retail. No new independent cohorts, input/output identity advances or baseline values. No new evidence JSONL or cutoff recataloguing.",
     "new_unique_leads": 2,
     "new_independent_cohorts": 0
   },
