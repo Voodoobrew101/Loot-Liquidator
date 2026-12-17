@@ -2134,5 +2134,87 @@
       "Generic five-ore spell and fish catalog tooltip do not independently prove fish batch."
     ],
     "next_concrete_step": "Find existing native ItemToSalvage/recipe input selector or saved fish-specific operation receipt for 199344 and compare with catalogue x5 routing; if unavailable keep source means per input, flag current operation scope as unverified and avoid duplicating study. Owner pipeline team owns any code/catalogue correction."
+  },
+  "latest_dec17_craftonomics_processing_csv_provenance": {
+    "role": "coordinator",
+    "updated_at": "2026-12-17T11:58:34.856Z",
+    "status": "verified_export_schema_boundary_no_new_observations",
+    "task_ids": [
+      "T0039",
+      "T0041",
+      "T0046",
+      "T0048"
+    ],
+    "exact_gaps_targeted": [
+      "Determine whether existing/published Craftonomics processing exports can support completed-operation, ranked output and refund denominators, rather than re-screening marketing claims.",
+      "Magma Thresher 199344 fish-specific batch proof remains missing; no inferred change to per-input quantities."
+    ],
+    "newly_verified_fields_cohorts": [
+      {
+        "kind": "source-code export contract, not observed measurements",
+        "sourceRevision": "3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7",
+        "processingBlob": "6fc8a2451c04c81441ca3c93fbc719a5c10dc3b7",
+        "ledgerBlob": "6ed52063abcff6874e1db3dcd43e8f40a625bc29",
+        "csvBlob": "d191b36144711be544076293a7027528c7caad26",
+        "fields": "Native processing code buffers positive operationID; absent IDs get synthetic sequence keys. Saved day.processes records one cast per finalized operation, recipeID, primaryInputID, net consumed input IDs/quantities, and output ID/rank/quantity; operationID, original gross batch, explicit returned list, exact input links and at-cast profile are not persisted by this writer. CSV exports filtered date/character/profession/operation/casts/name-based net inputs/name-based ranked outputs and historical gold, not IDs or refund breakdown.",
+        "disposition": "Potential source of existing volunteered receipts; not standalone exact profile or gross-input denominator proof. Prefer raw saved records plus existing native context, never pool CSV and raw records as independent cohorts. No records retrieved or admitted."
+      }
+    ],
+    "source_links": [
+      "https://www.curseforge.com/wow/addons/craftonomics/files/10252086",
+      "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/Processing.lua#L151-L175",
+      "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/Processing.lua#L249-L384",
+      "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/Processing.lua#L517-L578",
+      "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/Ledger.lua#L2228-L2280",
+      "https://github.com/Archydude/Craftonomics/blob/3e2e8ba4b0228d3b6931baf18f07c202aa3de6b7/LedgerWindow.lua#L1750-L1780",
+      "https://wowauctionhouse.com/guides/midnight-jewelcrafting-gems-and-prospecting/",
+      "https://warcraft.wiki.gg/wiki/Magma_Thresher"
+    ],
+    "evidence_files": [],
+    "verified_commit_sha": "97261d1c67e0ec4bf33b651615edb070fd661939",
+    "verified_commit_sha_scope": "Pre-write research head; source revision and blob IDs independently fetched. No new study or generated addon revision.",
+    "main_head": "25df03a6259b060c8b3548e9776bc71dd20f939a",
+    "integration_head": "3d667d053db587c91401cfed7ecc56862b8340c9",
+    "catalogue_heads": [
+      "76eb0891bcc56d8860eb9b7b50dc57f1e9008e5d",
+      "a23e65d784f0c36833df0ad903d817d10d2f2ae3"
+    ],
+    "findings": [
+      "New direct source inspection advances the earlier release-only Craftonomics screening. Processing.BuildInputs gets the salvage target from item location/allocation; quantityMax or quantityMin defaults to one when absent/nonpositive. This generic code does not prove Magma Thresher's actual selected batch. First-craft rewards are excluded from output aggregation. The finalize function computes refunds separately in memory but the raw persistent ledger only serializes net consumed inputs, ranked output IDs and quantities; its cast count is 1 per finalized record. No independently verified actual operation IDs in persisted rows, and zero-output timer classification was not runtime tested.",
+      "The CSV export includes Casts, input names and net consumed quantities, output names and rank suffix when positive, and price/profit columns. It omits exact IDs, original gross batch, refund quantities, native operation IDs and character build/skill/specialization. Filtering and possible grouping mean a blank output row must not be assumed to be a confirmed completed zero without original receipt and scope. Do not use net consumed as nominal recipe batch, use saved gold as yield, equate aggregate output with hit counts or assume duplicate ledger/csv independence. Raw day.processes is a better possible starting point than display CSV, with source producer/date and contextual verification still required.",
+      "Fresh current public search found Dec 2 WoW Auction House guide gives market data and recommended study size, not observed yield vector or sample. Magma Thresher sources repeated prior known comments; no fish-specific batch proof. Dec 15 Felblood Soul Bag reports explicitly Forever, not Retail. No new actual cohort or admission.",
+      "Current research README and owner receipt describe 731 sources, zero unresolved cutoff review rows; this is existing owner-verified catalogue status, not new coordinator coverage. No re-cataloguing. Main build review and prepare code inspected for current build-time catalogue path."
+    ],
+    "validation_this_run": {
+      "instructions": "Read charter, three-pass plan/pass1, v3 README and master role, bounded queue/schema/mechanics/strategy/flags and existing checkpoints; spreadsheets not refreshed.",
+      "source_review": "Direct exact-revision Lua reads; no runtime or compiler tests executed.",
+      "CI": {
+        "main_push": "49853835795 success",
+        "research_push": "50044996797 success at 97261d1c67e0ec4bf33b651615edb070fd661939",
+        "integration_pull_request": "41484262496 success"
+      },
+      "PR22": "closed unmerged",
+      "PR23": "closed unmerged",
+      "automation_results": {
+        "midnight": "completed 11:11 UTC; two equipped 272246 variants, no actual eligibility or yields",
+        "dragonflight": "completed 11:35 UTC; no new independent cohort",
+        "war_within": "completed 11:20 UTC; no new independent cohort",
+        "legacy": "completed 11:44 UTC; no new independent cohort",
+        "community": "Dec 16 completed, no new exports; issue 97 format hold",
+        "watch": "no latest result returned"
+      },
+      "new_independent_cohorts": 0,
+      "new_numeric_admissions": 0,
+      "runtime_tests": 0
+    },
+    "blockers": [
+      "No public actual Craftonomics saved ledger/CSV receipt with verified completed operations and context located; static source only.",
+      "Original spreadsheets not refreshed; no compiled runtime/tooltip verification in this run. Watch latest result absent."
+    ],
+    "exhausted_sources": [
+      "Craftonomics release descriptions and CSV schema: reopen only upon existing actual receipts or substantive producer schema changes, not new marketing release.",
+      "Generic Dragonflight fishing guides and old Magma Thresher comments do not resolve actual batch."
+    ],
+    "next_concrete_step": "Look for genuinely new voluntarily published existing raw day.processes or native operation-linked exports with source version, explicit gross/refund and target context; use actual receipts to distinguish persisted casts from reconstructed operations. No new game tests, catalogue work, PRs or schedule changes."
   }
 }
