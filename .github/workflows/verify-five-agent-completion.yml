@@ -16,6 +16,9 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install 'jsonschema==4.26.0'
+      - name: Agent notes stay under 20 KB (research/coordination/quiet-status)
+        # Each agent re-reads its notes file every run; oversized notes cost usage on every run.
+        run: python research/tools/quiet_status.py check
       - name: Install Lua 5.1 for compiler roundtrip checks
         run: |
           sudo apt-get update -qq
