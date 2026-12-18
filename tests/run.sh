@@ -133,6 +133,7 @@ python3 tests/test_radiant_shatter_contract.py
 "$lua_bin" tests/test_disenchant_capture.lua
 "$lua_bin" tests/test_export_dialog.lua /tmp/loot-disenchant-capture-v2.json /tmp/loot-recycling-capture-v3.json
 python3 tests/test_compact_transfer.py
+python3 tests/test_compact_transfer_formats.py
 "$lua_bin" tests/test_compact_transfer.lua
 "$lua_bin" tests/test_disenchant_recording_categories.lua
 "$lua_bin" tests/test_personal_disenchant_source_reference.lua

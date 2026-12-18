@@ -12,8 +12,13 @@ import hashlib
 import functools
 import base64
 import binascii
+import sys
 import zlib
 from pathlib import Path
+
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+import craft_transfer  # noqa: E402  exact port of the add-on's compact codecs (cast-transfer/2-4)
 
 SCHEMA = 'loot-liquidator.cast-log/1'
 METHODS = {'Disenchant', 'Mill', 'Prospect', 'Smelt', 'Craft', 'Recycle', 'Research', 'Unravel', 'Thaumaturgy'}
@@ -42,8 +47,17 @@ def vector(items, allow_zero=False):
 
 
 def unpack_transfer(page):
-    if not isinstance(page, dict) or page.get('schemaVersion') != 'loot-liquidator.cast-transfer/1':
+    if not craft_transfer.is_transfer(page):
         return page
+    if page.get('schemaVersion') != 'loot-liquidator.cast-transfer/1':
+        # cast-transfer/2 (columns), /3 (columns, CJK framing) and /4 (shared subtrees,
+        # ASCII framing) are lossless: the decoded bytes are exactly the exported JSON.
+        try:
+            inner = json.loads(craft_transfer.unpack_raw(page).decode('utf-8'))
+        except (ValueError, UnicodeError) as exc:
+            raise ValueError('Damaged compact export: ' + str(exc)) from exc
+        require(isinstance(inner, dict) and inner.get('schemaVersion') == SCHEMA, 'Invalid compact research data')
+        return inner
     require(page.get('encoding') == 'zlib-base64', 'Unsupported compact export encoding')
     size = page.get('uncompressedBytes')
     require(integer(size) and size <= 16777216, 'Invalid compact export length')
